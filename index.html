@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cogniboom</title>
+<meta name="description" content="Tracking the rate of scientific breakthroughs, and how much of it is AI.">
+<style>
+  :root {
+    --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666;
+    --grid: #e7e7e7; --axis: #c2c2c2; --s1: #257de0; --s2: #f47230;
+    --up: #006c10; --down: #b3261e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+      --grid: #303030; --axis: #474747; --s1: #338ced; --s2: #e76624;
+      --up: #53c556; --down: #f28b82;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; }
+  h1 + p { margin: 2px 0 0; color: var(--ink-2); }
+  h2 { font-size: 15px; margin: 0 0 2px; }
+  .sub { color: var(--ink-2); font-size: 13px; margin: 0 0 12px; }
+  select { font: inherit; padding: 4px 8px; border-radius: 6px; border: 1px solid var(--axis);
+           background: var(--surface); color: var(--ink); }
+  .card { background: var(--surface); border-radius: 12px; padding: 20px; margin-top: 16px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+  .kpi .v { font-size: 32px; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .kpi .l { color: var(--ink-2); font-size: 13px; }
+  .up { color: var(--up); } .down { color: var(--down); }
+  .legend { display: flex; gap: 16px; font-size: 13px; color: var(--ink-2); margin-bottom: 8px; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+  svg { display: block; width: 100%; height: auto; overflow: visible; }
+  svg text { fill: var(--ink-2); font-size: 11px; font-variant-numeric: tabular-nums; }
+  .multiples { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px 24px; }
+  .multiples h3 { font-size: 13px; margin: 0; display: flex; justify-content: space-between; }
+  .multiples h3 span { font-weight: 400; color: var(--ink-2); }
+  .filters { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+  .ev { padding: 14px 0; border-top: 1px solid var(--grid); }
+  .ev h3 { margin: 0; font-size: 16px; }
+  .ev p { margin: 4px 0; }
+  .meta { color: var(--ink-2); font-size: 13px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .tag { border: 1px solid var(--axis); border-radius: 999px; padding: 0 8px; font-size: 12px; color: var(--ink-2); }
+  .tag.ai { border-color: var(--s1); color: var(--ink); }
+  a { color: var(--s1); }
+  .empty { color: var(--ink-2); padding: 24px 0; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div><h1>Cogniboom</h1><p>The rate of scientific breakthroughs, and how much of it is AI.</p></div>
+    <label class="sub">Measure
+      <select id="measure">
+        <option value="count">Event count</option>
+        <option value="mag">Magnitude-weighted</option>
+      </select>
+    </label>
+  </header>
+
+  <section class="card kpis" id="kpis"></section>
+
+  <section class="card">
+    <h2>Breakthroughs per week</h2>
+    <p class="sub">Last 26 weeks. AI-led = AI made major or autonomous contributions.</p>
+    <div class="legend"><span><i style="background:var(--s1)"></i>AI-led</span><span><i style="background:var(--s2)"></i>Other</span></div>
+    <div id="weekly"></div>
+  </section>
+
+  <section class="card">
+    <h2>By domain</h2>
+    <p class="sub">Weekly, same scale for every domain. Sorted by change: last 8 weeks vs the 8 before.</p>
+    <div class="multiples" id="domains"></div>
+  </section>
+
+  <section class="card">
+    <h2>Log</h2>
+    <div class="filters">
+      <select id="fdomain"><option value="">All domains</option></select>
+      <select id="fmag">
+        <option value="1">Magnitude 1+</option><option value="2">2+</option>
+        <option value="3">3+</option><option value="4">4+</option>
+      </select>
+      <select id="fai"><option value="">Any AI role</option><option value="led">AI-led only</option></select>
+    </div>
+    <div id="log"></div>
+  </section>
+</main>
+<script>
+const WEEKS = 26, DAY = 864e5;
+const AI_LED = new Set(["major", "autonomous"]);
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const safeUrl = (u) => (/^https?:\/\//i.test(u) ? esc(u) : "#");
+const weekStart = (d) => { const t = new Date(d + "T00:00:00Z"); t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7)); return t.getTime(); };
+const fmtWeek = (t) => new Date(t).toLocaleDateString(undefined, { month: "short", day: "numeric", timeZone: "UTC" });
+
+let events = [];
+
+function weeks() {
+  const last = weekStart(new Date().toISOString().slice(0, 10));
+  return Array.from({ length: WEEKS }, (_, i) => last - (WEEKS - 1 - i) * 7 * DAY);
+}
+const val = (e) => ($("measure").value === "mag" ? +e.magnitude || 1 : 1);
+
+// Stacked weekly bars: series = [{color, values[]}]; yMax shared across small multiples.
+function bars(ws, series, { h = 160, yMax, axis = true } = {}) {
+  const W = 640, padL = axis ? 28 : 0, padB = axis ? 18 : 0, gap = 2;
+  const totals = ws.map((_, i) => series.reduce((s, x) => s + x.values[i], 0));
+  const max = Math.max(1, yMax ?? Math.max(...totals));
+  const bw = (W - padL) / ws.length, y = (v) => (h - padB) * (1 - v / max);
+  let g = "";
+  if (axis) {
+    for (const t of [0, Math.round(max / 2), max]) {
+      g += `<line x1="${padL}" x2="${W}" y1="${y(t)}" y2="${y(t)}" stroke="var(--${t ? "grid" : "axis"})"/>`;
+      g += `<text x="${padL - 6}" y="${y(t) + 4}" text-anchor="end">${t}</text>`;
+    }
+    ws.forEach((w, i) => { if (i % 4 === 1) g += `<text x="${padL + i * bw + bw / 2}" y="${h}" text-anchor="middle">${fmtWeek(w)}</text>`; });
+  } else {
+    g += `<line x1="0" x2="${W}" y1="${h}" y2="${h}" stroke="var(--axis)"/>`;
+  }
+  ws.forEach((w, i) => {
+    let base = 0;
+    const tip = `Week of ${fmtWeek(w)}: ` + series.map((s) => `${s.name} ${+s.values[i].toFixed(1)}`).join(", ");
+    for (const s of series) {
+      const v = s.values[i];
+      if (!v) continue;
+      const top = y(base + v), bot = y(base) - (base ? gap : 0);
+      g += `<rect x="${padL + i * bw + 1}" y="${top}" width="${Math.max(1, bw - 2)}" height="${Math.max(1, bot - top)}" rx="2" fill="${s.color}"><title>${esc(tip)}</title></rect>`;
+      base += v;
+    }
+    // full-height invisible hit target so tiny bars are still hoverable
+    g += `<rect x="${padL + i * bw}" y="0" width="${bw}" height="${h - padB}" fill="transparent"><title>${esc(tip)}</title></rect>`;
+  });
+  return `<svg viewBox="0 0 ${W} ${h}" role="img" aria-label="Weekly bar chart">${g}</svg>`;
+}
+
+function render() {
+  const ws = weeks(), idx = new Map(ws.map((w, i) => [w, i]));
+  const bucket = (filter) => {
+    const v = ws.map(() => 0);
+    for (const e of events) { const i = idx.get(weekStart(e.date)); if (i !== undefined && filter(e)) v[i] += val(e); }
+    return v;
+  };
+
+  // KPIs: last 30 days vs the 30 before
+  const now = Date.now(), inWin = (e, a, b) => { const t = Date.parse(e.date); return t > now - b * DAY && t <= now - a * DAY; };
+  const cur = events.filter((e) => inWin(e, 0, 30)), prev = events.filter((e) => inWin(e, 30, 60));
+  const sum = (a) => a.reduce((s, e) => s + val(e), 0);
+  const share = (a) => (a.length ? Math.round((100 * sum(a.filter((e) => AI_LED.has(e.ai_role)))) / sum(a)) : 0);
+  const delta = (c, p, unit = "") => { const d = c - p; return `<span class="${d > 0 ? "up" : d < 0 ? "down" : ""}">${d > 0 ? "▲ +" : d < 0 ? "▼ " : ""}${+d.toFixed(1)}${unit}</span> vs prior 30 days`; };
+  $("kpis").innerHTML = `
+    <div class="kpi"><div class="l">Last 30 days</div><div class="v">${+sum(cur).toFixed(1)}</div><div class="l">${delta(sum(cur), sum(prev))}</div></div>
+    <div class="kpi"><div class="l">AI-led share, 30 days</div><div class="v">${share(cur)}%</div><div class="l">${delta(share(cur), share(prev), " pts")}</div></div>
+    <div class="kpi"><div class="l">Logged all time</div><div class="v">${events.length}</div><div class="l">${new Set(events.map((e) => e.domain)).size} domains</div></div>`;
+
+  const s1 = getComputedStyle(document.documentElement).getPropertyValue("--s1").trim();
+  const s2 = getComputedStyle(document.documentElement).getPropertyValue("--s2").trim();
+  $("weekly").innerHTML = bars(ws, [
+    { name: "AI-led", color: s1, values: bucket((e) => AI_LED.has(e.ai_role)) },
+    { name: "Other", color: s2, values: bucket((e) => !AI_LED.has(e.ai_role)) },
+  ]);
+
+  // Small multiples per domain, shared y scale, one hue (identity comes from the heading, not color)
+  const domains = [...new Set(events.map((e) => e.domain))].map((d) => {
+    const v = bucket((e) => e.domain === d), s = (a, b) => v.slice(a, b).reduce((x, y) => x + y, 0);
+    return { d, v, change: s(WEEKS - 8, WEEKS) - s(WEEKS - 16, WEEKS - 8), total: s(0, WEEKS) };
+  }).filter((x) => x.total).sort((a, b) => b.change - a.change || b.total - a.total);
+  const yMax = Math.max(1, ...domains.flatMap((x) => x.v));
+  $("domains").innerHTML = domains.length ? domains.map((x) => `<div>
+      <h3>${esc(x.d)} <span class="${x.change > 0 ? "up" : x.change < 0 ? "down" : ""}">${x.change > 0 ? "+" : ""}${+x.change.toFixed(1)}</span></h3>
+      ${bars(ws, [{ name: x.d, color: s1, values: x.v }], { h: 60, yMax, axis: false })}
+    </div>`).join("") : `<p class="empty">No events in the last ${WEEKS} weeks yet.</p>`;
+
+  renderLog();
+}
+
+function renderLog() {
+  const fd = $("fdomain").value, fm = +$("fmag").value, fa = $("fai").value;
+  const list = events.filter((e) => (!fd || e.domain === fd) && (+e.magnitude || 1) >= fm && (!fa || AI_LED.has(e.ai_role)))
+    .sort((a, b) => b.date.localeCompare(a.date));
+  $("log").innerHTML = list.length ? list.map((e) => `<article class="ev">
+      <h3>${esc(e.title)}</h3>
+      <div class="meta"><span>${esc(e.date)}</span><span class="tag">${esc(e.domain)}</span>
+        <span class="tag">${esc(String(e.stage).replace("_", " "))}</span>
+        <span class="tag ${AI_LED.has(e.ai_role) ? "ai" : ""}">AI: ${esc(e.ai_role)}</span>
+        <span title="Magnitude ${esc(e.magnitude)} of 5">${"●".repeat(+e.magnitude || 0)}${"○".repeat(5 - (+e.magnitude || 0))}</span></div>
+      <p>${esc(e.summary)}</p>
+      ${e.why ? `<p class="meta">${esc(e.why)}</p>` : ""}
+      <div class="meta">${(e.sources || []).map((s) => `<a href="${safeUrl(s.url)}" rel="noopener">${esc(s.label || s.kind || "source")}</a>`).join("")}</div>
+    </article>`).join("") : `<p class="empty">Nothing yet. Share a post to get started.</p>`;
+}
+
+fetch("data/events.json", { cache: "no-store" }).then((r) => r.json()).then((d) => {
+  events = d.filter((e) => e && /^\d{4}-\d{2}-\d{2}$/.test(e.date));
+  for (const d of [...new Set(events.map((e) => e.domain))].sort()) $("fdomain").add(new Option(d, d));
+  render();
+});
+$("measure").onchange = render;
+for (const id of ["fdomain", "fmag", "fai"]) $(id).onchange = renderLog;
+matchMedia("(prefers-color-scheme: dark)").onchange = render;
+</script>
+</body>
+</html>

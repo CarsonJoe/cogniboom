@@ -1,0 +1,84 @@
+# Cogniboom
+
+Send it anything from your phone: a post to log, or "make the charts bigger". A headless Claude agent on your server
+does it in this repo and pushes. GitHub Pages serves the result on cogniboom.com.
+
+```
+iPhone share sheet / typed message → Shortcut → POST https://opi-desktop.<tailnet>.ts.net   (Tailscale only)
+  → server.py queues it → `claude -p "<message>"` in this repo → agent edits, commits, pushes → GitHub Pages
+```
+
+| File | Role |
+|---|---|
+| `server.py` | Inbox and queue. Standard library only. Self-check: `python3 server.py --test` |
+| `CLAUDE.md` | The agent's brief. Deliberately short; the agent keeps it up to date itself |
+| `data/`, `index.html` | Starting dataset and dashboard. The agent owns them from here |
+
+## 1. GitHub repo and Pages
+
+```sh
+git init -b main && git add -A && git commit -m "init"
+gh repo create cogniboom --public --source . --push
+gh api -X POST repos/{owner}/cogniboom/pages -f 'source[branch]=main' -f 'source[path]=/'
+```
+
+At your domain registrar, point `cogniboom.com` at GitHub Pages: four `A` records to `185.199.108.153`,
+`185.199.109.153`, `185.199.110.153` and `185.199.111.153`. Then turn on "Enforce HTTPS" in repo
+Settings → Pages. The `CNAME` file is already here.
+
+The repo must be public for free Pages, so your log is public too.
+
+## 2. On opi-desktop
+
+```sh
+git clone git@github.com:<you>/cogniboom.git ~/cogniboom && cd ~/cogniboom
+npm i -g @anthropic-ai/claude-code && claude      # log in once, then exit
+git push --dry-run                                # confirm push auth works without a prompt
+python3 server.py --test
+```
+
+Run it as a user service:
+
+```sh
+mkdir -p ~/.config/systemd/user
+cat > ~/.config/systemd/user/cogniboom.service <<'EOF'
+[Unit]
+Description=Cogniboom inbox
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/cogniboom
+ExecStart=/usr/bin/python3 %h/cogniboom/server.py
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
+EOF
+systemctl --user daemon-reload && systemctl --user enable --now cogniboom
+sudo loginctl enable-linger $USER           # keep it running when you're logged out
+sudo tailscale serve --bg 8787              # https://opi-desktop.<tailnet>.ts.net → localhost:8787
+journalctl --user -u cogniboom -f           # watch it work
+```
+
+If `claude` isn't on the service's `PATH`, put its full path (`which claude`) in `AGENT` in `server.py`.
+
+## 3. iPhone shortcuts
+
+Your tailnet name is under DNS at login.tailscale.com. Tailscale must be connected on the phone.
+
+**Cogniboom** (share sheet): tap ⓘ → turn on **Show in Share Sheet**, accepting **URLs** and **Text**. Then add:
+1. **Get Contents of URL**: `https://opi-desktop.<tailnet>.ts.net`, Method **POST**, Request Body **File** = **Shortcut Input**
+2. **Show Notification**: **Contents of URL**
+
+**Tell Cogniboom** (typed requests): the same two actions, preceded by **Ask for Input** (Text), with the body
+set to **Provided Input**. Add it to your home screen, or say "Hey Siri, Tell Cogniboom".
+
+Replies: open `https://opi-desktop.<tailnet>.ts.net` in Safari to see the agent's recent one-line replies.
+
+## Notes
+
+- The agent can read, write, browse and run `git`, but has no general shell. That narrows what a hostile web page
+  could trick it into, but it isn't a hard sandbox (git options can run commands). For real isolation, run the service
+  as a dedicated user that only owns this repo. To let it run builds or scripts, add `Bash` to `AGENT` in `server.py`.
+- Messages are saved to `.inbox/` before running, resume after a restart, and keep their replies in `.inbox/done/`.
+- Bulk import: `for u in $(cat urls.txt); do curl -s --data "$u" localhost:8787; done`
