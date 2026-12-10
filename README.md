@@ -62,6 +62,8 @@ tailscale serve --bg --https=8443 8787     # https://opi-desktop.tail64afee.ts.n
 journalctl --user -u cogniboom -f           # watch it work
 ```
 
+From your laptop, quote remote paths so `~` expands on opi: `ssh -t opi@opi-desktop '~/.local/bin/claude'`
+
 ## 3. iPhone shortcuts
 
 Tailscale must be connected on the phone.

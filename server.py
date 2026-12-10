@@ -19,7 +19,7 @@ jobs = queue.Queue()
 def run(msg_file):
     msg = msg_file.read_text()
     try:
-        r = subprocess.run(AGENT + [msg], cwd=REPO, capture_output=True, text=True, timeout=1800)
+        r = subprocess.run(AGENT, input=msg, cwd=REPO, capture_output=True, text=True, timeout=1800)
         reply = r.stdout.strip() or r.stderr.strip()[-500:] or "(no output)"
     except subprocess.TimeoutExpired:
         reply = "agent timeout"
@@ -71,14 +71,14 @@ def test():
     INBOX = pathlib.Path(tempfile.mkdtemp()) / ".inbox"
     (INBOX / "done").mkdir(parents=True)
     (INBOX / "1.txt").write_text("left over from a crash")
-    AGENT = ["echo", "did:"]
+    AGENT = ["cat"]  # stands in for the agent: echoes the message it got on stdin
     start()
     for _ in range(50):
         if not list(INBOX.glob("*.txt")):
             break
         time.sleep(0.1)
     assert not list(INBOX.glob("*.txt")), "pending message not processed"
-    assert replies() == ["did: left over from a crash"], replies()
+    assert replies() == ["left over from a crash"], replies()
     print("ok")
 
 
