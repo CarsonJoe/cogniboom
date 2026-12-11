@@ -5,12 +5,25 @@ Threads list their stories indented beneath them. Read this before adding anythi
 
 - ledger/ai/2026-12-10-anthropic-risk-report-update-ai-rnd | 2026-12-10 | signal | S3 | claim | - | Anthropic: internal "Model 7" pushes automated AI R&D risk from "low" to "uncertain"
 - ledger/biology/2026-12-10-alphafold-kinome-cell-signaling | 2026-12-10 | release | S3 | documented | available | Google DeepMind and EMBL-EBI release AlphaFold Kinome, mapping over 150 million kinase signaling links
+- ledger/medicine/2026-12-10-fda-teclistamab-earlier-line-myeloma | 2026-12-10 | release | S2 | reviewed | available | FDA approves teclistamab monotherapy for earlier-line multiple myeloma after MajesTEC-9
+- ledger/climate/2026-12-09-copernicus-november-2026-above-2c | 2026-12-09 | discovery | S2 | documented | research | Copernicus: November 2026 is the first month on record above 2°C over pre-industrial
+- ledger/space/2026-12-09-bepicolombo-mio-mpo-separation | 2026-12-09 | milestone | S2 | corroborated | - | BepiColombo's two orbiters separate at Mercury
+- ledger/energy/2026-12-08-energy-singularity-hh70-11339-second-plasma | 2026-12-08 | capability | S2 | claim | prototype | Energy Singularity's HH70 tokamak holds steady-state plasma for 11,339 seconds
+- ledger/materials/2026-12-07-copper-ion-lithium-salt-cathodes | 2026-12-07 | discovery | S2 | reviewed | research | Copper-ion implantation turns lithium carbonate and lithium sulfate into battery cathodes
+- ledger/neuroscience/2026-12-07-engineered-t-cells-populate-healthy-brain | 2026-12-07 | discovery | S2 | reviewed | research | Engineered T cells populate the healthy mouse brain and clear Alzheimer's plaques
 - ledger/space/2026-12-07-roman-space-telescope-first-images | 2026-12-07 | milestone | S3 | documented | - | NASA releases first images from the Nancy Grace Roman Space Telescope
+- ledger/medicine/2026-12-03-fda-tirabrutinib-pcnsl | 2026-12-03 | release | S2 | reviewed | available | FDA approves tirabrutinib, the first therapy specifically indicated for primary CNS lymphoma
+- ledger/physics/2026-12-03-toba-petroseismic-magma-volume | 2026-12-03 | discovery | S2 | reviewed | research | Petroseismic imaging puts about 270 km³ of magma beneath Toba
+- ledger/physics/2026-12-02-rarefaction-shock-waves-dense-vapour | 2026-12-02 | discovery | S2 | reviewed | research | TU Delft generates and measures rarefaction shock waves, predicted more than 80 years ago
+- ledger/space/2026-12-02-bennu-abiotic-phosphoesters | 2026-12-02 | discovery | S2 | reviewed | research | Bennu samples hold phosphoesters, the first found in extraterrestrial material
 - ledger/space/2026-12-02-esa-gaia-data-release-4 | 2026-12-02 | release | S3 | documented | available | ESA releases Gaia Data Release 4: 400 TB star map revealing 23 new dormant black holes and thousands of exoplanet candidates
 - ledger/threads/thread-post-quantum-transition | 2026-12-02 | thread | thread | The post-quantum cryptography transition
   - ledger/ai/2026-12-02-ai-classical-cryptography-weaknesses-pqc | 2026-12-02 | capability | S5 | corroborated | research | Anthropic and OpenAI disclose AI-found weaknesses in classical cryptography as NSA, CISA and major tech firms accelerate post-quantum shift
+- ledger/biology/2026-12-01-deepmind-cellgemma | 2026-12-01 | release | S2 | documented | available | Google DeepMind releases CellGemma, an open model predicting cell responses to perturbations
+- ledger/computing/2026-12-01-quantinuum-helios-high-rate-code-ftqc | 2026-12-01 | capability | S2 | documented | prototype | Quantinuum runs universal fault-tolerant computation with a high-rate [[30,8,3]] code and real-time GPU decoding
 - ledger/materials/2026-11-27-lateral-quantum-dot-infrared-detectors | 2026-11-27 | discovery | S2 | reviewed | prototype | Lateral colloidal quantum dot design hits 70% mid-wave infrared efficiency without a light-blocking top electrode
 - ledger/threads/thread-ai-frontier-math | 2026-11-20 | thread | thread | AI settles frontier mathematics
   - ledger/math/2026-12-04-ai-exotic-four-spheres-smooth-poincare | 2026-12-04 | discovery | S4 | replicated | research | AI models from OpenAI and Anthropic independently disprove the smooth 4D Poincaré conjecture
+  - ledger/math/2026-12-02-claude-invariant-subspace-problem-hilbert | 2026-12-02 | discovery | S4 | replicated | research | Claude constructs a counterexample to the invariant subspace problem on Hilbert space, with a Lean proof
   - ledger/computing/2026-11-30-anthropic-claude-quantum-lattice-algorithms | 2026-11-30 | discovery | S4 | replicated | research | Anthropic's Claude discovers and Lean-formalizes galactic quasi-polynomial quantum algorithms for structured lattices
   - ledger/math/2026-11-20-ai-riemann-hypothesis-lean-proof | 2026-11-20 | discovery | S5 | replicated | research | Riemann hypothesis proved in Lean with Claude; Lean FRO and Mathlib certify the proof

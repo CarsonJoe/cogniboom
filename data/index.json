@@ -57,7 +57,12 @@
   "readiness": "available",
   "ai_role": "major",
   "parent": null,
-  "related": [],
+  "related": [
+   {
+    "id": "2026-12-01-deepmind-cellgemma",
+    "rel": "same_topic"
+   }
+  ],
   "found_by": [
    "agy"
   ],
@@ -80,9 +85,229 @@
     "date": "2026-12-10",
     "change": "migrated",
     "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "context",
+    "note": "found again by agy in the daily scout; no new facts; linked CellGemma"
    }
   ],
   "path": "ledger/biology/2026-12-10-alphafold-kinome-cell-signaling"
+ },
+ {
+  "id": "2026-12-10-fda-teclistamab-earlier-line-myeloma",
+  "kind": "release",
+  "title": "FDA approves teclistamab monotherapy for earlier-line multiple myeloma after MajesTEC-9",
+  "date": "2026-12-10",
+  "domain": "Medicine",
+  "summary": "On 2026-12-10 the FDA approved teclistamab (Tecvayli, Janssen), a BCMA×CD3 bispecific antibody first approved in 2022 for heavily pretreated patients, as monotherapy for relapsed or refractory multiple myeloma after as few as one prior line including an IMiD and an anti-CD38 antibody. In the randomized phase 3 MajesTEC-9 trial (593 patients) against PVd or Kd, the progression-free survival hazard ratio was 0.29 (median not reached vs 8.2 months) and the overall survival hazard ratio 0.60. The review ran under Project Orbis with Australia and Canada and finished a month early.",
+  "significance": 2,
+  "significance_note": "a notable label expansion of an existing drug backed by a strong phase 3 survival benefit; below a first approval of a new drug class",
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "FDA: FDA approves teclistamab for relapsed or refractory multiple myeloma",
+    "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by agy; FDA notice checked"
+   }
+  ],
+  "path": "ledger/medicine/2026-12-10-fda-teclistamab-earlier-line-myeloma"
+ },
+ {
+  "id": "2026-12-09-copernicus-november-2026-above-2c",
+  "kind": "discovery",
+  "title": "Copernicus: November 2026 is the first month on record above 2°C over pre-industrial",
+  "date": "2026-12-09",
+  "domain": "Climate",
+  "summary": "The Copernicus Climate Change Service reported that November 2026 averaged 2.05°C above the 1850–1900 November level, the first month on record to exceed 2°C, with a global surface air temperature of 14.53°C (a warmest-November record by 0.30°C). Fifteen days exceeded 2°C, peaking at 2.30°C on 28 November, during a strong El Niño. Copernicus stresses that one month above 2°C does not mean the Paris Agreement's long-term limit has been crossed.",
+  "significance": 2,
+  "significance_note": "a symbolic new record in global temperature monitoring, comparable to the first year above 1.5°C; below a change in climate understanding",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Copernicus: November 2026 is the first month on record to exceed 2°C above pre-industrial levels",
+    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by claude; Copernicus bulletin checked"
+   }
+  ],
+  "path": "ledger/climate/2026-12-09-copernicus-november-2026-above-2c"
+ },
+ {
+  "id": "2026-12-09-bepicolombo-mio-mpo-separation",
+  "kind": "milestone",
+  "title": "BepiColombo's two orbiters separate at Mercury",
+  "date": "2026-12-09",
+  "domain": "Space",
+  "summary": "On the night of 9–10 December 2026 ESA and JAXA's BepiColombo released Japan's Mio orbiter from ESA's Mercury Planetary Orbiter in orbit around Mercury. Doppler data, Mio's first signal at Usuda and MPO telemetry confirmed the separation, and health checks on 10 December confirmed success. Science operations are due to start in April 2027; orbit insertion on 21 November had been cut short by a software glitch, leaving a 75-hour orbit.",
+  "significance": 2,
+  "significance_note": "a significant mission step (second mission to orbit Mercury, first with two orbiters); below a flagship observatory's first light",
+  "verification": "corroborated",
+  "readiness": null,
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "ESA: Latest updates, BepiColombo's arrival at Mercury",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by claude; ESA live page checked"
+   }
+  ],
+  "path": "ledger/space/2026-12-09-bepicolombo-mio-mpo-separation"
+ },
+ {
+  "id": "2026-12-08-energy-singularity-hh70-11339-second-plasma",
+  "kind": "capability",
+  "title": "Energy Singularity's HH70 tokamak holds steady-state plasma for 11,339 seconds",
+  "date": "2026-12-08",
+  "domain": "Energy",
+  "summary": "Shanghai company Energy Singularity says its all-high-temperature-superconducting tokamak HH70 sustained steady-state plasma for 11,339 seconds (about 3 h 9 min) at an electron temperature of 0.9 keV (about 10 million °C), in its 10,534th shot. The company calls it the first 10,000-second-scale steady-state operation by a commercially built fusion device. No paper has been published.",
+  "significance": 2,
+  "significance_note": "a large jump in tokamak pulse length (the company's own previous best was 1,337 s) but at plasma conditions far from fusion; a significant step, below a fusion-gain milestone",
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Energy Singularity: HH70 achieves steady-state plasma operation for more than 10,000 seconds",
+    "url": "https://energysingularity.cn/en/news/index.php/2026/12/08/hh70-achieves-steady-state-plasma-operation-at-10-million-degrees-celsius-for-more-than-10000-seconds/"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by claude; company post checked"
+   }
+  ],
+  "path": "ledger/energy/2026-12-08-energy-singularity-hh70-11339-second-plasma"
+ },
+ {
+  "id": "2026-12-07-copper-ion-lithium-salt-cathodes",
+  "kind": "discovery",
+  "title": "Copper-ion implantation turns lithium carbonate and lithium sulfate into battery cathodes",
+  "date": "2026-12-07",
+  "domain": "Materials",
+  "summary": "An Oregon State University team (first author Mingliang Yu, corresponding author Xiulei Ji) reports in Nature Materials that implanting mobile Cu⁺ ions activates reversible anion redox in the cheap industrial salts Li₂CO₃ and Li₂SO₄, letting them work as lithium-battery cathodes without nickel or cobalt. Collaborators were at Argonne, SLAC, ORNL, PNNL and LBNL, and an OSU spinoff, A-Next Batteries, is developing the cathodes. The reported cycling and energy figures still need checking against the paper.",
+  "significance": 2,
+  "significance_note": "a strong subfield result (a new activation route for cheap cathode materials); below a battery chemistry shown at cell scale",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "EurekAlert (Oregon State): Battery scientists unlock hidden energy storage potential in inexpensive industrial chemicals",
+    "url": "https://www.eurekalert.org/news-releases/1154872"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by agy; Nature Materials page blocked to our fetcher, checked via the Oregon State release"
+   }
+  ],
+  "path": "ledger/materials/2026-12-07-copper-ion-lithium-salt-cathodes"
+ },
+ {
+  "id": "2026-12-07-engineered-t-cells-populate-healthy-brain",
+  "kind": "discovery",
+  "title": "Engineered T cells populate the healthy mouse brain and clear Alzheimer's plaques",
+  "date": "2026-12-07",
+  "domain": "Neuroscience",
+  "summary": "A Cell paper from Gladstone Institutes and UCSF (first author William H. Xie; co-senior authors Andrew C. Yang and Justin Eyquem) shows that T cells tuned by calibrated signalling populate the intact brain after intravenous injection. Ten days after injection there were hundreds of thousands of engineered cells versus fewer than 100 conventional CAR T cells, and engineered cells were still present at 90 days. Re-targeted to amyloid plaques and secreting the bridging protein chGas6, they substantially cleared plaques and improved memory in Alzheimer's model mice. All results are in mice.",
+  "significance": 2,
+  "significance_note": "a strong preclinical result opening a cell-delivery route into the brain; below a top-tier discovery until shown beyond mice",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Gladstone Institutes: Engineered Immune Cells Open New Possibilities for Treating Alzheimer's and Other Diseases",
+    "url": "https://gladstone.org/news/engineered-immune-cells-open-new-possibilities-for-treating-alzheimers-and-other-diseases/"
+   },
+   {
+    "kind": "paper",
+    "label": "Cell: Engineered T cells extensively populate the healthy brain via calibrated signaling",
+    "url": "https://doi.org/10.1016/j.cell.2026.11.019"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by agy; Gladstone release checked"
+   }
+  ],
+  "path": "ledger/neuroscience/2026-12-07-engineered-t-cells-populate-healthy-brain"
  },
  {
   "id": "2026-12-07-roman-space-telescope-first-images",
@@ -90,7 +315,7 @@
   "title": "NASA releases first images from the Nancy Grace Roman Space Telescope",
   "date": "2026-12-07",
   "domain": "Space",
-  "summary": "NASA unveiled Roman's first images at the AGU meeting: Wide Field Instrument views of the Carina Nebula, Fornax A, Abell 3128, the Large Magellanic Cloud, the Orion Nebula and a 28-field, roughly 10-gigapixel Milky Way core mosaic with about 300 million stars, plus a Coronagraph Instrument movie of Beta Carinae. The telescope launched on 2026-08-30 and starts science operations next month.",
+  "summary": "NASA unveiled Roman's first images at the AGU meeting: Wide Field Instrument views of the Carina Nebula, Fornax A, Abell 3128, the Large Magellanic Cloud, the Orion Nebula and a 28-field, roughly 10-gigapixel Milky Way core mosaic with about 300 million stars, plus a Coronagraph Instrument test suppressing the light of Beta Carinae. The telescope launched on 2026-08-30; commissioning continues and full science operations are expected to begin by 2027-01-01.",
   "significance": 3,
   "significance_note": "flagship observatory first light, comparable to JWST's first images",
   "verification": "documented",
@@ -99,7 +324,8 @@
   "parent": null,
   "related": [],
   "found_by": [
-   "claude"
+   "claude",
+   "agy"
   ],
   "sources": [
    {
@@ -116,6 +342,21 @@
     "kind": "news",
     "label": "Phys.org",
     "url": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html"
+   },
+   {
+    "kind": "primary",
+    "label": "NASA news release 26-101: NASA Releases First Images From Nancy Grace Roman Space Telescope",
+    "url": "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope"
+   },
+   {
+    "kind": "primary",
+    "label": "NASA Science: Roman's First Images",
+    "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+   },
+   {
+    "kind": "primary",
+    "label": "ESA: First images from Roman space telescope unveiled",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled"
    }
   ],
   "logged": "2026-12-10",
@@ -130,6 +371,11 @@
     "date": "2026-12-10",
     "change": "migrated",
     "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "facts",
+    "note": "found again by claude and agy; NASA release 26-101 gives full science operations by 2027-01-01; added NASA and ESA sources"
    }
   ],
   "path": "ledger/space/2026-12-07-roman-space-telescope-first-images"
@@ -147,9 +393,15 @@
   "readiness": "research",
   "ai_role": "autonomous",
   "parent": "thread-ai-frontier-math",
-  "related": [],
+  "related": [
+   {
+    "id": "2026-12-02-claude-invariant-subspace-problem-hilbert",
+    "rel": "same_topic"
+   }
+  ],
   "found_by": [
-   "claude"
+   "claude",
+   "agy"
   ],
   "sources": [
    {
@@ -171,6 +423,16 @@
     "kind": "news",
     "label": "DataCamp explainer",
     "url": "https://www.datacamp.com/blog/4d-poincare-ai"
+   },
+   {
+    "kind": "primary",
+    "label": "OpenAI math repo: Exotic four-spheres detected by Khovanov homology (Dec 4, 2026)",
+    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+   },
+   {
+    "kind": "news",
+    "label": "The Decoder: expert reactions",
+    "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
    }
   ],
   "logged": "2026-12-10",
@@ -185,9 +447,89 @@
     "date": "2026-12-10",
     "change": "migrated",
     "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "context",
+    "note": "found again by claude and agy in the daily scout; added the OpenAI preprint folder and expert reactions (Wedrich, Manolescu) reported by The Decoder; verification unchanged"
    }
   ],
   "path": "ledger/math/2026-12-04-ai-exotic-four-spheres-smooth-poincare"
+ },
+ {
+  "id": "2026-12-03-fda-tirabrutinib-pcnsl",
+  "kind": "release",
+  "title": "FDA approves tirabrutinib, the first therapy specifically indicated for primary CNS lymphoma",
+  "date": "2026-12-03",
+  "domain": "Medicine",
+  "summary": "On 2026-12-03 the FDA granted accelerated approval to tirabrutinib (Velexbru, Deciphera), an oral BTK inhibitor, for adults with primary central nervous system lymphoma after at least one prior regimen including high-dose methotrexate. In the single-arm phase 2 PROSPECT trial (47 patients) the overall response rate was 68% and the median duration of response 9.3 months. The FDA calls it the first approved treatment specifically indicated for this cancer; a confirmatory trial is under way.",
+  "significance": 2,
+  "significance_note": "a notable approval: first drug labelled for a rare cancer, on a small single-arm trial; below a first-in-class therapy for a common disease",
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "FDA: FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer"
+   },
+   {
+    "kind": "news",
+    "label": "ASCO Post",
+    "url": "https://ascopost.com/articles/2026/12-december/fda-grants-accelerated-approval-to-tirabrutinib-for-pcnsl/"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by claude; FDA release checked"
+   }
+  ],
+  "path": "ledger/medicine/2026-12-03-fda-tirabrutinib-pcnsl"
+ },
+ {
+  "id": "2026-12-03-toba-petroseismic-magma-volume",
+  "kind": "discovery",
+  "title": "Petroseismic imaging puts about 270 km³ of magma beneath Toba",
+  "date": "2026-12-03",
+  "domain": "Physics",
+  "summary": "A Science paper from Boris Kaus's group at Johannes Gutenberg University Mainz combined seismic velocities with thermodynamic melting models in hundreds of thousands of simulations. It estimates about 270 km³ of magma beneath Indonesia's Toba caldera (uncertainty about 33%), including about 180 km³ at around 15 km depth, of which roughly 120 km³ is eruptible. The authors present the method as transferable to other volcanoes and see no sign of an imminent eruption.",
+  "significance": 2,
+  "significance_note": "a strong volcanology result: a new way to quantify eruptible magma; below a hazard method in routine field use",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Mainz University: Amount of magma beneath Indonesia's Toba supervolcano determined",
+    "url": "https://press.uni-mainz.de/amount-of-magma-beneath-indonesias-toba-supervolcano-determined/"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by codex; Mainz release checked"
+   }
+  ],
+  "path": "ledger/physics/2026-12-03-toba-petroseismic-magma-volume"
  },
  {
   "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
@@ -209,13 +551,29 @@
    }
   ],
   "found_by": [
-   "agy"
+   "agy",
+   "codex"
   ],
   "sources": [
    {
     "kind": "primary",
     "label": "CISA / NSA / ONCD joint statement (Dec 2)",
     "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+   },
+   {
+    "kind": "primary",
+    "label": "Anthropic and OpenAI: Joint statement on recent advances in cryptography (Dec 5)",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+   },
+   {
+    "kind": "primary",
+    "label": "OpenAI and Anthropic: Joint statement on recent advances in cryptography (Dec 5)",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+   },
+   {
+    "kind": "primary",
+    "label": "Joint statement on transition to post-quantum cryptography (nine companies, Dec 2)",
+    "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
    }
   ],
   "logged": "2026-12-10",
@@ -230,9 +588,143 @@
     "date": "2026-12-10",
     "change": "migrated",
     "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "context",
+    "note": "found again by codex and agy; added the Dec 5 lab statement and the Dec 2 nine-company statement as sources; the Dec 5 statement says the weaknesses are unrelated to Anthropic's lattice papers; verification unchanged"
    }
   ],
   "path": "ledger/ai/2026-12-02-ai-classical-cryptography-weaknesses-pqc"
+ },
+ {
+  "id": "2026-12-02-claude-invariant-subspace-problem-hilbert",
+  "kind": "discovery",
+  "title": "Claude constructs a counterexample to the invariant subspace problem on Hilbert space, with a Lean proof",
+  "date": "2026-12-02",
+  "domain": "Math",
+  "summary": "On 2026-12-02 Anthropic published a paper and Lean 4 formalization, both written by an internal Claude research model, giving a bounded operator (a contraction) on ℓ² whose only closed invariant subspaces are {0} and ℓ². That is a negative answer to the invariant subspace problem for Hilbert space. Anthropic researchers say they read and confirmed the argument, and the Lean proof checks with Comparator and the nanoda kernel from standard axioms. On 2026-12-05 Lua Viana Reis registered on Palomar a ported copy that builds on it to give an operator with no non-trivial closed invariant subset, checked with the nanoda and con-ron kernels.",
+  "significance": 4,
+  "significance_note": "settles a famous open problem of a field (the central open question of operator theory since the mid-20th century), comparable to the smooth 4D Poincaré disproof",
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "parent": "thread-ai-frontier-math",
+  "related": [
+   {
+    "id": "2026-12-04-ai-exotic-four-spheres-smooth-poincare",
+    "rel": "same_topic"
+   },
+   {
+    "id": "2026-11-30-anthropic-claude-quantum-lattice-algorithms",
+    "rel": "same_topic"
+   }
+  ],
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Anthropic formal-math: isp-hilbert-spaces (paper and Lean 4 formalization)",
+    "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
+   },
+   {
+    "kind": "data",
+    "label": "Palomar registry PALOMAR-2026-12-05-000022 (Lua Viana Reis): invariant subset extension",
+    "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-05-000022-v1.json"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by agy; Anthropic repo README, commit date (GitHub API) and Palomar entry checked"
+   }
+  ],
+  "path": "ledger/math/2026-12-02-claude-invariant-subspace-problem-hilbert"
+ },
+ {
+  "id": "2026-12-02-rarefaction-shock-waves-dense-vapour",
+  "kind": "discovery",
+  "title": "TU Delft generates and measures rarefaction shock waves, predicted more than 80 years ago",
+  "date": "2026-12-02",
+  "domain": "Physics",
+  "summary": "Piero Colonna, Chandrasekhar Medipati and Bertrand Mercier at TU Delft report in Nature the first generation and measurement of a rarefaction shock wave, a shock across which pressure drops rather than rises, predicted independently by Hans Bethe and Yakov Zel'dovich in the 1940s. They used dense vapour of the siloxane D6 near its critical point in ASTER, a Ludwieg tube running at nearly 400 °C that took two decades to develop. A 1980s Soviet claim was undermined by condensation of the test fluid.",
+  "significance": 2,
+  "significance_note": "first observation of a long-predicted phenomenon in nonclassical gas dynamics, a strong subfield result; below results that redirect a whole field",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "TU Delft: scientists demonstrate a physical phenomenon that seemed elusive for eighty years",
+    "url": "https://www.tudelft.nl/2026/tu-delft/tu-delft-wetenschappers-tonen-natuurkundig-verschijnsel-aan-dat-tachtig-jaar-ongrijpbaar-leek"
+   },
+   {
+    "kind": "news",
+    "label": "Phys.org: Scientists demonstrate elusive rarefaction shock waves predicted more than 80 years ago",
+    "url": "https://phys.org/visualstories/2026-12-scientists-elusive-rarefaction-years.amp"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by agy; Nature page blocked to our fetcher, checked via TU Delft and phys.org"
+   }
+  ],
+  "path": "ledger/physics/2026-12-02-rarefaction-shock-waves-dense-vapour"
+ },
+ {
+  "id": "2026-12-02-bennu-abiotic-phosphoesters",
+  "kind": "discovery",
+  "title": "Bennu samples hold phosphoesters, the first found in extraterrestrial material",
+  "date": "2026-12-02",
+  "domain": "Space",
+  "summary": "A Nature paper by Hirakawa, Takano, Koga and colleagues reports methyl and ethyl phosphoesters, carbon–oxygen–phosphorus compounds central to biochemistry, at about 30–200 pmol per gram in OSIRIS-REx samples of asteroid Bennu, the first such compounds reported in extraterrestrial material. Lab experiments formed methyl phosphate from inorganic phosphate and methanol, supporting formation by evaporation of phosphate-rich fluids in Bennu's parent body. The finding does not imply life on Bennu.",
+  "significance": 2,
+  "significance_note": "a strong astrobiology result (first abiotic phosphoesters from space); below results that change origin-of-life models",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Nature Asia press release: Phosphorus compounds on Bennu hint at how organic molecules formed",
+    "url": "https://www.natureasia.com/en/info/press-releases/detail/9493"
+   },
+   {
+    "kind": "news",
+    "label": "Astrobiology.com (reproduces the Nature abstract)",
+    "url": "https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by codex; Nature page blocked to our fetcher, checked via the Nature Asia release and the abstract"
+   }
+  ],
+  "path": "ledger/space/2026-12-02-bennu-abiotic-phosphoesters"
  },
  {
   "id": "2026-12-02-esa-gaia-data-release-4",
@@ -249,13 +741,19 @@
   "parent": null,
   "related": [],
   "found_by": [
-   "agy"
+   "agy",
+   "codex"
   ],
   "sources": [
    {
     "kind": "primary",
     "label": "ESA Cosmos: Gaia Data Release 4",
     "url": "https://www.cosmos.esa.int/web/gaia/data-release-4"
+   },
+   {
+    "kind": "primary",
+    "label": "ESA: Gaia unveils two-billion-star map of our galaxy and beyond",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
    }
   ],
   "logged": "2026-12-10",
@@ -270,6 +768,11 @@
     "date": "2026-12-10",
     "change": "migrated",
     "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "context",
+    "note": "found again by codex; ESA article (2026-12-02) confirms the release date and 23 new dormant black holes; DR5 not before end of 2030"
    }
   ],
   "path": "ledger/space/2026-12-02-esa-gaia-data-release-4"
@@ -298,6 +801,86 @@
   "path": "ledger/threads/thread-post-quantum-transition"
  },
  {
+  "id": "2026-12-01-deepmind-cellgemma",
+  "kind": "release",
+  "title": "Google DeepMind releases CellGemma, an open model predicting cell responses to perturbations",
+  "date": "2026-12-01",
+  "domain": "Biology",
+  "summary": "Google DeepMind released CellGemma under Apache 2.0. It is built on the Gemma 4 E4B architecture, was trained on more than 564 million cell states, and predicts gene-expression changes after drugs, cytokines or genetic perturbations. Google reports it was the only model in its study to beat the population-average baseline on all 32 benchmark evaluations. In a proof of concept, drugs it prioritised raised GPNMB on thyroid cancer cells and made them killable by GPNMB CAR T cells.",
+  "significance": 2,
+  "significance_note": "a notable open model for one field (virtual-cell perturbation prediction); below AlphaFold DB-class field-wide tools",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "major",
+  "parent": null,
+  "related": [
+   {
+    "id": "2026-12-10-alphafold-kinome-cell-signaling",
+    "rel": "same_topic"
+   }
+  ],
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Google blog: CellGemma: Predicting cell responses to help accelerate cancer research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+   },
+   {
+    "kind": "code",
+    "label": "Hugging Face: google/cellgemma-e4b model card",
+    "url": "https://huggingface.co/google/cellgemma-e4b"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by claude; Google blog checked"
+   }
+  ],
+  "path": "ledger/biology/2026-12-01-deepmind-cellgemma"
+ },
+ {
+  "id": "2026-12-01-quantinuum-helios-high-rate-code-ftqc",
+  "kind": "capability",
+  "title": "Quantinuum runs universal fault-tolerant computation with a high-rate [[30,8,3]] code and real-time GPU decoding",
+  "date": "2026-12-01",
+  "domain": "Computing",
+  "summary": "A Quantinuum-led team (Natalie C. Brown and 24 co-authors) reports an end-to-end demonstration of universal fault-tolerant quantum computation on the 98-qubit trapped-ion Helios processor using Bring's [[30,8,3]] hyperbolic code, which stores 8 logical qubits in 30 physical qubits. BP+OSD decoding ran in real time on an NVIDIA GPU over a low-latency link, and non-Clifford gates used resource states from a [[7,1,3]] colour code teleported in via code surgery. The arXiv preprint (2612.02257) is not yet peer-reviewed.",
+  "significance": 2,
+  "significance_note": "a strong subfield result: first reported universal FT computation with a high-rate code and real-time decoding; below the first below-threshold surface-code memories",
+  "verification": "documented",
+  "readiness": "prototype",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "arXiv:2612.02257, Real-time decoding of quantum kirigami for fast computation with a high-rate code",
+    "url": "https://arxiv.org/abs/2612.02257"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by claude; arXiv abstract checked"
+   }
+  ],
+  "path": "ledger/computing/2026-12-01-quantinuum-helios-high-rate-code-ftqc"
+ },
+ {
   "id": "2026-11-30-anthropic-claude-quantum-lattice-algorithms",
   "kind": "discovery",
   "title": "Anthropic's Claude discovers and Lean-formalizes galactic quasi-polynomial quantum algorithms for structured lattices",
@@ -314,6 +897,10 @@
    {
     "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
     "rel": "same_topic"
+   },
+   {
+    "id": "2026-12-02-claude-invariant-subspace-problem-hilbert",
+    "rel": "same_topic"
    }
   ],
   "found_by": [
@@ -329,6 +916,11 @@
     "kind": "paper",
     "label": "Lead paper PDF: Galactic quasi-polynomial quantum algorithms for integral and module lattices",
     "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+   },
+   {
+    "kind": "code",
+    "label": "Anthropic formal-math: lattices README and Lean formalization",
+    "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
    }
   ],
   "logged": "2026-12-10",
@@ -343,6 +935,11 @@
     "date": "2026-12-10",
     "change": "migrated",
     "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "context",
+    "note": "found again by agy; repo README confirms 4 papers, 132 Comparator-checked main statements and 190 further statements; the Dec 5 Anthropic–OpenAI statement says the classical crypto weaknesses are unrelated to these papers"
    }
   ],
   "path": "ledger/computing/2026-11-30-anthropic-claude-quantum-lattice-algorithms"
@@ -457,12 +1054,17 @@
     "date": "2026-12-10",
     "change": "logged",
     "note": "thread created during migration"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "context",
+    "note": "added the invariant subspace problem counterexample (2026-12-02)"
    }
   ],
   "id": "thread-ai-frontier-math",
   "kind": "thread",
   "title": "AI settles frontier mathematics",
-  "summary": "Within three weeks, AI systems from Anthropic and OpenAI produced machine-checked results on problems that had resisted mathematicians for decades: the Riemann hypothesis, the smooth 4D Poincaré conjecture, and quasi-polynomial quantum algorithms for structured lattices.",
+  "summary": "Within three weeks, AI systems from Anthropic and OpenAI produced machine-checked results on problems that had resisted mathematicians for decades: the Riemann hypothesis, the smooth 4D Poincaré conjecture, the invariant subspace problem on Hilbert space, and quasi-polynomial quantum algorithms for structured lattices.",
   "path": "ledger/threads/thread-ai-frontier-math"
  }
 ]

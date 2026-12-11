@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-02-rarefaction-shock-waves-dense-vapour",
+  "kind": "discovery",
+  "title": "TU Delft generates and measures rarefaction shock waves, predicted more than 80 years ago",
+  "date": "2026-12-02",
+  "domain": "Physics",
+  "summary": "Piero Colonna, Chandrasekhar Medipati and Bertrand Mercier at TU Delft report in Nature the first generation and measurement of a rarefaction shock wave, a shock across which pressure drops rather than rises, predicted independently by Hans Bethe and Yakov Zel'dovich in the 1940s. They used dense vapour of the siloxane D6 near its critical point in ASTER, a Ludwieg tube running at nearly 400 °C that took two decades to develop. A 1980s Soviet claim was undermined by condensation of the test fluid.",
+  "significance": 2,
+  "significance_note": "first observation of a long-predicted phenomenon in nonclassical gas dynamics, a strong subfield result; below results that redirect a whole field",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": ["agy"],
+  "sources": [
+    {"kind": "primary", "label": "TU Delft: scientists demonstrate a physical phenomenon that seemed elusive for eighty years", "url": "https://www.tudelft.nl/2026/tu-delft/tu-delft-wetenschappers-tonen-natuurkundig-verschijnsel-aan-dat-tachtig-jaar-ongrijpbaar-leek"},
+    {"kind": "news", "label": "Phys.org: Scientists demonstrate elusive rarefaction shock waves predicted more than 80 years ago", "url": "https://phys.org/visualstories/2026-12-scientists-elusive-rarefaction-years.amp"}
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {"date": "2026-12-10", "change": "logged", "note": "found by agy; Nature page blocked to our fetcher, checked via TU Delft and phys.org"}
+  ]
+}

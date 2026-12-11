@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-02-bennu-abiotic-phosphoesters",
+  "kind": "discovery",
+  "title": "Bennu samples hold phosphoesters, the first found in extraterrestrial material",
+  "date": "2026-12-02",
+  "domain": "Space",
+  "summary": "A Nature paper by Hirakawa, Takano, Koga and colleagues reports methyl and ethyl phosphoesters, carbon–oxygen–phosphorus compounds central to biochemistry, at about 30–200 pmol per gram in OSIRIS-REx samples of asteroid Bennu, the first such compounds reported in extraterrestrial material. Lab experiments formed methyl phosphate from inorganic phosphate and methanol, supporting formation by evaporation of phosphate-rich fluids in Bennu's parent body. The finding does not imply life on Bennu.",
+  "significance": 2,
+  "significance_note": "a strong astrobiology result (first abiotic phosphoesters from space); below results that change origin-of-life models",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": ["codex"],
+  "sources": [
+    {"kind": "primary", "label": "Nature Asia press release: Phosphorus compounds on Bennu hint at how organic molecules formed", "url": "https://www.natureasia.com/en/info/press-releases/detail/9493"},
+    {"kind": "news", "label": "Astrobiology.com (reproduces the Nature abstract)", "url": "https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/"}
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {"date": "2026-12-10", "change": "logged", "note": "found by codex; Nature page blocked to our fetcher, checked via the Nature Asia release and the abstract"}
+  ]
+}

@@ -15,6 +15,10 @@
     {
       "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
       "rel": "same_topic"
+    },
+    {
+      "id": "2026-12-02-claude-invariant-subspace-problem-hilbert",
+      "rel": "same_topic"
     }
   ],
   "found_by": [
@@ -30,6 +34,11 @@
       "kind": "paper",
       "label": "Lead paper PDF: Galactic quasi-polynomial quantum algorithms for integral and module lattices",
       "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+    },
+    {
+      "kind": "code",
+      "label": "Anthropic formal-math: lattices README and Lean formalization",
+      "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
     }
   ],
   "logged": "2026-12-10",
@@ -44,6 +53,11 @@
       "date": "2026-12-10",
       "change": "migrated",
       "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+    },
+    {
+      "date": "2026-12-10",
+      "change": "context",
+      "note": "found again by agy; repo README confirms 4 papers, 132 Comparator-checked main statements and 190 further statements; the Dec 5 Anthropic–OpenAI statement says the classical crypto weaknesses are unrelated to these papers"
     }
   ]
 }

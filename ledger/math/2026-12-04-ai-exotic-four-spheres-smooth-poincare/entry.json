@@ -11,9 +11,15 @@
   "readiness": "research",
   "ai_role": "autonomous",
   "parent": "thread-ai-frontier-math",
-  "related": [],
+  "related": [
+    {
+      "id": "2026-12-02-claude-invariant-subspace-problem-hilbert",
+      "rel": "same_topic"
+    }
+  ],
   "found_by": [
-    "claude"
+    "claude",
+    "agy"
   ],
   "sources": [
     {
@@ -35,6 +41,16 @@
       "kind": "news",
       "label": "DataCamp explainer",
       "url": "https://www.datacamp.com/blog/4d-poincare-ai"
+    },
+    {
+      "kind": "primary",
+      "label": "OpenAI math repo: Exotic four-spheres detected by Khovanov homology (Dec 4, 2026)",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+    },
+    {
+      "kind": "news",
+      "label": "The Decoder: expert reactions",
+      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
     }
   ],
   "logged": "2026-12-10",
@@ -49,6 +65,11 @@
       "date": "2026-12-10",
       "change": "migrated",
       "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+    },
+    {
+      "date": "2026-12-10",
+      "change": "context",
+      "note": "found again by claude and agy in the daily scout; added the OpenAI preprint folder and expert reactions (Wedrich, Manolescu) reported by The Decoder; verification unchanged"
     }
   ]
 }

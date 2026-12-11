@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-09-copernicus-november-2026-above-2c",
+  "kind": "discovery",
+  "title": "Copernicus: November 2026 is the first month on record above 2°C over pre-industrial",
+  "date": "2026-12-09",
+  "domain": "Climate",
+  "summary": "The Copernicus Climate Change Service reported that November 2026 averaged 2.05°C above the 1850–1900 November level, the first month on record to exceed 2°C, with a global surface air temperature of 14.53°C (a warmest-November record by 0.30°C). Fifteen days exceeded 2°C, peaking at 2.30°C on 28 November, during a strong El Niño. Copernicus stresses that one month above 2°C does not mean the Paris Agreement's long-term limit has been crossed.",
+  "significance": 2,
+  "significance_note": "a symbolic new record in global temperature monitoring, comparable to the first year above 1.5°C; below a change in climate understanding",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": ["claude"],
+  "sources": [
+    {"kind": "primary", "label": "Copernicus: November 2026 is the first month on record to exceed 2°C above pre-industrial levels", "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"}
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {"date": "2026-12-10", "change": "logged", "note": "found by claude; Copernicus bulletin checked"}
+  ]
+}

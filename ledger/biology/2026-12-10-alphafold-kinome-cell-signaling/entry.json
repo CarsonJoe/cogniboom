@@ -11,7 +11,12 @@
   "readiness": "available",
   "ai_role": "major",
   "parent": null,
-  "related": [],
+  "related": [
+    {
+      "id": "2026-12-01-deepmind-cellgemma",
+      "rel": "same_topic"
+    }
+  ],
   "found_by": [
     "agy"
   ],
@@ -34,6 +39,11 @@
       "date": "2026-12-10",
       "change": "migrated",
       "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+    },
+    {
+      "date": "2026-12-10",
+      "change": "context",
+      "note": "found again by agy in the daily scout; no new facts; linked CellGemma"
     }
   ]
 }

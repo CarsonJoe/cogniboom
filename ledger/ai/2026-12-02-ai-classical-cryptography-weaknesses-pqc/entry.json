@@ -18,13 +18,29 @@
     }
   ],
   "found_by": [
-    "agy"
+    "agy",
+    "codex"
   ],
   "sources": [
     {
       "kind": "primary",
       "label": "CISA / NSA / ONCD joint statement (Dec 2)",
       "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    },
+    {
+      "kind": "primary",
+      "label": "Anthropic and OpenAI: Joint statement on recent advances in cryptography (Dec 5)",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "kind": "primary",
+      "label": "OpenAI and Anthropic: Joint statement on recent advances in cryptography (Dec 5)",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+      "kind": "primary",
+      "label": "Joint statement on transition to post-quantum cryptography (nine companies, Dec 2)",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
     }
   ],
   "logged": "2026-12-10",
@@ -39,6 +55,11 @@
       "date": "2026-12-10",
       "change": "migrated",
       "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+    },
+    {
+      "date": "2026-12-10",
+      "change": "context",
+      "note": "found again by codex and agy; added the Dec 5 lab statement and the Dec 2 nine-company statement as sources; the Dec 5 statement says the weaknesses are unrelated to Anthropic's lattice papers; verification unchanged"
     }
   ]
 }

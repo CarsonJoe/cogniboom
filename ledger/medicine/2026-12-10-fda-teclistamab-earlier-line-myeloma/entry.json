@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-10-fda-teclistamab-earlier-line-myeloma",
+  "kind": "release",
+  "title": "FDA approves teclistamab monotherapy for earlier-line multiple myeloma after MajesTEC-9",
+  "date": "2026-12-10",
+  "domain": "Medicine",
+  "summary": "On 2026-12-10 the FDA approved teclistamab (Tecvayli, Janssen), a BCMA×CD3 bispecific antibody first approved in 2022 for heavily pretreated patients, as monotherapy for relapsed or refractory multiple myeloma after as few as one prior line including an IMiD and an anti-CD38 antibody. In the randomized phase 3 MajesTEC-9 trial (593 patients) against PVd or Kd, the progression-free survival hazard ratio was 0.29 (median not reached vs 8.2 months) and the overall survival hazard ratio 0.60. The review ran under Project Orbis with Australia and Canada and finished a month early.",
+  "significance": 2,
+  "significance_note": "a notable label expansion of an existing drug backed by a strong phase 3 survival benefit; below a first approval of a new drug class",
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": ["agy"],
+  "sources": [
+    {"kind": "primary", "label": "FDA: FDA approves teclistamab for relapsed or refractory multiple myeloma", "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma"}
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {"date": "2026-12-10", "change": "logged", "note": "found by agy; FDA notice checked"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-07-engineered-t-cells-populate-healthy-brain",
+  "kind": "discovery",
+  "title": "Engineered T cells populate the healthy mouse brain and clear Alzheimer's plaques",
+  "date": "2026-12-07",
+  "domain": "Neuroscience",
+  "summary": "A Cell paper from Gladstone Institutes and UCSF (first author William H. Xie; co-senior authors Andrew C. Yang and Justin Eyquem) shows that T cells tuned by calibrated signalling populate the intact brain after intravenous injection. Ten days after injection there were hundreds of thousands of engineered cells versus fewer than 100 conventional CAR T cells, and engineered cells were still present at 90 days. Re-targeted to amyloid plaques and secreting the bridging protein chGas6, they substantially cleared plaques and improved memory in Alzheimer's model mice. All results are in mice.",
+  "significance": 2,
+  "significance_note": "a strong preclinical result opening a cell-delivery route into the brain; below a top-tier discovery until shown beyond mice",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": ["agy"],
+  "sources": [
+    {"kind": "primary", "label": "Gladstone Institutes: Engineered Immune Cells Open New Possibilities for Treating Alzheimer's and Other Diseases", "url": "https://gladstone.org/news/engineered-immune-cells-open-new-possibilities-for-treating-alzheimers-and-other-diseases/"},
+    {"kind": "paper", "label": "Cell: Engineered T cells extensively populate the healthy brain via calibrated signaling", "url": "https://doi.org/10.1016/j.cell.2026.11.019"}
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {"date": "2026-12-10", "change": "logged", "note": "found by agy; Gladstone release checked"}
+  ]
+}

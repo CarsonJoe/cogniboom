@@ -16,3 +16,4 @@ Kinase phosphorylation coordinates much of eukaryotic cell signaling and is a ma
 ## Log
 
 - 2026-12-10: migrated from the flat event list. Not yet researched beyond the original sources.
+- 2026-12-10: daily scout: found again by agy; nothing new. Linked Google DeepMind's CellGemma (2026-12-01), another open biology model from the same fortnight.

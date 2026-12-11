@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-07-copper-ion-lithium-salt-cathodes",
+  "kind": "discovery",
+  "title": "Copper-ion implantation turns lithium carbonate and lithium sulfate into battery cathodes",
+  "date": "2026-12-07",
+  "domain": "Materials",
+  "summary": "An Oregon State University team (first author Mingliang Yu, corresponding author Xiulei Ji) reports in Nature Materials that implanting mobile Cu⁺ ions activates reversible anion redox in the cheap industrial salts Li₂CO₃ and Li₂SO₄, letting them work as lithium-battery cathodes without nickel or cobalt. Collaborators were at Argonne, SLAC, ORNL, PNNL and LBNL, and an OSU spinoff, A-Next Batteries, is developing the cathodes. The reported cycling and energy figures still need checking against the paper.",
+  "significance": 2,
+  "significance_note": "a strong subfield result (a new activation route for cheap cathode materials); below a battery chemistry shown at cell scale",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": ["agy"],
+  "sources": [
+    {"kind": "primary", "label": "EurekAlert (Oregon State): Battery scientists unlock hidden energy storage potential in inexpensive industrial chemicals", "url": "https://www.eurekalert.org/news-releases/1154872"}
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {"date": "2026-12-10", "change": "logged", "note": "found by agy; Nature Materials page blocked to our fetcher, checked via the Oregon State release"}
+  ]
+}

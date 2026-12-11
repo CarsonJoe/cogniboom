@@ -4,7 +4,7 @@
   "title": "NASA releases first images from the Nancy Grace Roman Space Telescope",
   "date": "2026-12-07",
   "domain": "Space",
-  "summary": "NASA unveiled Roman's first images at the AGU meeting: Wide Field Instrument views of the Carina Nebula, Fornax A, Abell 3128, the Large Magellanic Cloud, the Orion Nebula and a 28-field, roughly 10-gigapixel Milky Way core mosaic with about 300 million stars, plus a Coronagraph Instrument movie of Beta Carinae. The telescope launched on 2026-08-30 and starts science operations next month.",
+  "summary": "NASA unveiled Roman's first images at the AGU meeting: Wide Field Instrument views of the Carina Nebula, Fornax A, Abell 3128, the Large Magellanic Cloud, the Orion Nebula and a 28-field, roughly 10-gigapixel Milky Way core mosaic with about 300 million stars, plus a Coronagraph Instrument test suppressing the light of Beta Carinae. The telescope launched on 2026-08-30; commissioning continues and full science operations are expected to begin by 2027-01-01.",
   "significance": 3,
   "significance_note": "flagship observatory first light, comparable to JWST's first images",
   "verification": "documented",
@@ -13,7 +13,8 @@
   "parent": null,
   "related": [],
   "found_by": [
-    "claude"
+    "claude",
+    "agy"
   ],
   "sources": [
     {
@@ -30,6 +31,21 @@
       "kind": "news",
       "label": "Phys.org",
       "url": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html"
+    },
+    {
+      "kind": "primary",
+      "label": "NASA news release 26-101: NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "url": "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope"
+    },
+    {
+      "kind": "primary",
+      "label": "NASA Science: Roman's First Images",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+    },
+    {
+      "kind": "primary",
+      "label": "ESA: First images from Roman space telescope unveiled",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled"
     }
   ],
   "logged": "2026-12-10",
@@ -44,6 +60,11 @@
       "date": "2026-12-10",
       "change": "migrated",
       "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+    },
+    {
+      "date": "2026-12-10",
+      "change": "facts",
+      "note": "found again by claude and agy; NASA release 26-101 gives full science operations by 2027-01-01; added NASA and ESA sources"
     }
   ]
 }

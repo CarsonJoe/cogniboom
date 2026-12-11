@@ -8,6 +8,12 @@ On 2026-12-04 OpenAI posted six manuscripts, attributed to an unreleased interna
 
 The smooth 4D Poincaré conjecture was the last open dimension of the Poincaré conjecture and a central problem in low-dimensional topology; two labs' AI systems settled it within days of each other. Lean checks confirm the formal statement and proof, but topologists have only begun reading the manuscripts, the human-readable claims beyond the existence theorem (infinite families, Yamabe value) are not formalized, and the Anthropic side calls it not an official announcement.
 
+## Evidence
+
+- OpenAI preprint folder (opened 2026-12-10): README and paper.pdf for "Exotic four-spheres detected by Khovanov homology", dated 2026-12-04, claiming infinitely many independent exotic homotopy four-spheres. The README does not mention Lean.
+- The Decoder (2026-12-06, Matthias Bastian, citing Nature; opened 2026-12-10): Paul Wedrich (Hamburg) says one of the two arguments appears verified in Lean. Ciprian Manolescu (Stanford) says the work draws partly on his research but "involves some new ideas". Independent review is pending.
+- Sutherland (MIT): both Lean developments pass multiple kernels and comparator (see What happened).
+
 ## Open questions
 
 - Do topologists accept the human-readable manuscripts?
@@ -16,3 +22,4 @@ The smooth 4D Poincaré conjecture was the last open dimension of the Poincaré 
 ## Log
 
 - 2026-12-10: migrated from the flat event list. Not yet researched beyond the original sources.
+- 2026-12-10: daily scout: found again by claude and agy. Added the OpenAI preprint folder and The Decoder's expert reactions. Verification unchanged. Linked the invariant subspace counterexample (2026-12-02).

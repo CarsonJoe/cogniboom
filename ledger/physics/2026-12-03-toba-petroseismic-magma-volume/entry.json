@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-03-toba-petroseismic-magma-volume",
+  "kind": "discovery",
+  "title": "Petroseismic imaging puts about 270 km³ of magma beneath Toba",
+  "date": "2026-12-03",
+  "domain": "Physics",
+  "summary": "A Science paper from Boris Kaus's group at Johannes Gutenberg University Mainz combined seismic velocities with thermodynamic melting models in hundreds of thousands of simulations. It estimates about 270 km³ of magma beneath Indonesia's Toba caldera (uncertainty about 33%), including about 180 km³ at around 15 km depth, of which roughly 120 km³ is eruptible. The authors present the method as transferable to other volcanoes and see no sign of an imminent eruption.",
+  "significance": 2,
+  "significance_note": "a strong volcanology result: a new way to quantify eruptible magma; below a hazard method in routine field use",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": ["codex"],
+  "sources": [
+    {"kind": "primary", "label": "Mainz University: Amount of magma beneath Indonesia's Toba supervolcano determined", "url": "https://press.uni-mainz.de/amount-of-magma-beneath-indonesias-toba-supervolcano-determined/"}
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {"date": "2026-12-10", "change": "logged", "note": "found by codex; Mainz release checked"}
+  ]
+}

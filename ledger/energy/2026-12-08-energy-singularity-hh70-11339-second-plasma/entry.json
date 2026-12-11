@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-08-energy-singularity-hh70-11339-second-plasma",
+  "kind": "capability",
+  "title": "Energy Singularity's HH70 tokamak holds steady-state plasma for 11,339 seconds",
+  "date": "2026-12-08",
+  "domain": "Energy",
+  "summary": "Shanghai company Energy Singularity says its all-high-temperature-superconducting tokamak HH70 sustained steady-state plasma for 11,339 seconds (about 3 h 9 min) at an electron temperature of 0.9 keV (about 10 million °C), in its 10,534th shot. The company calls it the first 10,000-second-scale steady-state operation by a commercially built fusion device. No paper has been published.",
+  "significance": 2,
+  "significance_note": "a large jump in tokamak pulse length (the company's own previous best was 1,337 s) but at plasma conditions far from fusion; a significant step, below a fusion-gain milestone",
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": ["claude"],
+  "sources": [
+    {"kind": "primary", "label": "Energy Singularity: HH70 achieves steady-state plasma operation for more than 10,000 seconds", "url": "https://energysingularity.cn/en/news/index.php/2026/12/08/hh70-achieves-steady-state-plasma-operation-at-10-million-degrees-celsius-for-more-than-10000-seconds/"}
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {"date": "2026-12-10", "change": "logged", "note": "found by claude; company post checked"}
+  ]
+}

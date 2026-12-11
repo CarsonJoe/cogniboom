@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-02-claude-invariant-subspace-problem-hilbert",
+  "kind": "discovery",
+  "title": "Claude constructs a counterexample to the invariant subspace problem on Hilbert space, with a Lean proof",
+  "date": "2026-12-02",
+  "domain": "Math",
+  "summary": "On 2026-12-02 Anthropic published a paper and Lean 4 formalization, both written by an internal Claude research model, giving a bounded operator (a contraction) on ℓ² whose only closed invariant subspaces are {0} and ℓ². That is a negative answer to the invariant subspace problem for Hilbert space. Anthropic researchers say they read and confirmed the argument, and the Lean proof checks with Comparator and the nanoda kernel from standard axioms. On 2026-12-05 Lua Viana Reis registered on Palomar a ported copy that builds on it to give an operator with no non-trivial closed invariant subset, checked with the nanoda and con-ron kernels.",
+  "significance": 4,
+  "significance_note": "settles a famous open problem of a field (the central open question of operator theory since the mid-20th century), comparable to the smooth 4D Poincaré disproof",
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "parent": "thread-ai-frontier-math",
+  "related": [
+    {"id": "2026-12-04-ai-exotic-four-spheres-smooth-poincare", "rel": "same_topic"},
+    {"id": "2026-11-30-anthropic-claude-quantum-lattice-algorithms", "rel": "same_topic"}
+  ],
+  "found_by": ["agy"],
+  "sources": [
+    {"kind": "primary", "label": "Anthropic formal-math: isp-hilbert-spaces (paper and Lean 4 formalization)", "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"},
+    {"kind": "data", "label": "Palomar registry PALOMAR-2026-12-05-000022 (Lua Viana Reis): invariant subset extension", "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-05-000022-v1.json"}
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {"date": "2026-12-10", "change": "logged", "note": "found by agy; Anthropic repo README, commit date (GitHub API) and Palomar entry checked"}
+  ]
+}

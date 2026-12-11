@@ -13,13 +13,19 @@
   "parent": null,
   "related": [],
   "found_by": [
-    "agy"
+    "agy",
+    "codex"
   ],
   "sources": [
     {
       "kind": "primary",
       "label": "ESA Cosmos: Gaia Data Release 4",
       "url": "https://www.cosmos.esa.int/web/gaia/data-release-4"
+    },
+    {
+      "kind": "primary",
+      "label": "ESA: Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
     }
   ],
   "logged": "2026-12-10",
@@ -34,6 +40,11 @@
       "date": "2026-12-10",
       "change": "migrated",
       "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+    },
+    {
+      "date": "2026-12-10",
+      "change": "context",
+      "note": "found again by codex; ESA article (2026-12-02) confirms the release date and 23 new dormant black holes; DR5 not before end of 2030"
     }
   ]
 }

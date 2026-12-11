@@ -8,6 +8,18 @@ On 2026-12-02 the NSA, CISA and ONCD alongside nine major technology companiesâ€
 
 Frontier AI models independently surfaced cryptanalytic weaknesses serious enough to trigger coordinated federal advisories and pull internet-wide encryption transitions forward by years. Neither lab published the affected algorithms, methods or severity for security reasons, and officials say there is no immediate widespread threat to deployed traffic.
 
+## Evidence
+
+- CISA / NSA / ONCD joint statement (2026-12-02): the government side.
+- Nine-company statement (Anthropic site, 2026-12-02; opened 2026-12-10): Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle back US guidance to accelerate migration to the NIST PQC standards.
+- Anthropicâ€“OpenAI joint statement (both sites, 2026-12-05; opened 2026-12-10):
+  - Each lab separately found weaknesses in the underlying mathematics of some internet cryptography while testing unreleased models.
+  - The weaknesses are not an immediate public threat, and NIST PQC is unaffected.
+  - Both labs are migrating in H1 2027, with critical systems sooner.
+  - Methods and timelines are withheld.
+  - The weaknesses are unrelated to Anthropic's lattice-cryptography papers.
+- The White House PDF of the statement loaded, but its text could not be extracted, so it is not cited.
+
 ## Open questions
 
 - Which algorithms and parameters are affected?
@@ -17,3 +29,4 @@ Frontier AI models independently surfaced cryptanalytic weaknesses serious enoug
 ## Log
 
 - 2026-12-10: migrated from the flat event list. Not yet researched beyond the original sources.
+- 2026-12-10: daily scout: found again by codex and agy. Added the lab statements as primary sources. Verification unchanged (corroborated: government agencies acted on the disclosure; no technical details are public).

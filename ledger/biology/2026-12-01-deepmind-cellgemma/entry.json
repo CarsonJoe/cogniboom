@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-01-deepmind-cellgemma",
+  "kind": "release",
+  "title": "Google DeepMind releases CellGemma, an open model predicting cell responses to perturbations",
+  "date": "2026-12-01",
+  "domain": "Biology",
+  "summary": "Google DeepMind released CellGemma under Apache 2.0. It is built on the Gemma 4 E4B architecture, was trained on more than 564 million cell states, and predicts gene-expression changes after drugs, cytokines or genetic perturbations. Google reports it was the only model in its study to beat the population-average baseline on all 32 benchmark evaluations. In a proof of concept, drugs it prioritised raised GPNMB on thyroid cancer cells and made them killable by GPNMB CAR T cells.",
+  "significance": 2,
+  "significance_note": "a notable open model for one field (virtual-cell perturbation prediction); below AlphaFold DB-class field-wide tools",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "major",
+  "parent": null,
+  "related": [{"id": "2026-12-10-alphafold-kinome-cell-signaling", "rel": "same_topic"}],
+  "found_by": ["claude"],
+  "sources": [
+    {"kind": "primary", "label": "Google blog: CellGemma: Predicting cell responses to help accelerate cancer research", "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"},
+    {"kind": "code", "label": "Hugging Face: google/cellgemma-e4b model card", "url": "https://huggingface.co/google/cellgemma-e4b"}
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {"date": "2026-12-10", "change": "logged", "note": "found by claude; Google blog checked"}
+  ]
+}
