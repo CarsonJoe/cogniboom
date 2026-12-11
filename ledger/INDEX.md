@@ -3,6 +3,7 @@
 One line per story: path | date | kind | significance | verification | readiness | title.
 Links are indented beneath: → stored on this story, ← derived from a later one. Read this before adding anything.
 
+- ledger/ai/2026-12-11-openai-gpt-6-3-astra | 2026-12-11 | release | S2 | documented | available | OpenAI releases GPT-6.3 Astra, with a day-long "persistent mode" and native audio and video input
 - ledger/ai/2026-12-10-anthropic-risk-report-update-ai-rnd | 2026-12-10 | signal | S3 | claim | - | Anthropic: internal "Model 7" pushes automated AI R&D risk from "low" to "uncertain"
 - ledger/biology/2026-12-10-alphafold-kinome-cell-signaling | 2026-12-10 | release | S3 | documented | available | Google DeepMind and EMBL-EBI release AlphaFold Kinome, mapping over 150 million kinase signaling links
 - ledger/medicine/2026-12-10-fda-teclistamab-earlier-line-myeloma | 2026-12-10 | release | S2 | reviewed | available | FDA approves teclistamab monotherapy for earlier-line multiple myeloma after MajesTEC-9

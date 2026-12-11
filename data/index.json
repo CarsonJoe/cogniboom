@@ -1,5 +1,53 @@
 [
  {
+  "id": "2026-12-11-openai-gpt-6-3-astra",
+  "kind": "release",
+  "title": "OpenAI releases GPT-6.3 Astra, with a day-long \"persistent mode\" and native audio and video input",
+  "date": "2026-12-11",
+  "domain": "AI",
+  "summary": "OpenAI released GPT-6.3 Astra, its new flagship model, in ChatGPT, Codex and the API at unchanged prices ($8/$40 per million input/output tokens), with 3x the ChatGPT usage of GPT-6.2 Astra. OpenAI reports leading scores on most of its listed agentic-coding and professional-work benchmarks, a new persistent mode that works on a problem for up to 24 hours, and direct audio and video perception. Its system card keeps GPT-6.2 Astra's Preparedness ratings: Critical for cybersecurity, High for bio/chem and AI self-improvement.",
+  "significance": 2,
+  "significance_note": "a notable point update of a frontier model line (6.2 to 6.3), below a new frontier model class (S4)",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "tool",
+  "found_by": [
+   "owner"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI: Introducing GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   },
+   {
+    "kind": "data",
+    "label": "OpenAI Deployment Safety: GPT-6.3 Astra system card",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+   },
+   {
+    "kind": "data",
+    "label": "Vals AI: Code Migration v1.1 leaderboard",
+    "url": "https://www.vals.ai/benchmarks/code-migration-v1-1"
+   },
+   {
+    "kind": "post",
+    "label": "@OpenAI on X: GPT-6.3 Astra announcement",
+    "url": "https://x.com/OpenAI/status/2131466959531442389"
+   }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "change": "logged",
+    "note": "sent by the owner (OpenAI X post); OpenAI announcement, system card and Vals AI leaderboard checked"
+   }
+  ],
+  "path": "ledger/ai/2026-12-11-openai-gpt-6-3-astra"
+ },
+ {
   "id": "2026-12-10-anthropic-risk-report-update-ai-rnd",
   "kind": "signal",
   "title": "Anthropic: internal \"Model 7\" pushes automated AI R&D risk from \"low\" to \"uncertain\"",
