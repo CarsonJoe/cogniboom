@@ -17,22 +17,34 @@
     {
       "kind": "primary",
       "label": "arXiv:2612.11578 (Javanmard, Mirrokni, Woodruff)",
-      "url": "https://arxiv.org/abs/2612.11578"
+      "url": "https://arxiv.org/abs/2612.11578",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/01-arxiv-2612-11578-javanmard-mirrokni-wood.txt"
     },
     {
       "kind": "code",
       "label": "Lean 4 formalization (google-research/symmetric-q-stability-lean)",
-      "url": "https://github.com/google-research/symmetric-q-stability-lean"
+      "url": "https://github.com/google-research/symmetric-q-stability-lean",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/02-lean-4-formalization-google-research-sym.txt"
     },
     {
       "kind": "post",
       "label": "Google Research announcement on X",
-      "url": "https://x.com/GoogleResearch/status/2131446601986240587"
+      "url": "https://x.com/GoogleResearch/status/2131446601986240587",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/03-google-research-announcement-on-x.txt"
     },
     {
       "kind": "news",
       "label": "Interesting Engineering",
-      "url": "https://interestingengineering.com/ai-robotics/google-gemini-4-solves-q-stability-conjecture"
+      "url": "https://interestingengineering.com/ai-robotics/google-gemini-4-solves-q-stability-conjecture",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/04-interesting-engineering.txt"
     }
   ],
   "logged": "2026-12-11",
