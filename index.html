@@ -39,7 +39,6 @@
       <label class="pick"><span>Significance</span><select data-k="sig">
         <option value="0">S1+</option><option value="2">S2+</option><option value="3">S3+</option><option value="4">S4+</option><option value="5">S5</option></select></label>
       <button class="fmore" id="fMore" aria-expanded="false" aria-controls="facets">Filters<b id="fCount"></b></button>
-      <span class="summary" id="fSummary"></span>
     </div>
     <div class="facets" id="facets" hidden>
       <span class="lab">Kind</span>
@@ -50,10 +49,10 @@
       <div class="chips" data-k="ai"><button data-v="">any</button><button data-v="led">AI-led</button><button data-v="tool">tool</button><button data-v="none">none</button></div>
       <span class="lab">Found by</span>
       <div class="chips" data-k="by"><button data-v="">anyone</button><button data-v="owner">owner's picks</button><button data-v="scout">scouts only</button></div>
+      <div class="freset"><button id="fReset">Reset filters</button></div>
     </div>
   </section>
 
-  <p id="fSummaryM"></p>
   <section class="card chart">
     <div class="card-head"><b id="chartTitle">Stories per week</b>
       <span class="chart-ctl"><span class="chips seg" data-k="chart" role="group" aria-label="Chart style"><button data-v="bars">Bars</button><button data-v="grid">Grid</button></span></span></div>
@@ -537,7 +536,7 @@ async function render() {
   const stories = all, ok = (e) => matches(e, f);
   const shown = stories.filter(ok);
   const hidden = stories.length - shown.length, custom = FILTERS.some((k) => state[k] !== DEFAULTS[k]) || state.q;
-  $("fSummaryM").innerHTML = $("fSummary").innerHTML = custom ? `<button id="fReset">Reset filters</button>` : "";
+  $("fReset").disabled = !custom;
 
   renderNewBar();
   const listOk = state.unseen ? (e) => ok(e) && fresh.has(e.id) : ok;

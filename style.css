@@ -86,8 +86,9 @@
   .fmore::after { content: " ▾"; color: var(--dim); }
   .fmore[aria-expanded="true"]::after { content: " ▴"; }
   .fmore b { font-weight: 500; color: var(--accent); }
-  .filters .summary { margin-left: auto; font-size: 12px; color: var(--dim); }
-  .filters .summary button, #fSummaryM button { font: inherit; color: var(--ink); background: none; border: 0; padding: 0; margin-left: 8px; cursor: pointer; border-bottom: 1px solid var(--line); }
+  .freset { grid-column: 1 / -1; display: flex; justify-content: flex-end; padding-top: 12px; border-top: 1px solid var(--line); }
+  .freset button { font: 12px var(--sans); color: var(--ink); background: none; border: 0; padding: 0; cursor: pointer; border-bottom: 1px solid var(--line); }
+  .freset button:disabled { color: var(--dim); opacity: .5; cursor: default; border-color: transparent; }
   /* facet panel: a label column and rows of tags */
   .facets { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 12px 16px; align-items: start; padding: 16px 20px; max-height: 60vh; overflow-y: auto;
             position: absolute; top: calc(100% + 8px); left: 0; width: min(640px, 100%);  /* floats over the page */
@@ -155,7 +156,6 @@
   footer { border-top: 1px solid var(--line); }
   footer .wrap { padding-top: 24px; padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 13px; color: var(--dim); }
   footer a { border-bottom: 1px solid var(--line); }
-  #fSummaryM { display: none; }
   @media (max-width: 760px) {
     .wrap { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
     /* header: logo + GitHub on one row, search full width below */
@@ -166,7 +166,7 @@
     :root { --ctl: 34px; --chip: 30px; }
     /* filters: one sticky row of thumb-sized controls; 16px selects stop iOS zooming on focus */
     .filters { margin: 0 -16px; padding: max(8px, env(safe-area-inset-top)) 16px 8px; }
-    .filters .summary, .fbar .pick > span { display: none; }
+    .fbar .pick > span { display: none; }
     .fbar { flex-wrap: nowrap; gap: 6px; }
     .fbar .seg button { padding: 0 7px; }
     .fmore::after { content: none; }
@@ -178,7 +178,7 @@
     .facets .lab { font-size: 10px; }
     .facets .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-right: 12px; }
     .facets .chips::-webkit-scrollbar { display: none; }
-    #fSummaryM { display: block; margin: 12px 0 0; font-size: 12px; color: var(--dim); }
+    .freset { padding-right: 12px; }
     .card-head { margin-bottom: 16px; }
     .bars, .grid { height: 120px; }
     .bars { gap: 2px; }
