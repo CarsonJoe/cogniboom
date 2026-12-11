@@ -41,9 +41,9 @@
   .card-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; margin-bottom: 20px; }
   .card-head b { font-size: 15px; font-weight: 600; }
   .card-head .note { font-size: 12px; color: var(--dim); }
-  .ctl { display: flex; align-items: center; gap: 8px; }
+  .chart-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; margin-top: 16px; }
   .chart { margin-top: 24px; padding: 20px; overflow-x: auto; }
-  .legend { display: flex; gap: 16px; margin-top: 16px; font-size: 12px; color: var(--dim); }
+  .legend { display: flex; gap: 16px; font-size: 12px; color: var(--dim); }
   .legend span { display: flex; align-items: center; gap: 6px; }
   .legend i { width: 8px; height: 8px; border-radius: 2px; }
   .bars { display: flex; align-items: flex-end; gap: 3px; height: 160px; min-width: 620px; }
@@ -187,7 +187,6 @@
     #fSummaryM { display: block; margin: 12px 0 0; font-size: 12px; color: var(--dim); }
     .bars, .axis, .grid { min-width: 0; }
     .card-head { margin-bottom: 16px; }
-    .chart .card-head b { flex-basis: 100%; }  /* title on its own line, controls under it */
     .bars { gap: 2px; height: 120px; }
     .chart { padding: 16px; margin-top: 12px; }
     .dom-card .card-head { padding: 16px; }

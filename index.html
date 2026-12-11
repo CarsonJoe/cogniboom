@@ -66,13 +66,13 @@
   <p id="fSummaryM"></p>
   <section class="card chart">
     <div class="card-head"><b id="chartTitle">Stories per week</b>
-      <span class="ctl"><label class="pick" id="gmPick" hidden><select data-k="gm" aria-label="Colour days by">
-        <option value="n">Count</option><option value="sig">Avg significance</option><option value="ai">AI-led share</option></select></label>
-      <span class="chips seg" data-k="chart" role="group" aria-label="Chart style"><button data-v="bars">Bars</button><button data-v="grid">Grid</button></span></span></div>
+      <span class="chips seg" data-k="chart" role="group" aria-label="Chart style"><button data-v="bars">Bars</button><button data-v="grid">Grid</button></span></div>
     <div class="bars" id="bars" role="img"></div>
     <div class="grid" id="grid" role="img" hidden></div>
     <div class="axis" id="axis"></div>
-    <div class="legend" id="legend"></div>
+    <div class="chart-foot"><span class="legend" id="legend"></span>
+      <label class="pick" id="gmPick" hidden><select data-k="gm" aria-label="Colour days by">
+        <option value="n">Count</option><option value="sig">Avg significance</option><option value="ai">AI-led share</option></select></label></div>
   </section>
 
   <section class="card dom-card" id="domCard">
