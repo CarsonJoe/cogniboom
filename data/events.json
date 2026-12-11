@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "2026-12-10-anthropic-risk-report-update-ai-rnd",
+    "date": "2026-12-10",
+    "title": "Anthropic: internal \"Model 7\" pushes automated AI R&D risk from \"low\" to \"uncertain\"",
+    "domain": "AI",
+    "stage": "announcement",
+    "ai_role": "major",
+    "magnitude": 3,
+    "summary": "Anthropic updated its August 2026 Risk Report because its current best internal model (\"Model 7\") is substantially more capable than the models that report covered. It moved AI R&D risk from \"low\" to \"uncertain\" and misalignment risk from \"very low\" to \"low\". Anthropic says models do not yet build their successors from scratch, but it has seen cases where a model developed a production-quality improvement on its own from start to finish.",
+    "why": "A frontier lab reports early autonomous AI research contributions and has delayed pretraining of its next frontier model until January as a precaution. The update gives no benchmark or speedup numbers.",
+    "sources": [
+      { "kind": "primary", "label": "Anthropic", "url": "https://www.anthropic.com/news/risk-report-updates" },
+      { "kind": "post", "label": "X post", "url": "https://x.com/AnthropicAI/status/2131186019987063040" }
+    ],
+    "logged": "2026-12-10"
+  }
+]
