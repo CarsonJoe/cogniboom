@@ -305,7 +305,6 @@ function syncControls() {
 function toggleFacets(open = $("facets").hidden) {
   $("facets").hidden = !open;
   $("fMore").setAttribute("aria-expanded", open);
-  $("filters").classList.toggle("open", open);
 }
 
 async function render() {
@@ -413,7 +412,6 @@ fetch("data/index.json", { cache: "no-store" }).then((r) => r.json()).then((d) =
   byId = new Map(all.map((e) => [e.id, e]));
   for (const e of all) { const p = byId.has(e.parent) ? e.parent : null; kids.set(p, [...(kids.get(p) || []), e]); }
   syncControls();
-  if (FACETS.some((k) => state[k] !== DEFAULTS[k])) toggleFacets(true);  // a shared link shows what it filters by
   render();
 });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");

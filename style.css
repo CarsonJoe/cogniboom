@@ -75,7 +75,6 @@
   h2 small { font-size: 13px; font-weight: 400; color: var(--dim); letter-spacing: 0; margin-left: 10px; }
   .latest-head .pick { margin-left: auto; }
   .filters { position: sticky; top: 0; z-index: 5; margin-top: 24px; padding: 12px 0; background: var(--page); border-bottom: 1px solid var(--line); }
-  .filters.open { position: static; }  /* an open panel would cover the list */
   .fbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   /* segmented controls: one rounded track, the chosen value is ink */
   .seg { display: inline-flex; height: var(--ctl); padding: 2px; gap: 2px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
@@ -96,7 +95,7 @@
   .filters .summary { margin-left: auto; font-size: 12px; color: var(--dim); }
   .filters .summary button, #fSummaryM button { font: inherit; color: var(--ink); background: none; border: 0; padding: 0; margin-left: 8px; cursor: pointer; border-bottom: 1px solid var(--line); }
   /* facet panel: a label column and rows of tags */
-  .facets { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 12px 16px; align-items: start; margin-top: 12px; padding: 16px 20px;
+  .facets { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 12px 16px; align-items: start; margin-top: 12px; padding: 16px 20px; max-height: 60vh; overflow-y: auto;
             border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
   .facets .lab { font: 500 11px/var(--chip) var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--dim); }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -167,7 +166,7 @@
     nav::-webkit-scrollbar { display: none; }
     .search { order: 3; width: 100%; }
     .search input { font-size: 16px; }  /* 16px stops iOS zooming into the field */
-    :root { --ctl: 38px; --chip: 34px; }
+    :root { --ctl: 34px; --chip: 30px; }
     main { padding-top: 20px; }
     h1 { font-size: 21px; }
     .stats { width: 100%; grid-template-columns: repeat(3, 1fr); }
@@ -182,10 +181,12 @@
     .fmore::after { content: none; }
     .pick select { font-size: 16px; }
     .fmore { flex: 1; min-width: 0; padding: 0 8px; white-space: nowrap; }
-    .chips:not(.seg) button { font-size: 13px; }
-    .facets { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 16px; }
-    .facets .lab { line-height: 1.4; }
-    .facets .lab:not(:first-child) { margin-top: 8px; }
+    .chips:not(.seg) button { flex: none; padding: 0 10px; }
+    /* facets: label + one swipeable row of tags each */
+    .facets { grid-template-columns: 64px minmax(0, 1fr); gap: 10px 8px; padding: 12px 0 12px 12px; }
+    .facets .lab { font-size: 10px; }
+    .facets .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-right: 12px; }
+    .facets .chips::-webkit-scrollbar { display: none; }
     #fSummaryM { display: block; margin: 12px 0 0; font-size: 12px; color: var(--dim); }
     .bars, .axis, .grid { min-width: 0; }
     .card-head { margin-bottom: 16px; }
