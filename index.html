@@ -33,16 +33,16 @@
   .search input { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--ink); font-family: var(--mono); font-size: 12px; outline: none; }
   #status { font-family: var(--mono); font-size: 11px; color: var(--dim); }
 
-  main { padding-top: 56px; padding-bottom: 96px; }
-  .hero { display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-end; }
-  h1 { flex: 999 1 560px; margin: 0; font-size: clamp(36px, 3.8vw, 52px); line-height: 1.08; font-weight: 600; letter-spacing: -0.03em; text-wrap: balance; }
-  .stats { flex: 1 1 320px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .stats > div { padding-left: 14px; border-left: 1px solid var(--line); }
+  main { padding-top: 36px; padding-bottom: 96px; }
+  .hero { display: flex; gap: 16px 40px; align-items: center; justify-content: space-between; }
+  h1 { min-width: 0; margin: 0; font-size: clamp(18px, 1.75vw, 26px); line-height: 1.2; font-weight: 600; letter-spacing: -0.025em; white-space: nowrap; }
+  .stats { flex: none; display: grid; grid-template-columns: repeat(3, auto); }
+  .stats > div { padding: 0 22px 0 14px; border-left: 1px solid var(--line); }
   .stats .l { font-size: 12px; color: var(--dim); }
   .stats .v { font-family: var(--pixel); font-size: 34px; line-height: 1.15; }
 
   .card { border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
-  .chart { margin-top: 48px; padding: 24px 24px 20px; overflow-x: auto; }
+  .chart { margin-top: 28px; padding: 24px 24px 20px; overflow-x: auto; }
   .chart-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; margin-bottom: 20px; }
   .chart-head b { font-size: 15px; font-weight: 600; }
   .legend { display: flex; gap: 16px; font-size: 12px; color: var(--dim); }
@@ -115,8 +115,10 @@
   .info dd { margin: 0; }
   .info code { font-family: var(--mono); font-size: 12px; background: var(--page); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; }
 
+  @media (max-width: 1000px) { .hero { flex-wrap: wrap; } h1 { white-space: normal; text-wrap: balance; } }
   @media (max-width: 760px) {
     .wrap { padding-left: 20px; padding-right: 20px; }
+    h1 { font-size: 22px; }
     .rw { grid-template-columns: 64px minmax(0, 1fr); gap: 14px; }
     .facts { grid-column: 2; }
     .kids { margin-left: 8px; }
