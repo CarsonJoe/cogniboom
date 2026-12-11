@@ -2,7 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAFAF9">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cogniboom">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Cogniboom</title>
 <meta name="description" content="A living ledger of important scientific and technological news: breakthroughs, releases, milestones and adoption, verified and threaded.">
 <link rel="stylesheet" href="fonts/fonts.css">
@@ -13,12 +20,14 @@
     --sans: "Inter", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace; --pixel: "VT323", monospace;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--page); color: var(--ink); font-family: var(--sans); }
+  body { margin: 0; background: var(--page); color: var(--ink); font-family: var(--sans); -webkit-tap-highlight-color: transparent; }
   a { color: var(--ink); text-decoration: none; }
   a:hover { opacity: .7; }
   .mono { font-family: var(--mono); }
   .dim { color: var(--dim); }
-  .wrap { max-width: 1240px; margin: 0 auto; padding-left: 40px; padding-right: 40px; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding-left: max(40px, env(safe-area-inset-left)); padding-right: max(40px, env(safe-area-inset-right)); }
+  header { padding-top: env(safe-area-inset-top); }
+  footer { padding-bottom: env(safe-area-inset-bottom); }
 
   header { border-bottom: 1px solid var(--line); }
   header .wrap { padding-top: 16px; padding-bottom: 16px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between; }
@@ -128,19 +137,45 @@
   footer { border-top: 1px solid var(--line); }
   footer .wrap { padding-top: 24px; padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 13px; color: var(--dim); }
   footer a { border-bottom: 1px solid var(--line); }
+  #fSummaryM { display: none; }
   @media (max-width: 1000px) { .hero { flex-wrap: wrap; } h1 { white-space: normal; text-wrap: balance; } }
   @media (max-width: 760px) {
-    .wrap { padding-left: 20px; padding-right: 20px; }
-    h1 { font-size: 22px; }
-    .rw { grid-template-columns: 64px minmax(0, 1fr); gap: 14px; }
-    .facts { grid-column: 2; }
-    .kids { margin-left: 8px; }
-    .doms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .wrap { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
+    /* header: logo + swipeable nav on one row, search full width below */
+    header .wrap { gap: 10px 16px; padding-top: 12px; padding-bottom: 12px; }
+    nav { order: 2; flex: 1 1 100%; gap: 18px; font-size: 14px; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+    nav::-webkit-scrollbar { display: none; }
+    .search { order: 3; width: 100%; }
+    .search input { font-size: 16px; }  /* 16px stops iOS zooming into the field */
+    main { padding-top: 24px; }
+    h1 { font-size: 21px; }
+    .stats .v { font-size: 30px; }
+    /* filters: one swipeable row, summary under it */
+    .filters { position: static; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 16px -16px 0; padding: 10px 16px; border-bottom: 0; }
+    .filters::-webkit-scrollbar { display: none; }
+    .filters > * { flex: none; }
+    .filters .summary { display: none; }
+    #fSummaryM { display: block; margin: 0 0 4px; font-size: 12px; color: var(--dim); }
     .bars, .axis { min-width: 0; }
-    .filters { position: static; }
-    .filters .summary { margin-left: 0; }
-    .bars { gap: 2px; }
+    .bars { gap: 2px; height: 120px; }
+    .chart { padding: 18px 16px 14px; margin-top: 8px; }
+    .doms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .doms > div { padding: 12px 14px; }
+    .latest { margin-top: 40px; }
+    /* story rows: full-width title; date + significance and the facts each become one line */
+    .rw { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 18px 4px; }
+    .rw .when { flex-direction: row; align-items: center; gap: 10px; }
+    .rw .when .sig { font-size: 18px; }
+    .title { font-size: 17px; }
+    .tldr { font-size: 14px; }
+    .facts { display: flex; flex-wrap: wrap; gap: 2px 6px; font-size: 12px; }
+    .facts .k:not(:first-child) { margin-left: 10px; }
+    .kids { margin-left: 6px; }
+    .thread-head { padding: 24px 4px 12px; }
+    .thread-head .title { font-size: 19px; }
+    .info { margin-top: 40px; }
+    .info dl { grid-template-columns: 1fr; gap: 2px; }
+    .info dd { margin-bottom: 10px; }
   }
 </style>
 </head>
@@ -189,6 +224,7 @@
     <span class="summary" id="fSummary"></span>
   </section>
 
+  <p id="fSummaryM"></p>
   <section class="card chart">
     <div class="chart-head"><b id="chartTitle">Breakthroughs per week</b>
       <span class="legend"><span><i style="background:var(--accent)"></i>AI-led</span><span><i style="background:var(--other)"></i>Other</span></span></div>
@@ -412,7 +448,7 @@ async function render() {
   const shown = stories.filter(ok);
   renderCharts(shown, f);
   const hidden = stories.length - shown.length, custom = Object.entries(CONTROLS).some(([k, [, d]]) => state[k] !== d) || state.q;
-  $("fSummary").innerHTML = `${shown.length} of ${stories.length} stories${hidden ? ` · ${hidden} hidden by filters` : ""}${custom ? `<button id="fReset">Reset</button>` : ""}`;
+  $("fSummaryM").innerHTML = $("fSummary").innerHTML = `${shown.length} of ${stories.length} stories${hidden ? ` · ${hidden} hidden by filters` : ""}${custom ? `<button id="fReset">Reset</button>` : ""}`;
 
   if (view === "threads" && !f.text && !f.sim) {
     const top = (kids.get(null) || []).filter((e) => e.kind === "thread" && visible(e, ok)).sort((a, b) => activity(b).localeCompare(activity(a)));
@@ -470,12 +506,15 @@ $("filters").addEventListener("change", (ev) => {
   const k = Object.keys(CONTROLS).find((k) => CONTROLS[k][0] === ev.target.id);
   if (k) { state[k] = ev.target.value; syncControls(); render(); }
 });
+$("fSummaryM").addEventListener("click", (ev) => { if (ev.target.id === "fReset") resetFilters(); });
+function resetFilters() {
+  for (const [k, [, d]] of Object.entries(CONTROLS)) state[k] = d;
+  state.q = ""; syncControls(); render();
+}
 $("filters").addEventListener("click", (ev) => {
   const b = ev.target.closest("button");
-  if (b?.id === "fReset") {
-    for (const [k, [, d]] of Object.entries(CONTROLS)) state[k] = d;
-    state.q = ""; syncControls(); render();
-  } else if (b?.dataset.v != null) { state.sig = b.dataset.v; syncControls(); render(); }
+  if (b?.id === "fReset") resetFilters();
+  else if (b?.dataset.v != null) { state.sig = b.dataset.v; syncControls(); render(); }
 });
 let timer;
 $("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 200); });
@@ -490,6 +529,7 @@ fetch("data/index.json", { cache: "no-store" }).then((r) => r.json()).then((d) =
   syncControls();
   render();
 });
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 </script>
 </body>
 </html>
