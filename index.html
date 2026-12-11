@@ -151,9 +151,10 @@ async function queryVec(text) {
 
 // --- charts -------------------------------------------------------------------------------------
 function weeks(n) { const last = weekStart(new Date().toISOString().slice(0, 10)); return Array.from({ length: n }, (_, i) => last - (n - 1 - i) * 7 * DAY); }
-function counts(list, ws, filter = () => true) {
+function days(n) { const last = Date.parse(new Date().toISOString().slice(0, 10)); return Array.from({ length: n }, (_, i) => last - (n - 1 - i) * DAY); }
+function counts(list, ws, filter = () => true, bucket = weekStart) {
   const idx = new Map(ws.map((w, i) => [w, i])), v = ws.map(() => 0);
-  for (const e of list) { const i = idx.get(weekStart(e.date)); if (i !== undefined && filter(e)) v[i]++; }
+  for (const e of list) { const i = idx.get(bucket(e.date)); if (i !== undefined && filter(e)) v[i]++; }
   return v;
 }
 
@@ -173,33 +174,44 @@ function renderGrid(list, ws) {
   }).join("");
 }
 
+let chartArgs;  // last list and filters, so a resize can redraw the chart alone
+const MIN_DAY_BAR = 6;  // px; daily bars when each would be at least this wide, else weekly
 function renderCharts(list, f) {
-  const kinds = String(f.kind || "").split(",").sort().join(",");
-  $("chartTitle").textContent = `${KIND_LABEL[kinds] ?? "Stories"} per ${state.chart === "grid" ? "day" : "week"}${f.sig > 1 ? ` · S${f.sig}${f.sig < 5 ? "+" : ""}` : ""}`;
-
-  // A time window narrows the chart too, but never below 8 columns.
-  const cap = PHONE.matches ? 20 : 52;  // phones: no sideways scrolling
+  chartArgs = [list, f];
+  const cap = PHONE.matches ? 20 : 52;  // weeks; phones: no sideways scrolling
   const span = state.t ? Math.min(cap, Math.max(8, Math.ceil(state.t / 7))) : cap;
-  const ws = weeks(span), ai = counts(list, ws, (e) => AI_LED.has(e.ai_role)), ot = counts(list, ws, (e) => !AI_LED.has(e.ai_role));
   const grid = state.chart === "grid";
   $("bars").hidden = grid; $("grid").hidden = !grid;
   $("gmPick").hidden = !grid;
+  const ndays = +state.t || span * 7, daily = grid || $("bars").clientWidth / ndays >= MIN_DAY_BAR;
+  const ws = weeks(span), slots = !grid && daily ? days(ndays) : ws, bucket = !grid && daily ? (d) => Date.parse(d) : weekStart;
+
+  const kinds = String(f.kind || "").split(",").sort().join(",");
+  $("chartTitle").textContent = `${KIND_LABEL[kinds] ?? "Stories"} per ${daily ? "day" : "week"}${f.sig > 1 ? ` · S${f.sig}${f.sig < 5 ? "+" : ""}` : ""}`;
   const m = GRID[state.gm] ?? GRID.n;
   $("legend").innerHTML = grid
     ? `<span>${m.lo}${[0, 1 / 3, 2 / 3, 1].map((q) => `<i style="background:${cell(q)}"></i>`).join("")}${m.hi}</span>`
     : `<span><i style="background:var(--accent)"></i>AI-led</span><span><i style="background:var(--other)"></i>Other</span>`;
   if (grid) renderGrid(list, ws);
   else {
-    const max = Math.max(1, ...ws.map((_, i) => ai[i] + ot[i])), px = (v) => Math.round((v / max) * 156);
-    $("bars").innerHTML = ws.map((w, i) => {
-      const tip = `Week of ${fmtDay(new Date(w).toISOString().slice(0, 10))}: ${ai[i]} AI-led, ${ot[i]} other`;
-      return `<div title="${esc(tip)}">${ai[i] + ot[i] ? `${ot[i] ? `<span class="ot" style="height:${px(ot[i])}px"></span>` : ""}${ai[i] ? `<span class="ai" style="height:${px(ai[i])}px"></span>` : ""}` : `<span class="nil"></span>`}</div>`;
+    const ai = counts(list, slots, (e) => AI_LED.has(e.ai_role), bucket), ot = counts(list, slots, (e) => !AI_LED.has(e.ai_role), bucket);
+    const max = Math.max(1, ...slots.map((_, i) => ai[i] + ot[i])), pct = (v) => `${((v / max) * 100).toFixed(1)}%`;
+    $("bars").innerHTML = slots.map((w, i) => {
+      const tip = `${daily ? "" : "Week of "}${fmtDay(new Date(w).toISOString().slice(0, 10))}: ${ai[i]} AI-led, ${ot[i]} other`;
+      return `<div title="${esc(tip)}">${ai[i] + ot[i] ? `${ot[i] ? `<span class="ot" style="height:${pct(ot[i])}"></span>` : ""}${ai[i] ? `<span class="ai" style="height:${pct(ai[i])}"></span>` : ""}` : `<span class="nil"></span>`}</div>`;
     }).join("");
   }
-  $("axis").innerHTML = [0, 1, 2, 3].map((k) => Math.round((k * span) / 4)).map((i) => `<span>${fmtMonth(ws[i], i === 0)}</span>`).join("") + "<span>This week</span>";
-  $(grid ? "grid" : "bars").setAttribute("aria-label", `${$("chartTitle").textContent}, last ${span} weeks`);
-
+  const label = (t, first) => ((grid || !daily ? span * 7 : slots.length) <= 120 ? fmtDay(new Date(t).toISOString().slice(0, 10)) : fmtMonth(t, first));
+  $("axis").innerHTML = [0, 1, 2, 3].map((k) => Math.floor((k * slots.length) / 4)).map((i) => `<span>${label(slots[i], i === 0)}</span>`).join("")
+    + `<span>${daily && !grid ? "Today" : "This week"}</span>`;
+  $(grid ? "grid" : "bars").setAttribute("aria-label", `${$("chartTitle").textContent}, last ${daily && !grid ? `${ndays} days` : `${span} weeks`}`);
 }
+// Redraw the chart (only) when its width changes enough to flip between daily and weekly bars.
+let chartW = 0;
+new ResizeObserver(([e]) => {
+  const w = Math.round(e.contentRect.width);
+  if (chartArgs && w !== chartW) { chartW = w; renderCharts(...chartArgs); }
+}).observe(document.querySelector(".chart"));
 
 // Domain cards double as the domain filter, so they're drawn from every filter except domain.
 function renderDoms(list) {
@@ -393,7 +405,6 @@ document.addEventListener("click", (ev) => {
 });
 let timer;
 $("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 200); });
-PHONE.addEventListener("change", () => all.length && render());  // resize or rotate redraws the chart
 addEventListener("keydown", (ev) => {
   if (ev.key === "Escape" && !$("facets").hidden) { toggleFacets(false); $("fMore").focus(); }
   if (ev.key === "/" && document.activeElement !== $("q")) { ev.preventDefault(); $("q").focus(); }
