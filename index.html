@@ -125,6 +125,9 @@
   .info dd { margin: 0; }
   .info code { font-family: var(--mono); font-size: 12px; background: var(--page); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; }
 
+  footer { border-top: 1px solid var(--line); }
+  footer .wrap { padding-top: 24px; padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 13px; color: var(--dim); }
+  footer a { border-bottom: 1px solid var(--line); }
   @media (max-width: 1000px) { .hero { flex-wrap: wrap; } h1 { white-space: normal; text-wrap: balance; } }
   @media (max-width: 760px) {
     .wrap { padding-left: 20px; padding-right: 20px; }
@@ -155,6 +158,7 @@
       <a href="#" data-view="threads">Threads</a>
       <a href="#ratings">Ratings</a>
       <a href="#about">About</a>
+      <a href="https://github.com/CarsonJoe/cogniboom" target="_blank" rel="noopener">GitHub ↗</a>
     </nav>
     <label class="search" for="q"><span class="kbd">/</span>
       <input id="q" autocomplete="off" spellcheck="false" placeholder="Search · d:biology s>=3" aria-label="Search the ledger"></label>
@@ -171,7 +175,7 @@
     <span class="seg" id="fSig" role="group" aria-label="Minimum significance">
       <button data-v="0">All</button><button data-v="2">S2+</button><button data-v="3">S3+</button><button data-v="4">S4+</button><button data-v="5">S5</button></span>
     <select id="fKind" aria-label="Kind">
-      <option value="">All kinds</option><option value="breakthrough">Breakthroughs</option><option value="discovery">Discoveries</option>
+      <option value="">All kinds</option><option value="breakthrough">Breakthroughs (discoveries + capabilities)</option><option value="discovery">Discoveries</option>
       <option value="capability">Capabilities</option><option value="release">Releases</option><option value="milestone">Milestones</option>
       <option value="adoption">Adoption</option><option value="signal">Signals</option></select>
     <select id="fDomain" aria-label="Domain"><option value="">All domains</option></select>
@@ -204,8 +208,13 @@
   <section class="info">
     <div class="card" id="ratings">
       <h3>Ratings</h3>
-      Every story has a <b>kind</b> (discovery, capability, release, milestone, adoption, signal) and three separate
-      ratings, never merged into one score. Only discoveries and capabilities count as breakthroughs in the chart.
+      Every story has a <b>kind</b>, and three separate ratings, never merged into one score.
+      <dl>
+        <dt>Kinds</dt><dd><b>Discovery</b>: new knowledge (a proof, a measured effect). <b>Capability</b>: something shown
+          possible for the first time. <b>Release</b>: made available to use. <b>Milestone</b>: an operational step, like first
+          light. <b>Adoption</b>: measured uptake. <b>Signal</b>: statements and policy.
+          <b>Breakthroughs</b> are discoveries and capabilities together.</dd>
+      </dl>
       <dl>
         <dt>Significance</dt><dd>S1–S5. If true as stated, how much does it change what is known or possible? Judged against
           reference stories of the same kind: S5 is CRISPR, the iPhone, the Moon landing; S3 is JWST's first light.</dd>
@@ -228,6 +237,10 @@
     </div>
   </section>
 </main>
+<footer>
+  <div class="wrap"><span>Cogniboom · a living ledger, run by agents</span>
+    <span><a href="https://github.com/CarsonJoe/cogniboom" target="_blank" rel="noopener">Source and data on GitHub ↗</a> · <a href="https://github.com/CarsonJoe/cogniboom/tree/main/ledger" target="_blank" rel="noopener">Browse the ledger ↗</a></span></div>
+</footer>
 
 <script type="module">
 import { parse, matches, foundBy, AI_LED, BREAKTHROUGH } from "./query.js";
