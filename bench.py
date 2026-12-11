@@ -27,6 +27,7 @@ def run(engine, prompt):
     work = pathlib.Path(tempfile.mkdtemp(prefix=f"bench-{engine}-")) / "repo"
     shutil.copytree(server.REPO, work, ignore=shutil.ignore_patterns(".git", ".inbox", "bench"))
     (work / "data" / "events.json").write_text("[]\n")  # no peeking at what's logged, and no .git: no history, no push
+    subprocess.run(["git", "init", "-q"], cwd=work)  # fresh, empty repo: codex refuses to run outside one
     spec = server.ENGINES[engine]
     cmd = [prompt if a == "{msg}" else a for a in spec]
     t = time.time()
@@ -56,10 +57,12 @@ if __name__ == "__main__":
     template = (server.REPO / "bench.md").read_text().replace("{start}", str(start)).replace("{end}", str(end))
     with ThreadPoolExecutor(len(engines)) as pool:
         results = dict(pool.map(lambda e: run(e, template.replace("{engine}", e)), engines))
-    out = server.REPO / "bench" / str(end)
-    out.mkdir(parents=True, exist_ok=True)
-    (out / "results.json").write_text(json.dumps({"start": str(start), "end": str(end), "engines": results},
-                                                 indent=2, ensure_ascii=False) + "\n")
+    out = server.REPO / "bench" / str(end) / "results.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    if out.exists():  # rerunning some engines on the same day: keep the others' results
+        results = {**json.loads(out.read_text())["engines"], **results}
+    out.write_text(json.dumps({"start": str(start), "end": str(end), "engines": results},
+                              indent=2, ensure_ascii=False) + "\n")
     for e, r in results.items():
         ok = sum(1 for c in r["candidates"] for s in c.get("sources", []) if s["status"] == 200)
         n = sum(len(c.get("sources", [])) for c in r["candidates"])
