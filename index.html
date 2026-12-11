@@ -387,6 +387,7 @@ function resetFilters() {
   state.q = ""; syncControls(); render();
 }
 document.addEventListener("click", (ev) => {
+  if (!$("facets").hidden && !ev.target.closest("#filters")) toggleFacets(false);  // click outside closes the popover
   if (ev.target.id === "fReset") return resetFilters();
   const dom = ev.target.closest("[data-dom]");
   if (dom) { const s = picked("domain"); s.delete(dom.dataset.dom) || s.add(dom.dataset.dom); state.domain = [...s].join(","); syncControls(); return render(); }
@@ -403,7 +404,10 @@ document.addEventListener("click", (ev) => {
 });
 let timer;
 $("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 200); });
-addEventListener("keydown", (ev) => { if (ev.key === "/" && document.activeElement !== $("q")) { ev.preventDefault(); $("q").focus(); } });
+addEventListener("keydown", (ev) => {
+  if (ev.key === "Escape" && !$("facets").hidden) { toggleFacets(false); $("fMore").focus(); }
+  if (ev.key === "/" && document.activeElement !== $("q")) { ev.preventDefault(); $("q").focus(); }
+});
 
 readHash();
 setNav();

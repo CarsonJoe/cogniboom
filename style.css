@@ -95,7 +95,9 @@
   .filters .summary { margin-left: auto; font-size: 12px; color: var(--dim); }
   .filters .summary button, #fSummaryM button { font: inherit; color: var(--ink); background: none; border: 0; padding: 0; margin-left: 8px; cursor: pointer; border-bottom: 1px solid var(--line); }
   /* facet panel: a label column and rows of tags */
-  .facets { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 12px 16px; align-items: start; margin-top: 12px; padding: 16px 20px; max-height: 60vh; overflow-y: auto;
+  .facets { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 12px 16px; align-items: start; padding: 16px 20px; max-height: 60vh; overflow-y: auto;
+            position: absolute; top: calc(100% + 8px); left: 0; width: min(640px, 100%);  /* floats over the page */
+            box-shadow: 0 16px 40px -12px rgb(24 24 27 / .22), 0 2px 8px rgb(24 24 27 / .06);
             border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
   .facets .lab { font: 500 11px/var(--chip) var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--dim); }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -183,7 +185,7 @@
     .fmore { flex: 1; min-width: 0; padding: 0 8px; white-space: nowrap; }
     .chips:not(.seg) button { flex: none; padding: 0 10px; }
     /* facets: label + one swipeable row of tags each */
-    .facets { grid-template-columns: 64px minmax(0, 1fr); gap: 10px 8px; padding: 12px 0 12px 12px; }
+    .facets { grid-template-columns: 64px minmax(0, 1fr); gap: 10px 8px; padding: 12px 0 12px 12px; left: 12px; width: auto; right: 12px; }
     .facets .lab { font-size: 10px; }
     .facets .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-right: 12px; }
     .facets .chips::-webkit-scrollbar { display: none; }
