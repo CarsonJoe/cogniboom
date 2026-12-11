@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-20",
+  "date": "2026-10-26",
   "domain": "Math",
   "parent": null,
   "related": [],
@@ -18,10 +18,15 @@
       "date": "2026-12-10",
       "change": "context",
       "note": "added the invariant subspace problem counterexample (2026-12-02)"
+    },
+    {
+      "date": "2026-12-10",
+      "change": "context",
+      "note": "added OpenAI's Lean construction of 4D Yang–Mills theory (2026-10-26), now the earliest story in the thread"
     }
   ],
   "id": "thread-ai-frontier-math",
   "kind": "thread",
   "title": "AI settles frontier mathematics",
-  "summary": "Within three weeks, AI systems from Anthropic and OpenAI produced machine-checked results on problems that had resisted mathematicians for decades: the Riemann hypothesis, the smooth 4D Poincaré conjecture, the invariant subspace problem on Hilbert space, and quasi-polynomial quantum algorithms for structured lattices."
+  "summary": "From late October 2026, AI systems from OpenAI and Anthropic produced machine-checked results on problems that had resisted mathematicians for decades. They are a Lean construction of four-dimensional quantum Yang–Mills theory (the existence half of a Millennium problem, without the mass gap), the Riemann hypothesis, the smooth 4D Poincaré conjecture, the invariant subspace problem on Hilbert space, and quasi-polynomial quantum algorithms for structured lattices."
 }

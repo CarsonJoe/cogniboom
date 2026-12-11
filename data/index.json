@@ -1125,7 +1125,12 @@
   "readiness": "research",
   "ai_role": "autonomous",
   "parent": "thread-ai-frontier-math",
-  "related": [],
+  "related": [
+   {
+    "id": "2026-10-26-openai-yang-mills-existence-construction",
+    "rel": "same_topic"
+   }
+  ],
   "found_by": [
    "claude"
   ],
@@ -1179,7 +1184,102 @@
   "path": "ledger/math/2026-11-20-ai-riemann-hypothesis-lean-proof"
  },
  {
-  "date": "2026-11-20",
+  "id": "2026-10-26-openai-yang-mills-existence-construction",
+  "kind": "discovery",
+  "title": "OpenAI model constructs four-dimensional quantum Yang–Mills theory in Lean, without the mass gap",
+  "date": "2026-10-26",
+  "domain": "Math",
+  "summary": "On 2026-10-26 OpenAI announced that its internal models had produced, and formalized in Lean, a construction of pure quantum Yang–Mills theory in four dimensions. It handed the material to a committee chaired by David Gross, which released the roughly one-million-line Lean code on 2026-11-10 with an assessment. The assessment finds the code proves that a Wightman QFT arises as a scaling limit of 4D Wilson lattice gauge theory for every compact simple gauge group. It also finds the code does not prove a mass gap or a unique infinite-volume limit, so the Millennium Prize problem stays open. The committee released the remaining OpenAI material, unassessed, on 2026-11-25.",
+  "significance": 4,
+  "significance_note": "first rigorous construction of an interacting 4D gauge theory, the long-stalled existence half of a Millennium Prize problem; below S5 because the mass gap and a unique infinite-volume limit remain unproved (the Riemann hypothesis proof is the S5 reference)",
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "parent": "thread-ai-frontier-math",
+  "related": [
+   {
+    "id": "2026-11-20-ai-riemann-hypothesis-lean-proof",
+    "rel": "same_topic"
+   }
+  ],
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Yang–Mills group: Validation of the OpenAI Yang–Mills construction (assessment, Nov 10)",
+    "url": "https://raw.githubusercontent.com/yang-mills-group/YM/main/docs/assessment-1.pdf"
+   },
+   {
+    "kind": "primary",
+    "label": "OpenAI: Working with academic communities to build scientific understanding (Oct 26)",
+    "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/"
+   },
+   {
+    "kind": "code",
+    "label": "OpenAI Lean submission of Oct 28 (yang-mills-group/OpenAI-YM-20261028)",
+    "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028"
+   },
+   {
+    "kind": "primary",
+    "label": "Shepherding committee: 3rd statement (Nov 9)",
+    "url": "https://www.kitp.ucsb.edu/sites/default/files/3rd-Statement-About-Quantum-YangMills-Theory_Nov-9.pdf"
+   },
+   {
+    "kind": "primary",
+    "label": "Shepherding committee: 4th statement, release of remaining material (Nov 25)",
+    "url": "https://www.kitp.ucsb.edu/sites/default/files/4th-Statement-About-Quantum-YangMills-Theory_Nov-25.pdf"
+   },
+   {
+    "kind": "code",
+    "label": "Yang–Mills group review repository",
+    "url": "https://github.com/yang-mills-group/YM"
+   },
+   {
+    "kind": "code",
+    "label": "Hairer: humanise-yang-mills (crowd-sourced human-readable proof)",
+    "url": "https://github.com/hairer/humanise-yang-mills"
+   },
+   {
+    "kind": "code",
+    "label": "Armstrong: map and natural-language outline of the Lean proof",
+    "url": "https://github.com/scottnarmstrong/yang-mills-informalization"
+   },
+   {
+    "kind": "news",
+    "label": "Quanta: AI comes for quantum field theory (Dec 9)",
+    "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+   },
+   {
+    "kind": "news",
+    "label": "Scientific American: OpenAI's shepherds affirm blockbuster physics result (Nov 11)",
+    "url": "https://www.scientificamerican.com/article/openais-shepherds-affirm-blockbuster-physics-result/"
+   },
+   {
+    "kind": "post",
+    "label": "Woit: The Yang-Mills publicity stunt (Nov 11)",
+    "url": "https://www.math.columbia.edu/~woit/wordpress/?p=15986"
+   },
+   {
+    "kind": "paper",
+    "label": "Cohen: One phase or many? (Zenodo preprint, Nov 27)",
+    "url": "https://globalresearchspace.com/space?star=W7240545084"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "codex surfaced it in the 2026-12-10 scout, where the merge rejected it as outside the date window; logged after a lead investigation. Verification is replicated because the shepherding committee independently rebuilt the Lean code, ran Comparator against its own stronger target, and checked the OS axioms against an independent formalization. That covers the formal theorem only; the Clay problem is not solved."
+   }
+  ],
+  "path": "ledger/math/2026-10-26-openai-yang-mills-existence-construction"
+ },
+ {
+  "date": "2026-10-26",
   "domain": "Math",
   "parent": null,
   "related": [],
@@ -1198,12 +1298,17 @@
     "date": "2026-12-10",
     "change": "context",
     "note": "added the invariant subspace problem counterexample (2026-12-02)"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "context",
+    "note": "added OpenAI's Lean construction of 4D Yang–Mills theory (2026-10-26), now the earliest story in the thread"
    }
   ],
   "id": "thread-ai-frontier-math",
   "kind": "thread",
   "title": "AI settles frontier mathematics",
-  "summary": "Within three weeks, AI systems from Anthropic and OpenAI produced machine-checked results on problems that had resisted mathematicians for decades: the Riemann hypothesis, the smooth 4D Poincaré conjecture, the invariant subspace problem on Hilbert space, and quasi-polynomial quantum algorithms for structured lattices.",
+  "summary": "From late October 2026, AI systems from OpenAI and Anthropic produced machine-checked results on problems that had resisted mathematicians for decades. They are a Lean construction of four-dimensional quantum Yang–Mills theory (the existence half of a Millennium problem, without the mass gap), the Riemann hypothesis, the smooth 4D Poincaré conjecture, the invariant subspace problem on Hilbert space, and quasi-polynomial quantum algorithms for structured lattices.",
   "path": "ledger/threads/thread-ai-frontier-math"
  }
 ]

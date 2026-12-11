@@ -22,8 +22,9 @@ Threads list their stories indented beneath them. Read this before adding anythi
 - ledger/biology/2026-12-01-deepmind-cellgemma | 2026-12-01 | release | S2 | documented | available | Google DeepMind releases CellGemma, an open model predicting cell responses to perturbations
 - ledger/computing/2026-12-01-quantinuum-helios-high-rate-code-ftqc | 2026-12-01 | capability | S2 | documented | prototype | Quantinuum runs universal fault-tolerant computation with a high-rate [[30,8,3]] code and real-time GPU decoding
 - ledger/materials/2026-11-27-lateral-quantum-dot-infrared-detectors | 2026-11-27 | discovery | S2 | reviewed | prototype | Lateral colloidal quantum dot design hits 70% mid-wave infrared efficiency without a light-blocking top electrode
-- ledger/threads/thread-ai-frontier-math | 2026-11-20 | thread | thread | AI settles frontier mathematics
+- ledger/threads/thread-ai-frontier-math | 2026-10-26 | thread | thread | AI settles frontier mathematics
   - ledger/math/2026-12-04-ai-exotic-four-spheres-smooth-poincare | 2026-12-04 | discovery | S4 | replicated | research | AI models from OpenAI and Anthropic independently disprove the smooth 4D Poincaré conjecture
   - ledger/math/2026-12-02-claude-invariant-subspace-problem-hilbert | 2026-12-02 | discovery | S4 | replicated | research | Claude constructs a counterexample to the invariant subspace problem on Hilbert space, with a Lean proof
   - ledger/computing/2026-11-30-anthropic-claude-quantum-lattice-algorithms | 2026-11-30 | discovery | S4 | replicated | research | Anthropic's Claude discovers and Lean-formalizes galactic quasi-polynomial quantum algorithms for structured lattices
   - ledger/math/2026-11-20-ai-riemann-hypothesis-lean-proof | 2026-11-20 | discovery | S5 | replicated | research | Riemann hypothesis proved in Lean with Claude; Lean FRO and Mathlib certify the proof
+  - ledger/math/2026-10-26-openai-yang-mills-existence-construction | 2026-10-26 | discovery | S4 | replicated | research | OpenAI model constructs four-dimensional quantum Yang–Mills theory in Lean, without the mass gap

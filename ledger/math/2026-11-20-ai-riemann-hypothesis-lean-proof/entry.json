@@ -11,7 +11,9 @@
   "readiness": "research",
   "ai_role": "autonomous",
   "parent": "thread-ai-frontier-math",
-  "related": [],
+  "related": [
+    {"id": "2026-10-26-openai-yang-mills-existence-construction", "rel": "same_topic"}
+  ],
   "found_by": [
     "claude"
   ],
