@@ -65,18 +65,20 @@
 
   <p id="fSummaryM"></p>
   <section class="card chart">
-    <div class="chart-head"><b id="chartTitle">Stories per week</b>
-      <span class="legend" id="legend"></span>
-      <label class="pick" id="gmPick" hidden><select data-k="gm" aria-label="Colour days by">
+    <div class="card-head"><b id="chartTitle">Stories per week</b>
+      <span class="ctl"><label class="pick" id="gmPick" hidden><select data-k="gm" aria-label="Colour days by">
         <option value="n">Count</option><option value="sig">Avg significance</option><option value="ai">AI-led share</option></select></label>
-      <span class="chips seg" data-k="chart" role="group" aria-label="Chart style"><button data-v="bars">Bars</button><button data-v="grid">Grid</button></span></div>
+      <span class="chips seg" data-k="chart" role="group" aria-label="Chart style"><button data-v="bars">Bars</button><button data-v="grid">Grid</button></span></span></div>
     <div class="bars" id="bars" role="img"></div>
     <div class="grid" id="grid" role="img" hidden></div>
     <div class="axis" id="axis"></div>
+    <div class="legend" id="legend"></div>
   </section>
 
-  <section class="card doms" id="doms"></section>
-  <p class="note" id="domNote">By domain · 16 weeks, same scale · sorted by change, last 8 weeks vs the 8 before · tap a domain to filter by it</p>
+  <section class="card dom-card" id="domCard">
+    <div class="card-head"><b>By domain</b><span class="note">16 weeks · change is the last 8 vs the 8 before · tap to filter</span></div>
+    <div class="doms" id="doms"></div>
+  </section>
 
   <section class="latest">
     <div class="latest-head"><h2 id="listTitle">Latest<small id="count"></small></h2>
@@ -224,7 +226,7 @@ function renderDoms(list) {
     return `<button data-dom="${esc(key)}" class="${sel.has(key) ? "on" : sel.size ? "off" : ""}" aria-pressed="${sel.has(key)}"><div class="h"><span>${esc(x.d.toLowerCase())}</span><span style="${hot ? "color:var(--accent)" : ""}">${label}</span></div>
       <div class="spark">${x.v.map((v, k) => `<span style="height:${Math.max(2, Math.round((v / dmax) * 32))}px;background:${k >= 8 ? (hot ? "var(--accent)" : "var(--ink)") : "var(--other)"}"></span>`).join("")}</div></button>`;
   }).join("");
-  $("doms").hidden = $("domNote").hidden = !doms.length;
+  $("domCard").hidden = !doms.length;
 }
 
 // --- the list -----------------------------------------------------------------------------------
