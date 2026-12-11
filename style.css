@@ -38,16 +38,16 @@
   .chart-foot { display: flex; white-space: nowrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 16px; }
   /* a compact dropdown that sits in the key's line; 11px even on phones (iOS may zoom while it is open) */
   .chart-foot .pick select { height: 24px; font-size: 11px; padding: 0 22px 0 8px; border-radius: 6px; background-position: calc(100% - 11px) 50%, calc(100% - 7px) 50%; }
-  .chart { padding: 20px; overflow-x: auto; }
+  .chart { padding: 20px; }
   .legend { display: flex; gap: 16px; min-width: 0; font-size: 12px; color: var(--dim); }
   .legend span { display: flex; align-items: center; gap: 6px; }
   .legend i { width: 8px; height: 8px; border-radius: 2px; }
-  .bars { display: flex; align-items: flex-end; gap: 3px; height: 160px; min-width: 620px; }
+  .bars { position: relative; display: flex; align-items: flex-end; gap: 3px; height: 160px; border-top: 1px dashed var(--line); }
   .bars > div { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; gap: 1px; }
   .bars .ot { background: var(--other); border-radius: 2px 2px 0 0; }
   .bars .ai { background: var(--accent); }
   .bars .nil { height: 2px; background: var(--faint); }
-  .axis { display: flex; justify-content: space-between; margin-top: 10px; font-family: var(--mono); font-size: 11px; color: var(--dim); min-width: 620px; }
+  .axis { display: flex; justify-content: space-between; margin-top: 10px; font-family: var(--mono); font-size: 11px; color: var(--dim); }
 
   .dom-card { margin-top: 16px; overflow: hidden; }
   .doms { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); }
@@ -59,8 +59,9 @@
   .doms .h { display: flex; justify-content: space-between; font-size: 13px; }
   .doms .h span:first-child { font-weight: 500; }
   .doms .h span:last-child { font-family: var(--mono); font-size: 12px; color: var(--dim); }
-  .spark { display: flex; align-items: flex-end; gap: 2px; height: 32px; margin-top: 10px; }
-  .spark span { flex: 1; border-radius: 1px; }
+  .spark { display: flex; align-items: flex-end; gap: 1px; height: 40px; margin-top: 10px; }
+  .spark span { flex: 1; min-width: 0; height: 100%; display: flex; align-items: flex-end; border-radius: 1px; }
+  .spark i { flex: 1; border-radius: 1px; }
 
   .latest { margin-top: 56px; }
   .latest-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--ink); }
@@ -101,7 +102,7 @@
   .chips:not(.seg) button[data-v="led"].on { color: #fff; background: var(--accent); border-color: var(--accent); }
 
   .legend i + i { margin-left: -4px; }
-  .grid { display: grid; height: 160px; grid-template-rows: repeat(7, minmax(0, 1fr)); grid-auto-flow: column; gap: 3px; min-width: 620px; }
+  .grid { display: grid; height: 160px; grid-template-rows: repeat(7, minmax(0, 1fr)); grid-auto-flow: column; gap: 3px; }
   .grid i { border-radius: 3px; background: var(--faint); }
 
   .rw { display: grid; grid-template-columns: 96px minmax(0, 1fr) 200px; gap: 24px; margin: 0 -12px; padding: 20px 12px; border-bottom: 1px solid var(--line); cursor: pointer; }
@@ -178,7 +179,6 @@
     .facets .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-right: 12px; }
     .facets .chips::-webkit-scrollbar { display: none; }
     #fSummaryM { display: block; margin: 12px 0 0; font-size: 12px; color: var(--dim); }
-    .bars, .axis, .grid { min-width: 0; }
     .card-head { margin-bottom: 16px; }
     .bars, .grid { height: 120px; }
     .bars { gap: 2px; }
@@ -221,3 +221,31 @@
 .newbar button:hover { border-color: var(--ink); }
 .newbar button.on { background: var(--ink); color: var(--page); border-color: var(--ink); }
 @media (max-width: 760px) { .latest-head { flex-wrap: wrap; } .newbar { order: 3; flex: 1 1 100%; margin-left: 0; } }
+
+/* interactive chart: pan, zoom, hover readout, selected period */
+.plot { position: relative; touch-action: pan-y; cursor: crosshair; user-select: none; -webkit-user-select: none; outline: none; }
+.plot:focus-visible { box-shadow: 0 0 0 2px var(--page), 0 0 0 3px var(--ink); border-radius: 4px; }
+.plot.panning { cursor: grabbing; }
+.bars .ymax { position: absolute; top: -17px; left: 0; font: 10px var(--mono); color: var(--dim); pointer-events: none; }
+.bars > div, .grid i, .spark span { transition: opacity .12s; }
+.bars > div.dim, .grid i.dim, .doms .spark:has(.sel) span:not(.sel) { opacity: .3; }
+.bars > div.hov { background: var(--faint); border-radius: 2px; }
+.bars > div.sel { box-shadow: 0 2px 0 var(--ink); }
+.grid i.hov { outline: 1px solid var(--dim); }
+.grid i.sel { outline: 2px solid var(--ink); outline-offset: -1px; }
+.spark span.hov { background: var(--faint); }
+.readout { flex: 1; min-width: 0; font: 12px var(--mono); color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.chart-ctl { display: inline-flex; gap: 8px; }
+.chart-ctl #zoom button { min-width: 28px; padding: 0 8px; }
+.sel-info { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 14px; padding: 10px 12px; border: 1px solid var(--ink); border-radius: 8px; font-size: 13px; }
+.sel-info > span:first-of-type { color: var(--dim); }
+.sel-info .chips button { height: 24px; }
+.sel-info .clear { margin-left: auto; font: 12px var(--sans); color: var(--ink); background: none; border: 0; cursor: pointer; padding: 0; }
+.chart-foot .hint { font-size: 11px; color: var(--dim); white-space: normal; text-align: right; }
+.hint .tap { display: none; }
+@media (pointer: coarse) { .hint .desk { display: none; } .hint .tap { display: inline; } }
+@media (max-width: 760px) {
+  .readout { order: 3; flex: 1 1 100%; }
+  .chart-foot { flex-wrap: wrap; }
+  .chart-foot .hint { text-align: left; }
+}

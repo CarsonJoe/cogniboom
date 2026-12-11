@@ -55,17 +55,22 @@
 
   <p id="fSummaryM"></p>
   <section class="card chart">
-    <div class="card-head"><b id="chartTitle">Stories per week</b>
-      <span class="chips seg" data-k="chart" role="group" aria-label="Chart style"><button data-v="bars">Bars</button><button data-v="grid">Grid</button></span></div>
-    <div class="bars" id="bars" role="img"></div>
-    <div class="grid" id="grid" role="img" hidden></div>
+    <div class="card-head"><b id="chartTitle">Stories per week</b><span class="readout" id="readout" aria-live="polite"></span>
+      <span class="chart-ctl"><span class="seg" id="zoom" role="group" aria-label="Zoom"><button data-z="reset" id="zReset" title="Back to the default view">Fit</button><button data-z="out" title="Zoom out (−)" aria-label="Zoom out">−</button><button data-z="in" title="Zoom in (+)" aria-label="Zoom in">+</button></span>
+        <span class="chips seg" data-k="chart" role="group" aria-label="Chart style"><button data-v="bars">Bars</button><button data-v="grid">Grid</button></span></span></div>
+    <div class="plot" id="plot" tabindex="0" role="img">
+      <div class="bars" id="bars"></div>
+      <div class="grid" id="grid" hidden></div>
+    </div>
     <div class="axis" id="axis"></div>
+    <div class="sel-info" id="selInfo" hidden></div>
     <div class="chart-foot"><span class="legend" id="legend"></span>
+      <span class="hint"><span class="desk">Drag to pan · pinch or ctrl-scroll to zoom · click a bar for its stories, shift-click for a range</span><span class="tap">Swipe to pan · tap a bar for its stories</span></span>
       <label class="pick" id="gmPick" hidden><select data-k="gm" aria-label="Colour days by">
         <option value="n">Count</option><option value="sig">Significance</option><option value="ai">AI share</option></select></label></div>
   </section>
 
-  <section class="card dom-card" id="domCard" aria-label="By domain: last 16 weeks, change is the last 8 vs the 8 before. Tap a domain to filter by it.">
+  <section class="card dom-card" id="domCard" aria-label="By domain, same window and scale as the chart above; change is the window's second half against its first. Tap a domain to filter by it.">
     <div class="doms" id="doms"></div>
   </section>
 
@@ -87,7 +92,7 @@
 <script type="module">
 import { parse, matches, foundBy, AI_LED, BREAKTHROUGH } from "./query.js";
 
-const PHONE = matchMedia("(max-width: 760px)"), DOM_WEEKS = 16, DAY = 864e5;
+const PHONE = matchMedia("(max-width: 760px)"), DAY = 864e5;
 const MODEL = "Xenova/all-MiniLM-L6-v2";
 const LIB = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3/dist/transformers.min.js";
 const $ = (id) => document.getElementById(id);
@@ -101,8 +106,8 @@ const docText = (e) => `${e.title}. ${e.summary} ${e.kind} ${e.domain}`;
 let all = [], byId = new Map(), back = new Map();  // back: id -> links other stories make to it
 const INVERSE = { builds_on: "led to", confirms: "confirmed by", disputes: "disputed by" };
 // Every control is a [data-k] element bound to state[k]. Defaults are left out of the URL.
-const DEFAULTS = { sig: "3", t: "", kind: "", domain: "", v: "", ai: "", by: "", sort: "date", chart: "bars", gm: "n" };
-const FILTERS = ["sig", "t", "kind", "domain", "v", "ai", "by"], FACETS = ["kind", "v", "ai", "by"];
+const DEFAULTS = { sig: "3", t: "", at: "", kind: "", domain: "", v: "", ai: "", by: "", sort: "date", chart: "bars", gm: "n" };
+const FILTERS = ["sig", "t", "at", "kind", "domain", "v", "ai", "by"], FACETS = ["kind", "v", "ai", "by"];
 const state = { q: "", unseen: "", ...DEFAULTS };
 const KIND_LABEL = { "": "Stories", "capability,discovery": "Breakthroughs", breakthrough: "Breakthroughs", discovery: "Discoveries",
                      capability: "Capabilities", release: "Releases", milestone: "Milestones", adoption: "Adoption stories", signal: "Signals" };
@@ -192,85 +197,228 @@ async function queryVec(text) {
 }
 
 // --- charts -------------------------------------------------------------------------------------
-function weeks(n) { const last = weekStart(new Date().toISOString().slice(0, 10)); return Array.from({ length: n }, (_, i) => last - (n - 1 - i) * 7 * DAY); }
-function days(n) { const last = Date.parse(new Date().toISOString().slice(0, 10)); return Array.from({ length: n }, (_, i) => last - (n - 1 - i) * DAY); }
-function counts(list, ws, filter = () => true, bucket = weekStart) {
-  const idx = new Map(ws.map((w, i) => [w, i])), v = ws.map(() => 0);
-  for (const e of list) { const i = idx.get(bucket(e.date)); if (i !== undefined && filter(e)) v[i]++; }
-  return v;
-}
+// One time window drives the main chart and every domain card, so they share an x and a y scale. Dragging or
+// swiping pans it; ctrl-scroll, trackpad pinch or −/+ zoom it (view state only). Clicking a bar or day selects
+// that period (shift-click extends it); the selection is `at` in the URL and filters the list.
+const iso = (t) => new Date(t).toISOString().slice(0, 10);
+const today = () => Date.parse(iso(Date.now()));
+const UNIT = {
+  day: { start: (t) => t, next: (t) => t + DAY },
+  week: { start: (t) => weekStart(iso(t)), next: (t) => t + 7 * DAY },
+  month: { start: (t) => { const d = new Date(t); return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1); },
+           next: (t) => { const d = new Date(t); return Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1); } },
+};
+const MIN_BAR = matchMedia("(pointer: coarse)").matches ? 12 : 6;  // px (wider for fingers): daily bars when each is this wide, weekly when a week is, else monthly
+let win = null, chartData = null, hoverT = null;  // win: { end: first day after the window, days, t: the time filter it was made for }
 
-function renderGrid(list, ws) {
-  const start = ws[0], days = Math.round((Date.parse(new Date().toISOString().slice(0, 10)) - start) / DAY) + 1;
-  const d = Array.from({ length: days }, () => ({ n: 0, sig: 0, led: 0 }));
+function bounds() {  // pan limits: a week before the first story, to today
+  const first = all.reduce((m, e) => (e.date < m ? e.date : m), iso(today()));
+  return { lo: Date.parse(first) - 7 * DAY, hi: today() + DAY };
+}
+function clampWin(w) {
+  const { lo, hi } = bounds(), most = Math.max(28, Math.round((hi - lo) / DAY));
+  const days = Math.round(Math.min(Math.max(w.days, 7), most));
+  return { ...w, days, end: Math.min(hi, Math.max(lo + days * DAY, Math.round(w.end / DAY) * DAY)) };
+}
+function defaultWin() {  // the time filter's span, or everything logged (capped), never under 4 weeks
+  const { lo, hi } = bounds(), cap = (PHONE.matches ? 20 : 52) * 7;
+  return clampWin({ end: hi, days: state.t ? Math.max(+state.t, 28) : Math.min(cap, (hi - lo) / DAY), t: state.t });
+}
+function selRange() {  // [from, to) in ms, or null
+  const [a, b = a] = (state.at || "").split("..");
+  return /^\d{4}-\d{2}-\d{2}$/.test(a) && /^\d{4}-\d{2}-\d{2}$/.test(b) ? [Date.parse(a), Date.parse(b) + DAY] : null;
+}
+function slotsFor(unit, from, to) {
+  const u = UNIT[unit], out = [];
+  for (let t = u.start(from); t < to; t = u.next(t)) out.push({ t, end: u.next(t) });
+  return out;
+}
+function tally(list, slots, unit, test = () => true) {
+  const idx = new Map(slots.map((s, i) => [s.t, i])), d = slots.map(() => ({ n: 0, led: 0, sig: 0 }));
   for (const e of list) {
-    const x = d[Math.round((Date.parse(e.date) - start) / DAY)];
-    if (x) { x.n++; x.sig += e.significance || 0; x.led += AI_LED.has(e.ai_role); }
+    const i = idx.get(UNIT[unit].start(Date.parse(e.date)));
+    if (i !== undefined && test(e)) { d[i].n++; d[i].led += AI_LED.has(e.ai_role); d[i].sig += e.significance || 0; }
   }
-  const max = Math.max(1, ...d.map((x) => x.n)), m = GRID[state.gm] ?? GRID.n;
-  $("grid").style.gridTemplateColumns = `repeat(${ws.length}, minmax(0, 1fr))`;
-  $("grid").innerHTML = d.map((x, i) => {
-    const tip = `${fmtDay(new Date(start + i * DAY).toISOString().slice(0, 10))}: ${x.n} ${x.n === 1 ? "story" : "stories"}`
-      + (x.n ? ` · avg S${(x.sig / x.n).toFixed(1)} · ${x.led} AI-led` : "");
-    return `<i title="${esc(tip)}"${x.n ? ` style="background:${cell(m.q(x, max))}"` : ""}></i>`;
-  }).join("");
+  return d;
 }
+const periodLabel = (from, to) => {  // to is exclusive
+  const a = fmtDay(iso(from)), b = fmtDay(iso(to - DAY));
+  if (to - from === DAY) return a;
+  if (to - from === 7 * DAY && new Date(from).getUTCDay() === 1) return `Week of ${a}`;
+  if (UNIT.month.start(from) === from && UNIT.month.next(from) === to) return fmtMonth(from, true);
+  return `${a} – ${b}`;
+};
+const statLine = (x) => `${x.n} ${x.n === 1 ? "story" : "stories"}${x.n ? ` · ${x.led} AI-led · avg S${(x.sig / x.n).toFixed(1)}` : ""}`;
 
-let chartArgs;  // last list and filters, so a resize can redraw the chart alone
-const MIN_DAY_BAR = 6;  // px; daily bars when each would be at least this wide, else weekly
-function renderCharts(list, f) {
-  chartArgs = [list, f];
-  const cap = PHONE.matches ? 20 : 52;  // weeks; phones: no sideways scrolling
-  const span = state.t ? Math.min(cap, Math.max(8, Math.ceil(state.t / 7))) : cap;
-  const grid = state.chart === "grid";
-  $("bars").hidden = grid; $("grid").hidden = !grid;
-  $("gmPick").hidden = !grid;
-  const ndays = +state.t || span * 7, daily = grid || $("bars").clientWidth / ndays >= MIN_DAY_BAR;
-  const ws = weeks(span), slots = !grid && daily ? days(ndays) : ws, bucket = !grid && daily ? (d) => Date.parse(d) : weekStart;
+function renderCharts(list, f, domList) { chartData = { list, f, domList }; drawCharts(); }
+function drawCharts() {
+  if (!chartData) return;
+  if (!win || win.t !== state.t) win = defaultWin();
+  const { list, f, domList } = chartData, grid = state.chart === "grid", plotW = $("plot").clientWidth || 600;
+  const start = win.end - win.days * DAY, ppd = plotW / win.days;
+  const unit = ppd >= MIN_BAR ? "day" : ppd * 7 >= MIN_BAR ? "week" : "month";
+  const slots = slotsFor(unit, start, win.end), sel = selRange();
+  const inSel = (s) => sel && s.t < sel[1] && s.end > sel[0];
+  const selCls = (s) => (inSel(s) ? "sel" : sel ? "dim" : "");
+  chartData.unit = unit; chartData.slots = slots;
+  $("bars").hidden = grid; $("grid").hidden = !grid; $("gmPick").hidden = !grid;
 
   const kinds = String(f.kind || "").split(",").sort().join(",");
-  $("chartTitle").textContent = `${KIND_LABEL[kinds] ?? "Stories"} per ${daily ? "day" : "week"}${f.sig > 1 ? ` · S${f.sig}${f.sig < 5 ? "+" : ""}` : ""}`;
+  $("chartTitle").textContent = `${KIND_LABEL[kinds] ?? "Stories"} per ${grid ? "day" : unit}${f.sig > 1 ? ` · S${f.sig}${f.sig < 5 ? "+" : ""}` : ""}`;
   const m = GRID[state.gm] ?? GRID.n;
   $("legend").innerHTML = grid
     ? `<span>${m.lo}${[0, 1 / 3, 2 / 3, 1].map((q) => `<i style="background:${cell(q)}"></i>`).join("")}${m.hi}</span>`
     : `<span><i style="background:var(--accent)"></i>AI-led</span><span><i style="background:var(--other)"></i>Other</span>`;
-  if (grid) renderGrid(list, ws);
-  else {
-    const ai = counts(list, slots, (e) => AI_LED.has(e.ai_role), bucket), ot = counts(list, slots, (e) => !AI_LED.has(e.ai_role), bucket);
-    const max = Math.max(1, ...slots.map((_, i) => ai[i] + ot[i])), pct = (v) => `${((v / max) * 100).toFixed(1)}%`;
-    $("bars").innerHTML = slots.map((w, i) => {
-      const tip = `${daily ? "" : "Week of "}${fmtDay(new Date(w).toISOString().slice(0, 10))}: ${ai[i]} AI-led, ${ot[i]} other`;
-      return `<div title="${esc(tip)}">${ai[i] + ot[i] ? `${ot[i] ? `<span class="ot" style="height:${pct(ot[i])}"></span>` : ""}${ai[i] ? `<span class="ai" style="height:${pct(ai[i])}"></span>` : ""}` : `<span class="nil"></span>`}</div>`;
+
+  // Bars: also gives the y scale the domain cards share.
+  const d = tally(list, slots, unit), doms = domTally(domList, slots, unit);
+  const ymax = Math.max(1, ...d.map((x) => x.n), ...doms.flatMap((x) => x.v.map((y) => y.n)));
+  chartData.d = d;
+  if (grid) {
+    const days = slotsFor("day", UNIT.week.start(start), win.end), dd = tally(list, days, "day");
+    const max = Math.max(1, ...dd.map((x) => x.n));
+    chartData.days = days; chartData.dd = dd;
+    $("grid").style.gridTemplateColumns = `repeat(${Math.ceil(days.length / 7)}, minmax(0, 1fr))`;
+    $("grid").innerHTML = days.map((s, i) => `<i data-i="${i}" class="${selCls(s)}"${dd[i].n ? ` style="background:${cell(m.q(dd[i], max))}"` : ""}></i>`).join("");
+  } else {
+    const pct = (v) => `${((v / ymax) * 100).toFixed(1)}%`;
+    $("bars").style.gap = `${slots.length > 150 ? 0 : slots.length > 60 ? 1 : slots.length > 30 ? 2 : 3}px`;
+    $("bars").innerHTML = `<span class="ymax">${ymax}</span>` + slots.map((s, i) => {
+      const { n, led } = d[i], ot = n - led;
+      return `<div data-i="${i}" class="${selCls(s)}">${n ? `${ot ? `<span class="ot" style="height:${pct(ot)}"></span>` : ""}${led ? `<span class="ai" style="height:${pct(led)}"></span>` : ""}` : `<span class="nil"></span>`}</div>`;
     }).join("");
   }
-  const label = (t, first) => ((grid || !daily ? span * 7 : slots.length) <= 120 ? fmtDay(new Date(t).toISOString().slice(0, 10)) : fmtMonth(t, first));
-  $("axis").innerHTML = [0, 1, 2, 3].map((k) => Math.floor((k * slots.length) / 4)).map((i) => `<span>${label(slots[i], i === 0)}</span>`).join("")
-    + `<span>${daily && !grid ? "Today" : "This week"}</span>`;
-  $(grid ? "grid" : "bars").setAttribute("aria-label", `${$("chartTitle").textContent}, last ${daily && !grid ? `${ndays} days` : `${span} weeks`}`);
+  const atNow = win.end >= today() + DAY, long = win.days > 120;
+  const ticks = [0, 1, 2, 3].map((k) => slots[Math.floor((k * slots.length) / 4)]);
+  $("axis").innerHTML = ticks.map((s, k) => `<span>${long ? fmtMonth(s.t, k === 0) : fmtDay(iso(s.t))}</span>`).join("")
+    + `<span>${atNow ? (grid || unit === "day" ? "Today" : `This ${unit}`) : fmtDay(iso(win.end - DAY))}</span>`;
+  $("plot").setAttribute("aria-label", `${$("chartTitle").textContent}, ${periodLabel(start, win.end)}. Arrow keys move the selection or pan; plus and minus zoom.`);
+  const def = defaultWin();
+  $("zReset").hidden = win.end === def.end && win.days === def.days;
+  renderDoms(doms, slots, ymax, inSel);
+  renderSelInfo();
+  showHover();
 }
-// Redraw the chart (only) when its width changes enough to flip between daily and weekly bars.
-let chartW = 0;
-new ResizeObserver(([e]) => {
-  const w = Math.round(e.contentRect.width);
-  if (chartArgs && w !== chartW) { chartW = w; renderCharts(...chartArgs); }
-}).observe(document.querySelector(".chart"));
 
-// Domain cards double as the domain filter, so they're drawn from every filter except domain.
-function renderDoms(list) {
-  const sel = picked("domain"), dws = weeks(DOM_WEEKS);
-  const doms = [...new Set(all.map((e) => e.domain))].map((d) => {
-    const v = counts(list, dws, (e) => e.domain === d), a = v.slice(0, 8).reduce((x, y) => x + y, 0), b = v.slice(8).reduce((x, y) => x + y, 0);
-    return { d, v, a, b, ch: a ? Math.round(((b - a) / a) * 100) : null };
-  }).filter((x) => x.a + x.b || sel.has(x.d.toLowerCase())).sort((p, q) => (q.ch ?? Infinity) - (p.ch ?? Infinity) || q.b - p.b);
-  const dmax = Math.max(1, ...doms.flatMap((x) => x.v));
+// Domain cards share the window, buckets and y scale; "change" compares the window's second half to its first.
+// They double as the domain filter, so they're drawn from every filter except domain.
+function domTally(list, slots, unit) {
+  const sel = picked("domain"), half = Math.floor(slots.length / 2);
+  return [...new Set(all.map((e) => e.domain))].map((dom) => {
+    const v = tally(list, slots, unit, (e) => e.domain === dom), sum = (a) => a.reduce((x, y) => x + y.n, 0);
+    const a = sum(v.slice(0, half)), b = sum(v.slice(half));
+    return { dom, v, a, b, ch: a ? Math.round(((b - a) / a) * 100) : null };
+  }).filter((x) => x.a + x.b || sel.has(x.dom.toLowerCase())).sort((p, q) => (q.ch ?? Infinity) - (p.ch ?? Infinity) || q.b - p.b);
+}
+function renderDoms(doms, slots, ymax, inSel) {
+  const sel = picked("domain"), half = Math.floor(slots.length / 2), H = PHONE.matches ? 32 : 40;
+  const gap = slots.length > 40 ? 0 : 1;
   $("doms").innerHTML = doms.map((x, r) => {
-    const hot = r < 2, label = x.ch === null ? "new" : `${x.ch >= 0 ? "+" : ""}${x.ch}%`;
-    const key = x.d.toLowerCase();
-    return `<button data-dom="${esc(key)}" class="${sel.has(key) ? "on" : sel.size ? "off" : ""}" aria-pressed="${sel.has(key)}"><div class="h"><span>${esc(x.d.toLowerCase())}</span><span style="${hot ? "color:var(--accent)" : ""}">${label}</span></div>
-      <div class="spark">${x.v.map((v, k) => `<span style="height:${Math.max(2, Math.round((v / dmax) * 32))}px;background:${k >= 8 ? (hot ? "var(--accent)" : "var(--ink)") : "var(--other)"}"></span>`).join("")}</div></button>`;
+    const hot = r < 2 && x.b > 0, label = x.ch === null ? (x.b ? "new" : "—") : `${x.ch >= 0 ? "+" : ""}${x.ch}%`, key = x.dom.toLowerCase();
+    return `<button data-dom="${esc(key)}" class="${sel.has(key) ? "on" : sel.size ? "off" : ""}" aria-pressed="${sel.has(key)}"><div class="h"><span>${esc(key)}</span><span style="${hot ? "color:var(--accent)" : ""}">${label}</span></div>
+      <div class="spark" style="height:${H}px;gap:${gap}px">${x.v.map((y, k) => `<span data-i="${k}" class="${inSel(slots[k]) ? "sel" : ""}"><i style="height:${y.n ? Math.max(2, Math.round((y.n / ymax) * H)) : 1}px;background:${!y.n ? "var(--faint)" : k >= half ? (hot ? "var(--accent)" : "var(--ink)") : "var(--other)"}"></i></span>`).join("")}</div></button>`;
   }).join("");
   $("domCard").hidden = !doms.length;
 }
+
+// The strip under the chart: what the selected period holds, with domain chips that filter.
+function renderSelInfo() {
+  const sel = selRange();
+  $("selInfo").hidden = !sel;
+  if (!sel) return;
+  const inside = chartData.list.filter((e) => { const t = Date.parse(e.date); return t >= sel[0] && t < sel[1]; });
+  const x = inside.reduce((a, e) => ({ n: a.n + 1, led: a.led + AI_LED.has(e.ai_role), sig: a.sig + (e.significance || 0) }), { n: 0, led: 0, sig: 0 });
+  const by = Object.entries(inside.reduce((a, e) => ({ ...a, [e.domain]: (a[e.domain] || 0) + 1 }), {})).sort((p, q) => q[1] - p[1]);
+  $("selInfo").innerHTML = `<b>${esc(periodLabel(...sel))}</b><span>${statLine(x)}</span>
+    <span class="chips">${by.map(([dname, n]) => `<button data-dom="${esc(dname.toLowerCase())}" title="Filter by ${esc(dname)}">${esc(dname.toLowerCase())} ${n}</button>`).join("")}</span>
+    <button class="clear" data-clearsel>Clear ✕</button>`;
+}
+
+// Hover/keyboard readout, plus the matching column in every domain card.
+function showHover() {
+  document.querySelectorAll(".spark .hov, #bars .hov, #grid .hov").forEach((el) => el.classList.remove("hov"));
+  if (hoverT == null || !chartData?.slots) { $("readout").textContent = ""; return; }
+  const { slots, unit, d } = chartData, i = slots.findIndex((s) => hoverT >= s.t && hoverT < s.end);
+  if (state.chart === "grid") {
+    const j = chartData.days.findIndex((s) => s.t === hoverT);
+    if (j >= 0) { $("grid").children[j]?.classList.add("hov"); $("readout").textContent = `${fmtDay(iso(hoverT))} · ${statLine(chartData.dd[j])}`; }
+  } else if (i >= 0) {
+    $("bars").querySelector(`[data-i="${i}"]`)?.classList.add("hov");
+    $("readout").textContent = `${periodLabel(slots[i].t, slots[i].end)} · ${statLine(d[i])}`;
+  }
+  if (i >= 0) document.querySelectorAll(`.spark [data-i="${i}"]`).forEach((el) => el.classList.add("hov"));
+}
+function slotAt(ev) {  // the bar or day under the pointer, as { t, end }
+  if (state.chart === "grid") { const c = ev.target.closest?.("#grid i"); return c ? chartData.days[+c.dataset.i] : null; }
+  const r = $("bars").getBoundingClientRect(), n = chartData.slots.length;
+  return chartData.slots[Math.min(n - 1, Math.max(0, Math.floor(((ev.clientX - r.left) / r.width) * n)))];
+}
+function select(s, extend) {
+  const sel = selRange();
+  if (!s) return;
+  if (extend && sel) { state.at = `${iso(Math.min(sel[0], s.t))}..${iso(Math.max(sel[1], s.end) - DAY)}`; }
+  else if (sel && sel[0] === s.t && sel[1] === s.end) state.at = "";  // clicking the selection again clears it
+  else state.at = s.end - s.t === DAY ? iso(s.t) : `${iso(s.t)}..${iso(s.end - DAY)}`;
+  render();
+}
+function zoom(factor, p = 1) {  // p: where the anchor sits across the window, 0..1
+  const anchor = win.end - (1 - p) * win.days * DAY, days = win.days * factor;
+  win = clampWin({ ...win, days, end: anchor + (1 - p) * days * DAY });
+  drawCharts();
+}
+const pan = (days) => { win = clampWin({ ...win, end: win.end + days * DAY }); drawCharts(); };
+
+const plot = $("plot");
+let drag = null, raf = 0;
+plot.addEventListener("pointerdown", (ev) => { if (ev.button === 0) drag = { x: ev.clientX, end: win.end, id: ev.pointerId, moved: false }; });
+plot.addEventListener("pointermove", (ev) => {
+  if (drag && (drag.moved || Math.abs(ev.clientX - drag.x) > 5)) {
+    if (!drag.moved) { drag.moved = true; plot.setPointerCapture(drag.id); plot.classList.add("panning"); }
+    const dx = ((ev.clientX - drag.x) / plot.clientWidth) * win.days;
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(() => { win = clampWin({ ...win, end: drag ? drag.end - dx * DAY : win.end }); drawCharts(); });
+    return;
+  }
+  if (ev.pointerType === "mouse") { const s = slotAt(ev); hoverT = s?.t ?? null; showHover(); }
+});
+const endDrag = (ev, cancelled) => {
+  if (drag && !drag.moved && !cancelled) { const s = slotAt(ev); hoverT = s?.t ?? null; select(s, ev.shiftKey); }
+  drag = null; plot.classList.remove("panning");
+};
+plot.addEventListener("pointerup", (ev) => endDrag(ev));
+plot.addEventListener("pointercancel", (ev) => endDrag(ev, true));
+plot.addEventListener("pointerleave", (ev) => { if (!drag && ev.pointerType === "mouse") { hoverT = null; showHover(); } });
+plot.addEventListener("wheel", (ev) => {
+  const r = plot.getBoundingClientRect();
+  if (ev.ctrlKey || ev.metaKey) zoom(Math.exp(ev.deltaY * 0.01), (ev.clientX - r.left) / r.width);  // trackpad pinch arrives as ctrl+wheel
+  else if (Math.abs(ev.deltaX) > Math.abs(ev.deltaY)) pan((ev.deltaX / r.width) * win.days);
+  else return;  // plain vertical scrolling scrolls the page
+  ev.preventDefault();
+}, { passive: false });
+plot.addEventListener("keydown", (ev) => {
+  const step = { ArrowLeft: -1, ArrowRight: 1 }[ev.key];
+  if (step && selRange() && chartData.slots.length) {  // move the selection one bar
+    const { slots } = chartData, cur = slots.findIndex((s) => s.t <= selRange()[0] && selRange()[0] < s.end);
+    const s = slots[Math.min(slots.length - 1, Math.max(0, (cur < 0 ? slots.length : cur) + step))];
+    hoverT = s.t; select(s);
+  } else if (step) pan(step * win.days / 4);
+  else if (ev.key === "+" || ev.key === "=") zoom(1 / 1.5);
+  else if (ev.key === "-") zoom(1.5);
+  else if (ev.key === "Escape" && state.at) { state.at = ""; render(); }
+  else return;
+  ev.preventDefault();
+});
+$("zoom").addEventListener("click", (ev) => {
+  const z = ev.target.closest("button")?.dataset.z;
+  if (z === "in") zoom(1 / 1.5); else if (z === "out") zoom(1.5); else if (z === "reset") { win = defaultWin(); drawCharts(); }
+});
+$("selInfo").addEventListener("click", (ev) => { if (ev.target.closest("[data-clearsel]")) { state.at = ""; render(); } });
+// Redraw when the width changes: it decides day, week or month buckets.
+let chartW = 0;
+new ResizeObserver(([e]) => {
+  const w = Math.round(e.contentRect.width);
+  if (w !== chartW) { chartW = w; drawCharts(); }
+}).observe($("plot"));
 
 // --- the list -----------------------------------------------------------------------------------
 function row(e, score) {
@@ -351,20 +499,22 @@ async function render() {
   writeHash();
   // Controls first, then anything typed (typed keys win), e.g. control S3+ but typed "s:5".
   const after = state.t && new Date(Date.now() - state.t * DAY).toISOString().slice(0, 10);
-  const f = { ...Object.fromEntries(["kind", "domain", "v", "ai", "by"].map((k) => [k, state[k]]).filter(([, v]) => v)),
+  const fAll = { ...Object.fromEntries(["kind", "domain", "v", "ai", "by"].map((k) => [k, state[k]]).filter(([, v]) => v)),
               ...(+state.sig && { sig: +state.sig }), ...(after && { after }),
               ...Object.fromEntries(Object.entries(parse(state.q)).filter(([, v]) => v !== "")) };
+  // The charts show every period; a selected period (state.at) narrows only the list.
+  const { domain, ...noDomain } = fAll;
+  renderCharts(all.filter((e) => matches(e, fAll)), fAll, all.filter((e) => matches(e, noDomain)));
+  const sel = selRange(), f = sel ? { ...fAll, after: [fAll.after, iso(sel[0])].filter(Boolean).sort().pop(),
+                                       before: [fAll.before, iso(sel[1])].filter(Boolean).sort()[0] } : fAll;
   const stories = all, ok = (e) => matches(e, f);
   const shown = stories.filter(ok);
-  renderCharts(shown, f);
-  const { domain, ...noDomain } = f;
-  renderDoms(stories.filter((e) => matches(e, noDomain)));
   const hidden = stories.length - shown.length, custom = FILTERS.some((k) => state[k] !== DEFAULTS[k]) || state.q;
   $("fSummaryM").innerHTML = $("fSummary").innerHTML = `${shown.length} of ${stories.length} stories${hidden ? ` · ${hidden} hidden by filters` : ""}${custom ? `<button id="fReset">Reset</button>` : ""}`;
 
   renderNewBar();
   const listOk = state.unseen ? (e) => ok(e) && fresh.has(e.id) : ok;
-  $("listTitle").firstChild.textContent = f.text || f.sim ? "Results" : "Latest";
+  $("listTitle").firstChild.textContent = f.text || f.sim ? "Results" : sel ? periodLabel(...sel) : "Latest";
   $("fSort").disabled = !!(f.text || f.sim);  // search results rank by relevance
   const key = { date: (e) => e.date, sig: (e) => `${e.significance || 0}${e.date}`, updated: (e) => e.updated || e.date }[state.sort] ?? ((e) => e.date);
   let ranked = shown.filter(listOk).map((e) => ({ e, score: null })).sort((a, b) => key(b.e).localeCompare(key(a.e)));
@@ -382,7 +532,7 @@ async function render() {
   }
   $("count").textContent = `${ranked.length} ${ranked.length === 1 ? "story" : "stories"}`;
   $("list").innerHTML = ranked.length ? ranked.map((x) => row(x.e, x.score)).join("")
-    : `<p class="empty">${state.unseen ? "You're all caught up." : `No stories match. ${hidden ? "Try lowering the significance filter or pressing Reset." : ""}`}</p>`;
+    : `<p class="empty">${state.unseen ? "You're all caught up." : sel ? `Nothing in ${esc(periodLabel(...sel))} with these filters. Pick another bar or clear the selection.` : `No stories match. ${hidden ? "Try lowering the significance filter or pressing Reset." : ""}`}</p>`;
   watchRows();
 }
 
