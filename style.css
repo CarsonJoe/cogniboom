@@ -187,7 +187,11 @@
     .doms > button { padding: 12px 16px; }
     .latest { margin-top: 40px; }
     /* story rows: full-width title; date + significance and the facts each become one line */
-    .rw { grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 0 -16px; padding: 16px; }
+    /* date + significance and the kind/domain line share the first row; the rest spans full width */
+    .rw { grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 6px 12px; margin: 0 -16px; padding: 16px; }
+    .rw .body { display: contents; }
+    .rw .body > *, .rw > .facts { grid-column: 1 / -1; }
+    .rw .body > .meta { grid-column: auto; }
     .rw .when { flex-direction: row; align-items: center; gap: 10px; }
     .rw .when .sig { font-size: 18px; }
     .title { font-size: 17px; }
