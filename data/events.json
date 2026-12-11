@@ -29,5 +29,123 @@
       "reach": 1
     },
     "rubric_note": "first lab report of models making end-to-end research improvements; general-purpose; no data published; shapes lab policy now"
+  },
+  {
+    "id": "2026-12-07-roman-space-telescope-first-images",
+    "date": "2026-12-07",
+    "title": "NASA releases first images from the Nancy Grace Roman Space Telescope",
+    "domain": "Space",
+    "stage": "deployed",
+    "ai_role": "none",
+    "summary": "NASA unveiled Roman's first images at the AGU meeting: Wide Field Instrument views of the Carina Nebula, Fornax A, Abell 3128, the Large Magellanic Cloud, the Orion Nebula and a 28-field, roughly 10-gigapixel Milky Way core mosaic with about 300 million stars, plus a Coronagraph Instrument movie of Beta Carinae. The telescope launched on 2026-08-30 and starts science operations next month.",
+    "why": "Roman maps sky areas at Hubble-like resolution far faster than Hubble, which enables galaxy-wide surveys, microlensing exoplanet searches and dark-energy measurements; its coronagraph is a step toward imaging planets directly. These are early commissioning images taken before focus was fully tuned, not science results.",
+    "sources": [
+      {
+        "kind": "primary",
+        "label": "NASA: Roman's first images",
+        "url": "https://www.nasa.gov/romanfirstimages/"
+      },
+      {
+        "kind": "primary",
+        "label": "JPL news release",
+        "url": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      },
+      {
+        "kind": "news",
+        "label": "Phys.org",
+        "url": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html"
+      }
+    ],
+    "logged": "2026-12-10",
+    "found_by": "claude",
+    "rubric": {
+      "novelty": 1,
+      "scope": 1,
+      "evidence": 1,
+      "reach": 1
+    },
+    "rubric_note": "wide-field survey speed far beyond Hubble; astronomy as a whole; commissioning images, no analysis yet; data open to astronomers from next month"
+  },
+  {
+    "id": "2026-12-04-ai-exotic-four-spheres-smooth-poincare",
+    "date": "2026-12-04",
+    "title": "AI models from OpenAI and Anthropic independently disprove the smooth 4D Poincaré conjecture",
+    "domain": "Math",
+    "stage": "preprint",
+    "ai_role": "autonomous",
+    "summary": "On 2026-12-04 OpenAI posted six manuscripts, attributed to an unreleased internal model, constructing exotic four-spheres via Khovanov homology and nonabelian monopoles, with a Lean proof that a smooth 4-manifold exists that is homeomorphic but not diffeomorphic to S⁴. On 2026-12-07 a separate Lean counterexample produced by Anthropic mathematician Levent Alpöge with an internal Claude model, using a different monopole construction, was posted by Ciprian Manolescu. Andrew Sutherland (MIT) checked both Lean developments with multiple kernels and comparator: both pass.",
+    "why": "The smooth 4D Poincaré conjecture was the last open dimension of the Poincaré conjecture and a central problem in low-dimensional topology; two labs' AI systems settled it within days of each other. Lean checks confirm the formal statement and proof, but topologists have only begun reading the manuscripts, the human-readable claims beyond the existence theorem (infinite families, Yamabe value) are not formalized, and the Anthropic side calls it not an official announcement.",
+    "sources": [
+      {
+        "kind": "primary",
+        "label": "OpenAI math repo: Dec 4 entry",
+        "url": "https://github.com/openai/math/blob/main/history.md"
+      },
+      {
+        "kind": "primary",
+        "label": "Alpöge/Claude Lean counterexample (Manolescu repo)",
+        "url": "https://github.com/manolesc/ExoticFourSphere"
+      },
+      {
+        "kind": "paper",
+        "label": "Sutherland (MIT): independent Lean checks",
+        "url": "https://math.mit.edu/~drew/exotic4sphere/"
+      },
+      {
+        "kind": "news",
+        "label": "DataCamp explainer",
+        "url": "https://www.datacamp.com/blog/4d-poincare-ai"
+      }
+    ],
+    "logged": "2026-12-10",
+    "found_by": "claude",
+    "rubric": {
+      "novelty": 2,
+      "scope": 2,
+      "evidence": 2,
+      "reach": 0
+    },
+    "rubric_note": "first resolution of a famous open problem; general-purpose AI doing frontier math; two independent constructions, machine-checked; no practical use"
+  },
+  {
+    "id": "2026-11-20-ai-riemann-hypothesis-lean-proof",
+    "date": "2026-11-20",
+    "title": "Riemann hypothesis proved in Lean with Claude; Lean FRO and Mathlib certify the proof",
+    "domain": "Math",
+    "stage": "preprint",
+    "ai_role": "autonomous",
+    "summary": "Levent Alpöge released a roughly 17-million-line Lean library, produced with Anthropic's Claude, proving Mathlib's statement of the Riemann hypothesis and the generalized Riemann hypothesis for Dirichlet L-functions. On 2026-11-21 the Lean FRO and Mathlib Initiative issued a joint statement that both statement and proof check correctly across several independent kernels. A shorter Lean proof followed on 2026-11-25.",
+    "why": "The Riemann hypothesis is one of the Millennium Prize problems and underlies much of analytic number theory; this is the first claimed proof to pass formal verification, and it was produced mainly by an AI. Alpöge says he does not fully understand the mathematics, no human-readable account exists yet, and coverage only extends to Dirichlet L-functions, not Hecke or automorphic L-functions. Logged on the first scout run although just outside the 14-day window.",
+    "sources": [
+      {
+        "kind": "primary",
+        "label": "Alpöge announcement",
+        "url": "https://alpo.ge/remark.pdf"
+      },
+      {
+        "kind": "primary",
+        "label": "Lean FRO + Mathlib joint statement",
+        "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+      },
+      {
+        "kind": "paper",
+        "label": "Sutherland (MIT): verification overview",
+        "url": "https://math.mit.edu/~drew/grh/"
+      },
+      {
+        "kind": "news",
+        "label": "Phys.org / The Conversation",
+        "url": "https://phys.org/news/2026-12-mathematicians-proof-ai-disrupting-centuriesold.html"
+      }
+    ],
+    "logged": "2026-12-10",
+    "found_by": "claude",
+    "rubric": {
+      "novelty": 2,
+      "scope": 2,
+      "evidence": 2,
+      "reach": 0
+    },
+    "rubric_note": "first verified proof of a Millennium problem; general-purpose AI doing frontier math; independently machine-checked; no practical use yet"
   }
 ]
