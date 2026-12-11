@@ -147,8 +147,9 @@ When the owner sends a link:
   significance dropdown up front (one sticky row, phones too), then a "Filters" panel of tags (kind multi-select;
   verification, AI role, found by single). Domains are picked by tapping the domain sparkline cards, which are drawn
   from every filter except domain. Sort sits on the "Latest" line. Default: S3+, all time, all kinds. "Breakthroughs" = discoveries + capabilities.
-- The chart toggles Bars (weekly, AI-led vs other) and Grid (daily heatmap: lightness = story count, saturation =
-  mean AI involvement none 0 / tool ⅓ / major ⅔ / autonomous 1, hue fixed at the accent).
+- The chart toggles Bars (weekly, AI-led vs other) and Grid (daily heatmap). The grid shows one value at a time,
+  picked in a dropdown (count, avg significance, AI-led share), on a single ramp: ink, or the accent for AI.
+  Mixing values into one colour (HSL) was tried and was unreadable.
 - 2026-12-10: site design is "Q · Graphite" (the owner's mockup): light, Inter + JetBrains Mono + VT323, one accent
   (#C2410C) for AI-led. Fonts are self-hosted in `fonts/` with their licenses. Keep new UI in this language.
   Styles live in `style.css`, shared by `index.html` (ledger, charts, threads) and `about.html` (how it works, ratings).

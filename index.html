@@ -67,6 +67,8 @@
   <section class="card chart">
     <div class="chart-head"><b id="chartTitle">Stories per week</b>
       <span class="legend" id="legend"></span>
+      <label class="pick" id="gmPick" hidden><select data-k="gm" aria-label="Colour days by">
+        <option value="n">Count</option><option value="sig">Avg significance</option><option value="ai">AI-led share</option></select></label>
       <span class="chips seg" data-k="chart" role="group" aria-label="Chart style"><button data-v="bars">Bars</button><button data-v="grid">Grid</button></span></div>
     <div class="bars" id="bars" role="img"></div>
     <div class="grid" id="grid" role="img" hidden></div>
@@ -106,14 +108,18 @@ const docText = (e) => `${e.title}. ${e.summary} ${e.kind} ${e.domain}`;
 
 let all = [], byId = new Map(), kids = new Map(), view = "ledger";
 // Every control is a [data-k] element bound to state[k]. Defaults are left out of the URL.
-const DEFAULTS = { sig: "3", t: "", kind: "", domain: "", v: "", ai: "", by: "", sort: "date", chart: "bars" };
+const DEFAULTS = { sig: "3", t: "", kind: "", domain: "", v: "", ai: "", by: "", sort: "date", chart: "bars", gm: "n" };
 const FILTERS = ["sig", "t", "kind", "domain", "v", "ai", "by"], FACETS = ["kind", "v", "ai", "by"];
 const state = { q: "", view: "ledger", ...DEFAULTS };
 const KIND_LABEL = { "": "Stories", "capability,discovery": "Breakthroughs", breakthrough: "Breakthroughs", discovery: "Discoveries",
                      capability: "Capabilities", release: "Releases", milestone: "Milestones", adoption: "Adoption stories", signal: "Signals" };
-const AI_SCORE = { none: 0, tool: 1 / 3, major: 2 / 3, autonomous: 1 };
-// Grid cell: hue fixed at the accent, saturation = mean AI involvement, lightness = how many stories.
-const cell = (q, a) => `hsl(21 ${Math.round(6 + 82 * a)}% ${Math.round(92 - 54 * Math.sqrt(q))}%)`;
+// Grid: one value per day on one ramp, 0..1. AI-led share uses the accent, the others ink.
+const GRID = {
+  n: { lo: "Fewer", hi: "More", q: (d, max) => Math.sqrt(d.n / max) },
+  sig: { lo: "S1", hi: "S5", q: (d) => (d.sig / d.n - 1) / 4 },
+  ai: { lo: "0%", hi: "100% AI-led", q: (d) => d.led / d.n },
+};
+const cell = (q) => (state.gm === "ai" ? `hsl(21 85% ${Math.round(90 - 52 * q)}%)` : `hsl(240 5% ${Math.round(84 - 68 * q)}%)`);
 
 // --- semantic search, entirely in the browser ---------------------------------------------------
 // ponytail: embeds every story on first search; fine for hundreds. Past a few thousand, have build.py
@@ -155,16 +161,17 @@ function counts(list, ws, filter = () => true) {
 
 function renderGrid(list, ws) {
   const start = ws[0], days = Math.round((Date.parse(new Date().toISOString().slice(0, 10)) - start) / DAY) + 1;
-  const n = Array(days).fill(0), ai = Array(days).fill(0), led = Array(days).fill(0);
+  const d = Array.from({ length: days }, () => ({ n: 0, sig: 0, led: 0 }));
   for (const e of list) {
-    const i = Math.round((Date.parse(e.date) - start) / DAY);
-    if (i >= 0 && i < days) { n[i]++; ai[i] += AI_SCORE[e.ai_role] ?? 0; led[i] += AI_LED.has(e.ai_role); }
+    const x = d[Math.round((Date.parse(e.date) - start) / DAY)];
+    if (x) { x.n++; x.sig += e.significance || 0; x.led += AI_LED.has(e.ai_role); }
   }
-  const max = Math.max(1, ...n);
+  const max = Math.max(1, ...d.map((x) => x.n)), m = GRID[state.gm] ?? GRID.n;
   $("grid").style.gridTemplateColumns = `repeat(${ws.length}, minmax(0, 1fr))`;
-  $("grid").innerHTML = n.map((c, i) => {
-    const tip = `${fmtDay(new Date(start + i * DAY).toISOString().slice(0, 10))}: ${c} ${c === 1 ? "story" : "stories"}${c ? `, ${led[i]} AI-led` : ""}`;
-    return `<i title="${esc(tip)}"${c ? ` style="background:${cell(c / max, ai[i] / c)}"` : ""}></i>`;
+  $("grid").innerHTML = d.map((x, i) => {
+    const tip = `${fmtDay(new Date(start + i * DAY).toISOString().slice(0, 10))}: ${x.n} ${x.n === 1 ? "story" : "stories"}`
+      + (x.n ? ` · avg S${(x.sig / x.n).toFixed(1)} · ${x.led} AI-led` : "");
+    return `<i title="${esc(tip)}"${x.n ? ` style="background:${cell(m.q(x, max))}"` : ""}></i>`;
   }).join("");
 }
 
@@ -177,9 +184,10 @@ function renderCharts(list, f) {
   const ws = weeks(span), ai = counts(list, ws, (e) => AI_LED.has(e.ai_role)), ot = counts(list, ws, (e) => !AI_LED.has(e.ai_role));
   const grid = state.chart === "grid";
   $("bars").hidden = grid; $("grid").hidden = !grid;
+  $("gmPick").hidden = !grid;
+  const m = GRID[state.gm] ?? GRID.n;
   $("legend").innerHTML = grid
-    ? `<span>Fewer${[0.05, 0.3, 0.65, 1].map((q) => `<i style="background:${cell(q, 0.5)}"></i>`).join("")}More</span>
-       <span>No AI${[0, 1 / 3, 2 / 3, 1].map((a) => `<i style="background:${cell(0.6, a)}"></i>`).join("")}AI-led</span>`
+    ? `<span>${m.lo}${[0, 1 / 3, 2 / 3, 1].map((q) => `<i style="background:${cell(q)}"></i>`).join("")}${m.hi}</span>`
     : `<span><i style="background:var(--accent)"></i>AI-led</span><span><i style="background:var(--other)"></i>Other</span>`;
   if (grid) renderGrid(list, ws);
   else {
