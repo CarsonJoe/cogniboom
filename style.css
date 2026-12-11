@@ -223,7 +223,8 @@
 @media (max-width: 760px) { .latest-head { flex-wrap: wrap; } .newbar { order: 3; flex: 1 1 100%; margin-left: 0; } }
 
 /* interactive chart: pan, zoom, one floating card for the hovered or selected period */
-.plot { position: relative; touch-action: pan-y; cursor: crosshair; user-select: none; -webkit-user-select: none; outline: none; }
+.plot { position: relative; touch-action: pan-y;  /* pinch is ours, not the page zoom */
+        cursor: crosshair; user-select: none; -webkit-user-select: none; outline: none; }
 .plot:focus-visible { box-shadow: 0 0 0 2px var(--page), 0 0 0 3px var(--ink); border-radius: 4px; }
 .plot.panning { cursor: grabbing; }
 .bars .ymax { position: absolute; top: -17px; left: 0; font: 10px var(--mono); color: var(--dim); pointer-events: none; }
@@ -246,11 +247,6 @@
 .tip .chips button { height: 24px; padding: 0 9px; }
 .tip .clear { font-size: 13px; color: var(--dim); background: none; border: 0; padding: 0 2px; cursor: pointer; }
 .tip .clear:hover { color: var(--ink); }
-.chart-ctl #zoom button { min-width: 28px; padding: 0 8px; }
-.chart-foot .hint { font-size: 11px; color: var(--dim); white-space: normal; text-align: right; }
-.hint .tap { display: none; }
-@media (pointer: coarse) { .hint .desk { display: none; } .hint .tap { display: inline; } }
 @media (max-width: 760px) {
     .chart-foot { flex-wrap: wrap; }
-  .chart-foot .hint { text-align: left; }
 }

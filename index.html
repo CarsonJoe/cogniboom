@@ -56,8 +56,7 @@
   <p id="fSummaryM"></p>
   <section class="card chart">
     <div class="card-head"><b id="chartTitle">Stories per week</b>
-      <span class="chart-ctl"><span class="seg" id="zoom" role="group" aria-label="Zoom"><button data-z="reset" id="zReset" title="Back to the default view">Fit</button><button data-z="out" title="Zoom out (−)" aria-label="Zoom out">−</button><button data-z="in" title="Zoom in (+)" aria-label="Zoom in">+</button></span>
-        <span class="chips seg" data-k="chart" role="group" aria-label="Chart style"><button data-v="bars">Bars</button><button data-v="grid">Grid</button></span></span></div>
+      <span class="chart-ctl"><span class="chips seg" data-k="chart" role="group" aria-label="Chart style"><button data-v="bars">Bars</button><button data-v="grid">Grid</button></span></span></div>
     <div class="plot" id="plot" tabindex="0" role="img">
       <div class="bars" id="bars"></div>
       <div class="grid" id="grid" hidden></div>
@@ -65,7 +64,6 @@
     <div class="axis" id="axis"></div>
     <div class="tip" id="selInfo" aria-live="polite" hidden></div>
     <div class="chart-foot"><span class="legend" id="legend"></span>
-      <span class="hint"><span class="desk">Drag to pan · pinch or ctrl-scroll to zoom · click a bar for its stories, shift-click for a range</span><span class="tap">Swipe to pan · tap a bar for its stories</span></span>
       <label class="pick" id="gmPick" hidden><select data-k="gm" aria-label="Colour days by">
         <option value="n">Count</option><option value="sig">Significance</option><option value="ai">AI share</option></select></label></div>
   </section>
@@ -198,7 +196,7 @@ async function queryVec(text) {
 
 // --- charts -------------------------------------------------------------------------------------
 // One time window drives the main chart and every domain card, so they share an x and a y scale. Dragging or
-// swiping pans it; ctrl-scroll, trackpad pinch or −/+ zoom it (view state only). Clicking a bar or day selects
+// swiping pans it; ctrl-scroll or a pinch (trackpad or touch) zooms it (view state only). Clicking a bar or day selects
 // that period (shift-click extends it); the selection is `at` in the URL and filters the list.
 const iso = (t) => new Date(t).toISOString().slice(0, 10);
 const today = () => Date.parse(iso(Date.now()));
@@ -292,9 +290,7 @@ function drawCharts() {
   const ticks = [0, 1, 2, 3].map((k) => slots[Math.floor((k * slots.length) / 4)]);
   $("axis").innerHTML = ticks.map((s, k) => `<span>${long ? fmtMonth(s.t, k === 0) : fmtDay(iso(s.t))}</span>`).join("")
     + `<span>${atNow ? (grid || unit === "day" ? "Today" : `This ${unit}`) : fmtDay(iso(win.end - DAY))}</span>`;
-  $("plot").setAttribute("aria-label", `${$("chartTitle").textContent}, ${periodLabel(start, win.end)}. Arrow keys move the selection or pan; plus and minus zoom.`);
-  const def = defaultWin();
-  $("zReset").hidden = win.end === def.end && win.days === def.days;
+  $("plot").setAttribute("aria-label", `${$("chartTitle").textContent}, ${periodLabel(start, win.end)}. Arrow keys move the selection or pan; plus and minus zoom; 0 fits.`);
   renderDoms(doms, slots, ymax, inSel);
   showHover();
 }
@@ -382,9 +378,28 @@ function zoom(factor, p = 1) {  // p: where the anchor sits across the window, 0
 const pan = (days) => { win = clampWin({ ...win, end: win.end + days * DAY }); drawCharts(); };
 
 const plot = $("plot");
-let drag = null, raf = 0;
-plot.addEventListener("pointerdown", (ev) => { if (ev.button === 0) drag = { x: ev.clientX, end: win.end, id: ev.pointerId, moved: false }; });
+let drag = null, raf = 0, pinch = null;
+const touches = new Map();  // pointerId -> clientX, for pinch
+const frac = (x) => { const r = plot.getBoundingClientRect(); return Math.min(1, Math.max(0, (x - r.left) / r.width)); };
+plot.addEventListener("pointerdown", (ev) => {
+  if (ev.pointerType === "touch") touches.set(ev.pointerId, ev.clientX);
+  if (touches.size === 2) {  // second finger: pinch replaces the pan (and the tap) in progress
+    const [a, b] = [...touches.values()], p = frac((a + b) / 2);
+    pinch = { d: Math.max(20, Math.abs(a - b)), days: win.days, at: win.end - (1 - p) * win.days * DAY };
+    if (drag) drag.moved = true;
+    for (const id of touches.keys()) plot.setPointerCapture(id);
+    return;
+  }
+  if (ev.button === 0) drag = { x: ev.clientX, end: win.end, id: ev.pointerId, moved: false };
+});
 plot.addEventListener("pointermove", (ev) => {
+  if (pinch && touches.has(ev.pointerId)) {
+    touches.set(ev.pointerId, ev.clientX);
+    const [a, b] = [...touches.values()], p = frac((a + b) / 2), days = pinch.days * (pinch.d / Math.max(20, Math.abs(a - b)));
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(() => { win = clampWin({ ...win, days, end: pinch ? pinch.at + (1 - p) * days * DAY : win.end }); drawCharts(); });
+    return;
+  }
   if (drag && (drag.moved || Math.abs(ev.clientX - drag.x) > 5)) {
     if (!drag.moved) { drag.moved = true; plot.setPointerCapture(drag.id); plot.classList.add("panning"); }
     const dx = ((ev.clientX - drag.x) / plot.clientWidth) * win.days;
@@ -397,6 +412,8 @@ plot.addEventListener("pointermove", (ev) => {
 const endDrag = (ev, cancelled) => {
   if (drag && !drag.moved && !cancelled) { const s = slotAt(ev); hoverT = ev.pointerType === "mouse" ? s?.t ?? null : null; select(s, ev.shiftKey); }
   drag = null; plot.classList.remove("panning");
+  touches.delete(ev.pointerId);
+  if (touches.size < 2) pinch = null;
 };
 plot.addEventListener("pointerup", (ev) => endDrag(ev));
 plot.addEventListener("pointercancel", (ev) => endDrag(ev, true));
@@ -417,13 +434,10 @@ plot.addEventListener("keydown", (ev) => {
   } else if (step) pan(step * win.days / 4);
   else if (ev.key === "+" || ev.key === "=") zoom(1 / 1.5);
   else if (ev.key === "-") zoom(1.5);
+  else if (ev.key === "0") { win = defaultWin(); drawCharts(); }
   else if (ev.key === "Escape" && state.at) { state.at = ""; render(); }
   else return;
   ev.preventDefault();
-});
-$("zoom").addEventListener("click", (ev) => {
-  const z = ev.target.closest("button")?.dataset.z;
-  if (z === "in") zoom(1 / 1.5); else if (z === "out") zoom(1.5); else if (z === "reset") { win = defaultWin(); drawCharts(); }
 });
 $("selInfo").addEventListener("click", (ev) => { if (ev.target.closest("[data-clearsel]")) { state.at = ""; render(); } });
 // Redraw when the width changes: it decides day, week or month buckets.
@@ -523,7 +537,7 @@ async function render() {
   const stories = all, ok = (e) => matches(e, f);
   const shown = stories.filter(ok);
   const hidden = stories.length - shown.length, custom = FILTERS.some((k) => state[k] !== DEFAULTS[k]) || state.q;
-  $("fSummaryM").innerHTML = $("fSummary").innerHTML = `${shown.length} of ${stories.length} stories${hidden ? ` · ${hidden} hidden by filters` : ""}${custom ? `<button id="fReset">Reset</button>` : ""}`;
+  $("fSummaryM").innerHTML = $("fSummary").innerHTML = custom ? `<button id="fReset">Reset filters</button>` : "";
 
   renderNewBar();
   const listOk = state.unseen ? (e) => ok(e) && fresh.has(e.id) : ok;

@@ -159,7 +159,7 @@ When the owner sends a link:
   verification, AI role, found by single). Domains are picked by tapping the domain sparkline cards, which are drawn
   from every filter except domain. Sort sits on the "Latest" line. Default: S3+, all time, all kinds. "Breakthroughs" = discoveries + capabilities.
 - 2026-12-11: the charts are interactive. One time window drives the main chart and the domain cards (same buckets,
-  same y scale, so a domain bar is its share of the main bar). Drag/swipe pans, pinch/ctrl-scroll/−+ zoom; buckets
+  same y scale, so a domain bar is its share of the main bar). Drag/swipe pans, ctrl-scroll or pinch zooms (no zoom buttons); buckets
   go day → week → month with zoom. Default window fits the logged data. Clicking a bar or day selects that period
   (`at` in the hash, shift-click extends) and narrows the list only, never the charts. Chart details are one
   floating card over the chart (never moves the page): hover shows it, tap/click pins it to the selection.
