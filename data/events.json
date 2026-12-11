@@ -31,6 +31,37 @@
     "rubric_note": "first lab report of models making end-to-end research improvements; general-purpose; no data published; shapes lab policy now"
   },
   {
+    "id": "2026-12-10-alphafold-kinome-cell-signaling",
+    "date": "2026-12-10",
+    "title": "Google DeepMind and EMBL-EBI release AlphaFold Kinome, mapping over 150 million kinase signaling links",
+    "domain": "Biology",
+    "stage": "preprint",
+    "ai_role": "major",
+    "summary": "Google DeepMind, EMBL-EBI and collaborators at the Francis Crick Institute introduced AlphaFold Kinome, an AlphaFold 3-based model that predicts which protein kinases phosphorylate specific serine and threonine sites using 3D structures of full-length kinases, cofactors and substrates. Previously over 95% of catalogued phosphorylation sites lacked a known upstream kinase; the partners released more than 150 million pre-computed predictions across humans and five model organisms in the AlphaFold Database. In benchmarks the model outperforms wet-lab peptide-specificity screens and sequence-based models, transfers zero-shot across species, and guided in vivo validation of new mitotic substrates in fission yeast.",
+    "why": "Kinase phosphorylation coordinates much of eukaryotic cell signaling and is a major drug-discovery target; turning structural predictions into a proteome-wide signaling map shifts biologists from blind screening to targeted experiments. The release is a preprint focused on serine/threonine rather than tyrosine kinases, most predictions remain experimentally untested, and the dataset is licensed for non-commercial use.",
+    "sources": [
+      {
+        "kind": "primary",
+        "label": "Google DeepMind blog",
+        "url": "https://deepmind.google/discover/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      },
+      {
+        "kind": "paper",
+        "label": "Preprint: Structure-based prediction of kinase signalling across evolution",
+        "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf"
+      }
+    ],
+    "logged": "2026-12-10",
+    "found_by": "agy",
+    "rubric": {
+      "novelty": 1,
+      "scope": 1,
+      "evidence": 1,
+      "reach": 1
+    },
+    "rubric_note": "3D kinase-substrate prediction beats wet-lab peptide screens at proteome scale; molecular biology as a whole; preprint with partial yeast validation; live in AlphaFold Database now"
+  },
+  {
     "id": "2026-12-07-roman-space-telescope-first-images",
     "date": "2026-12-07",
     "title": "NASA releases first images from the Nancy Grace Roman Space Telescope",
@@ -106,6 +137,135 @@
       "reach": 0
     },
     "rubric_note": "first resolution of a famous open problem; general-purpose AI doing frontier math; two independent constructions, machine-checked; no practical use"
+  },
+  {
+    "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
+    "date": "2026-12-02",
+    "title": "Anthropic and OpenAI disclose AI-found weaknesses in classical cryptography as NSA, CISA and major tech firms accelerate post-quantum shift",
+    "domain": "AI",
+    "stage": "announcement",
+    "ai_role": "major",
+    "summary": "On 2026-12-02 the NSA, CISA and ONCD alongside nine major technology companies—Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle—urged organizations to accelerate migration to NIST post-quantum cryptography standards. On 2026-12-05 Anthropic and OpenAI jointly disclosed that researchers testing unreleased frontier AI models at both labs had independently uncovered pre-existing mathematical weaknesses in some classical cryptography protecting internet traffic. Both labs reported the findings to the U.S. government and pulled forward their own post-quantum migrations to the first half of 2027, while stating that NIST's post-quantum standards are unaffected.",
+    "why": "Frontier AI models independently surfaced cryptanalytic weaknesses serious enough to trigger coordinated federal advisories and pull internet-wide encryption transitions forward by years. Neither lab published the affected algorithms, methods or severity for security reasons, and officials say there is no immediate widespread threat to deployed traffic.",
+    "sources": [
+      {
+        "kind": "primary",
+        "label": "Anthropic & OpenAI joint statement (Dec 5)",
+        "url": "https://www.anthropic.com/news/joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography"
+      },
+      {
+        "kind": "primary",
+        "label": "CISA / NSA / ONCD joint statement (Dec 2)",
+        "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+      },
+      {
+        "kind": "primary",
+        "label": "Industry joint statement on PQC transition (OpenAI)",
+        "url": "https://openai.com/index/joint-statement-on-transition-to-post-quantum-cryptography/"
+      },
+      {
+        "kind": "primary",
+        "label": "Industry joint statement on PQC transition (Anthropic)",
+        "url": "https://www.anthropic.com/news/joint-statement-on-transition-to-post-quantum-cryptography"
+      }
+    ],
+    "logged": "2026-12-10",
+    "found_by": "agy",
+    "rubric": {
+      "novelty": 1,
+      "scope": 2,
+      "evidence": 0,
+      "reach": 2
+    },
+    "rubric_note": "two labs report AI-found weaknesses in classical internet cryptography; spans AI and global cybersecurity; technical details withheld; already accelerating government and industry encryption migrations"
+  },
+  {
+    "id": "2026-12-02-esa-gaia-data-release-4",
+    "date": "2026-12-02",
+    "title": "ESA releases Gaia Data Release 4: 400 TB star map revealing 23 new dormant black holes and thousands of exoplanet candidates",
+    "domain": "Space",
+    "stage": "deployed",
+    "ai_role": "none",
+    "summary": "ESA published Gaia Data Release 4 (DR4), the mission's first principal data release, compiling 66 months of observations into 1.5 trillion measurements of 2.8 billion celestial objects—over 400 TB of open data, roughly 40 times larger than DR3. Unlike earlier releases, DR4 includes full time-series astrometry, photometry and spectra, revealing 23 new dormant stellar-mass black holes (bringing Gaia's total to 26, including Gaia BH21 roughly 650 light-years away in a white-dwarf binary and a roughly 37-solar-mass black hole). The catalog also identifies thousands of giant exoplanet candidates, more than 400 million variable stars and stellar motions in nearby galaxies such as Andromeda and the Magellanic Clouds.",
+    "why": "DR4 turns Gaia from a static star catalog into a time-domain archive for nearly two billion precisely measured stars, expanding the census of dormant black holes and astrometric exoplanet candidates across the Milky Way. Many of the exoplanet candidates and binary companions still require follow-up observations for confirmation.",
+    "sources": [
+      {
+        "kind": "primary",
+        "label": "ESA news release",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_unveils_two-billion-star_map_of_our_galaxy_and_beyond"
+      },
+      {
+        "kind": "primary",
+        "label": "ESA Cosmos: Gaia Data Release 4",
+        "url": "https://www.cosmos.esa.int/web/gaia/data-release-4"
+      }
+    ],
+    "logged": "2026-12-10",
+    "found_by": "agy",
+    "rubric": {
+      "novelty": 1,
+      "scope": 1,
+      "evidence": 2,
+      "reach": 1
+    },
+    "rubric_note": "40x data jump over DR3 and first time-series archive; astronomy as a whole; measured in orbit and openly released; used by astronomers worldwide now"
+  },
+  {
+    "id": "2026-11-30-anthropic-claude-quantum-lattice-algorithms",
+    "date": "2026-11-30",
+    "title": "Anthropic's Claude discovers and Lean-formalizes galactic quasi-polynomial quantum algorithms for structured lattices",
+    "domain": "Computing",
+    "stage": "preprint",
+    "ai_role": "autonomous",
+    "summary": "Anthropic published four papers and a machine-checked Lean 4 formalization on GitHub detailing quasi-polynomial-time quantum algorithms discovered by an internal research instance of Claude. The 283-page lead paper targets structured lattice problems—including integral lattices and small-rank module lattices over power-of-two cyclotomic rings related to Ring-LWE and Module-LWE, the mathematical basis of NIST post-quantum standards ML-KEM and ML-DSA. Both Anthropic and the independent Cryptography Incident Review Group (CIRG) concluded the algorithms are strictly galactic, with asymptotic constants too large to threaten deployed cryptographic parameters.",
+    "why": "An AI system autonomously discovered and formally verified a major asymptotic quantum algorithm advance in lattice cryptanalysis, showing AI can push frontier theoretical computer science beyond human-designed methods. The algorithms require fault-tolerant quantum computers and astronomical operation counts far beyond practical feasibility, so deployed post-quantum standards remain safe, and human review of the manuscripts is ongoing.",
+    "sources": [
+      {
+        "kind": "primary",
+        "label": "Anthropic formal-math GitHub repo",
+        "url": "https://github.com/anthropics/formal-math/tree/main/lattices/papers"
+      },
+      {
+        "kind": "paper",
+        "label": "Lead paper PDF: Galactic quasi-polynomial quantum algorithms for integral and module lattices",
+        "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+      }
+    ],
+    "logged": "2026-12-10",
+    "found_by": "agy",
+    "rubric": {
+      "novelty": 2,
+      "scope": 1,
+      "evidence": 1,
+      "reach": 0
+    },
+    "rubric_note": "first quasi-polynomial quantum algorithms for these structured lattice problems; cryptography and quantum computing; preprint with Lean 4 formalization, peer review ongoing; galactic constants, no practical use"
+  },
+  {
+    "id": "2026-11-27-lateral-quantum-dot-infrared-detectors",
+    "date": "2026-11-27",
+    "title": "Lateral colloidal quantum dot design hits 70% mid-wave infrared efficiency without a light-blocking top electrode",
+    "domain": "Materials",
+    "stage": "peer_reviewed",
+    "ai_role": "none",
+    "summary": "University of Chicago researchers published in Nature Photonics a lateral photovoltaic architecture for mercury telluride (HgTe) colloidal quantum dot infrared detectors that places asymmetric interdigitated metal electrodes side-by-side instead of in a vertical stack. Removing the top electrode eliminates light blockage and creates optical resonances, achieving 70% external quantum efficiency at a 4 µm mid-wave infrared wavelength with background-limited performance at 160 K and 95% stability retention after seven months. Tuning dot size adapts the same solution-processed layout across short-, mid- and long-wave infrared bands.",
+    "why": "Mid-wave infrared cameras normally rely on expensive epitaxially grown semiconductors; reaching 70% quantum efficiency with solution-processed colloidal quantum dots opens a path to much cheaper infrared sensors for environmental monitoring, medicine and autonomy. The devices still require cryogenic cooling to 160 K, contain mercury, and have yet to be integrated into large commercial focal-plane arrays.",
+    "sources": [
+      {
+        "kind": "paper",
+        "label": "Nature Photonics (DOI: 10.1038/s41566-026-02065-0)",
+        "url": "https://doi.org/10.1038/s41566-026-02065-0"
+      }
+    ],
+    "logged": "2026-12-10",
+    "found_by": "agy",
+    "rubric": {
+      "novelty": 1,
+      "scope": 0,
+      "evidence": 2,
+      "reach": 1
+    },
+    "rubric_note": "large efficiency jump for solution-processed mid-wave IR detectors; optoelectronics subfield; peer-reviewed in Nature Photonics; credible path to lower-cost IR sensors"
   },
   {
     "id": "2026-11-20-ai-riemann-hypothesis-lean-proof",
