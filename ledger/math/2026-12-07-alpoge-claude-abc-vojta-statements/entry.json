@@ -12,20 +12,71 @@
   "ai_role": "major",
   "parent": "thread-ai-frontier-math",
   "related": [
-    {"id": "2026-11-20-ai-riemann-hypothesis-lean-proof", "rel": "follows_up"}
+    {
+      "id": "2026-11-20-ai-riemann-hypothesis-lean-proof",
+      "rel": "follows_up"
+    }
   ],
-  "found_by": ["owner"],
+  "found_by": [
+    "owner"
+  ],
   "sources": [
-    {"kind": "post", "label": "Alpöge on X (2026-12-07)", "url": "https://x.com/__alpoge__/status/2130080183470411888"},
-    {"kind": "data", "label": "Alpöge: statements-only Lean archive", "url": "https://alpo.ge/statements_only.tar.gz"},
-    {"kind": "news", "label": "Vibe Math Lab: claim, archive contents and reactions", "url": "https://vibemathlab.com/news/levent-alpoge-abc-conjecture-vojta-zilber-pink-claude-claim-2026-12"},
-    {"kind": "news", "label": "Raw Story: mathematicians react", "url": "https://www.rawstory.com/number-theory/"},
-    {"kind": "news", "label": "i10x: what is out so far", "url": "https://i10x.ai/news/abc-conjecture-proof-claim-claude-levent-alpoge-what-is-out"},
-    {"kind": "news", "label": "MLQ.ai", "url": "https://mlq.ai/news/anthropics-levent-alpoge-claims-claude-aided-proofs-of-abc-and-vojta/"}
+    {
+      "kind": "post",
+      "label": "Alpöge on X (2026-12-07)",
+      "url": "https://x.com/__alpoge__/status/2130080183470411888",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/01-alp-ge-on-x-2026-12-07.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Alpöge: statements-only Lean archive",
+      "url": "https://alpo.ge/statements_only.tar.gz",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/02-alp-ge-statements-only-lean-archive.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Vibe Math Lab: claim, archive contents and reactions",
+      "url": "https://vibemathlab.com/news/levent-alpoge-abc-conjecture-vojta-zilber-pink-claude-claim-2026-12",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/03-vibe-math-lab-claim-archive-contents-and.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Raw Story: mathematicians react",
+      "url": "https://www.rawstory.com/number-theory/",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/04-raw-story-mathematicians-react.txt"
+    },
+    {
+      "kind": "news",
+      "label": "i10x: what is out so far",
+      "url": "https://i10x.ai/news/abc-conjecture-proof-claim-claude-levent-alpoge-what-is-out",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/05-i10x-what-is-out-so-far.txt"
+    },
+    {
+      "kind": "news",
+      "label": "MLQ.ai",
+      "url": "https://mlq.ai/news/anthropics-levent-alpoge-claims-claude-aided-proofs-of-abc-and-vojta/",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/06-mlq-ai.txt"
+    }
   ],
   "logged": "2026-12-10",
   "updated": "2026-12-10",
   "history": [
-    {"date": "2026-12-10", "change": "logged", "note": "sent by the owner (Alpöge's X post); statements only, no proofs, so verification is claim"}
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "sent by the owner (Alpöge's X post); statements only, no proofs, so verification is claim"
+    }
   ]
 }
