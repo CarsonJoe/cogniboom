@@ -147,5 +147,6 @@ When the owner sends a link:
   and list together, kept in the URL hash. Default: S3+, all kinds. "Breakthroughs" = discoveries + capabilities.
 - 2026-12-10: site design is "Q · Graphite" (the owner's mockup): light, Inter + JetBrains Mono + VT323, one accent
   (#C2410C) for AI-led. Fonts are self-hosted in `fonts/` with their licenses. Keep new UI in this language.
+  Styles live in `style.css`, shared by `index.html` (ledger, charts, threads) and `about.html` (how it works, ratings).
 - The site is an installable PWA (`manifest.webmanifest`, `icons/`, `sw.js`). The service worker is network-first,
   so changes show up without bumping anything; it only serves cached copies offline. Check phones (≤760px) too.

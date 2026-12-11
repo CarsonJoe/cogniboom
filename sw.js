@@ -2,7 +2,7 @@
 // as soon as you're online; when offline, the last copy that loaded is served instead.
 // The search model (jsdelivr, Hugging Face) is left to the browser's own HTTP cache.
 const CACHE = "cogniboom-v1";
-const SHELL = ["./", "index.html", "query.js", "data/index.json", "fonts/fonts.css", "manifest.webmanifest", "icons/icon-192.png"];
+const SHELL = ["./", "index.html", "about.html", "style.css", "query.js", "data/index.json", "fonts/fonts.css", "manifest.webmanifest", "icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
