@@ -1,7 +1,9 @@
 # Cogniboom
 
-Send it anything from your phone: a post to log, or "make the charts bigger". A headless Claude agent on your server
-does it in this repo and pushes. GitHub Pages serves the result on cogniboom.com.
+A personal ledger of major scientific and technological breakthroughs. Send it anything from your phone: a post to
+log, or "make the charts bigger". A headless agent on your server does it in this repo and pushes. Once a day a scout
+agent also searches the web for breakthroughs you didn't send, rotating Claude Code, Codex and the Antigravity CLI.
+GitHub Pages serves the result on cogniboom.com, with in-browser semantic search (transformers.js, no backend).
 
 ```
 iPhone share sheet / typed message → Shortcut → POST https://opi-desktop.tail64afee.ts.net:8443   (Tailscale only)
@@ -10,9 +12,10 @@ iPhone share sheet / typed message → Shortcut → POST https://opi-desktop.tai
 
 | File | Role |
 |---|---|
-| `server.py` | Inbox and queue. Standard library only. Self-check: `python3 server.py --test` |
-| `CLAUDE.md` | The agent's brief. Deliberately short; the agent keeps it up to date itself |
-| `data/`, `index.html` | Starting dataset and dashboard. The agent owns them from here |
+| `server.py` | Inbox, queue and daily scout scheduler. Standard library only. Self-check: `python3 server.py --test` |
+| `scout.md` | The scout runs' prompt |
+| `CLAUDE.md` | The agents' brief, data format and magnitude rubric. `AGENTS.md` links to it for codex |
+| `data/`, `index.html`, `query.js` | Dataset, dashboard, search syntax. Self-check: `node query.test.mjs` |
 
 ## 1. GitHub repo and Pages
 
@@ -36,7 +39,12 @@ git clone github-cogniboom:CarsonJoe/cogniboom.git ~/cogniboom && cd ~/cogniboom
 curl -fsSL https://claude.ai/install.sh | bash && ~/.local/bin/claude   # log in once, then exit
 git push --dry-run                                # confirm push auth works without a prompt
 python3 server.py --test
+~/.local/bin/codex login                          # optional scout engine; re-run when its token expires
+agy                                               # optional: Antigravity CLI, sign in once interactively
 ```
+
+Scouts rotate through whichever of `claude`, `codex` and `agy` are on the service's PATH. To send one message to a
+specific engine: `curl -H 'X-Engine: codex' --data "..." localhost:8787`.
 
 Run it as a user service:
 
@@ -69,7 +77,7 @@ From your laptop, quote remote paths so `~` expands on opi: `ssh -t opi@opi-desk
 Tailscale must be connected on the phone.
 
 **Cogniboom** (share sheet): tap ⓘ → turn on **Show in Share Sheet**, accepting **URLs** and **Text**. Then add:
-1. **Get Contents of URL**: `https://opi-desktop.tail64afee.ts.net:8443`, Method **POST**, Request Body **File** = **Shortcut Input**
+1. **Get Contents of URL**: `https://opi-desktop.tail64afee.ts.net:8443` (https: Tailscale rejects plain http on 8443), Method **POST**, Request Body **File** = **Shortcut Input**
 2. **Show Notification**: **Contents of URL**
 
 **Tell Cogniboom** (typed requests): the same two actions, preceded by **Ask for Input** (Text), with the body
