@@ -411,6 +411,54 @@
   "path": "ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements"
  },
  {
+  "id": "2026-12-07-gemini-symmetric-q-stability-lean",
+  "kind": "discovery",
+  "title": "Google researchers prove Yu's symmetric q-stability conjecture for Boolean functions on [1/2, 9] with Gemini, in Lean",
+  "date": "2026-12-07",
+  "domain": "Math",
+  "summary": "Javanmard (USC/Google), Mirrokni and Woodruff (Google) prove the symmetric q-stability inequalities for balanced Boolean functions at the critical endpoints q = 1/2 and q = 9 for every correlation ρ, with dictators and anti-dictators the unique extremizers; interpolation then settles Lei Yu's conjecture on all of [1/2, 9], closing the open ranges [1/2, 7/8) and (5, 9]. The proofs and numerical certificates are machine-checked in Lean 4 (no sorry, standard axioms; about 1.78 billion lines, 170 GiB, mostly generated certificates). The paper says the work was done with extensive use of Gemini-4 models and Antigravity's /teamwork multi-agent framework, from proof discovery to formalization, with the authors directing the proof architecture.",
+  "significance": 2,
+  "significance_note": "closes a named conjecture of Boolean-function analysis (Yu; its upper end the 2005 Mossel–O'Donnell question); a strong subfield result, below the Courtade–Kumar conjecture already resolved in Sept 2026",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "owner"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "arXiv:2612.11578 (Javanmard, Mirrokni, Woodruff)",
+    "url": "https://arxiv.org/abs/2612.11578"
+   },
+   {
+    "kind": "code",
+    "label": "Lean 4 formalization (google-research/symmetric-q-stability-lean)",
+    "url": "https://github.com/google-research/symmetric-q-stability-lean"
+   },
+   {
+    "kind": "post",
+    "label": "Google Research announcement on X",
+    "url": "https://x.com/GoogleResearch/status/2131446601986240587"
+   },
+   {
+    "kind": "news",
+    "label": "Interesting Engineering",
+    "url": "https://interestingengineering.com/ai-robotics/google-gemini-4-solves-q-stability-conjecture"
+   }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "change": "logged",
+    "note": "sent by the owner (Google Research X post, 2026-12-11); primary source arXiv:2612.11578 (posted 2026-12-07) and the public Lean repo; verification documented: Lean-checked by the authors, no independent re-check found yet"
+   }
+  ],
+  "path": "ledger/math/2026-12-07-gemini-symmetric-q-stability-lean"
+ },
+ {
   "id": "2026-12-07-engineered-t-cells-populate-healthy-brain",
   "kind": "discovery",
   "title": "Engineered T cells populate the healthy mouse brain and clear Alzheimer's plaques",

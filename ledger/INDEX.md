@@ -12,6 +12,7 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/space/2026-12-08-claude-dwarf-planet-candidate-tess-tno-2 | 2026-12-08 | capability | S2 | corroborated | research | Claude, prompted by a PhD student, runs its own TESS archive search and finds dwarf planet candidate TESS TNO-2
 - ledger/materials/2026-12-07-copper-ion-lithium-salt-cathodes | 2026-12-07 | discovery | S2 | reviewed | research | Copper-ion implantation turns lithium carbonate and lithium sulfate into battery cathodes
 - ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements | 2026-12-07 | discovery | S4 | claim | research | Alpöge claims Claude-aided proofs of abc, Vojta and effective Mordell; only statements released
+- ledger/math/2026-12-07-gemini-symmetric-q-stability-lean | 2026-12-07 | discovery | S2 | documented | research | Google researchers prove Yu's symmetric q-stability conjecture for Boolean functions on [1/2, 9] with Gemini, in Lean
 - ledger/neuroscience/2026-12-07-engineered-t-cells-populate-healthy-brain | 2026-12-07 | discovery | S2 | reviewed | research | Engineered T cells populate the healthy mouse brain and clear Alzheimer's plaques
 - ledger/space/2026-12-07-roman-space-telescope-first-images | 2026-12-07 | milestone | S3 | documented | - | NASA releases first images from the Nancy Grace Roman Space Telescope
 - ledger/math/2026-12-04-ai-exotic-four-spheres-smooth-poincare | 2026-12-04 | discovery | S4 | replicated | research | AI models from OpenAI and Anthropic independently disprove the smooth 4D Poincaré conjecture
