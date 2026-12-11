@@ -12,7 +12,8 @@
   "ai_role": "autonomous",
   "parent": "thread-ai-frontier-math",
   "related": [
-    {"id": "2026-10-26-openai-yang-mills-existence-construction", "rel": "same_topic"}
+    {"id": "2026-10-26-openai-yang-mills-existence-construction", "rel": "same_topic"},
+    {"id": "2026-12-07-alpoge-claude-abc-vojta-statements", "rel": "follows_up"}
   ],
   "found_by": [
     "claude"

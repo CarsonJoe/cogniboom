@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-07-alpoge-claude-abc-vojta-statements",
+  "kind": "discovery",
+  "title": "Alpöge claims Claude-aided proofs of abc, Vojta and effective Mordell; only statements released",
+  "date": "2026-12-07",
+  "domain": "Math",
+  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Roth, effective Mordell/Shafarevich, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties, a candidate notion of \"absolute shtuki\", and a new proof of ERH/Artin/Dedekind. He released only a statements archive, reported to be 41 Lean files whose proofs are all `sorry`. As of 2026-12-10 no proofs or paper are public and no one has checked the claims.",
+  "significance": 4,
+  "significance_note": "the abc conjecture is a famous open problem of number theory, like the smooth 4D Poincaré conjecture; the list goes further, but when two levels fit the lower one is taken",
+  "verification": "claim",
+  "readiness": "research",
+  "ai_role": "major",
+  "parent": "thread-ai-frontier-math",
+  "related": [
+    {"id": "2026-11-20-ai-riemann-hypothesis-lean-proof", "rel": "follows_up"}
+  ],
+  "found_by": ["owner"],
+  "sources": [
+    {"kind": "post", "label": "Alpöge on X (2026-12-07)", "url": "https://x.com/__alpoge__/status/2130080183470411888"},
+    {"kind": "data", "label": "Alpöge: statements-only Lean archive", "url": "https://alpo.ge/statements_only.tar.gz"},
+    {"kind": "news", "label": "Vibe Math Lab: claim, archive contents and reactions", "url": "https://vibemathlab.com/news/levent-alpoge-abc-conjecture-vojta-zilber-pink-claude-claim-2026-12"},
+    {"kind": "news", "label": "Raw Story: mathematicians react", "url": "https://www.rawstory.com/number-theory/"},
+    {"kind": "news", "label": "i10x: what is out so far", "url": "https://i10x.ai/news/abc-conjecture-proof-claim-claude-levent-alpoge-what-is-out"},
+    {"kind": "news", "label": "MLQ.ai", "url": "https://mlq.ai/news/anthropics-levent-alpoge-claims-claude-aided-proofs-of-abc-and-vojta/"}
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {"date": "2026-12-10", "change": "logged", "note": "sent by the owner (Alpöge's X post); statements only, no proofs, so verification is claim"}
+  ]
+}

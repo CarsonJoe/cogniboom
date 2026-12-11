@@ -12,6 +12,9 @@ Thread narrative: how AI went from assisting proofs to producing them. Stories a
 - 2026-11-30: Claude finds quasi-polynomial quantum algorithms for structured lattices, formalized in Lean.
 - 2026-12-02: a Claude research model publishes a Lean-checked counterexample to the invariant subspace problem on Hilbert space; three days later an outside researcher extends it on Palomar.
 - 2026-12-04: OpenAI and Anthropic models independently disprove the smooth 4D Poincaré conjecture.
+- 2026-12-07: Alpöge (with an unnamed colleague, "heavily using Claude") claims abc, Vojta, effective Roth and
+  Mordell, effective Zilber–Pink and more. Only a statements archive (Lean, all `sorry`) is out; proofs are
+  promised "soon". This is the first story in the thread with nothing checkable yet.
 
 ## Open questions
 

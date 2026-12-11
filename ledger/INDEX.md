@@ -23,6 +23,7 @@ Threads list their stories indented beneath them. Read this before adding anythi
 - ledger/computing/2026-12-01-quantinuum-helios-high-rate-code-ftqc | 2026-12-01 | capability | S2 | documented | prototype | Quantinuum runs universal fault-tolerant computation with a high-rate [[30,8,3]] code and real-time GPU decoding
 - ledger/materials/2026-11-27-lateral-quantum-dot-infrared-detectors | 2026-11-27 | discovery | S2 | reviewed | prototype | Lateral colloidal quantum dot design hits 70% mid-wave infrared efficiency without a light-blocking top electrode
 - ledger/threads/thread-ai-frontier-math | 2026-10-26 | thread | thread | AI settles frontier mathematics
+  - ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements | 2026-12-07 | discovery | S4 | claim | research | Alpöge claims Claude-aided proofs of abc, Vojta and effective Mordell; only statements released
   - ledger/math/2026-12-04-ai-exotic-four-spheres-smooth-poincare | 2026-12-04 | discovery | S4 | replicated | research | AI models from OpenAI and Anthropic independently disprove the smooth 4D Poincaré conjecture
   - ledger/math/2026-12-02-claude-invariant-subspace-problem-hilbert | 2026-12-02 | discovery | S4 | replicated | research | Claude constructs a counterexample to the invariant subspace problem on Hilbert space, with a Lean proof
   - ledger/computing/2026-11-30-anthropic-claude-quantum-lattice-algorithms | 2026-11-30 | discovery | S4 | replicated | research | Anthropic's Claude discovers and Lean-formalizes galactic quasi-polynomial quantum algorithms for structured lattices
