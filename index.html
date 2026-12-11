@@ -115,21 +115,23 @@
 
   <section class="card">
     <details><summary>How magnitude is scored</summary>
-      <p>Four criteria, 0–2 each, judged from the sources. Magnitude = 1 + ⌊sum / 2⌋, so a 5 needs a perfect 8.
-        Hover a rating to see its breakdown.</p>
+      <p>Three tracks, scored 0–4 from facts in the sources. Magnitude = 1 + the highest track, capped by evidence, so a
+        proof can be historic with no use, and a mass rollout can be historic with no new science. Hover a rating for its breakdown.</p>
       <table>
-        <tr><th></th><th>0</th><th>1</th><th>2</th></tr>
-        <tr><th>novelty</th><td>improves an existing method</td><td>big jump on an established measure</td><td>first demonstration ever</td></tr>
-        <tr><th>scope</th><td>one subfield</td><td>a whole field</td><td>several fields / general-purpose</td></tr>
-        <tr><th>evidence</th><td>claim without data</td><td>data or preprint, not replicated</td><td>peer-reviewed, replicated or measured in use</td></tr>
-        <tr><th>reach</th><td>lab result, no use in sight</td><td>path to use within ~5 years</td><td>deployed or changing many lives</td></tr>
+        <tr><th></th><th>research<br><small>step in knowledge</small></th><th>applied<br><small>can it be used</small></th><th>adopted<br><small>is it used, measured</small></th></tr>
+        <tr><th>1</th><td>solid result or record in a subfield</td><td>working prototype, realistic conditions</td><td>early use, or one major org acts</td></tr>
+        <tr><th>2</th><td>≥2× jump in a field, or settles a subfield's open question</td><td>released to specialists, or positive late-stage trial</td><td>a field or industry segment, or governments act</td></tr>
+        <tr><th>3</th><td>long-pursued first, or a field's famous open problem</td><td>beats the standard, on sale or deployable</td><td>mainstream in an industry, or millions of people</td></tr>
+        <tr><th>4</th><td>famous across science, new physics, new field</td><td>general-purpose across many industries</td><td>daily life or the economy for much of humanity</td></tr>
       </table>
+      <p>Evidence caps it: a bare <code>claim</code> tops out at 3, unverified <code>data</code> at 4, and only <code>verified</code>
+        (peer-reviewed, replicated, machine-checked or measured in use) can reach 5. Scores are fixed at logging time, so trends stay comparable.</p>
       <p>Events are logged by the owner or found by daily scout agents (claude, codex, agy). Search <code>by:owner</code> to see only hand-picked ones.</p>
     </details>
   </section>
 </main>
 <script type="module">
-import { parse, matches, magnitude, foundBy, RUBRIC, AI_LED } from "./query.js";
+import { parse, matches, magnitude, foundBy, TRACKS, EVIDENCE_CAP, AI_LED } from "./query.js";
 
 const WEEKS = 26, DAY = 864e5;
 const MODEL = "Xenova/all-MiniLM-L6-v2";
@@ -247,7 +249,9 @@ function renderCharts(list) {
 // --- log ----------------------------------------------------------------------------------------
 function entry(e, score) {
   const m = magnitude(e), r = e.rubric || {};
-  const tip = e.rubric ? `magnitude ${m}/5 = 1 + ⌊(${RUBRIC.map((k) => `${k} ${r[k]}`).join(" + ")}) / 2⌋${e.rubric_note ? "\n" + e.rubric_note : ""}` : `magnitude ${m}/5 (unscored)`;
+  const tip = e.rubric
+    ? `magnitude ${m}/5 = 1 + max(${TRACKS.map((k) => `${k} ${r[k]}`).join(", ")}), evidence: ${r.evidence} (cap ${EVIDENCE_CAP[r.evidence] ?? 3})${e.rubric_note ? "\n" + e.rubric_note : ""}`
+    : `magnitude ${m}/5 (unscored)`;
   return `<article class="ev">
     <h3>${esc(e.title)}</h3>
     <div class="meta"><span>${esc(e.date)}</span><span class="tag">${esc(e.domain)}</span>

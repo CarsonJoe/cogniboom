@@ -15,10 +15,16 @@ export function parse(q) {
   return f;
 }
 
-// Magnitude is computed from the rubric (4 criteria, 0-2 each), never typed in: 1 + floor(sum / 2), so 5 needs a perfect 8.
-export const RUBRIC = ["novelty", "scope", "evidence", "reach"];
-export const magnitude = (e) =>
-  e.rubric ? 1 + Math.floor(RUBRIC.reduce((s, k) => s + (+e.rubric[k] || 0), 0) / 2) : +e.magnitude || 1;
+// Magnitude is computed from the rubric, never typed in. Three tracks scored 0-4 (research: how big a step in
+// knowledge; applied: how usable; adopted: how widely used, measured). The event is as big as its biggest track,
+// capped by how solid the evidence is: 1 + max(tracks), at most 3 for a bare claim and 4 for unverified data.
+export const TRACKS = ["research", "applied", "adopted"];
+export const EVIDENCE_CAP = { claim: 3, data: 4, verified: 5 };
+export const magnitude = (e) => {
+  const r = e.rubric;
+  if (!r) return +e.magnitude || 1;
+  return Math.min(1 + Math.max(...TRACKS.map((k) => +r[k] || 0)), EVIDENCE_CAP[r.evidence] ?? 3);
+};
 
 export const foundBy = (e) => e.found_by || "owner";
 

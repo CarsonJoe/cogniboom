@@ -23,12 +23,12 @@
     "logged": "2026-12-10",
     "found_by": "owner",
     "rubric": {
-      "novelty": 1,
-      "scope": 2,
-      "evidence": 0,
-      "reach": 1
+      "research": 2,
+      "applied": 0,
+      "adopted": 1,
+      "evidence": "claim"
     },
-    "rubric_note": "first lab report of models making end-to-end research improvements; general-purpose; no data published; shapes lab policy now"
+    "rubric_note": "models made end-to-end production improvements (significant for AI); no tool; one lab delayed pretraining; no data released"
   },
   {
     "id": "2026-12-10-alphafold-kinome-cell-signaling",
@@ -42,11 +42,6 @@
     "sources": [
       {
         "kind": "primary",
-        "label": "Google DeepMind blog",
-        "url": "https://deepmind.google/discover/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-      },
-      {
-        "kind": "paper",
         "label": "Preprint: Structure-based prediction of kinase signalling across evolution",
         "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf"
       }
@@ -54,12 +49,12 @@
     "logged": "2026-12-10",
     "found_by": "agy",
     "rubric": {
-      "novelty": 1,
-      "scope": 1,
-      "evidence": 1,
-      "reach": 1
+      "research": 2,
+      "applied": 2,
+      "adopted": 0,
+      "evidence": "data"
     },
-    "rubric_note": "3D kinase-substrate prediction beats wet-lab peptide screens at proteome scale; molecular biology as a whole; preprint with partial yeast validation; live in AlphaFold Database now"
+    "rubric_note": "proteome-wide kinase map, beats wet-lab screens; 150M predictions released to researchers; just out; preprint"
   },
   {
     "id": "2026-12-07-roman-space-telescope-first-images",
@@ -90,12 +85,12 @@
     "logged": "2026-12-10",
     "found_by": "claude",
     "rubric": {
-      "novelty": 1,
-      "scope": 1,
-      "evidence": 1,
-      "reach": 1
+      "research": 1,
+      "applied": 2,
+      "adopted": 0,
+      "evidence": "verified"
     },
-    "rubric_note": "wide-field survey speed far beyond Hubble; astronomy as a whole; commissioning images, no analysis yet; data open to astronomers from next month"
+    "rubric_note": "commissioning images, no science yet; flagship survey instrument open to astronomers next month; images published"
   },
   {
     "id": "2026-12-04-ai-exotic-four-spheres-smooth-poincare",
@@ -131,12 +126,12 @@
     "logged": "2026-12-10",
     "found_by": "claude",
     "rubric": {
-      "novelty": 2,
-      "scope": 2,
-      "evidence": 2,
-      "reach": 0
+      "research": 3,
+      "applied": 0,
+      "adopted": 0,
+      "evidence": "verified"
     },
-    "rubric_note": "first resolution of a famous open problem; general-purpose AI doing frontier math; two independent constructions, machine-checked; no practical use"
+    "rubric_note": "settles the smooth 4D Poincaré conjecture, a famous open problem of topology; pure math; two Lean proofs independently checked"
   },
   {
     "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
@@ -150,34 +145,19 @@
     "sources": [
       {
         "kind": "primary",
-        "label": "Anthropic & OpenAI joint statement (Dec 5)",
-        "url": "https://www.anthropic.com/news/joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography"
-      },
-      {
-        "kind": "primary",
         "label": "CISA / NSA / ONCD joint statement (Dec 2)",
         "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
-      },
-      {
-        "kind": "primary",
-        "label": "Industry joint statement on PQC transition (OpenAI)",
-        "url": "https://openai.com/index/joint-statement-on-transition-to-post-quantum-cryptography/"
-      },
-      {
-        "kind": "primary",
-        "label": "Industry joint statement on PQC transition (Anthropic)",
-        "url": "https://www.anthropic.com/news/joint-statement-on-transition-to-post-quantum-cryptography"
       }
     ],
     "logged": "2026-12-10",
     "found_by": "agy",
     "rubric": {
-      "novelty": 1,
-      "scope": 2,
-      "evidence": 0,
-      "reach": 2
+      "research": 3,
+      "applied": 0,
+      "adopted": 2,
+      "evidence": "claim"
     },
-    "rubric_note": "two labs report AI-found weaknesses in classical internet cryptography; spans AI and global cybersecurity; technical details withheld; already accelerating government and industry encryption migrations"
+    "rubric_note": "AI-found weaknesses in classical crypto (details withheld); NSA/CISA and nine firms accelerate PQC migration; no data released"
   },
   {
     "id": "2026-12-02-esa-gaia-data-release-4",
@@ -191,11 +171,6 @@
     "sources": [
       {
         "kind": "primary",
-        "label": "ESA news release",
-        "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_unveils_two-billion-star_map_of_our_galaxy_and_beyond"
-      },
-      {
-        "kind": "primary",
         "label": "ESA Cosmos: Gaia Data Release 4",
         "url": "https://www.cosmos.esa.int/web/gaia/data-release-4"
       }
@@ -203,12 +178,12 @@
     "logged": "2026-12-10",
     "found_by": "agy",
     "rubric": {
-      "novelty": 1,
-      "scope": 1,
-      "evidence": 2,
-      "reach": 1
+      "research": 2,
+      "applied": 2,
+      "adopted": 0,
+      "evidence": "verified"
     },
-    "rubric_note": "40x data jump over DR3 and first time-series archive; astronomy as a whole; measured in orbit and openly released; used by astronomers worldwide now"
+    "rubric_note": "40x larger catalog, 23 new dormant black holes; open data for astronomers; just released"
   },
   {
     "id": "2026-11-30-anthropic-claude-quantum-lattice-algorithms",
@@ -234,12 +209,12 @@
     "logged": "2026-12-10",
     "found_by": "agy",
     "rubric": {
-      "novelty": 2,
-      "scope": 1,
-      "evidence": 1,
-      "reach": 0
+      "research": 3,
+      "applied": 0,
+      "adopted": 0,
+      "evidence": "verified"
     },
-    "rubric_note": "first quasi-polynomial quantum algorithms for these structured lattice problems; cryptography and quantum computing; preprint with Lean 4 formalization, peer review ongoing; galactic constants, no practical use"
+    "rubric_note": "quasi-polynomial quantum algorithms for structured lattices, a major open question in lattice cryptanalysis; galactic, no use; Lean-checked, CIRG-reviewed"
   },
   {
     "id": "2026-11-27-lateral-quantum-dot-infrared-detectors",
@@ -252,7 +227,7 @@
     "why": "Mid-wave infrared cameras normally rely on expensive epitaxially grown semiconductors; reaching 70% quantum efficiency with solution-processed colloidal quantum dots opens a path to much cheaper infrared sensors for environmental monitoring, medicine and autonomy. The devices still require cryogenic cooling to 160 K, contain mercury, and have yet to be integrated into large commercial focal-plane arrays.",
     "sources": [
       {
-        "kind": "paper",
+        "kind": "primary",
         "label": "Nature Photonics (DOI: 10.1038/s41566-026-02065-0)",
         "url": "https://doi.org/10.1038/s41566-026-02065-0"
       }
@@ -260,12 +235,12 @@
     "logged": "2026-12-10",
     "found_by": "agy",
     "rubric": {
-      "novelty": 1,
-      "scope": 0,
-      "evidence": 2,
-      "reach": 1
+      "research": 1,
+      "applied": 1,
+      "adopted": 0,
+      "evidence": "verified"
     },
-    "rubric_note": "large efficiency jump for solution-processed mid-wave IR detectors; optoelectronics subfield; peer-reviewed in Nature Photonics; credible path to lower-cost IR sensors"
+    "rubric_note": "70% EQE for colloidal-QD mid-IR detectors, a subfield record; working lab devices, cryo-cooled; Nature Photonics"
   },
   {
     "id": "2026-11-20-ai-riemann-hypothesis-lean-proof",
@@ -301,11 +276,11 @@
     "logged": "2026-12-10",
     "found_by": "claude",
     "rubric": {
-      "novelty": 2,
-      "scope": 2,
-      "evidence": 2,
-      "reach": 0
+      "research": 4,
+      "applied": 0,
+      "adopted": 0,
+      "evidence": "verified"
     },
-    "rubric_note": "first verified proof of a Millennium problem; general-purpose AI doing frontier math; independently machine-checked; no practical use yet"
+    "rubric_note": "proof of a Millennium Prize problem; pure math; certified by Lean FRO and Mathlib across independent kernels"
   }
 ]

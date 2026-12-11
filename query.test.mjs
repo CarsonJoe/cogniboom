@@ -9,10 +9,13 @@ assert.equal(parse("https://x.com/a e=mc2").text, "https://x.com/a e=mc2");  // 
 assert.equal(parse("sim:2026-12-10-Some-Id").sim, "2026-12-10-Some-Id");     // ids keep their case
 
 const e = { domain: "Physics", stage: "peer_reviewed", ai_role: "major", date: "2026-05-01",
-            rubric: { novelty: 2, scope: 1, evidence: 2, reach: 0 } };
-assert.equal(magnitude(e), 3);
-assert.equal(magnitude({ rubric: { novelty: 2, scope: 2, evidence: 2, reach: 2 } }), 5);
-assert.equal(magnitude({ rubric: { novelty: 0, scope: 0, evidence: 0, reach: 1 } }), 1);
+            rubric: { research: 2, applied: 1, adopted: 0, evidence: "verified" } };
+assert.equal(magnitude(e), 3);                                                                   // 1 + biggest track
+assert.equal(magnitude({ rubric: { research: 4, applied: 0, adopted: 0, evidence: "verified" } }), 5);  // pure research can be historic
+assert.equal(magnitude({ rubric: { research: 0, applied: 1, adopted: 4, evidence: "verified" } }), 5);  // so can adoption alone
+assert.equal(magnitude({ rubric: { research: 4, applied: 0, adopted: 0, evidence: "claim" } }), 3);     // claims cap at 3
+assert.equal(magnitude({ rubric: { research: 4, applied: 0, adopted: 0, evidence: "data" } }), 4);      // unverified data caps at 4
+assert.equal(magnitude({ rubric: { research: 0, applied: 0, adopted: 0, evidence: "verified" } }), 1);
 assert.ok(matches(e, parse("d:phys ai:led mag:3 by:owner after:2026-01 before:2026-06")));
 assert.ok(!matches(e, parse("mag:4")));
 assert.ok(!matches(e, parse("by:scout")));
