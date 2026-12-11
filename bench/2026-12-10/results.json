@@ -1,0 +1,850 @@
+{
+  "start": "2026-11-26",
+  "end": "2026-12-10",
+  "engines": {
+    "claude": {
+      "seconds": 383,
+      "reply": "ft out because they were first made public before Nov 26:**\n- the Riemann hypothesis proof claim made with Claude (Nov 20)\n- the rival VP ≠ VNP proofs from Anthropic and OpenAI (Nov 23)\n- the Yang–Mills constructions (Oct–Nov)\n- the sac-TMT breast cancer trial (topline results announced in May)\n- Zap Energy's fusion results (shown at a conference in early November)\n\n**Left out because the primary source wouldn't load:** the nickel-catalysis paper in Science returned a 403.\n\nI wrote 8 candidates.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-04-openai-exotic-four-spheres",
+          "date": "2026-12-04",
+          "title": "OpenAI model claims disproof of the smooth 4D Poincaré conjecture",
+          "summary": "OpenAI posted six manuscripts and a Lean formalisation, produced by an internal model, claiming infinitely many exotic smooth four-spheres. That would make the smooth four-dimensional Poincaré conjecture false. The lead paper uses framed Khovanov homology and skein lasagna modules to show that each example needs one- and three-handles, and it also yields an exotic compact four-ball that cannot embed smoothly in the standard four-sphere.",
+          "why": "The smooth 4D Poincaré conjecture is the last open case of the generalized Poincaré conjecture and the central open problem of 4-manifold topology, so a confirmed disproof would close a century-old line of work. Caveats: OpenAI calls the manuscripts 'raw research data'. The Lean check reportedly covers only the existence of an exotic four-sphere, not the infinitude claim. Topologists including Wedrich and Manolescu had only started checking the details at logging time.",
+          "domain": "Math",
+          "stage": "preprint",
+          "ai_role": "autonomous",
+          "rubric": {
+            "research": 3,
+            "applied": 0,
+            "adopted": 0,
+            "evidence": "data"
+          },
+          "rubric_note": "would settle the famous open problem of 4-manifold topology; pure math; no use; preprints plus partial Lean check, not yet human-verified",
+          "found_by": "claude",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repo: Exotic four-spheres detected by Khovanov homology (Dec 4, 2026)",
+              "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-01-quantinuum-helios-high-rate-ft",
+          "date": "2026-12-01",
+          "title": "Quantinuum runs universal fault-tolerant computation with a high-rate code and real-time GPU decoding",
+          "summary": "On Quantinuum's 98-qubit trapped-ion Helios processor, a team encoded 8 logical qubits in 30 physical qubits using Bring's [[30,8,3]] hyperbolic code. An NVIDIA GPU ran BP+OSD decoding in real time, fast enough for the processor to use the results mid-computation. Non-Clifford gates used resource states from a [[7,1,3]] colour code, giving end-to-end universal fault-tolerant computation.",
+          "why": "High-rate qLDPC codes promise far lower qubit overhead than surface codes, but they need fast decoding. This is reported as the first end-to-end universal fault-tolerant computation with such a code. Caveats: a small code with distance 3, an arXiv preprint not yet peer-reviewed, and company-authored.",
+          "domain": "Computing",
+          "stage": "preprint",
+          "ai_role": "none",
+          "rubric": {
+            "research": 2,
+            "applied": 1,
+            "adopted": 0,
+            "evidence": "data"
+          },
+          "rubric_note": "first universal FT computation with a high-rate qLDPC code and real-time decoding, a recognized open step; runs on a commercial 98-qubit machine; no use yet; arXiv preprint",
+          "found_by": "claude",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "arXiv:2612.02257, Real-time decoding of quantum kirigami for fast computation with a high-rate code",
+              "url": "https://arxiv.org/abs/2612.02257",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Interesting Engineering roundup",
+              "url": "https://interestingengineering.com/ai-robotics/7-quantum-computing-breakthroughs-that-made-headlines-in-2026",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-07-roman-space-telescope-first-images",
+          "date": "2026-12-07",
+          "title": "NASA releases first images from the Nancy Grace Roman Space Telescope",
+          "summary": "NASA unveiled seven first images from the Roman Space Telescope at the AGU meeting, including a Milky Way core mosaic of about 300 million stars and an image of more than 10 billion pixels. The Coronagraph Instrument's first test suppressed the light of the nearby star Beta Carinae, showing that its components work in space. Full science operations are expected to begin by 1 January 2027.",
+          "why": "Roman's wide field, about 100 times Hubble's, is built for dark-energy, microlensing-exoplanet and galactic-bulge surveys, and its coronagraph is a pathfinder for imaging Earth-like exoplanets. Caveats: these are commissioning images, and no science results are out yet.",
+          "domain": "Space",
+          "stage": "deployed",
+          "ai_role": "none",
+          "rubric": {
+            "research": 1,
+            "applied": 1,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "first light plus first in-space coronagraph test; observatory working in orbit but science ops not yet open; no use yet; images measured in deployment",
+          "found_by": "claude",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NASA: NASA Releases First Images From Nancy Grace Roman Space Telescope",
+              "url": "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-08-hh70-tokamak-11339-seconds",
+          "date": "2026-12-08",
+          "title": "Energy Singularity's HH70 tokamak holds steady-state plasma for 11,339 seconds",
+          "summary": "Shanghai company Energy Singularity says its HH70, an all-high-temperature-superconducting tokamak, sustained steady-state plasma at about 10 million °C (0.9 keV electron temperature) for 11,339 seconds, about 3 hours 9 minutes. It took 10,534 experiments to get there. The company calls it the first 10,000-second-scale steady-state operation by a commercially built fusion device.",
+          "why": "Long-pulse operation of HTS magnets, wall heat handling and AI real-time control are prerequisites for compact commercial tokamaks. The previous tokamak duration record, WEST's 1,337 s, is beaten by more than 8×. Caveats: a company claim with no paper yet, and a plasma far below fusion-relevant temperatures.",
+          "domain": "Energy",
+          "stage": "announcement",
+          "ai_role": "tool",
+          "rubric": {
+            "research": 2,
+            "applied": 0,
+            "adopted": 0,
+            "evidence": "claim"
+          },
+          "rubric_note": "more than 8x the tokamak plasma-duration record (WEST 1,337 s); research device far from fusion conditions; no use; company announcement only",
+          "found_by": "claude",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Energy Singularity: HH70 achieves steady-state plasma operation for more than 10,000 seconds",
+              "url": "https://energysingularity.cn/en/news/index.php/2026/12/08/hh70-achieves-steady-state-plasma-operation-at-10-million-degrees-celsius-for-more-than-10000-seconds/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Gizmodo",
+              "url": "https://gizmodo.com/it-took-10534-tries-but-a-chinese-fusion-reactor-just-kept-plasma-stable-for-3-hours-2000851001",
+              "status": 403
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-09-copernicus-first-month-above-2c",
+          "date": "2026-12-09",
+          "title": "Copernicus: November 2026 is the first month on record above 2°C over pre-industrial",
+          "summary": "The Copernicus Climate Change Service reported that November 2026 averaged 2.05°C above the 1850–1900 November level, the first calendar month on record above 2°C. Global surface air temperature was 14.53°C, the warmest November on record. A record 15 days exceeded 2°C, peaking at 2.30°C on 28 November.",
+          "why": "This is a symbolic threshold crossing during a record-strength El Niño. Global temperatures lag Pacific warming, so 2027 is widely expected to set new records. Caveat: a single month driven partly by El Niño does not mean the Paris Agreement's long-term 2°C limit has been crossed, as Copernicus itself stresses.",
+          "domain": "Climate",
+          "stage": "deployed",
+          "ai_role": "none",
+          "rubric": {
+            "research": 1,
+            "applied": 0,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "new monthly temperature record within climate monitoring; observation, no use; no action cited; ERA5 reanalysis measurement",
+          "found_by": "claude",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Copernicus: November 2026 is the first month on record to exceed 2°C above pre-industrial levels",
+              "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-03-fda-tirabrutinib-pcnsl",
+          "date": "2026-12-03",
+          "title": "FDA approves tirabrutinib, the first therapy specifically indicated for primary CNS lymphoma",
+          "summary": "The FDA granted accelerated approval to tirabrutinib (Velexbru, Deciphera), a brain-penetrant BTK inhibitor, for adults with primary central nervous system lymphoma after at least one prior regimen that included high-dose methotrexate. In the single-arm phase 2 PROSPECT trial (47 patients), the overall response rate was 68% and the median duration of response was 9.3 months.",
+          "why": "The FDA calls it the first approved treatment specifically indicated for this rare, aggressive brain cancer, which had few options after relapse. Caveats: an accelerated approval based on a 47-patient single-arm trial, and the confirmatory phase 3 IGNITE trial is ongoing.",
+          "domain": "Medicine",
+          "stage": "product",
+          "ai_role": "none",
+          "rubric": {
+            "research": 1,
+            "applied": 2,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "68% ORR in a single-arm phase 2; approved, but superiority to existing care unproven, so the lower of 2/3; no uptake yet; FDA review plus peer-reviewed PROSPECT paper",
+          "found_by": "claude",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA: FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "ASCO Post",
+              "url": "https://ascopost.com/articles/2026/12-december/fda-grants-accelerated-approval-to-tirabrutinib-for-pcnsl/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Medical Xpress (Mass General Brigham)",
+              "url": "https://medicalxpress.com/news/2026-12-phase-trial-results-fda-brain.html",
+              "status": 403
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-01-deepmind-cellgemma",
+          "date": "2026-12-01",
+          "title": "Google DeepMind releases CellGemma, an open model predicting cell responses to perturbations",
+          "summary": "Google DeepMind released CellGemma under Apache 2.0. It is built on Gemma 4 E4B (8B total, 4.5B effective parameters), trained on more than 564 million cell states, and predicts gene-expression changes after drugs, cytokines or CRISPR edits. Google reports it was the only model in its study to beat the population-average baseline on all 32 benchmark evaluations. In a lab proof of concept, drugs it prioritised made resistant thyroid cancer cells killable by GPNMB CAR T cells.",
+          "why": "An open, single-GPU virtual-cell model lets labs run large in-silico perturbation screens before wet-lab work. Caveats: the benchmarks are self-reported against a mean baseline, the lab validation is qualitative, and the model is not for clinical use.",
+          "domain": "Biology",
+          "stage": "product",
+          "ai_role": "major",
+          "rubric": {
+            "research": 1,
+            "applied": 2,
+            "adopted": 0,
+            "evidence": "data"
+          },
+          "rubric_note": "beats a mean baseline on all 32 benchmarks, a solid subfield result; open weights released to specialists; no cited uptake; self-reported technical report",
+          "found_by": "claude",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google blog: CellGemma",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Hugging Face: google/cellgemma-e4b model card",
+              "url": "https://huggingface.co/google/cellgemma-e4b",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-09-bepicolombo-orbiters-separate",
+          "date": "2026-12-09",
+          "title": "BepiColombo's two orbiters separate at Mercury",
+          "summary": "ESA and JAXA's BepiColombo released Japan's Mio orbiter from ESA's MPO in orbit around Mercury on the night of 9–10 December 2026, after a voyage of nearly a decade. ESA confirmed the separation from Doppler data and telemetry, making BepiColombo a two-spacecraft mission at Mercury. MPO is due to reach its final orbit in March 2027.",
+          "why": "It is the second mission ever to orbit Mercury and the first with two orbiters, set to study the planet's magnetosphere and surface together. Caveats: this is an operational milestone with no science results yet. An earlier orbit-insertion burn was cut short by a software glitch.",
+          "domain": "Space",
+          "stage": "deployed",
+          "ai_role": "none",
+          "rubric": {
+            "research": 0,
+            "applied": 0,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "mission operations milestone, not a research result; no use; no use; separation confirmed by telemetry",
+          "found_by": "claude",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "ESA: Latest updates, BepiColombo's arrival at Mercury",
+              "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 202,
+      "reply": "Wrote 7 candidates to `candidates.json`.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-11-10-ai-yang-mills-existence",
+          "date": "2026-11-10",
+          "title": "AI-assisted construction of four-dimensional Yang–Mills theory is released for checking",
+          "summary": "A shepherding committee released OpenAI-submitted Lean code and an assessment of a machine-produced construction of pure Yang–Mills theory. The committee judged that the submission constructs a relativistic quantum field theory as a scaling limit of four-dimensional Wilson lattice gauge theory for simple compact gauge groups, while explicitly saying it does not establish the infinite-volume limit or a mass gap.",
+          "why": "This is a major, externally checkable advance toward a Clay Millennium problem and a striking demonstration of AI contributing to mathematical physics. It is not a solution of the full existence-and-mass-gap problem, and the human mathematical interpretation remains incomplete.",
+          "domain": "Physics",
+          "stage": "announcement",
+          "ai_role": "major",
+          "rubric": {
+            "research": 3,
+            "applied": 0,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "first externally checked construction addressing the existence half of a famous Millennium problem; no direct use; released Lean code and committee checks, but mass gap and infinite-volume uniqueness remain open",
+          "found_by": "codex",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Yang–Mills shepherding committee statement",
+              "url": "https://www.kitp.ucsb.edu/sites/default/files/3rd-Statement-About-Quantum-YangMills-Theory_Nov-9.pdf",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI account of the academic collaboration",
+              "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-09-gaia-dr4",
+          "date": "2026-12-02",
+          "title": "Gaia releases its first principal data release",
+          "summary": "ESA released Gaia Data Release 4, containing more than 400 TB and 1.5 trillion observations of 2.8 billion stars and other celestial objects gathered over 66 months. Initial results include 23 additional dormant stellar-mass black holes, including a 37-solar-mass object, and thousands of possible giant exoplanets.",
+          "why": "It is an unusually large, openly available observational dataset that will underpin work across galactic astronomy, exoplanets, stellar populations and cosmology. The immediate discoveries are an initial sample rather than the full scientific payoff of the release.",
+          "domain": "Space",
+          "stage": "deployed",
+          "ai_role": "none",
+          "rubric": {
+            "research": 2,
+            "applied": 2,
+            "adopted": 2,
+            "evidence": "data"
+          },
+          "rubric_note": "largest principal Gaia survey release with record black-hole and exoplanet samples; data are freely accessible to specialists worldwide; initial catalog and discoveries are released but not independently checked",
+          "found_by": "codex",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "ESA Gaia Data Release 4 announcement",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 3,
+          "id": "2026-11-25-giredestrant-breast-cancer",
+          "date": "2026-11-25",
+          "title": "Giredestrant reduces recurrence in early ER-positive breast cancer",
+          "summary": "In the phase 3 lidERA trial, 4,170 patients with intermediate- or high-risk, ER-positive/HER2-negative early breast cancer were randomized to oral giredestrant or standard endocrine therapy. Invasive recurrence or death occurred in 6.7% versus 9.4% of patients, corresponding to a hazard ratio of 0.70, while overall-survival follow-up was immature.",
+          "why": "This is a large positive late-stage trial for a common cancer and a mechanistically distinct oral estrogen-receptor degrader. It could change adjuvant treatment, but approval and longer-term survival benefit were not established at logging.",
+          "domain": "Medicine",
+          "stage": "peer_reviewed",
+          "ai_role": "none",
+          "rubric": {
+            "research": 2,
+            "applied": 2,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "phase-3 trial improved invasive disease-free survival by 30% relative risk; specialist clinical option pending regulatory action; no broad adoption yet; randomized peer-reviewed evidence",
+          "found_by": "codex",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "New England Journal of Medicine trial report",
+              "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608669",
+              "status": 403
+            },
+            {
+              "kind": "paper",
+              "label": "PubMed record and abstract",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43111415/",
+              "status": 203
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-02-bennu-abiotic-phosphorylation",
+          "date": "2026-12-02",
+          "title": "Bennu samples show evidence of abiotic phosphorylation",
+          "summary": "Analysis of pristine OSIRIS-REx samples from asteroid Bennu detected methyl and ethyl phosphoesters, carbon–oxygen–phosphorus bonds central to terrestrial metabolism and genetic chemistry, at roughly 30–200 pmol per gram. Laboratory experiments support dehydration of phosphate-rich fluids and alcohols as a plausible formation route in Bennu’s parent body.",
+          "why": "It supplies the first reported extraterrestrial evidence of naturally formed phosphoesters and a chemically plausible prebiotic route to a key class of life-related bonds. It does not show that life or its genetic polymers originated on Bennu or were delivered to Earth.",
+          "domain": "Space",
+          "stage": "peer_reviewed",
+          "ai_role": "none",
+          "rubric": {
+            "research": 3,
+            "applied": 0,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "first detection of abiotic phosphoesters in extraterrestrial material, with laboratory support for formation; no immediate use or adoption; peer-reviewed Nature study with analytical confirmation and controls",
+          "found_by": "codex",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Nature research article",
+              "url": "https://www.nature.com/articles/s41586-026-11329-2",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-09-vehicle-integrated-tandem-solar",
+          "date": "2026-12-09",
+          "title": "Perovskite–silicon tandem modules operate on vehicles",
+          "summary": "Researchers demonstrated certified perovskite–silicon tandem modules for vehicle-integrated photovoltaics, including a 4,758-cm² module at 28.01% efficiency and 133.26 W. A vehicle micro-module retained 90.2% after 202 days, while simulations estimated average range extensions of 20.2 km per day for SUVs and 38.5 km per day for heavy-duty vehicles.",
+          "why": "The work addresses the stability, area and mechanical-vibration barriers that have limited tandem photovoltaics on moving platforms, and reports actual on-vehicle operation. It remains a field demonstration rather than a mass-market automotive product.",
+          "domain": "Energy",
+          "stage": "peer_reviewed",
+          "ai_role": "none",
+          "rubric": {
+            "research": 2,
+            "applied": 2,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "large certified tandem module plus months-long on-vehicle retention and vibration testing; deployable prototype for vehicle specialists; no commercial adoption; peer-reviewed Nature data",
+          "found_by": "codex",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Nature research article",
+              "url": "https://www.nature.com/articles/s41586-026-11296-8",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-03-toba-magma-imaging",
+          "date": "2026-12-03",
+          "title": "Ambient seismic noise maps eruptible magma beneath Toba",
+          "summary": "A Science study combined ambient seismic noise, petrology and large-scale numerical modeling to reconstruct temperature, chemistry, melt fraction and volume beneath Indonesia’s Toba caldera. The team estimated about 270 km³ of total magma, including roughly 180 km³ of melt, and presented the method as transferable to other volcanoes.",
+          "why": "Quantifying magma rather than only seismic-wave speed could improve physical eruption-hazard assessment, and the method can use existing seismic data. The result does not predict an eruption date and the volume estimate has substantial uncertainty.",
+          "domain": "Physics",
+          "stage": "peer_reviewed",
+          "ai_role": "none",
+          "rubric": {
+            "research": 2,
+            "applied": 1,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "first method reported to infer a volcano’s 3D magma volume and melt properties from seismic and petrological constraints; realistic hazard-monitoring prototype; not yet deployed broadly; Science paper and institutional release",
+          "found_by": "codex",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Mainz University research announcement",
+              "url": "https://press.uni-mainz.de/amount-of-magma-beneath-indonesias-toba-supervolcano-determined/",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-05-ai-cryptography-weaknesses",
+          "date": "2026-12-05",
+          "title": "Frontier AI models uncover weaknesses in internet cryptography",
+          "summary": "OpenAI and Anthropic said their unreleased models independently found weaknesses in mathematical cryptography used to protect internet systems. They reported the findings to the US government, said the weaknesses do not affect NIST’s post-quantum standards and are not an immediate public threat, and accelerated internal migration toward post-quantum cryptography.",
+          "why": "This is an important defensive milestone showing frontier models finding previously unreported cryptanalytic weaknesses and changing organizational migration timelines. The companies withheld the algorithms and exact timelines, so the technical significance cannot yet be independently assessed.",
+          "domain": "Computing",
+          "stage": "announcement",
+          "ai_role": "major",
+          "rubric": {
+            "research": 1,
+            "applied": 2,
+            "adopted": 1,
+            "evidence": "claim"
+          },
+          "rubric_note": "new cryptanalytic weaknesses found during model testing; usable for defensive assessment but details withheld; both labs changed migration plans and notified government; primary disclosure is an unquantified claim",
+          "found_by": "codex",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI–Anthropic joint statement",
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        }
+      ]
+    },
+    "agy": {
+      "seconds": 1058,
+      "reply": "I'm resolving and verifying the primary source URLs and publication dates for the candidate breakthroughs; waiting for the fetch script to finish.\nWrote 10 candidates to [candidates.json](file:///tmp/bench-agy-qlkth3zw/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-04-smooth-4d-poincare-disproved",
+          "date": "2026-12-04",
+          "title": "AI models disprove the smooth four-dimensional Poincaré conjecture with two independently checked Lean proofs",
+          "summary": "On December 4, 2026, OpenAI released six manuscripts and a 417,326-line Lean 4 formalization produced by an internal model disproving the smooth four-dimensional Poincaré conjecture by constructing infinitely many exotic four-spheres—smooth 4-manifolds homeomorphic but not diffeomorphic to the standard 4-sphere—via Khovanov homology and nonabelian monopole invariants. On December 7, Stanford topologist Ciprian Manolescu posted a second, code-disjoint 722,721-line Lean 4 proof generated by Levent Alpöge at Anthropic. By December 8, MIT mathematician Andrew Sutherland independently compiled and checked both formalizations across Lean's kernel, lean4lean, nanoda, con-leche, con-ron, and lake comparator using only standard axioms.",
+          "why": "The smooth 4D Poincaré conjecture was the last unresolved dimension of the Poincaré conjecture and one of the most famous open problems in topology. Having two independent AI-generated proofs independently machine-checked within days marks a watershed for both four-manifold topology and formally verified AI mathematics; caveat: full human-readable peer review of the 177-page Khovanov-homology manuscripts and human exposition of the formal monopole proofs are still ongoing.",
+          "domain": "Math",
+          "stage": "preprint",
+          "ai_role": "autonomous",
+          "rubric": {
+            "research": 3,
+            "applied": 0,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "settles topology's most famous open problem; pure math with no use in sight; no external adoption yet; two independent Lean 4 proofs machine-checked by MIT's Andrew Sutherland across multiple kernels",
+          "found_by": "agy",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository — Exotic four-spheres Lean documentation",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/381.md",
+              "status": 429
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository — December 4, 2026 release history",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Manolescu / Alpöge (Anthropic) — ExoticFourSphere Lean 4 proof",
+              "url": "https://github.com/manolesc/ExoticFourSphere",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Andrew Sutherland (MIT) — Independent verification of both Lean 4 proofs",
+              "url": "https://math.mit.edu/~drew/exotic4sphere/",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-02-invariant-subspace-problem-hilbert",
+          "date": "2026-12-02",
+          "title": "Anthropic's Claude settles the 70-year-old invariant subspace problem on Hilbert space in the negative",
+          "summary": "On December 2, 2026, Anthropic published a paper and Lean 4 formalization produced by an internal Claude research model exhibiting a bounded linear contraction on the separable complex Hilbert space ℓ²(ℕ, ℂ) whose only closed invariant subspaces are {0} and ℓ². The operator is built as a norm limit of perturbed nilpotent operators on nested orthogonal sums of finite-dimensional spaces, with proofs checked by Comparator and the independent nanoda kernel from standard axioms alone. Three days later, Lua Viana Reis built on the formalization to prove the strictly stronger negative answer to the invariant subset problem on ℓ², independently machine-checked at high trust in the Palomar registry.",
+          "why": "First posed in the mid-20th century after von Neumann's work on compact operators, the invariant subspace problem for separable Hilbert space was one of the flagship open problems in functional analysis after Banach-space counterexamples were found by Enflo and Read in the 1970s–1980s. Caveat: while the formal Lean statements have been mechanically verified and independently extended in Palomar, traditional peer review and human exposition of the full operator construction are still underway.",
+          "domain": "Math",
+          "stage": "preprint",
+          "ai_role": "autonomous",
+          "rubric": {
+            "research": 3,
+            "applied": 0,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "settles a famous 70-year-old open problem of functional analysis; pure math with no use in sight; no use outside math yet; Lean 4 proof checked with nanoda and independently extended and verified on Palomar (PALOMAR-2026-12-05-000022)",
+          "found_by": "agy",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic formal-math — isp-hilbert-spaces paper and Lean 4 formalization",
+              "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Palomar Registry (PALOMAR-2026-12-05-000022) — Independent machine-checked extension to invariant subsets on ℓ²",
+              "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-05-000022-v1.json",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-02-rarefaction-shock-waves-nature",
+          "date": "2026-12-02",
+          "title": "First experimental observation of rarefaction shock waves in dense vapors resolves 80-year gas-dynamics prediction",
+          "summary": "Researchers at Delft University of Technology reported in Nature on December 2, 2026, the first experimental generation and measurement of a rarefaction shock wave—a supersonic shock front across which pressure drops abruptly rather than rising. Using a specialized Ludwieg tube filled with dense vapor of the silicone oil siloxane D6 near its vapor–liquid critical point, the team repeatedly measured supersonic pressure discontinuities matching theoretical predictions first formulated by Hans Bethe (1942) and Yakov Zel'dovich (1946). The work provides direct laboratory confirmation of nonclassical gas dynamics.",
+          "why": "Nonclassical rarefaction shocks are impossible in ordinary gases like air or steam and had eluded experimental proof since Philip Thompson systematized the theory in the 1970s. Confirming them anchors models of dense organic vapors and astrophysical plasmas and could inform shockless organic Rankine cycle turbines and industrial heat-pump expanders; caveat: observations remain confined to specialized high-temperature, near-critical laboratory apparatus with no deployed industrial hardware yet.",
+          "domain": "Physics",
+          "stage": "peer_reviewed",
+          "ai_role": "none",
+          "rubric": {
+            "research": 3,
+            "applied": 0,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "first experimental demonstration of an 80-year-old predicted gas-dynamics phenomenon pursued since the 1970s; fundamental physics with industrial uses only prospective; no adoption yet; peer-reviewed in Nature with repeatable measurements",
+          "found_by": "agy",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Nature — Generation and measurement of rarefaction shock waves in dense vapours",
+              "url": "https://www.nature.com/articles/s41586-026-11310-z",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "TU Delft — Research announcement",
+              "url": "https://www.tudelft.nl/2026/tu-delft/tu-delft-wetenschappers-tonen-natuurkundig-verschijnsel-aan-dat-tachtig-jaar-ongrijpbaar-leek",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-02-us-labs-pqc-emergency-ai-crypto",
+          "date": "2026-12-02",
+          "title": "U.S. security agencies and nine tech giants accelerate post-quantum cryptography transition after frontier AI finds classical crypto flaws",
+          "summary": "On December 2, 2026, the White House Office of the National Cyber Director, NSA, and CISA issued a joint statement warning that U.S. frontier AI labs had disclosed discoveries affecting the security of some currently used cryptography and urging accelerated migration to NIST post-quantum standards. The same day, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle backed the U.S. guidance, followed on December 5 by a joint Anthropic–OpenAI disclosure confirming that researchers testing unreleased models separately found preexisting mathematical weaknesses in internet cryptography and were pulling forward their own migrations to the first half of 2027. Both agencies and labs stated the findings do not affect NIST post-quantum standards and pose no immediate widespread threat.",
+          "why": "This is the first coordinated national-security and internet-infrastructure shift explicitly triggered by frontier AI models uncovering novel mathematical weaknesses in deployed cryptography, compressing global post-quantum transition timelines from years to months. Caveat: the labs have restricted access and withheld the exact algorithms, affected cryptosystems, and discovery details for security reasons, so independent public assessment of the underlying cryptographic advance is not yet possible.",
+          "domain": "AI",
+          "stage": "announcement",
+          "ai_role": "major",
+          "rubric": {
+            "research": 1,
+            "applied": 0,
+            "adopted": 2,
+            "evidence": "claim"
+          },
+          "rubric_note": "unreleased AI models found previously unknown weaknesses in deployed cryptography (details withheld); no public tool released; U.S. government agencies (ONCD/NSA/CISA) and nine major tech firms formally accelerated PQC migration; methods and proofs withheld, capping evidence at claim",
+          "found_by": "agy",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "White House ONCD / NSA / CISA — Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+              "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Anthropic — Joint statement on transition to post-quantum cryptography (9 tech companies)",
+              "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI — Joint statement on transition to post-quantum cryptography",
+              "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Anthropic & OpenAI — Joint statement on recent advances in cryptography (Dec 5)",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-10-alphafold-kinome-release",
+          "date": "2026-12-10",
+          "title": "Google DeepMind and EMBL-EBI release AlphaFold Kinome with 150 million 3D cellular signaling predictions",
+          "summary": "On December 10, 2026, Google DeepMind and EMBL-EBI introduced AlphaFold Kinome, an AlphaFold 3-based model that jointly predicts 3D structures of kinases, full-length target proteins, and chemical cofactors to identify which kinase phosphorylates a given protein site, and released over 150 million precomputed predictions across six species in the AlphaFold Database. Evaluated against all 372 active human serine/threonine kinases on unseen sites, the model ranked the true kinase in its top 12 on average versus top 33 for wet-lab peptide screens, cutting candidate shortlists by nearly two-thirds. Trained only on human and mouse data, it generalized zero-shot to fission yeast (median rank 4 of 109 kinases), and live-cell switch-off experiments with Paul Nurse's lab at the Francis Crick Institute confirmed newly predicted targets of the cell-division kinase Ark1.",
+          "why": "Although mass spectrometry has catalogued hundreds of thousands of phosphorylation sites, scientists still do not know which kinase flips the switch for over 95% of them, blocking mechanistic maps of cell division, stress responses, and cancer signaling. Caveat: the technical report is a preprint not yet peer-reviewed, 3D structural compatibility does not guarantee two proteins colocalize in the same tissue or compartment in vivo, and non-commercial CC licensing restricts commercial reuse.",
+          "domain": "Biology",
+          "stage": "preprint",
+          "ai_role": "major",
+          "rubric": {
+            "research": 2,
+            "applied": 2,
+            "adopted": 0,
+            "evidence": "data"
+          },
+          "rubric_note": "cuts kinase candidate shortlists nearly 3x vs wet-lab peptide screens (top 12 vs top 33) with zero-shot cross-species generalization and live-cell Crick validation; 150M+ predictions publicly released to specialists via AlphaFold Database; released on logging day with no external adoption yet; preprint and open dataset not yet peer-reviewed",
+          "found_by": "agy",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google DeepMind — AlphaFold Kinome announcement",
+              "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Preprint — Structure-based prediction of kinase signalling across evolution",
+              "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "EMBL-EBI AlphaFold Protein Structure Database",
+              "url": "https://alphafold.ebi.ac.uk/",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-10-fda-teclistamab-earlier-myeloma",
+          "date": "2026-12-10",
+          "title": "FDA approves teclistamab monotherapy for earlier-line multiple myeloma after MajesTEC-9 cuts progression risk by 71% and death risk by 40%",
+          "summary": "On December 10, 2026, the U.S. FDA approved the BCMA-directed CD3 bispecific T-cell engager teclistamab (Tecvayli) as monotherapy for adults with relapsed or refractory multiple myeloma after as few as one prior line of therapy, completing review one month early under Project Orbis with Australian and Canadian regulators. In the randomized Phase 3 MajesTEC-9 trial of 593 patients, teclistamab dramatically outperformed standard-of-care combinations (PVd or Kd), achieving a hazard ratio of 0.29 for progression-free survival (median not reached vs. 8.2 months, p < 0.0001) and a hazard ratio of 0.60 for overall survival (p = 0.0020). Previously restricted to heavily pretreated patients since 2022, the drug becomes an off-the-shelf monotherapy standard option much earlier in the disease course.",
+          "why": "Demonstrating both a 71% reduction in progression or death and a 40% overall survival improvement as a single off-the-shelf antibody over standard multi-drug regimens reshapes second-line multiple myeloma care without the manufacturing delays of autologous CAR T therapy. Caveat: teclistamab carries a boxed warning for life-threatening or fatal cytokine release syndrome and neurotoxicity (ICANS), elevated infection risk, and requires administration through a restricted REMS program.",
+          "domain": "Medicine",
+          "stage": "product",
+          "ai_role": "none",
+          "rubric": {
+            "research": 1,
+            "applied": 3,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "major Phase 3 randomized clinical advance for an existing bispecific antibody (PFS HR 0.29, OS HR 0.60); FDA-approved therapy outperforming standard-of-care regimens on survival and available to deploy; newly approved for earlier-line monotherapy on logging day; verified by randomized Phase 3 trial (n=593) and FDA review",
+          "found_by": "agy",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "U.S. FDA — Approval of teclistamab for relapsed or refractory multiple myeloma",
+              "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-07-roman-space-telescope-first-images",
+          "date": "2026-12-07",
+          "title": "NASA and ESA unveil first images and in-space coronagraph starlight-suppression proof from Nancy Grace Roman Space Telescope",
+          "summary": "On December 7, 2026, NASA and ESA released seven commissioning images and data products—the largest spanning 10 gigapixels—from the Nancy Grace Roman Space Telescope, demonstrating wide-field, Hubble-sharp infrared survey speed from Sun–Earth L2. Roman assembled a billion-pixel mosaic of 19,000 square light-years of the Carina Nebula in 9 hours (versus over a month for previous space telescopes) and a 28-field mosaic of 300 million stars in the Milky Way core. Separately, Roman's Coronagraph Instrument demonstrated active in-space starlight cancellation ('dark hole digging') on the bright nearby star Beta Carinae.",
+          "why": "Roman pairs Hubble-class resolution with a wide field of view to conduct cosmic surveys probing dark energy, dark matter, and gravitational microlensing exoplanets at unprecedented speed, while its spaceborne active coronagraph validates core starlight-suppression hardware needed for future direct imaging of Earth-like exoplanets. Caveat: these are commissioning demonstrations ahead of formal science surveys beginning in 2027, and the coronagraph test targeted a bright star without known planets rather than imaging an exoplanet directly.",
+          "domain": "Space",
+          "stage": "deployed",
+          "ai_role": "none",
+          "rubric": {
+            "research": 2,
+            "applied": 2,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "order-of-magnitude survey speed jump (>1 month of prior space-telescope imaging in 9 hours) plus first spaceborne active coronagraph starlight suppression; operational observatory releasing immediate public data to astronomers; formal science surveys not yet underway; verified in-orbit commissioning data published by NASA and ESA",
+          "found_by": "agy",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NASA Science — Roman's First Images",
+              "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "ESA — First images from Roman space telescope unveiled",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-07-brain-resident-engineered-t-cells",
+          "date": "2026-12-07",
+          "title": "Engineered stem-like CAR T cells cross the intact blood-brain barrier, persist for months, and clear Alzheimer's plaques in mice",
+          "summary": "In a study published in Cell on December 7, 2026, researchers at Gladstone Institutes and UCSF showed that T cells routinely cross the intact blood-brain barrier but normally fail to survive in healthy brain tissue unless tuned into a calm, stem-like memory state. A single intravenous injection of calibrated CAR T cells yielded hundreds of thousands of brain-resident T cells (versus fewer than 100 conventional CAR T cells) persisting at least 90 days without blood-brain barrier disruption or behavioral toxicity. When re-targeted to amyloid plaques and armed to secrete the bridging protein chGas6, the cells selectively accumulated at plaques, substantially cleared them, and improved memory in Alzheimer's model mice.",
+          "why": "The finding overturns the textbook view that the blood-brain barrier physically seals out T cells and establishes a modular, single-dose living drug-delivery platform capable of crossing into the intact brain and acting locally on pathology. Caveat: all experiments so far are preclinical mouse studies; persistence mechanisms, long-term neuroimmune safety, and translation to human patients remain unproven.",
+          "domain": "Neuroscience",
+          "stage": "peer_reviewed",
+          "ai_role": "none",
+          "rubric": {
+            "research": 2,
+            "applied": 1,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "overturns blood-brain-barrier T-cell exclusion dogma and increases brain persistence >1,000x over conventional CAR T cells; working preclinical prototype clearing plaques and improving memory in Alzheimer's mice; no human clinical use yet; peer-reviewed in Cell",
+          "found_by": "agy",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Cell — Engineered T cells extensively populate the healthy brain via calibrated signaling",
+              "url": "https://doi.org/10.1016/j.cell.2026.11.019",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Gladstone Institutes — Research announcement",
+              "url": "https://gladstone.org/news/engineered-immune-cells-open-new-possibilities-for-treating-alzheimers-and-other-diseases/",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-07-copper-activated-lithium-salt-cathodes",
+          "date": "2026-12-07",
+          "title": "Mobile copper-ion mediation turns commodity lithium carbonate and sulfate salts into high-energy, cobalt-free battery cathodes",
+          "summary": "Published in Nature Materials on December 7, 2026, a team led by Oregon State University demonstrated that mechanochemically coupling inexpensive commodity salts—lithium carbonate (Li2CO3) and lithium sulfate (Li2SO4)—with cuprous chalcogenide mediators implants mobile Cu+ ions that activate reversible oxyanion redox at ~3.6 V versus Li+/Li. During charging, Cu+ ions migrate into the salt framework and couple Cu+/Cu2+ redox with oxyanion oxidation to stabilize the charged species without destructive gas evolution, reversing on discharge. The optimized Cu2S-mediated composite delivered 754 Wh/kg on composite active mass, while a Cu2Se-based composite retained 72% capacity after 400 cycles at 200 mA/g.",
+          "why": "Unlocking high-voltage reversible redox directly in cheap, earth-abundant lithium salts eliminates scarce nickel and cobalt while approaching high-energy cathode performance, establishing mobile-cation mediation as a general battery design principle. Caveat: the 754 Wh/kg figure is measured on composite active mass in lab-scale cells, and cycle stability (72% over 400 cycles for the selenium variant) still requires major engineering before commercial pack viability.",
+          "domain": "Materials",
+          "stage": "peer_reviewed",
+          "ai_role": "none",
+          "rubric": {
+            "research": 2,
+            "applied": 1,
+            "adopted": 0,
+            "evidence": "verified"
+          },
+          "rubric_note": "establishes mobile-cation mediation unlocking reversible ~3.6 V oxyanion redox (754 Wh/kg active mass) in previously inert commodity salts; working lab-scale rechargeable battery prototype; no commercial adoption yet; peer-reviewed in Nature Materials",
+          "found_by": "agy",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Nature Materials — Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes",
+              "url": "https://www.nature.com/articles/s41563-026-02818-w",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        },
+        {
+          "rank": 10,
+          "id": "2026-11-30-anthropic-galactic-quantum-lattice-algorithms",
+          "date": "2026-11-30",
+          "title": "Anthropic's Claude discovers galactic quasi-polynomial quantum algorithms for integral and module lattices with Lean 4 formalization",
+          "summary": "On November 30, 2026, Anthropic published four papers and a machine-checked Lean 4 formalization—all discovered and formalized by internal AI research models—presenting quasi-polynomial-time quantum algorithms for foundational structured lattice problems including search Module-LWE, SVP, SIVP, and CVP. The formalization checks 132 main theorems and 190 further statements on a formally defined quantum word RAM model using Lean 4 and Comparator, alongside new classical and quantum reductions linking GapSVP, SIS, SIVP, and LWE. Both Anthropic and independent cryptographers emphasized that the algorithms are strictly asymptotic ('galactic') and far slower than existing attacks at real-world NIST post-quantum parameters such as ML-KEM and ML-DSA.",
+          "why": "Achieving quasi-polynomial quantum algorithms for Module-LWE and integral/module lattice problems is a major theoretical advance in quantum algorithms and lattice complexity theory, achieved autonomously by an AI model with formal proofs. Caveat: the results have not yet been submitted to Palomar or peer-reviewed, and because the asymptotic thresholds are astronomical, they pose no practical threat to deployed NIST post-quantum standards (and are unrelated to the separate December 2–5 classical cryptography disclosures).",
+          "domain": "Computing",
+          "stage": "preprint",
+          "ai_role": "autonomous",
+          "rubric": {
+            "research": 2,
+            "applied": 0,
+            "adopted": 0,
+            "evidence": "data"
+          },
+          "rubric_note": "quasi-polynomial asymptotic quantum algorithms for foundational module-lattice problems (Module-LWE/SVP/SIVP/CVP); purely theoretical with galactic constants impractical for real-world ML-KEM/ML-DSA; no deployment or standard change; four preprints with self-published Lean 4 formalization not yet independently registered on Palomar or peer-reviewed",
+          "found_by": "agy",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic formal-math — Four papers on lattices and Lean 4 formalization",
+              "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+              "status": 200
+            }
+          ],
+          "logged": "2026-12-10"
+        }
+      ]
+    }
+  }
+}
