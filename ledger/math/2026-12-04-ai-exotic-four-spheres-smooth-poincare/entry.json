@@ -25,32 +25,49 @@
     {
       "kind": "primary",
       "label": "OpenAI math repo: Dec 4 entry",
-      "url": "https://github.com/openai/math/blob/main/history.md"
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/01-openai-math-repo-dec-4-entry.txt"
     },
     {
       "kind": "primary",
       "label": "Alpöge/Claude Lean counterexample (Manolescu repo)",
-      "url": "https://github.com/manolesc/ExoticFourSphere"
+      "url": "https://github.com/manolesc/ExoticFourSphere",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/02-alp-ge-claude-lean-counterexample-manole.txt"
     },
     {
       "kind": "paper",
       "label": "Sutherland (MIT): independent Lean checks",
-      "url": "https://math.mit.edu/~drew/exotic4sphere/"
+      "url": "https://math.mit.edu/~drew/exotic4sphere/",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/03-sutherland-mit-independent-lean-checks.txt"
     },
     {
       "kind": "news",
       "label": "DataCamp explainer",
-      "url": "https://www.datacamp.com/blog/4d-poincare-ai"
+      "url": "https://www.datacamp.com/blog/4d-poincare-ai",
+      "status": 403,
+      "checked": "2026-12-10"
     },
     {
       "kind": "primary",
       "label": "OpenAI math repo: Exotic four-spheres detected by Khovanov homology (Dec 4, 2026)",
-      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/05-openai-math-repo-exotic-four-spheres-det.txt"
     },
     {
       "kind": "news",
       "label": "The Decoder: expert reactions",
-      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/06-the-decoder-expert-reactions.txt"
     }
   ],
   "logged": "2026-12-10",

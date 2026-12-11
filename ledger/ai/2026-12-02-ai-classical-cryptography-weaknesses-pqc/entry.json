@@ -25,22 +25,33 @@
     {
       "kind": "primary",
       "label": "CISA / NSA / ONCD joint statement (Dec 2)",
-      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "status": 403,
+      "checked": "2026-12-10"
     },
     {
       "kind": "primary",
       "label": "Anthropic and OpenAI: Joint statement on recent advances in cryptography (Dec 5)",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/02-anthropic-and-openai-joint-statement-on-.txt"
     },
     {
       "kind": "primary",
       "label": "OpenAI and Anthropic: Joint statement on recent advances in cryptography (Dec 5)",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/03-openai-and-anthropic-joint-statement-on-.txt"
     },
     {
       "kind": "primary",
       "label": "Joint statement on transition to post-quantum cryptography (nine companies, Dec 2)",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/04-joint-statement-on-transition-to-post-qu.txt"
     }
   ],
   "logged": "2026-12-10",

@@ -19,7 +19,10 @@
     {
       "kind": "primary",
       "label": "Nature Photonics (DOI: 10.1038/s41566-026-02065-0)",
-      "url": "https://doi.org/10.1038/s41566-026-02065-0"
+      "url": "https://doi.org/10.1038/s41566-026-02065-0",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/01-nature-photonics-doi-10-1038-s41566-026-.txt"
     }
   ],
   "logged": "2026-12-10",

@@ -28,17 +28,25 @@
     {
       "kind": "primary",
       "label": "Anthropic formal-math GitHub repo",
-      "url": "https://github.com/anthropics/formal-math/tree/main/lattices/papers"
+      "url": "https://github.com/anthropics/formal-math/tree/main/lattices/papers",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/01-anthropic-formal-math-github-repo.txt"
     },
     {
       "kind": "paper",
       "label": "Lead paper PDF: Galactic quasi-polynomial quantum algorithms for integral and module lattices",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "status": 429,
+      "checked": "2026-12-10"
     },
     {
       "kind": "code",
       "label": "Anthropic formal-math: lattices README and Lean formalization",
-      "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
+      "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/03-anthropic-formal-math-lattices-readme-an.txt"
     }
   ],
   "logged": "2026-12-10",

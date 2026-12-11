@@ -20,12 +20,18 @@
    {
     "kind": "primary",
     "label": "Anthropic",
-    "url": "https://www.anthropic.com/news/risk-report-updates"
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-anthropic.txt"
    },
    {
     "kind": "post",
     "label": "X post",
-    "url": "https://x.com/AnthropicAI/status/2131186019987063040"
+    "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/02-x-post.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -70,7 +76,10 @@
    {
     "kind": "primary",
     "label": "Preprint: Structure-based prediction of kinase signalling across evolution",
-    "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf"
+    "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-preprint-structure-based-prediction-of-k.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -115,7 +124,10 @@
    {
     "kind": "primary",
     "label": "FDA: FDA approves teclistamab for relapsed or refractory multiple myeloma",
-    "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma"
+    "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-fda-fda-approves-teclistamab-for-relapse.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -150,7 +162,10 @@
    {
     "kind": "primary",
     "label": "Copernicus: November 2026 is the first month on record to exceed 2°C above pre-industrial levels",
-    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-copernicus-november-2026-is-the-first-mo.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -185,7 +200,10 @@
    {
     "kind": "primary",
     "label": "ESA: Latest updates, BepiColombo's arrival at Mercury",
-    "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-esa-latest-updates-bepicolombo-s-arrival.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -220,7 +238,10 @@
    {
     "kind": "primary",
     "label": "Energy Singularity: HH70 achieves steady-state plasma operation for more than 10,000 seconds",
-    "url": "https://energysingularity.cn/en/news/index.php/2026/12/08/hh70-achieves-steady-state-plasma-operation-at-10-million-degrees-celsius-for-more-than-10000-seconds/"
+    "url": "https://energysingularity.cn/en/news/index.php/2026/12/08/hh70-achieves-steady-state-plasma-operation-at-10-million-degrees-celsius-for-more-than-10000-seconds/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-energy-singularity-hh70-achieves-steady-.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -255,7 +276,10 @@
    {
     "kind": "primary",
     "label": "EurekAlert (Oregon State): Battery scientists unlock hidden energy storage potential in inexpensive industrial chemicals",
-    "url": "https://www.eurekalert.org/news-releases/1154872"
+    "url": "https://www.eurekalert.org/news-releases/1154872",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-eurekalert-oregon-state-battery-scientis.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -290,12 +314,18 @@
    {
     "kind": "primary",
     "label": "Gladstone Institutes: Engineered Immune Cells Open New Possibilities for Treating Alzheimer's and Other Diseases",
-    "url": "https://gladstone.org/news/engineered-immune-cells-open-new-possibilities-for-treating-alzheimers-and-other-diseases/"
+    "url": "https://gladstone.org/news/engineered-immune-cells-open-new-possibilities-for-treating-alzheimers-and-other-diseases/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-gladstone-institutes-engineered-immune-c.txt"
    },
    {
     "kind": "paper",
     "label": "Cell: Engineered T cells extensively populate the healthy brain via calibrated signaling",
-    "url": "https://doi.org/10.1016/j.cell.2026.11.019"
+    "url": "https://doi.org/10.1016/j.cell.2026.11.019",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/02-cell-engineered-t-cells-extensively-popu.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -331,32 +361,49 @@
    {
     "kind": "primary",
     "label": "NASA: Roman's first images",
-    "url": "https://www.nasa.gov/romanfirstimages/"
+    "url": "https://www.nasa.gov/romanfirstimages/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-nasa-roman-s-first-images.txt"
    },
    {
     "kind": "primary",
     "label": "JPL news release",
-    "url": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    "url": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/02-jpl-news-release.txt"
    },
    {
     "kind": "news",
     "label": "Phys.org",
-    "url": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html"
+    "url": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html",
+    "status": 403,
+    "checked": "2026-12-10"
    },
    {
     "kind": "primary",
     "label": "NASA news release 26-101: NASA Releases First Images From Nancy Grace Roman Space Telescope",
-    "url": "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope"
+    "url": "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/04-nasa-news-release-26-101-nasa-releases-f.txt"
    },
    {
     "kind": "primary",
     "label": "NASA Science: Roman's First Images",
-    "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+    "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/05-nasa-science-roman-s-first-images.txt"
    },
    {
     "kind": "primary",
     "label": "ESA: First images from Roman space telescope unveiled",
-    "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled"
+    "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/06-esa-first-images-from-roman-space-telesc.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -407,32 +454,49 @@
    {
     "kind": "primary",
     "label": "OpenAI math repo: Dec 4 entry",
-    "url": "https://github.com/openai/math/blob/main/history.md"
+    "url": "https://github.com/openai/math/blob/main/history.md",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-openai-math-repo-dec-4-entry.txt"
    },
    {
     "kind": "primary",
     "label": "Alpöge/Claude Lean counterexample (Manolescu repo)",
-    "url": "https://github.com/manolesc/ExoticFourSphere"
+    "url": "https://github.com/manolesc/ExoticFourSphere",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/02-alp-ge-claude-lean-counterexample-manole.txt"
    },
    {
     "kind": "paper",
     "label": "Sutherland (MIT): independent Lean checks",
-    "url": "https://math.mit.edu/~drew/exotic4sphere/"
+    "url": "https://math.mit.edu/~drew/exotic4sphere/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/03-sutherland-mit-independent-lean-checks.txt"
    },
    {
     "kind": "news",
     "label": "DataCamp explainer",
-    "url": "https://www.datacamp.com/blog/4d-poincare-ai"
+    "url": "https://www.datacamp.com/blog/4d-poincare-ai",
+    "status": 403,
+    "checked": "2026-12-10"
    },
    {
     "kind": "primary",
     "label": "OpenAI math repo: Exotic four-spheres detected by Khovanov homology (Dec 4, 2026)",
-    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/05-openai-math-repo-exotic-four-spheres-det.txt"
    },
    {
     "kind": "news",
     "label": "The Decoder: expert reactions",
-    "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+    "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/06-the-decoder-expert-reactions.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -477,12 +541,18 @@
    {
     "kind": "primary",
     "label": "FDA: FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
-    "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer"
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-fda-fda-approval-delivers-a-new-treatmen.txt"
    },
    {
     "kind": "news",
     "label": "ASCO Post",
-    "url": "https://ascopost.com/articles/2026/12-december/fda-grants-accelerated-approval-to-tirabrutinib-for-pcnsl/"
+    "url": "https://ascopost.com/articles/2026/12-december/fda-grants-accelerated-approval-to-tirabrutinib-for-pcnsl/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/02-asco-post.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -517,7 +587,10 @@
    {
     "kind": "primary",
     "label": "Mainz University: Amount of magma beneath Indonesia's Toba supervolcano determined",
-    "url": "https://press.uni-mainz.de/amount-of-magma-beneath-indonesias-toba-supervolcano-determined/"
+    "url": "https://press.uni-mainz.de/amount-of-magma-beneath-indonesias-toba-supervolcano-determined/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-mainz-university-amount-of-magma-beneath.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -558,22 +631,33 @@
    {
     "kind": "primary",
     "label": "CISA / NSA / ONCD joint statement (Dec 2)",
-    "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+    "status": 403,
+    "checked": "2026-12-10"
    },
    {
     "kind": "primary",
     "label": "Anthropic and OpenAI: Joint statement on recent advances in cryptography (Dec 5)",
-    "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/02-anthropic-and-openai-joint-statement-on-.txt"
    },
    {
     "kind": "primary",
     "label": "OpenAI and Anthropic: Joint statement on recent advances in cryptography (Dec 5)",
-    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/03-openai-and-anthropic-joint-statement-on-.txt"
    },
    {
     "kind": "primary",
     "label": "Joint statement on transition to post-quantum cryptography (nine companies, Dec 2)",
-    "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/04-joint-statement-on-transition-to-post-qu.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -627,12 +711,18 @@
    {
     "kind": "primary",
     "label": "Anthropic formal-math: isp-hilbert-spaces (paper and Lean 4 formalization)",
-    "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
+    "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-anthropic-formal-math-isp-hilbert-spaces.txt"
    },
    {
     "kind": "data",
     "label": "Palomar registry PALOMAR-2026-12-05-000022 (Lua Viana Reis): invariant subset extension",
-    "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-05-000022-v1.json"
+    "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-05-000022-v1.json",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/02-palomar-registry-palomar-2026-12-05-0000.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -667,12 +757,18 @@
    {
     "kind": "primary",
     "label": "TU Delft: scientists demonstrate a physical phenomenon that seemed elusive for eighty years",
-    "url": "https://www.tudelft.nl/2026/tu-delft/tu-delft-wetenschappers-tonen-natuurkundig-verschijnsel-aan-dat-tachtig-jaar-ongrijpbaar-leek"
+    "url": "https://www.tudelft.nl/2026/tu-delft/tu-delft-wetenschappers-tonen-natuurkundig-verschijnsel-aan-dat-tachtig-jaar-ongrijpbaar-leek",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-tu-delft-scientists-demonstrate-a-physic.txt"
    },
    {
     "kind": "news",
     "label": "Phys.org: Scientists demonstrate elusive rarefaction shock waves predicted more than 80 years ago",
-    "url": "https://phys.org/visualstories/2026-12-scientists-elusive-rarefaction-years.amp"
+    "url": "https://phys.org/visualstories/2026-12-scientists-elusive-rarefaction-years.amp",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/02-phys-org-scientists-demonstrate-elusive-.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -707,12 +803,18 @@
    {
     "kind": "primary",
     "label": "Nature Asia press release: Phosphorus compounds on Bennu hint at how organic molecules formed",
-    "url": "https://www.natureasia.com/en/info/press-releases/detail/9493"
+    "url": "https://www.natureasia.com/en/info/press-releases/detail/9493",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-nature-asia-press-release-phosphorus-com.txt"
    },
    {
     "kind": "news",
     "label": "Astrobiology.com (reproduces the Nature abstract)",
-    "url": "https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/"
+    "url": "https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/02-astrobiology-com-reproduces-the-nature-a.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -748,12 +850,18 @@
    {
     "kind": "primary",
     "label": "ESA Cosmos: Gaia Data Release 4",
-    "url": "https://www.cosmos.esa.int/web/gaia/data-release-4"
+    "url": "https://www.cosmos.esa.int/web/gaia/data-release-4",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-esa-cosmos-gaia-data-release-4.txt"
    },
    {
     "kind": "primary",
     "label": "ESA: Gaia unveils two-billion-star map of our galaxy and beyond",
-    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/02-esa-gaia-unveils-two-billion-star-map-of.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -826,12 +934,18 @@
    {
     "kind": "primary",
     "label": "Google blog: CellGemma: Predicting cell responses to help accelerate cancer research",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-google-blog-cellgemma-predicting-cell-re.txt"
    },
    {
     "kind": "code",
     "label": "Hugging Face: google/cellgemma-e4b model card",
-    "url": "https://huggingface.co/google/cellgemma-e4b"
+    "url": "https://huggingface.co/google/cellgemma-e4b",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/02-hugging-face-google-cellgemma-e4b-model-.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -866,7 +980,10 @@
    {
     "kind": "paper",
     "label": "arXiv:2612.02257, Real-time decoding of quantum kirigami for fast computation with a high-rate code",
-    "url": "https://arxiv.org/abs/2612.02257"
+    "url": "https://arxiv.org/abs/2612.02257",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-arxiv-2612-02257-real-time-decoding-of-q.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -910,17 +1027,25 @@
    {
     "kind": "primary",
     "label": "Anthropic formal-math GitHub repo",
-    "url": "https://github.com/anthropics/formal-math/tree/main/lattices/papers"
+    "url": "https://github.com/anthropics/formal-math/tree/main/lattices/papers",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-anthropic-formal-math-github-repo.txt"
    },
    {
     "kind": "paper",
     "label": "Lead paper PDF: Galactic quasi-polynomial quantum algorithms for integral and module lattices",
-    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "status": 429,
+    "checked": "2026-12-10"
    },
    {
     "kind": "code",
     "label": "Anthropic formal-math: lattices README and Lean formalization",
-    "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
+    "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/03-anthropic-formal-math-lattices-readme-an.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -965,7 +1090,10 @@
    {
     "kind": "primary",
     "label": "Nature Photonics (DOI: 10.1038/s41566-026-02065-0)",
-    "url": "https://doi.org/10.1038/s41566-026-02065-0"
+    "url": "https://doi.org/10.1038/s41566-026-02065-0",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-nature-photonics-doi-10-1038-s41566-026-.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -1005,22 +1133,33 @@
    {
     "kind": "primary",
     "label": "Alpöge announcement",
-    "url": "https://alpo.ge/remark.pdf"
+    "url": "https://alpo.ge/remark.pdf",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-alp-ge-announcement.txt"
    },
    {
     "kind": "primary",
     "label": "Lean FRO + Mathlib joint statement",
-    "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+    "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/02-lean-fro-mathlib-joint-statement.txt"
    },
    {
     "kind": "paper",
     "label": "Sutherland (MIT): verification overview",
-    "url": "https://math.mit.edu/~drew/grh/"
+    "url": "https://math.mit.edu/~drew/grh/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/03-sutherland-mit-verification-overview.txt"
    },
    {
     "kind": "news",
     "label": "Phys.org / The Conversation",
-    "url": "https://phys.org/news/2026-12-mathematicians-proof-ai-disrupting-centuriesold.html"
+    "url": "https://phys.org/news/2026-12-mathematicians-proof-ai-disrupting-centuriesold.html",
+    "status": 403,
+    "checked": "2026-12-10"
    }
   ],
   "logged": "2026-12-10",

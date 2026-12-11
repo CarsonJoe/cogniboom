@@ -12,13 +12,26 @@
   "ai_role": "none",
   "parent": null,
   "related": [],
-  "found_by": ["agy"],
+  "found_by": [
+    "agy"
+  ],
   "sources": [
-    {"kind": "primary", "label": "EurekAlert (Oregon State): Battery scientists unlock hidden energy storage potential in inexpensive industrial chemicals", "url": "https://www.eurekalert.org/news-releases/1154872"}
+    {
+      "kind": "primary",
+      "label": "EurekAlert (Oregon State): Battery scientists unlock hidden energy storage potential in inexpensive industrial chemicals",
+      "url": "https://www.eurekalert.org/news-releases/1154872",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/01-eurekalert-oregon-state-battery-scientis.txt"
+    }
   ],
   "logged": "2026-12-10",
   "updated": "2026-12-10",
   "history": [
-    {"date": "2026-12-10", "change": "logged", "note": "found by agy; Nature Materials page blocked to our fetcher, checked via the Oregon State release"}
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "found by agy; Nature Materials page blocked to our fetcher, checked via the Oregon State release"
+    }
   ]
 }

@@ -19,22 +19,33 @@
     {
       "kind": "primary",
       "label": "Alpöge announcement",
-      "url": "https://alpo.ge/remark.pdf"
+      "url": "https://alpo.ge/remark.pdf",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/01-alp-ge-announcement.txt"
     },
     {
       "kind": "primary",
       "label": "Lean FRO + Mathlib joint statement",
-      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/02-lean-fro-mathlib-joint-statement.txt"
     },
     {
       "kind": "paper",
       "label": "Sutherland (MIT): verification overview",
-      "url": "https://math.mit.edu/~drew/grh/"
+      "url": "https://math.mit.edu/~drew/grh/",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/03-sutherland-mit-verification-overview.txt"
     },
     {
       "kind": "news",
       "label": "Phys.org / The Conversation",
-      "url": "https://phys.org/news/2026-12-mathematicians-proof-ai-disrupting-centuriesold.html"
+      "url": "https://phys.org/news/2026-12-mathematicians-proof-ai-disrupting-centuriesold.html",
+      "status": 403,
+      "checked": "2026-12-10"
     }
   ],
   "logged": "2026-12-10",

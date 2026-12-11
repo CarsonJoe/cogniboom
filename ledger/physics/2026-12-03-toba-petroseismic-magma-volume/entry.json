@@ -12,13 +12,26 @@
   "ai_role": "none",
   "parent": null,
   "related": [],
-  "found_by": ["codex"],
+  "found_by": [
+    "codex"
+  ],
   "sources": [
-    {"kind": "primary", "label": "Mainz University: Amount of magma beneath Indonesia's Toba supervolcano determined", "url": "https://press.uni-mainz.de/amount-of-magma-beneath-indonesias-toba-supervolcano-determined/"}
+    {
+      "kind": "primary",
+      "label": "Mainz University: Amount of magma beneath Indonesia's Toba supervolcano determined",
+      "url": "https://press.uni-mainz.de/amount-of-magma-beneath-indonesias-toba-supervolcano-determined/",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/01-mainz-university-amount-of-magma-beneath.txt"
+    }
   ],
   "logged": "2026-12-10",
   "updated": "2026-12-10",
   "history": [
-    {"date": "2026-12-10", "change": "logged", "note": "found by codex; Mainz release checked"}
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "found by codex; Mainz release checked"
+    }
   ]
 }

@@ -12,14 +12,34 @@
   "ai_role": "none",
   "parent": null,
   "related": [],
-  "found_by": ["agy"],
+  "found_by": [
+    "agy"
+  ],
   "sources": [
-    {"kind": "primary", "label": "TU Delft: scientists demonstrate a physical phenomenon that seemed elusive for eighty years", "url": "https://www.tudelft.nl/2026/tu-delft/tu-delft-wetenschappers-tonen-natuurkundig-verschijnsel-aan-dat-tachtig-jaar-ongrijpbaar-leek"},
-    {"kind": "news", "label": "Phys.org: Scientists demonstrate elusive rarefaction shock waves predicted more than 80 years ago", "url": "https://phys.org/visualstories/2026-12-scientists-elusive-rarefaction-years.amp"}
+    {
+      "kind": "primary",
+      "label": "TU Delft: scientists demonstrate a physical phenomenon that seemed elusive for eighty years",
+      "url": "https://www.tudelft.nl/2026/tu-delft/tu-delft-wetenschappers-tonen-natuurkundig-verschijnsel-aan-dat-tachtig-jaar-ongrijpbaar-leek",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/01-tu-delft-scientists-demonstrate-a-physic.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Phys.org: Scientists demonstrate elusive rarefaction shock waves predicted more than 80 years ago",
+      "url": "https://phys.org/visualstories/2026-12-scientists-elusive-rarefaction-years.amp",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/02-phys-org-scientists-demonstrate-elusive-.txt"
+    }
   ],
   "logged": "2026-12-10",
   "updated": "2026-12-10",
   "history": [
-    {"date": "2026-12-10", "change": "logged", "note": "found by agy; Nature page blocked to our fetcher, checked via TU Delft and phys.org"}
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "found by agy; Nature page blocked to our fetcher, checked via TU Delft and phys.org"
+    }
   ]
 }

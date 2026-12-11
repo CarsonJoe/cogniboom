@@ -12,13 +12,26 @@
   "ai_role": "none",
   "parent": null,
   "related": [],
-  "found_by": ["agy"],
+  "found_by": [
+    "agy"
+  ],
   "sources": [
-    {"kind": "primary", "label": "FDA: FDA approves teclistamab for relapsed or refractory multiple myeloma", "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma"}
+    {
+      "kind": "primary",
+      "label": "FDA: FDA approves teclistamab for relapsed or refractory multiple myeloma",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/01-fda-fda-approves-teclistamab-for-relapse.txt"
+    }
   ],
   "logged": "2026-12-10",
   "updated": "2026-12-10",
   "history": [
-    {"date": "2026-12-10", "change": "logged", "note": "found by agy; FDA notice checked"}
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "found by agy; FDA notice checked"
+    }
   ]
 }

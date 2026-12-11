@@ -12,13 +12,26 @@
   "ai_role": "none",
   "parent": null,
   "related": [],
-  "found_by": ["claude"],
+  "found_by": [
+    "claude"
+  ],
   "sources": [
-    {"kind": "primary", "label": "ESA: Latest updates, BepiColombo's arrival at Mercury", "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"}
+    {
+      "kind": "primary",
+      "label": "ESA: Latest updates, BepiColombo's arrival at Mercury",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/01-esa-latest-updates-bepicolombo-s-arrival.txt"
+    }
   ],
   "logged": "2026-12-10",
   "updated": "2026-12-10",
   "history": [
-    {"date": "2026-12-10", "change": "logged", "note": "found by claude; ESA live page checked"}
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "found by claude; ESA live page checked"
+    }
   ]
 }

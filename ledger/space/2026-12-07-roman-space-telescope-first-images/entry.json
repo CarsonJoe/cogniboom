@@ -20,32 +20,49 @@
     {
       "kind": "primary",
       "label": "NASA: Roman's first images",
-      "url": "https://www.nasa.gov/romanfirstimages/"
+      "url": "https://www.nasa.gov/romanfirstimages/",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/01-nasa-roman-s-first-images.txt"
     },
     {
       "kind": "primary",
       "label": "JPL news release",
-      "url": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      "url": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/02-jpl-news-release.txt"
     },
     {
       "kind": "news",
       "label": "Phys.org",
-      "url": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html"
+      "url": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html",
+      "status": 403,
+      "checked": "2026-12-10"
     },
     {
       "kind": "primary",
       "label": "NASA news release 26-101: NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "url": "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope"
+      "url": "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/04-nasa-news-release-26-101-nasa-releases-f.txt"
     },
     {
       "kind": "primary",
       "label": "NASA Science: Roman's First Images",
-      "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/05-nasa-science-roman-s-first-images.txt"
     },
     {
       "kind": "primary",
       "label": "ESA: First images from Roman space telescope unveiled",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled"
+      "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/06-esa-first-images-from-roman-space-telesc.txt"
     }
   ],
   "logged": "2026-12-10",

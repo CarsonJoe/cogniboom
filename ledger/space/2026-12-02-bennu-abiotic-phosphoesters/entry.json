@@ -12,14 +12,34 @@
   "ai_role": "none",
   "parent": null,
   "related": [],
-  "found_by": ["codex"],
+  "found_by": [
+    "codex"
+  ],
   "sources": [
-    {"kind": "primary", "label": "Nature Asia press release: Phosphorus compounds on Bennu hint at how organic molecules formed", "url": "https://www.natureasia.com/en/info/press-releases/detail/9493"},
-    {"kind": "news", "label": "Astrobiology.com (reproduces the Nature abstract)", "url": "https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/"}
+    {
+      "kind": "primary",
+      "label": "Nature Asia press release: Phosphorus compounds on Bennu hint at how organic molecules formed",
+      "url": "https://www.natureasia.com/en/info/press-releases/detail/9493",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/01-nature-asia-press-release-phosphorus-com.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Astrobiology.com (reproduces the Nature abstract)",
+      "url": "https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/02-astrobiology-com-reproduces-the-nature-a.txt"
+    }
   ],
   "logged": "2026-12-10",
   "updated": "2026-12-10",
   "history": [
-    {"date": "2026-12-10", "change": "logged", "note": "found by codex; Nature page blocked to our fetcher, checked via the Nature Asia release and the abstract"}
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "found by codex; Nature page blocked to our fetcher, checked via the Nature Asia release and the abstract"
+    }
   ]
 }

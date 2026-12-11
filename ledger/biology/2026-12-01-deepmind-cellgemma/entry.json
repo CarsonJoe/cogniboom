@@ -11,15 +11,40 @@
   "readiness": "available",
   "ai_role": "major",
   "parent": null,
-  "related": [{"id": "2026-12-10-alphafold-kinome-cell-signaling", "rel": "same_topic"}],
-  "found_by": ["claude"],
+  "related": [
+    {
+      "id": "2026-12-10-alphafold-kinome-cell-signaling",
+      "rel": "same_topic"
+    }
+  ],
+  "found_by": [
+    "claude"
+  ],
   "sources": [
-    {"kind": "primary", "label": "Google blog: CellGemma: Predicting cell responses to help accelerate cancer research", "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"},
-    {"kind": "code", "label": "Hugging Face: google/cellgemma-e4b model card", "url": "https://huggingface.co/google/cellgemma-e4b"}
+    {
+      "kind": "primary",
+      "label": "Google blog: CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/01-google-blog-cellgemma-predicting-cell-re.txt"
+    },
+    {
+      "kind": "code",
+      "label": "Hugging Face: google/cellgemma-e4b model card",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "status": 200,
+      "checked": "2026-12-10",
+      "archived": "sources/02-hugging-face-google-cellgemma-e4b-model-.txt"
+    }
   ],
   "logged": "2026-12-10",
   "updated": "2026-12-10",
   "history": [
-    {"date": "2026-12-10", "change": "logged", "note": "found by claude; Google blog checked"}
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "found by claude; Google blog checked"
+    }
   ]
 }
