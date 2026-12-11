@@ -1209,62 +1209,98 @@
    {
     "kind": "primary",
     "label": "Yang–Mills group: Validation of the OpenAI Yang–Mills construction (assessment, Nov 10)",
-    "url": "https://raw.githubusercontent.com/yang-mills-group/YM/main/docs/assessment-1.pdf"
+    "url": "https://raw.githubusercontent.com/yang-mills-group/YM/main/docs/assessment-1.pdf",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/01-yang-mills-group-validation-of-the-opena.txt"
    },
    {
     "kind": "primary",
     "label": "OpenAI: Working with academic communities to build scientific understanding (Oct 26)",
-    "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/"
+    "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/02-openai-working-with-academic-communities.txt"
    },
    {
     "kind": "code",
     "label": "OpenAI Lean submission of Oct 28 (yang-mills-group/OpenAI-YM-20261028)",
-    "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028"
+    "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/03-openai-lean-submission-of-oct-28-yang-mi.txt"
    },
    {
     "kind": "primary",
     "label": "Shepherding committee: 3rd statement (Nov 9)",
-    "url": "https://www.kitp.ucsb.edu/sites/default/files/3rd-Statement-About-Quantum-YangMills-Theory_Nov-9.pdf"
+    "url": "https://www.kitp.ucsb.edu/sites/default/files/3rd-Statement-About-Quantum-YangMills-Theory_Nov-9.pdf",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/04-shepherding-committee-3rd-statement-nov-.txt"
    },
    {
     "kind": "primary",
     "label": "Shepherding committee: 4th statement, release of remaining material (Nov 25)",
-    "url": "https://www.kitp.ucsb.edu/sites/default/files/4th-Statement-About-Quantum-YangMills-Theory_Nov-25.pdf"
+    "url": "https://www.kitp.ucsb.edu/sites/default/files/4th-Statement-About-Quantum-YangMills-Theory_Nov-25.pdf",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/05-shepherding-committee-4th-statement-rele.txt"
    },
    {
     "kind": "code",
     "label": "Yang–Mills group review repository",
-    "url": "https://github.com/yang-mills-group/YM"
+    "url": "https://github.com/yang-mills-group/YM",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/06-yang-mills-group-review-repository.txt"
    },
    {
     "kind": "code",
     "label": "Hairer: humanise-yang-mills (crowd-sourced human-readable proof)",
-    "url": "https://github.com/hairer/humanise-yang-mills"
+    "url": "https://github.com/hairer/humanise-yang-mills",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/07-hairer-humanise-yang-mills-crowd-sourced.txt"
    },
    {
     "kind": "code",
     "label": "Armstrong: map and natural-language outline of the Lean proof",
-    "url": "https://github.com/scottnarmstrong/yang-mills-informalization"
+    "url": "https://github.com/scottnarmstrong/yang-mills-informalization",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/08-armstrong-map-and-natural-language-outli.txt"
    },
    {
     "kind": "news",
     "label": "Quanta: AI comes for quantum field theory (Dec 9)",
-    "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+    "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/09-quanta-ai-comes-for-quantum-field-theory.txt"
    },
    {
     "kind": "news",
     "label": "Scientific American: OpenAI's shepherds affirm blockbuster physics result (Nov 11)",
-    "url": "https://www.scientificamerican.com/article/openais-shepherds-affirm-blockbuster-physics-result/"
+    "url": "https://www.scientificamerican.com/article/openais-shepherds-affirm-blockbuster-physics-result/",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/10-scientific-american-openai-s-shepherds-a.txt"
    },
    {
     "kind": "post",
     "label": "Woit: The Yang-Mills publicity stunt (Nov 11)",
-    "url": "https://www.math.columbia.edu/~woit/wordpress/?p=15986"
+    "url": "https://www.math.columbia.edu/~woit/wordpress/?p=15986",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/11-woit-the-yang-mills-publicity-stunt-nov-.txt"
    },
    {
     "kind": "paper",
     "label": "Cohen: One phase or many? (Zenodo preprint, Nov 27)",
-    "url": "https://globalresearchspace.com/space?star=W7240545084"
+    "url": "https://globalresearchspace.com/space?star=W7240545084",
+    "status": 200,
+    "checked": "2026-12-10",
+    "archived": "sources/12-cohen-one-phase-or-many-zenodo-preprint-.txt"
    }
   ],
   "logged": "2026-12-10",
