@@ -17,22 +17,34 @@
     {
       "kind": "primary",
       "label": "OpenAI: Introducing GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/01-openai-introducing-gpt-6-3-astra.txt"
     },
     {
       "kind": "data",
       "label": "OpenAI Deployment Safety: GPT-6.3 Astra system card",
-      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/02-openai-deployment-safety-gpt-6-3-astra-s.txt"
     },
     {
       "kind": "data",
       "label": "Vals AI: Code Migration v1.1 leaderboard",
-      "url": "https://www.vals.ai/benchmarks/code-migration-v1-1"
+      "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/03-vals-ai-code-migration-v1-1-leaderboard.txt"
     },
     {
       "kind": "post",
       "label": "@OpenAI on X: GPT-6.3 Astra announcement",
-      "url": "https://x.com/OpenAI/status/2131466959531442389"
+      "url": "https://x.com/OpenAI/status/2131466959531442389",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/04-openai-on-x-gpt-6-3-astra-announcement.txt"
     }
   ],
   "logged": "2026-12-11",
