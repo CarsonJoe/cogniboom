@@ -20,8 +20,10 @@ ENGINES = {
     "claude": ["claude", "-p", "--permission-mode", "acceptEdits", "--allowedTools",
                "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(git:*)"],
     "codex": ["codex", "--search", "exec", "-s", "workspace-write", "-"],
-    # agy: auto-approves edits only, terminal sandboxed, hard stop before the server's own timeout.
-    "agy": ["agy", "-p", "{msg}", "--mode", "accept-edits", "--sandbox", "--print-timeout", "50m"],
+    # agy: shell commands allowed only inside --sandbox (tested: no network, no writes outside the repo, home hidden),
+    # hard stop before the server's own timeout.
+    "agy": ["agy", "-p", "{msg}", "--mode", "accept-edits", "--sandbox", "--print-timeout", "50m",
+            "--settings", '{"permissions":{"allow":["command(*)"]}}'],
 }
 jobs = queue.Queue()
 

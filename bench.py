@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Scout benchmark: every engine gets the same prompt (bench.md) and date window, in parallel, each in its own
-throwaway copy of the repo with an empty events.json and no git remote. Writes bench/<end>/results.json with each
+throwaway copy of the repo with an empty events.json and no git history (so nobody sees what is logged). Writes bench/<end>/results.json with each
 engine's candidates, run time, and whether every cited URL actually loads.
 
-Usage on opi: python3 bench.py [days=14]   (run from the repo; takes up to an hour)
+Usage on opi: python3 bench.py [days=14] [engine ...]   (run from the repo; takes up to an hour)
 """
 import datetime, json, pathlib, shutil, subprocess, sys, tempfile, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -25,9 +25,8 @@ def url_status(url):
 
 def run(engine, prompt):
     work = pathlib.Path(tempfile.mkdtemp(prefix=f"bench-{engine}-")) / "repo"
-    shutil.copytree(server.REPO, work, ignore=shutil.ignore_patterns(".inbox", "bench"))
-    (work / "data" / "events.json").write_text("[]\n")  # no peeking at what's logged
-    subprocess.run(["git", "remote", "remove", "origin"], cwd=work, capture_output=True)  # nothing can push
+    shutil.copytree(server.REPO, work, ignore=shutil.ignore_patterns(".git", ".inbox", "bench"))
+    (work / "data" / "events.json").write_text("[]\n")  # no peeking at what's logged, and no .git: no history, no push
     spec = server.ENGINES[engine]
     cmd = [prompt if a == "{msg}" else a for a in spec]
     t = time.time()
@@ -53,7 +52,7 @@ if __name__ == "__main__":
     days = int(sys.argv[1]) if len(sys.argv) > 1 else 14
     end = datetime.date.today()
     start = end - datetime.timedelta(days=days)
-    engines = [e for e, spec in server.ENGINES.items() if shutil.which(spec[0])]
+    engines = sys.argv[2:] or [e for e, spec in server.ENGINES.items() if shutil.which(spec[0])]
     template = (server.REPO / "bench.md").read_text().replace("{start}", str(start)).replace("{end}", str(end))
     with ThreadPoolExecutor(len(engines)) as pool:
         results = dict(pool.map(lambda e: run(e, template.replace("{engine}", e)), engines))
