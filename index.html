@@ -93,7 +93,7 @@
 <script type="module">
 import { parse, matches, foundBy, AI_LED, BREAKTHROUGH } from "./query.js";
 
-const WEEKS = matchMedia("(max-width: 760px)").matches ? 20 : 52, DOM_WEEKS = 16, DAY = 864e5;  // phones: no sideways scrolling
+const PHONE = matchMedia("(max-width: 760px)"), DOM_WEEKS = 16, DAY = 864e5;
 const MODEL = "Xenova/all-MiniLM-L6-v2";
 const LIB = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3/dist/transformers.min.js";
 const $ = (id) => document.getElementById(id);
@@ -178,7 +178,8 @@ function renderCharts(list, f) {
   $("chartTitle").textContent = `${KIND_LABEL[kinds] ?? "Stories"} per ${state.chart === "grid" ? "day" : "week"}${f.sig > 1 ? ` · S${f.sig}${f.sig < 5 ? "+" : ""}` : ""}`;
 
   // A time window narrows the chart too, but never below 8 columns.
-  const span = state.t ? Math.min(WEEKS, Math.max(8, Math.ceil(state.t / 7))) : WEEKS;
+  const cap = PHONE.matches ? 20 : 52;  // phones: no sideways scrolling
+  const span = state.t ? Math.min(cap, Math.max(8, Math.ceil(state.t / 7))) : cap;
   const ws = weeks(span), ai = counts(list, ws, (e) => AI_LED.has(e.ai_role)), ot = counts(list, ws, (e) => !AI_LED.has(e.ai_role));
   const grid = state.chart === "grid";
   $("bars").hidden = grid; $("grid").hidden = !grid;
@@ -392,6 +393,7 @@ document.addEventListener("click", (ev) => {
 });
 let timer;
 $("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 200); });
+PHONE.addEventListener("change", () => all.length && render());  // resize or rotate redraws the chart
 addEventListener("keydown", (ev) => {
   if (ev.key === "Escape" && !$("facets").hidden) { toggleFacets(false); $("fMore").focus(); }
   if (ev.key === "/" && document.activeElement !== $("q")) { ev.preventDefault(); $("q").focus(); }
