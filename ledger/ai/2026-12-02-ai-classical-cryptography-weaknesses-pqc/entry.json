@@ -10,13 +10,6 @@
   "verification": "corroborated",
   "readiness": "research",
   "ai_role": "major",
-  "parent": "thread-post-quantum-transition",
-  "related": [
-    {
-      "id": "2026-11-30-anthropic-claude-quantum-lattice-algorithms",
-      "rel": "same_topic"
-    }
-  ],
   "found_by": [
     "agy",
     "codex"

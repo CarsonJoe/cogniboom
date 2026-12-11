@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-title" content="Cogniboom">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Cogniboom</title>
-<meta name="description" content="A living ledger of important scientific and technological news: breakthroughs, releases, milestones and adoption, verified and threaded.">
+<meta name="description" content="A living ledger of important scientific and technological news: breakthroughs, releases, milestones and adoption, verified and linked.">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -25,8 +25,7 @@
 ╚██████╗╚██████╔╝╚██████╔╝██║ ╚████║██║██████╔╝╚██████╔╝╚██████╔╝██║ ╚═╝ ██║
  ╚═════╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝╚═╝╚═════╝  ╚═════╝  ╚═════╝ ╚═╝     ╚═╝</pre></a>
     <nav>
-      <a href="#" data-view="ledger" class="on">Ledger</a>
-      <a href="#" data-view="threads">Threads</a>
+      <a href="./" class="on">Ledger</a>
       <a href="about.html#ratings">Ratings</a>
       <a href="about.html">About</a>
       <a href="https://github.com/CarsonJoe/cogniboom" target="_blank" rel="noopener">GitHub ↗</a>
@@ -103,11 +102,12 @@ const fmtDay = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { d
 const fmtMonth = (t, year) => new Date(t).toLocaleDateString("en-GB", { month: "short", ...(year && { year: "numeric" }), timeZone: "UTC" });
 const docText = (e) => `${e.title}. ${e.summary} ${e.kind} ${e.domain}`;
 
-let all = [], byId = new Map(), kids = new Map(), view = "ledger";
+let all = [], byId = new Map(), back = new Map();  // back: id -> links other stories make to it
+const INVERSE = { builds_on: "led to", confirms: "confirmed by", disputes: "disputed by" };
 // Every control is a [data-k] element bound to state[k]. Defaults are left out of the URL.
 const DEFAULTS = { sig: "3", t: "", kind: "", domain: "", v: "", ai: "", by: "", sort: "date", chart: "bars", gm: "n" };
 const FILTERS = ["sig", "t", "kind", "domain", "v", "ai", "by"], FACETS = ["kind", "v", "ai", "by"];
-const state = { q: "", view: "ledger", ...DEFAULTS };
+const state = { q: "", ...DEFAULTS };
 const KIND_LABEL = { "": "Stories", "capability,discovery": "Breakthroughs", breakthrough: "Breakthroughs", discovery: "Discoveries",
                      capability: "Capabilities", release: "Releases", milestone: "Milestones", adoption: "Adoption stories", signal: "Signals" };
 // Grid: one value per day on one ramp, 0..1. AI-led share uses the accent, the others ink.
@@ -215,7 +215,7 @@ new ResizeObserver(([e]) => {
 // Domain cards double as the domain filter, so they're drawn from every filter except domain.
 function renderDoms(list) {
   const sel = picked("domain"), dws = weeks(DOM_WEEKS);
-  const doms = [...new Set(all.filter((e) => e.kind !== "thread").map((e) => e.domain))].map((d) => {
+  const doms = [...new Set(all.map((e) => e.domain))].map((d) => {
     const v = counts(list, dws, (e) => e.domain === d), a = v.slice(0, 8).reduce((x, y) => x + y, 0), b = v.slice(8).reduce((x, y) => x + y, 0);
     return { d, v, a, b, ch: a ? Math.round(((b - a) / a) * 100) : null };
   }).filter((x) => x.a + x.b || sel.has(x.d.toLowerCase())).sort((p, q) => (q.ch ?? Infinity) - (p.ch ?? Infinity) || q.b - p.b);
@@ -231,8 +231,10 @@ function renderDoms(list) {
 
 // --- the list -----------------------------------------------------------------------------------
 function row(e, score) {
-  const sig = e.significance || 0, thread = byId.get(e.parent);
-  const rel = (e.related || []).filter((r) => byId.has(r.id));
+  const sig = e.significance || 0;
+  // Links both ways: the ones this story makes (builds on X) and the ones later stories make to it (led to Y).
+  const links = [...(e.links || []).map((l) => ({ rel: l.rel.replace("_", " "), id: l.id, src: l.source })), ...(back.get(e.id) || [])]
+    .filter((l) => byId.has(l.id));
   const bad = e.verification === "disputed" || e.verification === "retracted";
   return `<article class="rw" data-id="${esc(e.id)}">
     <span class="when"><span class="mono dim" style="font-size:12px">${esc(fmtDay(e.date))}</span>
@@ -241,7 +243,7 @@ function row(e, score) {
     <span class="body">
       <span class="meta"><span>${esc(e.kind)}</span><span>·</span><span>${esc(String(e.domain).toLowerCase())}</span>
         ${AI_LED.has(e.ai_role) ? `<span class="ai">AI-led</span>` : ""}
-        ${thread && view !== "threads" ? `<span>thread · ${esc(thread.title)}</span>` : ""}
+        ${links.length ? `<span>${links.length} ${links.length === 1 ? "link" : "links"}</span>` : ""}
         ${score != null ? `<span class="mono">match ${score.toFixed(2)}</span>` : ""}</span>
       <span class="title">${esc(e.title)}</span>
       <span class="tldr">${esc(e.summary)}</span>
@@ -251,9 +253,12 @@ function row(e, score) {
           const dead = s.status != null && s.status !== 200;
           return `<a href="${safeUrl(s.url)}" target="_blank" rel="noopener" class="${dead ? "dead" : ""}" title="${esc(s.kind)}${dead ? ` · link failed (${esc(s.status)})` : ""}">${esc(s.label || s.kind || "source")}</a>`;
         }).join("")}</span>
-        <span class="row">${rel.map((r) => `<button data-q="id:${esc(r.id)}">${esc(r.rel.replace("_", " "))}: ${esc(byId.get(r.id).title.slice(0, 48))}…</button>`).join("")}
-          <button data-narr="${esc(e.path)}">Narrative</button>
-          ${(e.history || []).length ? `<button data-hist="${esc(e.id)}">History (${e.history.length})</button>` : ""}
+        ${links.length ? `<ul class="links">${links.map((l) => `<li><span class="k">${esc(l.rel)}</span>
+          <button data-q="id:${esc(l.id)}">${esc(byId.get(l.id).title)}</button>
+          <a href="${safeUrl(l.src)}" target="_blank" rel="noopener" class="dim">source</a></li>`).join("")}</ul>` : ""}
+        ${(e.history || []).length ? `<ol class="history">${e.history.map((h) => `<li><span class="mono">${esc(fmtDay(h.date))}</span>
+          <span class="k">${esc(h.change)}</span> ${esc(h.note || "")}</li>`).join("")}</ol>` : ""}
+        <span class="row"><button data-narr="${esc(e.path)}">Narrative</button>
           <button data-q="sim:${esc(e.id)}">Similar</button></span>
         <span class="more"></span>
       </span>
@@ -264,28 +269,15 @@ function row(e, score) {
   </article>`;
 }
 
-// Latest activity in a subtree, so threads with fresh news float up.
-const activity = (e) => [e.updated || e.date, e.date, ...(kids.get(e.id) || []).map(activity)].sort().pop();
-// A thread shows only its stories that pass the filters; a thread with none is hidden.
-const visible = (e, ok) => (e.kind === "thread" ? (kids.get(e.id) || []).some((k) => visible(k, ok)) : ok(e));
-function threadBlock(t, ok) {
-  const sub = (kids.get(t.id) || []).filter((e) => visible(e, ok)).sort((a, b) => activity(b).localeCompare(activity(a)));
-  return `<div class="thread-head" data-id="${esc(t.id)}"><span class="meta">thread · ${sub.length} ${sub.length === 1 ? "story" : "stories"} · updated ${esc(fmtDay(activity(t)))}</span>
-      <div class="title">${esc(t.title)}</div><div class="tldr">${esc(t.summary)}</div></div>
-    <div class="kids">${sub.map((e) => (e.kind === "thread" ? threadBlock(e, ok) : row(e))).join("")}</div>`;
-}
-
 let seq = 0;
 function readHash() {
   const h = new URLSearchParams(location.hash.slice(1));
   for (const k of Object.keys(state)) if (h.has(k)) state[k] = h.get(k);
   state.kind = state.kind.replace("breakthrough", "discovery,capability");  // old links
-  view = state.view === "threads" ? "threads" : "ledger";
 }
 function writeHash() {
   const h = new URLSearchParams();
-  state.view = view;
-  for (const [k, v] of Object.entries(state)) if (v !== (DEFAULTS[k] ?? (k === "view" ? "ledger" : ""))) h.set(k, v);
+  for (const [k, v] of Object.entries(state)) if (v !== (DEFAULTS[k] ?? "")) h.set(k, v);
   history.replaceState(null, "", h.size ? "#" + h : location.pathname);
 }
 const picked = (k) => new Set(state[k].split(",").filter(Boolean));
@@ -316,7 +308,7 @@ async function render() {
   const f = { ...Object.fromEntries(["kind", "domain", "v", "ai", "by"].map((k) => [k, state[k]]).filter(([, v]) => v)),
               ...(+state.sig && { sig: +state.sig }), ...(after && { after }),
               ...Object.fromEntries(Object.entries(parse(state.q)).filter(([, v]) => v !== "")) };
-  const stories = all.filter((e) => e.kind !== "thread"), ok = (e) => matches(e, f);
+  const stories = all, ok = (e) => matches(e, f);
   const shown = stories.filter(ok);
   renderCharts(shown, f);
   const { domain, ...noDomain } = f;
@@ -324,13 +316,6 @@ async function render() {
   const hidden = stories.length - shown.length, custom = FILTERS.some((k) => state[k] !== DEFAULTS[k]) || state.q;
   $("fSummaryM").innerHTML = $("fSummary").innerHTML = `${shown.length} of ${stories.length} stories${hidden ? ` · ${hidden} hidden by filters` : ""}${custom ? `<button id="fReset">Reset</button>` : ""}`;
 
-  if (view === "threads" && !f.text && !f.sim) {
-    const top = (kids.get(null) || []).filter((e) => e.kind === "thread" && visible(e, ok)).sort((a, b) => activity(b).localeCompare(activity(a)));
-    $("listTitle").firstChild.textContent = "Threads";
-    $("count").textContent = `${top.length} threads`;
-    $("list").innerHTML = top.map((t) => threadBlock(t, ok)).join("") || `<p class="empty">No threads with stories matching these filters.</p>`;
-    return;
-  }
   $("listTitle").firstChild.textContent = f.text || f.sim ? "Results" : "Latest";
   $("fSort").disabled = !!(f.text || f.sim);  // search results rank by relevance
   const key = { date: (e) => e.date, sig: (e) => `${e.significance || 0}${e.date}`, updated: (e) => e.updated || e.date }[state.sort] ?? ((e) => e.date);
@@ -358,25 +343,16 @@ async function toggleMore(btn, key, make) {
   more.dataset.open = key;
   more.innerHTML = await make();
 }
-function setNav() { document.querySelectorAll("nav [data-view]").forEach((a) => a.classList.toggle("on", a.dataset.view === view)); }
 $("list").addEventListener("click", (ev) => {
   if (ev.target.closest("a")) return;  // source links open normally
   const b = ev.target.closest("button");
-  if (b?.dataset.q) { $("q").value = b.dataset.q; view = "ledger"; setNav(); render(); scrollTo({ top: $("list").offsetTop - 120, behavior: "smooth" }); return; }
+  if (b?.dataset.q) { $("q").value = b.dataset.q; render(); scrollTo({ top: $("list").offsetTop - 120, behavior: "smooth" }); return; }
   if (b?.dataset.narr) return toggleMore(b, "narr", async () => {
     const r = await fetch(`${b.dataset.narr}/narrative.md`, { cache: "no-store" });
     return `<pre class="narrative">${esc(r.ok ? await r.text() : "No narrative yet.")}</pre>`;
   });
-  if (b?.dataset.hist) return toggleMore(b, "hist", async () => `<ul class="history">${byId.get(b.dataset.hist).history
-    .map((h) => `<li>${esc(h.date)} · ${esc(h.change)}: ${esc(h.note || "")}</li>`).join("")}</ul>`);
   const rw = ev.target.closest(".rw");
   if (rw && !ev.target.closest(".detail")) rw.classList.toggle("open");
-});
-document.querySelector("nav").addEventListener("click", (ev) => {
-  const a = ev.target.closest("[data-view]");
-  if (!a) return;
-  ev.preventDefault();
-  view = a.dataset.view; setNav(); render();
 });
 document.addEventListener("change", (ev) => {
   const k = ev.target.dataset.k;
@@ -410,11 +386,10 @@ addEventListener("keydown", (ev) => {
 });
 
 readHash();
-setNav();
 fetch("data/index.json", { cache: "no-store" }).then((r) => r.json()).then((d) => {
   all = d.filter((e) => e && /^\d{4}-\d{2}-\d{2}$/.test(e.date));
   byId = new Map(all.map((e) => [e.id, e]));
-  for (const e of all) { const p = byId.has(e.parent) ? e.parent : null; kids.set(p, [...(kids.get(p) || []), e]); }
+  for (const e of all) for (const l of e.links || []) back.set(l.id, [...(back.get(l.id) || []), { rel: INVERSE[l.rel] ?? l.rel, id: e.id, src: l.source }]);
   syncControls();
   render();
 });

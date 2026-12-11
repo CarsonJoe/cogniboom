@@ -10,17 +10,6 @@
   "verification": "replicated",
   "readiness": "research",
   "ai_role": "autonomous",
-  "parent": "thread-ai-frontier-math",
-  "related": [
-    {
-      "id": "2026-12-04-ai-exotic-four-spheres-smooth-poincare",
-      "rel": "same_topic"
-    },
-    {
-      "id": "2026-11-30-anthropic-claude-quantum-lattice-algorithms",
-      "rel": "same_topic"
-    }
-  ],
   "found_by": [
     "agy"
   ],

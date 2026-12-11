@@ -4,9 +4,10 @@ Read CLAUDE.md first. Then read bench/{date}/results.json: candidate stories tha
 on their own today, with whether each cited link loaded (`status`).
 
 For every candidate, decide one outcome:
-- `new`: not in the ledger, and worth it. Create its story folder (entry.json, narrative.md), attach it to a thread
-  or create one, and link related stories. Check the facts yourself: open the primary source, and don't copy a
-  candidate's score or claim without checking it. `found_by` lists every engine that found it.
+- `new`: not in the ledger (a new claim, not new evidence about one already there), and worth it. Create its story
+  folder (entry.json, narrative.md). Add `links` to earlier stories only where one of its sources says it builds on,
+  confirms or disputes them. Check the facts yourself: open the primary source, and don't copy a candidate's score
+  or claim without checking it. `found_by` lists every engine that found it.
 - `update`: already in the ledger (check ledger/INDEX.md and grep). Add the engine to `found_by`, and add anything
   new: facts, sources, a change of verification, all recorded in history and the narrative.
 - `duplicate`: the same story as another candidate today; merge into that one.

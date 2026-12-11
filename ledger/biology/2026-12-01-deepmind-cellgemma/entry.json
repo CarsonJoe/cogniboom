@@ -10,13 +10,6 @@
   "verification": "documented",
   "readiness": "available",
   "ai_role": "major",
-  "parent": null,
-  "related": [
-    {
-      "id": "2026-12-10-alphafold-kinome-cell-signaling",
-      "rel": "same_topic"
-    }
-  ],
   "found_by": [
     "claude"
   ],

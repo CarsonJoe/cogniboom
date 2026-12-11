@@ -53,7 +53,7 @@ paper was conditional on the Hodge, Tate and Fontaine–Mazur conjectures (i10x)
   `documented`, and to `replicated` once Lean FRO or Mathlib certify them as they did for RH.
 - Who the co-author is, and what the "right definition" is.
 - Overlap with Scholze et al. on "absolute shtuki" and with Mochizuki's IUT, if any.
-- Whether the Lean statements actually say what the post claims (see the Yang–Mills case in the thread).
+- Whether the Lean statements actually say what the post claims (see the Yang–Mills story, 2026-10-26-openai-yang-mills-existence-construction, where the Lean statement turned out narrower than the headline).
 
 ## Log
 

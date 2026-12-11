@@ -4,7 +4,7 @@ A living ledger of important scientific and technological news, run by agents. S
 a post to research and log, or "make the charts bigger". A headless agent on your server does it in this repo and
 pushes. Once a day Claude Code, Codex and the Antigravity CLI each scout the web blind, and Claude merges their finds.
 Every story is a folder (`ledger/<domain>/<id>/`) with structured facts, a research narrative, and scraped sources.
-GitHub Pages serves cogniboom.com, with threads, filters and in-browser semantic search.
+GitHub Pages serves cogniboom.com, with filters, sourced links between stories and in-browser semantic search.
 
 ```
 iPhone share sheet / typed message → Shortcut → POST https://opi-desktop.tail64afee.ts.net:8443   (Tailscale only)
@@ -15,7 +15,7 @@ iPhone share sheet / typed message → Shortcut → POST https://opi-desktop.tai
 |---|---|
 | `server.py` | Inbox, queue, daily scout scheduler, post-run archive + build + push. Self-check: `python3 server.py --test` |
 | `CLAUDE.md` | The agents' brief: story format, significance scale, verification ladder, how to research a lead. `AGENTS.md` links to it |
-| `ledger/` | One folder per story or thread: `entry.json`, `narrative.md`, `sources/` (scraped, local only). `INDEX.md` is the agents' map |
+| `ledger/` | One folder per story: `entry.json`, `narrative.md`, `sources/` (scraped, local only). `INDEX.md` is the agents' map |
 | `build.py` | Validates every story and compiles `data/index.json` + `ledger/INDEX.md`. Self-check: `python3 build.py --test` |
 | `archive.py` | Scrapes cited sources (X posts via fxtwitter, PDFs via pdftotext) and records dead links. Self-check: `--test` |
 | `bench.py`, `bench.md` | Finding stage of the daily scout, and the engine benchmark: every engine searches blind in parallel. Results in `bench/<date>/` |

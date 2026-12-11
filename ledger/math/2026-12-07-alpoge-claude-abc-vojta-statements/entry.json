@@ -10,13 +10,6 @@
   "verification": "claim",
   "readiness": "research",
   "ai_role": "major",
-  "parent": "thread-ai-frontier-math",
-  "related": [
-    {
-      "id": "2026-11-20-ai-riemann-hypothesis-lean-proof",
-      "rel": "follows_up"
-    }
-  ],
   "found_by": [
     "owner"
   ],

@@ -10,8 +10,6 @@
   "verification": "claim",
   "readiness": null,
   "ai_role": "major",
-  "parent": null,
-  "related": [],
   "found_by": [
     "owner"
   ],

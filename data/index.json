@@ -11,8 +11,6 @@
   "verification": "claim",
   "readiness": null,
   "ai_role": "major",
-  "parent": null,
-  "related": [],
   "found_by": [
    "owner"
   ],
@@ -62,13 +60,6 @@
   "verification": "documented",
   "readiness": "available",
   "ai_role": "major",
-  "parent": null,
-  "related": [
-   {
-    "id": "2026-12-01-deepmind-cellgemma",
-    "rel": "same_topic"
-   }
-  ],
   "found_by": [
    "agy"
   ],
@@ -115,8 +106,6 @@
   "verification": "reviewed",
   "readiness": "available",
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
    "agy"
   ],
@@ -153,8 +142,6 @@
   "verification": "documented",
   "readiness": "research",
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
    "claude"
   ],
@@ -191,8 +178,6 @@
   "verification": "corroborated",
   "readiness": null,
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
    "claude"
   ],
@@ -229,8 +214,6 @@
   "verification": "claim",
   "readiness": "prototype",
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
    "claude"
   ],
@@ -267,8 +250,6 @@
   "verification": "corroborated",
   "readiness": "research",
   "ai_role": "autonomous",
-  "parent": null,
-  "related": [],
   "found_by": [
    "owner"
   ],
@@ -329,8 +310,6 @@
   "verification": "reviewed",
   "readiness": "research",
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
    "agy"
   ],
@@ -367,13 +346,6 @@
   "verification": "claim",
   "readiness": "research",
   "ai_role": "major",
-  "parent": "thread-ai-frontier-math",
-  "related": [
-   {
-    "id": "2026-11-20-ai-riemann-hypothesis-lean-proof",
-    "rel": "follows_up"
-   }
-  ],
   "found_by": [
    "owner"
   ],
@@ -450,8 +422,6 @@
   "verification": "reviewed",
   "readiness": "research",
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
    "agy"
   ],
@@ -496,8 +466,6 @@
   "verification": "documented",
   "readiness": null,
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
    "claude",
    "agy"
@@ -584,13 +552,6 @@
   "verification": "replicated",
   "readiness": "research",
   "ai_role": "autonomous",
-  "parent": "thread-ai-frontier-math",
-  "related": [
-   {
-    "id": "2026-12-02-claude-invariant-subspace-problem-hilbert",
-    "rel": "same_topic"
-   }
-  ],
   "found_by": [
    "claude",
    "agy"
@@ -677,8 +638,6 @@
   "verification": "reviewed",
   "readiness": "available",
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
    "claude"
   ],
@@ -723,8 +682,6 @@
   "verification": "reviewed",
   "readiness": "research",
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
    "codex"
   ],
@@ -761,13 +718,6 @@
   "verification": "corroborated",
   "readiness": "research",
   "ai_role": "major",
-  "parent": "thread-post-quantum-transition",
-  "related": [
-   {
-    "id": "2026-11-30-anthropic-claude-quantum-lattice-algorithms",
-    "rel": "same_topic"
-   }
-  ],
   "found_by": [
    "agy",
    "codex"
@@ -838,17 +788,6 @@
   "verification": "replicated",
   "readiness": "research",
   "ai_role": "autonomous",
-  "parent": "thread-ai-frontier-math",
-  "related": [
-   {
-    "id": "2026-12-04-ai-exotic-four-spheres-smooth-poincare",
-    "rel": "same_topic"
-   },
-   {
-    "id": "2026-11-30-anthropic-claude-quantum-lattice-algorithms",
-    "rel": "same_topic"
-   }
-  ],
   "found_by": [
    "agy"
   ],
@@ -893,8 +832,6 @@
   "verification": "reviewed",
   "readiness": "research",
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
    "agy"
   ],
@@ -939,8 +876,6 @@
   "verification": "reviewed",
   "readiness": "research",
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
    "codex"
   ],
@@ -985,8 +920,6 @@
   "verification": "documented",
   "readiness": "available",
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
    "agy",
    "codex"
@@ -1031,29 +964,6 @@
   "path": "ledger/space/2026-12-02-esa-gaia-data-release-4"
  },
  {
-  "date": "2026-12-02",
-  "domain": "Computing",
-  "parent": null,
-  "related": [],
-  "found_by": [
-   "claude"
-  ],
-  "logged": "2026-12-10",
-  "updated": "2026-12-10",
-  "history": [
-   {
-    "date": "2026-12-10",
-    "change": "logged",
-    "note": "thread created during migration"
-   }
-  ],
-  "id": "thread-post-quantum-transition",
-  "kind": "thread",
-  "title": "The post-quantum cryptography transition",
-  "summary": "AI-found weaknesses in classical cryptography pushed the U.S. government and major tech companies to accelerate the move to NIST's post-quantum standards.",
-  "path": "ledger/threads/thread-post-quantum-transition"
- },
- {
   "id": "2026-12-01-deepmind-cellgemma",
   "kind": "release",
   "title": "Google DeepMind releases CellGemma, an open model predicting cell responses to perturbations",
@@ -1065,13 +975,6 @@
   "verification": "documented",
   "readiness": "available",
   "ai_role": "major",
-  "parent": null,
-  "related": [
-   {
-    "id": "2026-12-10-alphafold-kinome-cell-signaling",
-    "rel": "same_topic"
-   }
-  ],
   "found_by": [
    "claude"
   ],
@@ -1116,8 +1019,6 @@
   "verification": "documented",
   "readiness": "prototype",
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
    "claude"
   ],
@@ -1154,17 +1055,6 @@
   "verification": "replicated",
   "readiness": "research",
   "ai_role": "autonomous",
-  "parent": "thread-ai-frontier-math",
-  "related": [
-   {
-    "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
-    "rel": "same_topic"
-   },
-   {
-    "id": "2026-12-02-claude-invariant-subspace-problem-hilbert",
-    "rel": "same_topic"
-   }
-  ],
   "found_by": [
    "agy"
   ],
@@ -1226,8 +1116,6 @@
   "verification": "reviewed",
   "readiness": "prototype",
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
    "agy"
   ],
@@ -1269,17 +1157,6 @@
   "verification": "replicated",
   "readiness": "research",
   "ai_role": "autonomous",
-  "parent": "thread-ai-frontier-math",
-  "related": [
-   {
-    "id": "2026-10-26-openai-yang-mills-existence-construction",
-    "rel": "same_topic"
-   },
-   {
-    "id": "2026-12-07-alpoge-claude-abc-vojta-statements",
-    "rel": "follows_up"
-   }
-  ],
   "found_by": [
    "claude"
   ],
@@ -1344,13 +1221,6 @@
   "verification": "replicated",
   "readiness": "research",
   "ai_role": "autonomous",
-  "parent": "thread-ai-frontier-math",
-  "related": [
-   {
-    "id": "2026-11-20-ai-riemann-hypothesis-lean-proof",
-    "rel": "same_topic"
-   }
-  ],
   "found_by": [
    "codex"
   ],
@@ -1462,43 +1332,5 @@
    }
   ],
   "path": "ledger/math/2026-10-26-openai-yang-mills-existence-construction"
- },
- {
-  "date": "2026-10-26",
-  "domain": "Math",
-  "parent": null,
-  "related": [],
-  "found_by": [
-   "claude"
-  ],
-  "logged": "2026-12-10",
-  "updated": "2026-12-10",
-  "history": [
-   {
-    "date": "2026-12-10",
-    "change": "logged",
-    "note": "thread created during migration"
-   },
-   {
-    "date": "2026-12-10",
-    "change": "context",
-    "note": "added the invariant subspace problem counterexample (2026-12-02)"
-   },
-   {
-    "date": "2026-12-10",
-    "change": "context",
-    "note": "added OpenAI's Lean construction of 4D Yang–Mills theory (2026-10-26), now the earliest story in the thread"
-   },
-   {
-    "date": "2026-12-10",
-    "change": "context",
-    "note": "added Alpöge's Claude-aided abc/Vojta/effective Mordell claim (2026-12-07), statements only so far"
-   }
-  ],
-  "id": "thread-ai-frontier-math",
-  "kind": "thread",
-  "title": "AI settles frontier mathematics",
-  "summary": "From late October 2026, AI systems from OpenAI and Anthropic produced machine-checked results on problems that had resisted mathematicians for decades. They are a Lean construction of four-dimensional quantum Yang–Mills theory (the existence half of a Millennium problem, without the mass gap), the Riemann hypothesis, the smooth 4D Poincaré conjecture, the invariant subspace problem on Hilbert space, and quasi-polynomial quantum algorithms for structured lattices. On 2026-12-07 Levent Alpöge claimed Claude-aided proofs of the abc conjecture, Vojta's conjecture and effective Mordell, but has released only Lean statements without proofs.",
-  "path": "ledger/threads/thread-ai-frontier-math"
  }
 ]

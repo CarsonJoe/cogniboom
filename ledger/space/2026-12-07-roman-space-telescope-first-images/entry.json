@@ -10,8 +10,6 @@
   "verification": "documented",
   "readiness": null,
   "ai_role": "none",
-  "parent": null,
-  "related": [],
   "found_by": [
     "claude",
     "agy"

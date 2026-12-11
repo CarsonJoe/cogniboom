@@ -10,13 +10,6 @@
   "verification": "documented",
   "readiness": "available",
   "ai_role": "major",
-  "parent": null,
-  "related": [
-    {
-      "id": "2026-12-01-deepmind-cellgemma",
-      "rel": "same_topic"
-    }
-  ],
   "found_by": [
     "agy"
   ],

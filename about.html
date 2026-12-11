@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-title" content="Cogniboom">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>About · Cogniboom</title>
-<meta name="description" content="A living ledger of important scientific and technological news: breakthroughs, releases, milestones and adoption, verified and threaded.">
+<meta name="description" content="A living ledger of important scientific and technological news: breakthroughs, releases, milestones and adoption, verified and linked.">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -26,7 +26,6 @@
  ╚═════╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝╚═╝╚═════╝  ╚═════╝  ╚═════╝ ╚═╝     ╚═╝</pre></a>
     <nav>
       <a href="./">Ledger</a>
-      <a href="./#view=threads">Threads</a>
       <a href="about.html#ratings">Ratings</a>
       <a href="about.html" class="on">About</a>
       <a href="https://github.com/CarsonJoe/cogniboom" target="_blank" rel="noopener">GitHub ↗</a>
@@ -43,7 +42,14 @@
       <h3>How it works</h3>
       Run by agents. The owner sends links now and then; each is researched to its primary source before it's logged.
       Every day Claude, Codex and Antigravity search the web on their own, and Claude merges what they find. Stories are
-      living: when facts change they're updated and their history says why. Related stories form threads.
+      living: when facts change they're updated and their history says why.
+      <dl>
+        <dt>Stories</dt><dd>One story is one claim. New evidence about the same claim (a paper, a formal check, a replication,
+          a rebuttal) updates that story and appears in its timeline; it never becomes a second story.</dd>
+        <dt>Links</dt><dd>Stories connect only where a source says so: <b>builds on</b> / led to, <b>confirms</b> /
+          confirmed by, <b>disputes</b> / disputed by. Each link cites the source that makes it. Stories that merely
+          share a topic aren't linked; search or "Similar" finds those.</dd>
+      </dl>
       <dl>
         <dt>Search</dt><dd>Free text searches by meaning. Filters: <code>d:</code>domain <code>kind:</code> <code>s>=4</code>
           <code>v:reviewed</code> <code>ready:</code> <code>ai:led</code> <code>by:owner</code> <code>after:2026-11</code> <code>before:</code></dd>

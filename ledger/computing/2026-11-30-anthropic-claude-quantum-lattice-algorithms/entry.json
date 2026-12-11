@@ -10,17 +10,6 @@
   "verification": "replicated",
   "readiness": "research",
   "ai_role": "autonomous",
-  "parent": "thread-ai-frontier-math",
-  "related": [
-    {
-      "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
-      "rel": "same_topic"
-    },
-    {
-      "id": "2026-12-02-claude-invariant-subspace-problem-hilbert",
-      "rel": "same_topic"
-    }
-  ],
   "found_by": [
     "agy"
   ],
