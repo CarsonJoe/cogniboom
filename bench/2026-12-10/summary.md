@@ -7,7 +7,7 @@ The first attempt was discarded: claude read the git history, so it saw what was
 |---|---|---|---|
 | candidates | 8 | 7 | 10 |
 | share of all 22 distinct finds | 36% | 32% | 45% |
-| found only by this engine | 5 | 5 | 7 |
+| found only by this engine | 6 | 6 | 7 |
 | domains covered | 7 | 5 | 9 |
 | links that load | 13/15 (2× 403) | 7/9 (403, 203) | 21/22 (1× 429) |
 | outside the date window | 0 | 2 (incl. its #1) | 0 |
