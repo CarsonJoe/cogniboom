@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-08-claude-dwarf-planet-candidate-tess-tno-2",
+  "kind": "capability",
+  "title": "Claude, prompted by a PhD student, runs its own TESS archive search and finds dwarf planet candidate TESS TNO-2",
+  "date": "2026-12-08",
+  "domain": "Space",
+  "summary": "University of Toronto PhD student Nolan Koblischke says Claude Fable 5.2 wrote its own shift-and-stack pipeline, searched public TESS images and, in under five hours, found a bright trans-Neptunian object roughly 700–900 km across. It then recovered the object in ZTF and Pan-STARRS data. An MIT team led by Te Han had found the same object independently with conventional methods (TESS TNO-2, arXiv 2611.18452, 13 Nov). Koblischke's Subaru and INT measurements tightened the orbit about fourfold; Wikipedia reports the provisional designation 2010 WD81.",
+  "significance": 2,
+  "significance_note": "a new large dwarf-planet candidate, comparable to 2017 OF201; the new part is an AI running the whole archival search itself, but human astronomers found the object in parallel",
+  "verification": "corroborated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "parent": null,
+  "related": [],
+  "found_by": [
+    "owner"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Anthropic: Using Claude to find a new dwarf planet candidate in public telescope data",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
+    {
+      "kind": "paper",
+      "label": "Han et al., Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS (arXiv 2611.18452)",
+      "url": "https://arxiv.org/abs/2611.18452"
+    },
+    {
+      "kind": "news",
+      "label": "Wikipedia: 2010 WD81 (TESS TNO-2)",
+      "url": "https://en.wikipedia.org/wiki/TESS_TNO-2"
+    },
+    {
+      "kind": "post",
+      "label": "Anthropic on X",
+      "url": "https://x.com/AnthropicAI/status/2130380794904317956"
+    }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "sent by owner (Anthropic X post); Anthropic write-up, arXiv 2611.18452 and Wikipedia checked"
+    }
+  ]
+}

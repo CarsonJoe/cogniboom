@@ -9,6 +9,7 @@ Threads list their stories indented beneath them. Read this before adding anythi
 - ledger/climate/2026-12-09-copernicus-november-2026-above-2c | 2026-12-09 | discovery | S2 | documented | research | Copernicus: November 2026 is the first month on record above 2°C over pre-industrial
 - ledger/space/2026-12-09-bepicolombo-mio-mpo-separation | 2026-12-09 | milestone | S2 | corroborated | - | BepiColombo's two orbiters separate at Mercury
 - ledger/energy/2026-12-08-energy-singularity-hh70-11339-second-plasma | 2026-12-08 | capability | S2 | claim | prototype | Energy Singularity's HH70 tokamak holds steady-state plasma for 11,339 seconds
+- ledger/space/2026-12-08-claude-dwarf-planet-candidate-tess-tno-2 | 2026-12-08 | capability | S2 | corroborated | research | Claude, prompted by a PhD student, runs its own TESS archive search and finds dwarf planet candidate TESS TNO-2
 - ledger/materials/2026-12-07-copper-ion-lithium-salt-cathodes | 2026-12-07 | discovery | S2 | reviewed | research | Copper-ion implantation turns lithium carbonate and lithium sulfate into battery cathodes
 - ledger/neuroscience/2026-12-07-engineered-t-cells-populate-healthy-brain | 2026-12-07 | discovery | S2 | reviewed | research | Engineered T cells populate the healthy mouse brain and clear Alzheimer's plaques
 - ledger/space/2026-12-07-roman-space-telescope-first-images | 2026-12-07 | milestone | S3 | documented | - | NASA releases first images from the Nancy Grace Roman Space Telescope
