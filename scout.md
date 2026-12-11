@@ -10,7 +10,8 @@ For every candidate, decide one outcome:
 - `update`: already in the ledger (check ledger/INDEX.md and grep). Add the engine to `found_by`, and add anything
   new: facts, sources, a change of verification, all recorded in history and the narrative.
 - `duplicate`: the same story as another candidate today; merge into that one.
-- `rejected`: outside the window, no primary source you can open, wrong, or too minor (below significance 2).
+- `rejected`: no primary source you can open, wrong, or too minor (below significance 2). Outside the date window
+  is not by itself a reason: a story missing from the ledger at significance 3+ goes in whatever its date.
 
 Then write bench/{date}/merge.json: an array of
 `{"engine": ..., "rank": ..., "title": ..., "outcome": ..., "story": "<id or null>", "reason": "<one line>"}`, one per
