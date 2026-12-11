@@ -164,5 +164,8 @@ When the owner sends a link:
 - 2026-12-10: site design is "Q · Graphite" (the owner's mockup): light, Inter + JetBrains Mono + VT323, one accent
   (#C2410C) for AI-led. Fonts are self-hosted in `fonts/` with their licenses. Keep new UI in this language.
   Styles live in `style.css`, shared by `index.html` (ledger, charts) and `about.html` (how it works, ratings).
+- 2026-12-11: personalization is per browser, in localStorage (`cogniboom.seen.v1`: story id → the `updated` it
+  last had when seen), with no accounts or server. A story is seen once it scrolls into view or is opened. It shows
+  "new" if never seen and "updated" if `updated` moved on since. So bump `updated` on any real change, and only then.
 - The site is an installable PWA (`manifest.webmanifest`, `icons/`, `sw.js`). The service worker is network-first,
   so changes show up without bumping anything; it only serves cached copies offline. Check phones (≤760px) too.

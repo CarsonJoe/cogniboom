@@ -71,6 +71,7 @@
 
   <section class="latest">
     <div class="latest-head"><h2 id="listTitle">Latest<small id="count"></small></h2>
+      <span class="newbar" id="newBar"></span>
       <label class="pick"><select data-k="sort" id="fSort" aria-label="Sort">
         <option value="date">Newest</option><option value="sig">Significance</option><option value="updated">Updated</option></select></label></div>
     <span id="status"></span>
@@ -102,7 +103,7 @@ const INVERSE = { builds_on: "led to", confirms: "confirmed by", disputes: "disp
 // Every control is a [data-k] element bound to state[k]. Defaults are left out of the URL.
 const DEFAULTS = { sig: "3", t: "", kind: "", domain: "", v: "", ai: "", by: "", sort: "date", chart: "bars", gm: "n" };
 const FILTERS = ["sig", "t", "kind", "domain", "v", "ai", "by"], FACETS = ["kind", "v", "ai", "by"];
-const state = { q: "", ...DEFAULTS };
+const state = { q: "", unseen: "", ...DEFAULTS };
 const KIND_LABEL = { "": "Stories", "capability,discovery": "Breakthroughs", breakthrough: "Breakthroughs", discovery: "Discoveries",
                      capability: "Capabilities", release: "Releases", milestone: "Milestones", adoption: "Adoption stories", signal: "Signals" };
 // Grid: one value per day on one ramp, 0..1. AI-led share uses the accent, the others ink.
@@ -112,6 +113,53 @@ const GRID = {
   ai: { lo: "0%", hi: "100% AI-led", q: (d) => d.led / d.n },
 };
 const cell = (q) => (state.gm === "ai" ? `hsl(21 85% ${Math.round(90 - 52 * q)}%)` : `hsl(240 5% ${Math.round(84 - 68 * q)}%)`);
+
+// --- what this reader has seen, kept in this browser only ----------------------------------------
+// seen[id] = the story's version (updated date) when it last scrolled into view. `fresh` is fixed at load,
+// so a story keeps its "new" tag for the rest of the visit even after it's been seen.
+const SEEN_KEY = "cogniboom.seen.v1";
+const version = (e) => e.updated || e.date;
+let seen = {}, fresh = new Map(), saveTimer;
+function loadSeen() {
+  let stored = null;
+  try { stored = JSON.parse(localStorage.getItem(SEEN_KEY)); } catch {}
+  const stories = all;
+  if (!stored?.ids) {  // first visit: everything counts as seen, tags start from the next visit
+    seen = Object.fromEntries(stories.map((e) => [e.id, version(e)]));
+  } else {
+    seen = Object.fromEntries(Object.entries(stored.ids).filter(([id]) => byId.has(id)));
+    for (const e of stories) {
+      if (!(e.id in seen)) fresh.set(e.id, "new");
+      else if (seen[e.id] < version(e)) fresh.set(e.id, "updated");
+    }
+  }
+  saveSeen();
+}
+function saveSeen() {
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => {
+    try { localStorage.setItem(SEEN_KEY, JSON.stringify({ ids: seen })); } catch {}
+    const left = [...fresh.keys()].filter((id) => seen[id] !== version(byId.get(id))).length;
+    if (navigator.setAppBadge) (left ? navigator.setAppBadge(left) : navigator.clearAppBadge()).catch(() => {});
+  }, 300);
+}
+const markSeen = (id) => { const e = byId.get(id); if (e && seen[id] !== version(e)) { seen[id] = version(e); saveSeen(); } };
+const seenObserver = "IntersectionObserver" in window && new IntersectionObserver((items) => {
+  for (const it of items) if (it.isIntersecting) { markSeen(it.target.dataset.id); seenObserver.unobserve(it.target); }
+}, { threshold: 0.6 });
+function watchRows() {
+  if (!seenObserver) return;
+  seenObserver.disconnect();
+  document.querySelectorAll("#list .rw").forEach((el) => seenObserver.observe(el));
+}
+function renderNewBar() {
+  const n = [...fresh.values()].filter((v) => v === "new").length, u = fresh.size - n;
+  const parts = [n && `${n} new`, u && `${u} updated`].filter(Boolean).join(" · ");
+  $("newBar").innerHTML = fresh.size || state.unseen
+    ? `<span>${parts ? `${parts} since you last looked` : "Nothing new"}</span>
+       <button data-unseen class="${state.unseen ? "on" : ""}">Unseen only</button>${fresh.size ? `<button data-allseen>Mark all seen</button>` : ""}`
+    : "";
+}
 
 // --- semantic search, entirely in the browser ---------------------------------------------------
 // ponytail: embeds every story on first search; fine for hundreds. Past a few thousand, have build.py
@@ -231,12 +279,15 @@ function row(e, score) {
   const links = [...(e.links || []).map((l) => ({ rel: l.rel.replace("_", " "), id: l.id, src: l.source })), ...(back.get(e.id) || [])]
     .filter((l) => byId.has(l.id));
   const bad = e.verification === "disputed" || e.verification === "retracted";
-  return `<article class="rw" data-id="${esc(e.id)}">
+  const tag = fresh.get(e.id), lastChange = (e.history || []).at(-1);
+  return `<article class="rw${tag ? " fresh" : ""}" data-id="${esc(e.id)}">
     <span class="when"><span class="mono dim" style="font-size:12px">${esc(fmtDay(e.date))}</span>
       <span class="pips" aria-label="significance ${sig} of 5">${[1, 2, 3, 4, 5].map((k) => `<span class="${k <= sig ? "on" : ""}"></span>`).join("")}</span>
       <span class="sig" title="${esc(e.significance_note || "")}">S${sig}</span></span>
     <span class="body">
-      <span class="meta"><span>${esc(e.kind)}</span><span>·</span><span>${esc(String(e.domain).toLowerCase())}</span>
+      <span class="meta">${tag === "new" ? `<span class="tag">new</span>` : ""}
+        ${tag === "updated" ? `<span class="tag upd" title="${esc(lastChange ? `${lastChange.date} · ${lastChange.change}: ${lastChange.note || ""}` : "")}">updated</span>` : ""}
+        <span>${esc(e.kind)}</span><span>·</span><span>${esc(String(e.domain).toLowerCase())}</span>
         ${AI_LED.has(e.ai_role) ? `<span class="ai">AI-led</span>` : ""}
         ${links.length ? `<span>${links.length} ${links.length === 1 ? "link" : "links"}</span>` : ""}
         ${score != null ? `<span class="mono">match ${score.toFixed(2)}</span>` : ""}</span>
@@ -311,16 +362,18 @@ async function render() {
   const hidden = stories.length - shown.length, custom = FILTERS.some((k) => state[k] !== DEFAULTS[k]) || state.q;
   $("fSummaryM").innerHTML = $("fSummary").innerHTML = `${shown.length} of ${stories.length} stories${hidden ? ` · ${hidden} hidden by filters` : ""}${custom ? `<button id="fReset">Reset</button>` : ""}`;
 
+  renderNewBar();
+  const listOk = state.unseen ? (e) => ok(e) && fresh.has(e.id) : ok;
   $("listTitle").firstChild.textContent = f.text || f.sim ? "Results" : "Latest";
   $("fSort").disabled = !!(f.text || f.sim);  // search results rank by relevance
   const key = { date: (e) => e.date, sig: (e) => `${e.significance || 0}${e.date}`, updated: (e) => e.updated || e.date }[state.sort] ?? ((e) => e.date);
-  let ranked = shown.map((e) => ({ e, score: null })).sort((a, b) => key(b.e).localeCompare(key(a.e)));
+  let ranked = shown.filter(listOk).map((e) => ({ e, score: null })).sort((a, b) => key(b.e).localeCompare(key(a.e)));
   if (f.sim || f.text) {
     if (!vecs && !modelFailed) ensureModel().then(() => run === seq && render());  // keyword results until it loads
     const v = vecs && (f.sim ? vecs.get(f.sim) : await queryVec(f.text));
     if (run !== seq) return;
     if (v) {
-      ranked = shown.filter((e) => e.id !== f.sim)
+      ranked = shown.filter(listOk).filter((e) => e.id !== f.sim)
         .map((e) => ({ e, score: dot(v, vecs.get(e.id)) + (f.text ? 0.1 * keywordHits(e, f.text) : 0) }))
         .filter((x) => x.score > 0.2).sort((a, b) => b.score - a.score);
     } else if (f.text) {
@@ -329,7 +382,8 @@ async function render() {
   }
   $("count").textContent = `${ranked.length} ${ranked.length === 1 ? "story" : "stories"}`;
   $("list").innerHTML = ranked.length ? ranked.map((x) => row(x.e, x.score)).join("")
-    : `<p class="empty">No stories match. ${hidden ? "Try lowering the significance filter or pressing Reset." : ""}</p>`;
+    : `<p class="empty">${state.unseen ? "You're all caught up." : `No stories match. ${hidden ? "Try lowering the significance filter or pressing Reset." : ""}`}</p>`;
+  watchRows();
 }
 
 async function toggleMore(btn, key, make) {
@@ -347,15 +401,23 @@ $("list").addEventListener("click", (ev) => {
     return `<pre class="narrative">${esc(r.ok ? await r.text() : "No narrative yet.")}</pre>`;
   });
   const rw = ev.target.closest(".rw");
-  if (rw && !ev.target.closest(".detail")) rw.classList.toggle("open");
+  if (rw && !ev.target.closest(".detail")) { rw.classList.toggle("open"); markSeen(rw.dataset.id); }
 });
 document.addEventListener("change", (ev) => {
   const k = ev.target.dataset.k;
   if (k) { state[k] = ev.target.value; syncControls(); render(); }
 });
+$("newBar").addEventListener("click", (ev) => {
+  const b = ev.target.closest("button");
+  if (b?.dataset.unseen != null) { state.unseen = state.unseen ? "" : "1"; render(); }
+  else if (b?.dataset.allseen != null) {
+    for (const id of fresh.keys()) markSeen(id);
+    fresh.clear(); state.unseen = ""; render();
+  }
+});
 function resetFilters() {
   for (const k of FILTERS) state[k] = DEFAULTS[k];
-  state.q = ""; syncControls(); render();
+  state.q = ""; state.unseen = ""; syncControls(); render();
 }
 document.addEventListener("click", (ev) => {
   if (!$("facets").hidden && !ev.target.closest("#filters")) toggleFacets(false);  // click outside closes the popover
@@ -385,6 +447,7 @@ fetch("data/index.json", { cache: "no-store" }).then((r) => r.json()).then((d) =
   all = d.filter((e) => e && /^\d{4}-\d{2}-\d{2}$/.test(e.date));
   byId = new Map(all.map((e) => [e.id, e]));
   for (const e of all) for (const l of e.links || []) back.set(l.id, [...(back.get(l.id) || []), { rel: INVERSE[l.rel] ?? l.rel, id: e.id, src: l.source }]);
+  loadSeen();
   syncControls();
   render();
 });
