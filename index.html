@@ -42,7 +42,7 @@
   .stats .v { font-family: var(--pixel); font-size: 34px; line-height: 1.15; }
 
   .card { border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
-  .chart { margin-top: 28px; padding: 24px 24px 20px; overflow-x: auto; }
+  .chart { margin-top: 20px; padding: 24px 24px 20px; overflow-x: auto; }
   .chart-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; margin-bottom: 20px; }
   .chart-head b { font-size: 15px; font-weight: 600; }
   .legend { display: flex; gap: 16px; font-size: 12px; color: var(--dim); }
@@ -55,7 +55,7 @@
   .bars .nil { height: 2px; background: var(--faint); }
   .axis { display: flex; justify-content: space-between; margin-top: 10px; font-family: var(--mono); font-size: 11px; color: var(--dim); min-width: 620px; }
 
-  .doms { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); overflow: hidden; }
+  .doms { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); overflow: hidden; }
   .doms > div { padding: 16px 18px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 0 -1px -1px 0; }
   .doms .h { display: flex; justify-content: space-between; font-size: 13px; }
   .doms .h span:first-child { font-weight: 500; }
@@ -68,9 +68,19 @@
   .latest-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
   h2 { margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
   h2 small { font-size: 13px; font-weight: 400; color: var(--dim); letter-spacing: 0; margin-left: 10px; }
-  .pills { display: flex; gap: 6px; font-size: 13px; }
-  .pills button { font: inherit; color: var(--ink); background: none; border: 1px solid var(--line); padding: 4px 12px; border-radius: 999px; cursor: pointer; }
-  .pills button.on { background: var(--ink); border-color: var(--ink); color: var(--page); }
+  .filters { position: sticky; top: 0; z-index: 5; margin-top: 24px; padding: 12px 0; background: var(--page);
+             display: flex; flex-wrap: wrap; gap: 8px; align-items: center; border-bottom: 1px solid var(--line); }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; background: var(--card); overflow: hidden; }
+  .seg button { font: 500 12px var(--mono); color: var(--dim); background: none; border: 0; border-left: 1px solid var(--line); padding: 7px 11px; cursor: pointer; }
+  .seg button:first-child { border-left: 0; }
+  .seg button.on { background: var(--ink); color: var(--page); }
+  .filters select { font: 13px var(--sans); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px;
+                    padding: 6px 28px 6px 10px; cursor: pointer; appearance: none;
+                    background-image: linear-gradient(45deg, transparent 50%, var(--dim) 50%), linear-gradient(135deg, var(--dim) 50%, transparent 50%);
+                    background-position: calc(100% - 14px) 50%, calc(100% - 10px) 50%; background-size: 4px 4px; background-repeat: no-repeat; }
+  .filters select.set, .seg.set { border-color: var(--ink); }
+  .filters .summary { margin-left: auto; font-size: 12px; color: var(--dim); }
+  .filters .summary button { font: inherit; color: var(--ink); background: none; border: 0; padding: 0; margin-left: 8px; cursor: pointer; border-bottom: 1px solid var(--line); }
 
   .rw { display: grid; grid-template-columns: 96px minmax(0, 1fr) 200px; gap: 24px; padding: 22px 12px; border-bottom: 1px solid var(--line); cursor: pointer; }
   .rw:hover, .rw.open { background: var(--card); }
@@ -124,6 +134,8 @@
     .kids { margin-left: 8px; }
     .doms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .bars, .axis { min-width: 0; }
+    .filters { position: static; }
+    .filters .summary { margin-left: 0; }
     .bars { gap: 2px; }
     .doms > div { padding: 12px 14px; }
   }
@@ -155,6 +167,24 @@
     <div class="stats" id="stats"></div>
   </section>
 
+  <section class="filters" id="filters" aria-label="Filters for the charts and the list">
+    <span class="seg" id="fSig" role="group" aria-label="Minimum significance">
+      <button data-v="0">All</button><button data-v="2">S2+</button><button data-v="3">S3+</button><button data-v="4">S4+</button><button data-v="5">S5</button></span>
+    <select id="fKind" aria-label="Kind">
+      <option value="">All kinds</option><option value="breakthrough">Breakthroughs</option><option value="discovery">Discoveries</option>
+      <option value="capability">Capabilities</option><option value="release">Releases</option><option value="milestone">Milestones</option>
+      <option value="adoption">Adoption</option><option value="signal">Signals</option></select>
+    <select id="fDomain" aria-label="Domain"><option value="">All domains</option></select>
+    <select id="fV" aria-label="Verification">
+      <option value="">Any verification</option><option value="corroborated">Corroborated+</option><option value="documented">Documented+</option>
+      <option value="reviewed">Reviewed+</option><option value="replicated">Replicated</option><option value="disputed">Disputed</option></select>
+    <select id="fAi" aria-label="AI role">
+      <option value="">Any AI role</option><option value="led">AI-led</option><option value="tool">AI as a tool</option><option value="none">No AI</option></select>
+    <select id="fBy" aria-label="Found by">
+      <option value="">Found by anyone</option><option value="owner">Owner's picks</option><option value="scout">Scouts only</option></select>
+    <span class="summary" id="fSummary"></span>
+  </section>
+
   <section class="card chart">
     <div class="chart-head"><b id="chartTitle">Breakthroughs per week</b>
       <span class="legend"><span><i style="background:var(--accent)"></i>AI-led</span><span><i style="background:var(--other)"></i>Other</span></span></div>
@@ -166,10 +196,7 @@
   <p class="note" id="domNote">By domain · 16 weeks, same scale · sorted by change, last 8 weeks vs the 8 before</p>
 
   <section class="latest">
-    <div class="latest-head"><h2 id="listTitle">Latest<small id="count"></small></h2>
-      <span class="pills" id="pills">
-        <button data-pill="" class="on">All</button><button data-pill="breakthroughs">Breakthroughs</button><button data-pill="ai:led">AI-led</button>
-      </span></div>
+    <div class="latest-head"><h2 id="listTitle">Latest<small id="count"></small></h2></div>
     <span id="status"></span>
     <div id="list"></div>
   </section>
@@ -216,7 +243,12 @@ const fmtDay = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { d
 const fmtMonth = (t, year) => new Date(t).toLocaleDateString("en-GB", { month: "short", ...(year && { year: "numeric" }), timeZone: "UTC" });
 const docText = (e) => `${e.title}. ${e.summary} ${e.kind} ${e.domain}`;
 
-let all = [], byId = new Map(), kids = new Map(), view = "ledger", pill = "";
+let all = [], byId = new Map(), kids = new Map(), view = "ledger";
+// Filter controls; each maps to a search key. Defaults are left out of the URL.
+const CONTROLS = { sig: ["fSig", "3"], kind: ["fKind", ""], domain: ["fDomain", ""], v: ["fV", ""], ai: ["fAi", ""], by: ["fBy", ""] };
+const state = { q: "", ...Object.fromEntries(Object.entries(CONTROLS).map(([k, [, d]]) => [k, d])) };
+const KIND_LABEL = { "": "Stories", breakthrough: "Breakthroughs", discovery: "Discoveries", capability: "Capabilities", release: "Releases",
+                     milestone: "Milestones", adoption: "Adoption stories", signal: "Signals" };
 
 // --- semantic search, entirely in the browser ---------------------------------------------------
 // ponytail: embeds every story on first search; fine for hundreds. Past a few thousand, have build.py
@@ -256,10 +288,8 @@ function counts(list, ws, filter = () => true) {
   return v;
 }
 
-function renderCharts(stories, f) {
-  // Without a kind: filter the charts count breakthroughs only, so launches and statements don't read as science.
-  const list = f.kind ? stories : stories.filter((e) => BREAKTHROUGH.has(e.kind));
-  $("chartTitle").textContent = f.kind ? `${f.kind[0].toUpperCase() + f.kind.slice(1)} stories per week` : "Breakthroughs per week";
+function renderCharts(list, f) {
+  $("chartTitle").textContent = `${KIND_LABEL[f.kind] ?? "Stories"} per week${f.sig > 1 ? ` · S${f.sig}${f.sig < 5 ? "+" : ""}` : ""}`;
 
   const ws = weeks(WEEKS), ai = counts(list, ws, (e) => AI_LED.has(e.ai_role)), ot = counts(list, ws, (e) => !AI_LED.has(e.ai_role));
   const max = Math.max(1, ...ws.map((_, i) => ai[i] + ot[i])), px = (v) => Math.round((v / max) * 156);
@@ -276,7 +306,7 @@ function renderCharts(stories, f) {
   $("stats").innerHTML = `
     <div><div class="l">This week</div><div class="v">${thisWeek}</div></div>
     <div><div class="l">AI-led, 30 days</div><div class="v" style="color:var(--accent)">${share}%</div></div>
-    <div><div class="l">Domains</div><div class="v">${new Set(stories.map((e) => e.domain)).size}</div></div>`;
+    <div><div class="l">Domains</div><div class="v">${new Set(list.map((e) => e.domain)).size}</div></div>`;
 
   const dws = weeks(DOM_WEEKS);
   const doms = [...new Set(list.map((e) => e.domain))].map((d) => {
@@ -329,30 +359,56 @@ function row(e, score) {
 
 // Latest activity in a subtree, so threads with fresh news float up.
 const activity = (e) => [e.updated || e.date, e.date, ...(kids.get(e.id) || []).map(activity)].sort().pop();
-function threadBlock(t) {
-  const sub = (kids.get(t.id) || []).slice().sort((a, b) => activity(b).localeCompare(activity(a)));
+// A thread shows only its stories that pass the filters; a thread with none is hidden.
+const visible = (e, ok) => (e.kind === "thread" ? (kids.get(e.id) || []).some((k) => visible(k, ok)) : ok(e));
+function threadBlock(t, ok) {
+  const sub = (kids.get(t.id) || []).filter((e) => visible(e, ok)).sort((a, b) => activity(b).localeCompare(activity(a)));
   return `<div class="thread-head" data-id="${esc(t.id)}"><span class="meta">thread · ${sub.length} ${sub.length === 1 ? "story" : "stories"} · updated ${esc(fmtDay(activity(t)))}</span>
       <div class="title">${esc(t.title)}</div><div class="tldr">${esc(t.summary)}</div></div>
-    <div class="kids">${sub.map((e) => (e.kind === "thread" ? threadBlock(e) : row(e))).join("")}</div>`;
+    <div class="kids">${sub.map((e) => (e.kind === "thread" ? threadBlock(e, ok) : row(e))).join("")}</div>`;
 }
 
 let seq = 0;
-async function render() {
-  const run = ++seq, typed = $("q").value.trim();
-  const q = [typed, pill === "breakthroughs" ? "" : pill].filter(Boolean).join(" ");
-  history.replaceState(null, "", typed ? "#q=" + encodeURIComponent(typed) : location.pathname);
-  const f = parse(q), stories = all.filter((e) => e.kind !== "thread");
-  const shown = stories.filter((e) => matches(e, f) && (pill !== "breakthroughs" || BREAKTHROUGH.has(e.kind)));
-  renderCharts(stories.filter((e) => matches(e, f)), f);
+function readHash() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  for (const k of Object.keys(state)) if (h.has(k)) state[k] = h.get(k);
+}
+function writeHash() {
+  const h = new URLSearchParams();
+  for (const [k, v] of Object.entries(state)) if (v !== (CONTROLS[k]?.[1] ?? "")) h.set(k, v);
+  history.replaceState(null, "", h.size ? "#" + h : location.pathname);
+}
+function syncControls() {
+  for (const [k, [id, d]] of Object.entries(CONTROLS)) {
+    const el = $(id), set = state[k] !== d;
+    if (el.tagName === "SELECT") el.value = state[k];
+    else el.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === state[k]));
+    el.classList.toggle("set", set);
+  }
+  $("q").value = state.q;
+}
 
-  if (view === "threads" && !typed) {
-    const top = (kids.get(null) || []).filter((e) => e.kind === "thread").sort((a, b) => activity(b).localeCompare(activity(a)));
+async function render() {
+  const run = ++seq;
+  state.q = $("q").value.trim();
+  writeHash();
+  // Controls first, then anything typed (typed keys win), e.g. control S3+ but typed "s:5".
+  const f = { ...Object.fromEntries(Object.entries(CONTROLS).map(([k]) => [k, k === "sig" ? +state[k] || 0 : state[k]]).filter(([, v]) => v)),
+              ...Object.fromEntries(Object.entries(parse(state.q)).filter(([, v]) => v !== "")) };
+  const stories = all.filter((e) => e.kind !== "thread"), ok = (e) => matches(e, f);
+  const shown = stories.filter(ok);
+  renderCharts(shown, f);
+  const hidden = stories.length - shown.length, custom = Object.entries(CONTROLS).some(([k, [, d]]) => state[k] !== d) || state.q;
+  $("fSummary").innerHTML = `${shown.length} of ${stories.length} stories${hidden ? ` · ${hidden} hidden by filters` : ""}${custom ? `<button id="fReset">Reset</button>` : ""}`;
+
+  if (view === "threads" && !f.text && !f.sim) {
+    const top = (kids.get(null) || []).filter((e) => e.kind === "thread" && visible(e, ok)).sort((a, b) => activity(b).localeCompare(activity(a)));
     $("listTitle").firstChild.textContent = "Threads";
     $("count").textContent = `${top.length} threads`;
-    $("list").innerHTML = top.map(threadBlock).join("") || `<p class="empty">No threads yet.</p>`;
+    $("list").innerHTML = top.map((t) => threadBlock(t, ok)).join("") || `<p class="empty">No threads with stories matching these filters.</p>`;
     return;
   }
-  $("listTitle").firstChild.textContent = typed ? "Results" : "Latest";
+  $("listTitle").firstChild.textContent = f.text || f.sim ? "Results" : "Latest";
   let ranked = shown.map((e) => ({ e, score: null })).sort((a, b) => b.e.date.localeCompare(a.e.date));
   if (f.sim || f.text) {
     if (!vecs && !modelFailed) ensureModel().then(() => run === seq && render());  // keyword results until it loads
@@ -366,8 +422,9 @@ async function render() {
       ranked = ranked.filter((x) => keywordHits(x.e, f.text));
     }
   }
-  $("count").textContent = `${ranked.length} of ${stories.length}`;
-  $("list").innerHTML = ranked.length ? ranked.map((x) => row(x.e, x.score)).join("") : `<p class="empty">No matching stories.</p>`;
+  $("count").textContent = `${ranked.length} ${ranked.length === 1 ? "story" : "stories"}`;
+  $("list").innerHTML = ranked.length ? ranked.map((x) => row(x.e, x.score)).join("")
+    : `<p class="empty">No stories match. ${hidden ? "Try lowering the significance filter or pressing Reset." : ""}</p>`;
 }
 
 async function toggleMore(btn, key, make) {
@@ -396,22 +453,28 @@ document.querySelector("nav").addEventListener("click", (ev) => {
   ev.preventDefault();
   view = a.dataset.view; setNav(); render();
 });
-$("pills").addEventListener("click", (ev) => {
+$("filters").addEventListener("change", (ev) => {
+  const k = Object.keys(CONTROLS).find((k) => CONTROLS[k][0] === ev.target.id);
+  if (k) { state[k] = ev.target.value; syncControls(); render(); }
+});
+$("filters").addEventListener("click", (ev) => {
   const b = ev.target.closest("button");
-  if (!b) return;
-  pill = b.dataset.pill; view = "ledger"; setNav();
-  document.querySelectorAll("#pills button").forEach((x) => x.classList.toggle("on", x === b));
-  render();
+  if (b?.id === "fReset") {
+    for (const [k, [, d]] of Object.entries(CONTROLS)) state[k] = d;
+    state.q = ""; syncControls(); render();
+  } else if (b?.dataset.v != null) { state.sig = b.dataset.v; syncControls(); render(); }
 });
 let timer;
 $("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 200); });
 addEventListener("keydown", (ev) => { if (ev.key === "/" && document.activeElement !== $("q")) { ev.preventDefault(); $("q").focus(); } });
 
-$("q").value = decodeURIComponent((location.hash.match(/^#q=(.*)$/) || [])[1] || "");
+readHash();
 fetch("data/index.json", { cache: "no-store" }).then((r) => r.json()).then((d) => {
   all = d.filter((e) => e && /^\d{4}-\d{2}-\d{2}$/.test(e.date));
   byId = new Map(all.map((e) => [e.id, e]));
   for (const e of all) { const p = byId.has(e.parent) ? e.parent : null; kids.set(p, [...(kids.get(p) || []), e]); }
+  for (const d of [...new Set(all.filter((e) => e.kind !== "thread").map((e) => e.domain))].sort()) $("fDomain").add(new Option(d, d.toLowerCase()));
+  syncControls();
   render();
 });
 </script>

@@ -24,7 +24,7 @@ const atLeast = (v, min) => (LADDER.includes(min) ? LADDER.indexOf(v) >= LADDER.
 export const matches = (e, f) =>
   (!f.id || e.id === f.id) &&
   (!f.domain || String(e.domain).toLowerCase().startsWith(f.domain)) &&
-  (!f.kind || String(e.kind).startsWith(f.kind)) &&
+  (!f.kind || (f.kind.startsWith("breakthrough") ? BREAKTHROUGH.has(e.kind) : String(e.kind).startsWith(f.kind))) &&
   (!f.v || atLeast(e.verification, f.v)) &&
   (!f.ready || String(e.readiness).startsWith(f.ready)) &&
   (!f.ai || (f.ai === "led" ? AI_LED.has(e.ai_role) : e.ai_role === f.ai)) &&

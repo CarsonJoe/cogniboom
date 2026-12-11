@@ -143,6 +143,7 @@ When the owner sends a link:
 - 2026-12-10: replaced the single magnitude score with kind + significance + verification + readiness, and the flat
   event list with story folders. The gut-feel 1–5 scores and the two interim rubrics are gone.
 - Scraped sources stay on the owner's machine (gitignored): the repo is public and the full texts aren't ours to publish.
-- The site's weekly "breakthroughs" chart counts discoveries and capabilities only, unless a `kind:` filter is set.
+- The site has one filter bar (significance, kind, domain, verification, AI role, found by) driving the stats, charts
+  and list together, kept in the URL hash. Default: S3+, all kinds. "Breakthroughs" = discoveries + capabilities.
 - 2026-12-10: site design is "Q · Graphite" (the owner's mockup): light, Inter + JetBrains Mono + VT323, one accent
   (#C2410C) for AI-led. Fonts are self-hosted in `fonts/` with their licenses. Keep new UI in this language.

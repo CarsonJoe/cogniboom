@@ -17,4 +17,5 @@ assert.ok(!matches(e, parse("v:disputed")) && matches({ ...e, verification: "dis
 assert.ok(matches(e, parse("ready:adopted")) && !matches(e, parse("ready:research")));
 assert.ok(!matches(e, parse("s:5")) && !matches(e, parse("by:scout")) && !matches(e, parse("id:b")));
 assert.ok(matches({ ...e, found_by: ["codex"] }, parse("by:scout")));
+assert.ok(matches(e, parse("kind:breakthroughs")) && !matches({ ...e, kind: "release" }, parse("kind:breakthrough")));
 console.log("ok");
