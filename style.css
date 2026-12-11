@@ -41,7 +41,9 @@
   .card-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; margin-bottom: 20px; }
   .card-head b { font-size: 15px; font-weight: 600; }
   .card-head .note { font-size: 12px; color: var(--dim); }
-  .chart-foot { display: flex; white-space: nowrap; justify-content: space-between; align-items: center; gap: 8px 16px; margin-top: 16px; }
+  .chart-foot { display: flex; white-space: nowrap; align-items: center; gap: 12px; margin-top: 16px; }
+  /* a compact dropdown that sits in the key's line; 11px even on phones (iOS may zoom while it is open) */
+  .chart-foot .pick select { height: 24px; font-size: 11px; padding: 0 22px 0 8px; border-radius: 6px; background-position: calc(100% - 11px) 50%, calc(100% - 7px) 50%; }
   .chart { margin-top: 24px; padding: 20px; overflow-x: auto; }
   .legend { display: flex; gap: 16px; min-width: 0; font-size: 12px; color: var(--dim); }
   .legend span { display: flex; align-items: center; gap: 6px; }
