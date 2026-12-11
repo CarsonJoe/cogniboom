@@ -37,11 +37,7 @@
 </header>
 
 <main class="wrap">
-  <section class="hero">
-    <h1>A living ledger of important scientific and technological news.</h1>
-    <div class="stats" id="stats"></div>
-  </section>
-
+  <h1 class="sr-only">A living ledger of important scientific and technological news.</h1>
   <section class="filters" id="filters" aria-label="Filters for the charts and the list">
     <div class="fbar">
       <span class="chips seg" data-k="t" role="group" aria-label="Time window">
@@ -201,14 +197,6 @@ function renderCharts(list, f) {
   }
   $("axis").innerHTML = [0, 1, 2, 3].map((k) => Math.round((k * span) / 4)).map((i) => `<span>${fmtMonth(ws[i], i === 0)}</span>`).join("") + "<span>This week</span>";
   $(grid ? "grid" : "bars").setAttribute("aria-label", `${$("chartTitle").textContent}, last ${span} weeks`);
-
-  const thisWeek = ai[span - 1] + ot[span - 1];
-  const last30 = list.filter((e) => Date.parse(e.date) > Date.now() - 30 * DAY);
-  const share = last30.length ? Math.round((100 * last30.filter((e) => AI_LED.has(e.ai_role)).length) / last30.length) : 0;
-  $("stats").innerHTML = `
-    <div><div class="l">This week</div><div class="v">${thisWeek}</div></div>
-    <div><div class="l">AI-led, 30 days</div><div class="v" style="color:var(--accent)">${share}%</div></div>
-    <div><div class="l">Domains</div><div class="v">${new Set(list.map((e) => e.domain)).size}</div></div>`;
 
 }
 
