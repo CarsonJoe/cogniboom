@@ -1,0 +1,39 @@
+{
+  "id": "2026-11-27-lateral-quantum-dot-infrared-detectors",
+  "kind": "discovery",
+  "title": "Lateral colloidal quantum dot design hits 70% mid-wave infrared efficiency without a light-blocking top electrode",
+  "date": "2026-11-27",
+  "domain": "Materials",
+  "summary": "University of Chicago researchers published in Nature Photonics a lateral photovoltaic architecture for mercury telluride (HgTe) colloidal quantum dot infrared detectors that places asymmetric interdigitated metal electrodes side-by-side instead of in a vertical stack. Removing the top electrode eliminates light blockage and creates optical resonances, achieving 70% external quantum efficiency at a 4 µm mid-wave infrared wavelength with background-limited performance at 160 K and 95% stability retention after seven months. Tuning dot size adapts the same solution-processed layout across short-, mid- and long-wave infrared bands.",
+  "significance": 2,
+  "significance_note": "a strong result leading its subfield (colloidal quantum-dot infrared detectors)",
+  "verification": "reviewed",
+  "readiness": "prototype",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Nature Photonics (DOI: 10.1038/s41566-026-02065-0)",
+      "url": "https://doi.org/10.1038/s41566-026-02065-0"
+    }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "found by agy"
+    },
+    {
+      "date": "2026-12-10",
+      "change": "migrated",
+      "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "2026-11-20-ai-riemann-hypothesis-lean-proof",
+  "kind": "discovery",
+  "title": "Riemann hypothesis proved in Lean with Claude; Lean FRO and Mathlib certify the proof",
+  "date": "2026-11-20",
+  "domain": "Math",
+  "summary": "Levent Alpöge released a roughly 17-million-line Lean library, produced with Anthropic's Claude, proving Mathlib's statement of the Riemann hypothesis and the generalized Riemann hypothesis for Dirichlet L-functions. On 2026-11-21 the Lean FRO and Mathlib Initiative issued a joint statement that both statement and proof check correctly across several independent kernels. A shorter Lean proof followed on 2026-11-25.",
+  "significance": 5,
+  "significance_note": "a Millennium Prize problem, the reference point for a historic discovery",
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "parent": "thread-ai-frontier-math",
+  "related": [],
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Alpöge announcement",
+      "url": "https://alpo.ge/remark.pdf"
+    },
+    {
+      "kind": "primary",
+      "label": "Lean FRO + Mathlib joint statement",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+    },
+    {
+      "kind": "paper",
+      "label": "Sutherland (MIT): verification overview",
+      "url": "https://math.mit.edu/~drew/grh/"
+    },
+    {
+      "kind": "news",
+      "label": "Phys.org / The Conversation",
+      "url": "https://phys.org/news/2026-12-mathematicians-proof-ai-disrupting-centuriesold.html"
+    }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "found by claude"
+    },
+    {
+      "date": "2026-12-10",
+      "change": "migrated",
+      "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+    }
+  ]
+}

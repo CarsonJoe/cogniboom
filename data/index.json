@@ -1,0 +1,468 @@
+[
+ {
+  "id": "2026-12-10-anthropic-risk-report-update-ai-rnd",
+  "kind": "signal",
+  "title": "Anthropic: internal \"Model 7\" pushes automated AI R&D risk from \"low\" to \"uncertain\"",
+  "date": "2026-12-10",
+  "domain": "AI",
+  "summary": "Anthropic updated its August 2026 Risk Report because its current best internal model (\"Model 7\") is substantially more capable than the models that report covered. It moved AI R&D risk from \"low\" to \"uncertain\" and misalignment risk from \"very low\" to \"low\". Anthropic says models do not yet build their successors from scratch, but it has seen cases where a model developed a production-quality improvement on its own from start to finish.",
+  "significance": 3,
+  "significance_note": "a frontier lab formally raising its AI R&D risk level; below a published capability result",
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "major",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "owner"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Anthropic",
+    "url": "https://www.anthropic.com/news/risk-report-updates"
+   },
+   {
+    "kind": "post",
+    "label": "X post",
+    "url": "https://x.com/AnthropicAI/status/2131186019987063040"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by owner"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "migrated",
+    "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   }
+  ],
+  "path": "ledger/ai/2026-12-10-anthropic-risk-report-update-ai-rnd"
+ },
+ {
+  "id": "2026-12-10-alphafold-kinome-cell-signaling",
+  "kind": "release",
+  "title": "Google DeepMind and EMBL-EBI release AlphaFold Kinome, mapping over 150 million kinase signaling links",
+  "date": "2026-12-10",
+  "domain": "Biology",
+  "summary": "Google DeepMind, EMBL-EBI and collaborators at the Francis Crick Institute introduced AlphaFold Kinome, an AlphaFold 3-based model that predicts which protein kinases phosphorylate specific serine and threonine sites using 3D structures of full-length kinases, cofactors and substrates. Previously over 95% of catalogued phosphorylation sites lacked a known upstream kinase; the partners released more than 150 million pre-computed predictions across humans and five model organisms in the AlphaFold Database. In benchmarks the model outperforms wet-lab peptide-specificity screens and sequence-based models, transfers zero-shot across species, and guided in vivo validation of new mitotic substrates in fission yeast.",
+  "significance": 3,
+  "significance_note": "a proteome-scale resource for one field, like the original AlphaFold DB for a narrower problem",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "major",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Preprint: Structure-based prediction of kinase signalling across evolution",
+    "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by agy"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "migrated",
+    "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   }
+  ],
+  "path": "ledger/biology/2026-12-10-alphafold-kinome-cell-signaling"
+ },
+ {
+  "id": "2026-12-07-roman-space-telescope-first-images",
+  "kind": "milestone",
+  "title": "NASA releases first images from the Nancy Grace Roman Space Telescope",
+  "date": "2026-12-07",
+  "domain": "Space",
+  "summary": "NASA unveiled Roman's first images at the AGU meeting: Wide Field Instrument views of the Carina Nebula, Fornax A, Abell 3128, the Large Magellanic Cloud, the Orion Nebula and a 28-field, roughly 10-gigapixel Milky Way core mosaic with about 300 million stars, plus a Coronagraph Instrument movie of Beta Carinae. The telescope launched on 2026-08-30 and starts science operations next month.",
+  "significance": 3,
+  "significance_note": "flagship observatory first light, comparable to JWST's first images",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "NASA: Roman's first images",
+    "url": "https://www.nasa.gov/romanfirstimages/"
+   },
+   {
+    "kind": "primary",
+    "label": "JPL news release",
+    "url": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+   },
+   {
+    "kind": "news",
+    "label": "Phys.org",
+    "url": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by claude"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "migrated",
+    "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   }
+  ],
+  "path": "ledger/space/2026-12-07-roman-space-telescope-first-images"
+ },
+ {
+  "id": "2026-12-04-ai-exotic-four-spheres-smooth-poincare",
+  "kind": "discovery",
+  "title": "AI models from OpenAI and Anthropic independently disprove the smooth 4D Poincaré conjecture",
+  "date": "2026-12-04",
+  "domain": "Math",
+  "summary": "On 2026-12-04 OpenAI posted six manuscripts, attributed to an unreleased internal model, constructing exotic four-spheres via Khovanov homology and nonabelian monopoles, with a Lean proof that a smooth 4-manifold exists that is homeomorphic but not diffeomorphic to S⁴. On 2026-12-07 a separate Lean counterexample produced by Anthropic mathematician Levent Alpöge with an internal Claude model, using a different monopole construction, was posted by Ciprian Manolescu. Andrew Sutherland (MIT) checked both Lean developments with multiple kernels and comparator: both pass.",
+  "significance": 4,
+  "significance_note": "settles a famous open problem of a field (last open case of the Poincaré conjecture); below a Millennium problem",
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "parent": "thread-ai-frontier-math",
+  "related": [],
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI math repo: Dec 4 entry",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   },
+   {
+    "kind": "primary",
+    "label": "Alpöge/Claude Lean counterexample (Manolescu repo)",
+    "url": "https://github.com/manolesc/ExoticFourSphere"
+   },
+   {
+    "kind": "paper",
+    "label": "Sutherland (MIT): independent Lean checks",
+    "url": "https://math.mit.edu/~drew/exotic4sphere/"
+   },
+   {
+    "kind": "news",
+    "label": "DataCamp explainer",
+    "url": "https://www.datacamp.com/blog/4d-poincare-ai"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by claude"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "migrated",
+    "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   }
+  ],
+  "path": "ledger/math/2026-12-04-ai-exotic-four-spheres-smooth-poincare"
+ },
+ {
+  "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
+  "kind": "capability",
+  "title": "Anthropic and OpenAI disclose AI-found weaknesses in classical cryptography as NSA, CISA and major tech firms accelerate post-quantum shift",
+  "date": "2026-12-02",
+  "domain": "AI",
+  "summary": "On 2026-12-02 the NSA, CISA and ONCD alongside nine major technology companies—Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle—urged organizations to accelerate migration to NIST post-quantum cryptography standards. On 2026-12-05 Anthropic and OpenAI jointly disclosed that researchers testing unreleased frontier AI models at both labs had independently uncovered pre-existing mathematical weaknesses in some classical cryptography protecting internet traffic. Both labs reported the findings to the U.S. government and pulled forward their own post-quantum migrations to the first half of 2027, while stating that NIST's post-quantum standards are unaffected.",
+  "significance": 5,
+  "significance_note": "if as stated, weakens cryptography protecting most internet traffic: impact across every industry",
+  "verification": "corroborated",
+  "readiness": "research",
+  "ai_role": "major",
+  "parent": "thread-post-quantum-transition",
+  "related": [
+   {
+    "id": "2026-11-30-anthropic-claude-quantum-lattice-algorithms",
+    "rel": "same_topic"
+   }
+  ],
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "CISA / NSA / ONCD joint statement (Dec 2)",
+    "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by agy"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "migrated",
+    "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   }
+  ],
+  "path": "ledger/ai/2026-12-02-ai-classical-cryptography-weaknesses-pqc"
+ },
+ {
+  "id": "2026-12-02-esa-gaia-data-release-4",
+  "kind": "release",
+  "title": "ESA releases Gaia Data Release 4: 400 TB star map revealing 23 new dormant black holes and thousands of exoplanet candidates",
+  "date": "2026-12-02",
+  "domain": "Space",
+  "summary": "ESA published Gaia Data Release 4 (DR4), the mission's first principal data release, compiling 66 months of observations into 1.5 trillion measurements of 2.8 billion celestial objects—over 400 TB of open data, roughly 40 times larger than DR3. Unlike earlier releases, DR4 includes full time-series astrometry, photometry and spectra, revealing 23 new dormant stellar-mass black holes (bringing Gaia's total to 26, including Gaia BH21 roughly 650 light-years away in a white-dwarf binary and a roughly 37-solar-mass black hole). The catalog also identifies thousands of giant exoplanet candidates, more than 400 million variable stars and stellar motions in nearby galaxies such as Andromeda and the Magellanic Clouds.",
+  "significance": 3,
+  "significance_note": "a major survey data release for one field; below the first Gaia releases that changed astrometry",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "ESA Cosmos: Gaia Data Release 4",
+    "url": "https://www.cosmos.esa.int/web/gaia/data-release-4"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by agy"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "migrated",
+    "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   }
+  ],
+  "path": "ledger/space/2026-12-02-esa-gaia-data-release-4"
+ },
+ {
+  "date": "2026-12-02",
+  "domain": "Computing",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "claude"
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "thread created during migration"
+   }
+  ],
+  "id": "thread-post-quantum-transition",
+  "kind": "thread",
+  "title": "The post-quantum cryptography transition",
+  "summary": "AI-found weaknesses in classical cryptography pushed the U.S. government and major tech companies to accelerate the move to NIST's post-quantum standards.",
+  "path": "ledger/threads/thread-post-quantum-transition"
+ },
+ {
+  "id": "2026-11-30-anthropic-claude-quantum-lattice-algorithms",
+  "kind": "discovery",
+  "title": "Anthropic's Claude discovers and Lean-formalizes galactic quasi-polynomial quantum algorithms for structured lattices",
+  "date": "2026-11-30",
+  "domain": "Computing",
+  "summary": "Anthropic published four papers and a machine-checked Lean 4 formalization on GitHub detailing quasi-polynomial-time quantum algorithms discovered by an internal research instance of Claude. The 283-page lead paper targets structured lattice problems—including integral lattices and small-rank module lattices over power-of-two cyclotomic rings related to Ring-LWE and Module-LWE, the mathematical basis of NIST post-quantum standards ML-KEM and ML-DSA. Both Anthropic and the independent Cryptography Incident Review Group (CIRG) concluded the algorithms are strictly galactic, with asymptotic constants too large to threaten deployed cryptographic parameters.",
+  "significance": 4,
+  "significance_note": "a major asymptotic advance on a central problem of lattice cryptanalysis; galactic, so no practical threat",
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "parent": "thread-ai-frontier-math",
+  "related": [
+   {
+    "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
+    "rel": "same_topic"
+   }
+  ],
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Anthropic formal-math GitHub repo",
+    "url": "https://github.com/anthropics/formal-math/tree/main/lattices/papers"
+   },
+   {
+    "kind": "paper",
+    "label": "Lead paper PDF: Galactic quasi-polynomial quantum algorithms for integral and module lattices",
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by agy"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "migrated",
+    "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   }
+  ],
+  "path": "ledger/computing/2026-11-30-anthropic-claude-quantum-lattice-algorithms"
+ },
+ {
+  "id": "2026-11-27-lateral-quantum-dot-infrared-detectors",
+  "kind": "discovery",
+  "title": "Lateral colloidal quantum dot design hits 70% mid-wave infrared efficiency without a light-blocking top electrode",
+  "date": "2026-11-27",
+  "domain": "Materials",
+  "summary": "University of Chicago researchers published in Nature Photonics a lateral photovoltaic architecture for mercury telluride (HgTe) colloidal quantum dot infrared detectors that places asymmetric interdigitated metal electrodes side-by-side instead of in a vertical stack. Removing the top electrode eliminates light blockage and creates optical resonances, achieving 70% external quantum efficiency at a 4 µm mid-wave infrared wavelength with background-limited performance at 160 K and 95% stability retention after seven months. Tuning dot size adapts the same solution-processed layout across short-, mid- and long-wave infrared bands.",
+  "significance": 2,
+  "significance_note": "a strong result leading its subfield (colloidal quantum-dot infrared detectors)",
+  "verification": "reviewed",
+  "readiness": "prototype",
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Nature Photonics (DOI: 10.1038/s41566-026-02065-0)",
+    "url": "https://doi.org/10.1038/s41566-026-02065-0"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by agy"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "migrated",
+    "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   }
+  ],
+  "path": "ledger/materials/2026-11-27-lateral-quantum-dot-infrared-detectors"
+ },
+ {
+  "id": "2026-11-20-ai-riemann-hypothesis-lean-proof",
+  "kind": "discovery",
+  "title": "Riemann hypothesis proved in Lean with Claude; Lean FRO and Mathlib certify the proof",
+  "date": "2026-11-20",
+  "domain": "Math",
+  "summary": "Levent Alpöge released a roughly 17-million-line Lean library, produced with Anthropic's Claude, proving Mathlib's statement of the Riemann hypothesis and the generalized Riemann hypothesis for Dirichlet L-functions. On 2026-11-21 the Lean FRO and Mathlib Initiative issued a joint statement that both statement and proof check correctly across several independent kernels. A shorter Lean proof followed on 2026-11-25.",
+  "significance": 5,
+  "significance_note": "a Millennium Prize problem, the reference point for a historic discovery",
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "parent": "thread-ai-frontier-math",
+  "related": [],
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Alpöge announcement",
+    "url": "https://alpo.ge/remark.pdf"
+   },
+   {
+    "kind": "primary",
+    "label": "Lean FRO + Mathlib joint statement",
+    "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+   },
+   {
+    "kind": "paper",
+    "label": "Sutherland (MIT): verification overview",
+    "url": "https://math.mit.edu/~drew/grh/"
+   },
+   {
+    "kind": "news",
+    "label": "Phys.org / The Conversation",
+    "url": "https://phys.org/news/2026-12-mathematicians-proof-ai-disrupting-centuriesold.html"
+   }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "found by claude"
+   },
+   {
+    "date": "2026-12-10",
+    "change": "migrated",
+    "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   }
+  ],
+  "path": "ledger/math/2026-11-20-ai-riemann-hypothesis-lean-proof"
+ },
+ {
+  "date": "2026-11-20",
+  "domain": "Math",
+  "parent": null,
+  "related": [],
+  "found_by": [
+   "claude"
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "change": "logged",
+    "note": "thread created during migration"
+   }
+  ],
+  "id": "thread-ai-frontier-math",
+  "kind": "thread",
+  "title": "AI settles frontier mathematics",
+  "summary": "Within three weeks, AI systems from Anthropic and OpenAI produced machine-checked results on problems that had resisted mathematicians for decades: the Riemann hypothesis, the smooth 4D Poincaré conjecture, and quasi-polynomial quantum algorithms for structured lattices.",
+  "path": "ledger/threads/thread-ai-frontier-math"
+ }
+]

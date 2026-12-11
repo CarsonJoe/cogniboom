@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02",
+  "domain": "Computing",
+  "parent": null,
+  "related": [],
+  "found_by": [
+    "claude"
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "thread created during migration"
+    }
+  ],
+  "id": "thread-post-quantum-transition",
+  "kind": "thread",
+  "title": "The post-quantum cryptography transition",
+  "summary": "AI-found weaknesses in classical cryptography pushed the U.S. government and major tech companies to accelerate the move to NIST's post-quantum standards."
+}

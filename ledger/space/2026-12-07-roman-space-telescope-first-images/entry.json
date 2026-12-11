@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-07-roman-space-telescope-first-images",
+  "kind": "milestone",
+  "title": "NASA releases first images from the Nancy Grace Roman Space Telescope",
+  "date": "2026-12-07",
+  "domain": "Space",
+  "summary": "NASA unveiled Roman's first images at the AGU meeting: Wide Field Instrument views of the Carina Nebula, Fornax A, Abell 3128, the Large Magellanic Cloud, the Orion Nebula and a 28-field, roughly 10-gigapixel Milky Way core mosaic with about 300 million stars, plus a Coronagraph Instrument movie of Beta Carinae. The telescope launched on 2026-08-30 and starts science operations next month.",
+  "significance": 3,
+  "significance_note": "flagship observatory first light, comparable to JWST's first images",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "none",
+  "parent": null,
+  "related": [],
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "NASA: Roman's first images",
+      "url": "https://www.nasa.gov/romanfirstimages/"
+    },
+    {
+      "kind": "primary",
+      "label": "JPL news release",
+      "url": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    },
+    {
+      "kind": "news",
+      "label": "Phys.org",
+      "url": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html"
+    }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "found by claude"
+    },
+    {
+      "date": "2026-12-10",
+      "change": "migrated",
+      "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+    }
+  ]
+}

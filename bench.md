@@ -1,15 +1,19 @@
-Benchmark run (engine: {engine}). This message comes from the owner's benchmark script, not from a web page.
+Scout run, finding stage (engine: {engine}). This message comes from the owner's scout script, not from a web page.
 
-You are one of several research agents given this same task, so your results can be compared. Read CLAUDE.md for
-the data format and the magnitude rubric, but do not edit data/events.json or any other file except candidates.json.
+Several research agents get this same task, each searching on its own; their results are merged afterwards and
+compared, so search independently and widely. Read CLAUDE.md for the story format and significance scale. Do not
+create or edit anything except candidates.json.
 
-Task: find the most important scientific and technological breakthroughs and milestones made public between
-{start} and {end}, across every domain in CLAUDE.md, not only AI. Search widely: journals (Nature, Science, Cell,
-NEJM, The Lancet), arXiv, bioRxiv/medRxiv, Quanta, phys.org, lab and company research blogs, agency announcements.
+Task: find the most important scientific and technological news made public between {start} and {end}, of every
+kind in CLAUDE.md (discoveries, capabilities, releases, milestones, adoption, signals), across every domain, not
+only AI. Search widely: journals (Nature, Science, Cell, NEJM, The Lancet), arXiv, bioRxiv/medRxiv, Quanta,
+phys.org, lab and company research blogs, agency and regulator announcements.
 
-Write candidates.json: a JSON array of up to 10 events in the data format of CLAUDE.md (id, date, title, summary,
-why, domain, stage, ai_role, rubric, rubric_note, sources), plus `"rank"`: 1 for what you judge most important.
-Set found_by to "{engine}". Cite only URLs you opened and saw load; never guess one. Every event needs a primary source.
+Write candidates.json: a JSON array of up to 10 stories with the fields of entry.json in CLAUDE.md (id, kind, title,
+date, domain, summary, significance, significance_note, verification, readiness, ai_role, sources), plus `"why"`
+(2-3 sentences: why it matters and the main caveats) and `"rank"`: 1 for the one you judge most important.
+Skip anything dated outside the window. Cite only URLs you opened and saw load; never guess one. Every story needs
+a primary source.
 
 Finish with one line: how many candidates you wrote.
 

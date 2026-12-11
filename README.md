@@ -1,9 +1,10 @@
 # Cogniboom
 
-A personal ledger of major scientific and technological breakthroughs. Send it anything from your phone: a post to
-log, or "make the charts bigger". A headless agent on your server does it in this repo and pushes. Once a day a scout
-agent also searches the web for breakthroughs you didn't send, rotating Claude Code, Codex and the Antigravity CLI.
-GitHub Pages serves the result on cogniboom.com, with in-browser semantic search (transformers.js, no backend).
+A living ledger of important scientific and technological news, run by agents. Send it anything from your phone:
+a post to research and log, or "make the charts bigger". A headless agent on your server does it in this repo and
+pushes. Once a day Claude Code, Codex and the Antigravity CLI each scout the web blind, and Claude merges their finds.
+Every story is a folder (`ledger/<domain>/<id>/`) with structured facts, a research narrative, and scraped sources.
+GitHub Pages serves cogniboom.com, with threads, filters and in-browser semantic search.
 
 ```
 iPhone share sheet / typed message → Shortcut → POST https://opi-desktop.tail64afee.ts.net:8443   (Tailscale only)
@@ -12,10 +13,14 @@ iPhone share sheet / typed message → Shortcut → POST https://opi-desktop.tai
 
 | File | Role |
 |---|---|
-| `server.py` | Inbox, queue and daily scout scheduler. Standard library only. Self-check: `python3 server.py --test` |
-| `scout.md` | The scout runs' prompt |
-| `CLAUDE.md` | The agents' brief, data format and magnitude rubric. `AGENTS.md` links to it for codex |
-| `data/`, `index.html`, `query.js` | Dataset, dashboard, search syntax. Self-check: `node query.test.mjs` |
+| `server.py` | Inbox, queue, daily scout scheduler, post-run archive + build + push. Self-check: `python3 server.py --test` |
+| `CLAUDE.md` | The agents' brief: story format, significance scale, verification ladder, how to research a lead. `AGENTS.md` links to it |
+| `ledger/` | One folder per story or thread: `entry.json`, `narrative.md`, `sources/` (scraped, local only). `INDEX.md` is the agents' map |
+| `build.py` | Validates every story and compiles `data/index.json` + `ledger/INDEX.md`. Self-check: `python3 build.py --test` |
+| `archive.py` | Scrapes cited sources (X posts via fxtwitter, PDFs via pdftotext) and records dead links. Self-check: `--test` |
+| `bench.py`, `bench.md` | Finding stage of the daily scout, and the engine benchmark: every engine searches blind in parallel. Results in `bench/<date>/` |
+| `scout.md` | Merging stage: claude turns the candidates into stories and writes `bench/<date>/merge.json` |
+| `index.html`, `query.js` | The site and its search syntax. Self-check: `node query.test.mjs` |
 
 ## 1. GitHub repo and Pages
 
@@ -43,7 +48,7 @@ python3 server.py --test
 agy                                               # optional: Antigravity CLI, sign in once interactively
 ```
 
-Scouts rotate through whichever of `claude`, `codex` and `agy` are on the service's PATH. To send one message to a
+Every daily scout uses whichever of `claude`, `codex` and `agy` are on the service's PATH (`pdftotext` from poppler for PDFs). To send one message to a
 specific engine: `curl -H 'X-Engine: codex' --data "..." localhost:8787`.
 
 Run it as a user service:

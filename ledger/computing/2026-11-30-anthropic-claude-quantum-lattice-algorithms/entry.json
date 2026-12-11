@@ -1,0 +1,49 @@
+{
+  "id": "2026-11-30-anthropic-claude-quantum-lattice-algorithms",
+  "kind": "discovery",
+  "title": "Anthropic's Claude discovers and Lean-formalizes galactic quasi-polynomial quantum algorithms for structured lattices",
+  "date": "2026-11-30",
+  "domain": "Computing",
+  "summary": "Anthropic published four papers and a machine-checked Lean 4 formalization on GitHub detailing quasi-polynomial-time quantum algorithms discovered by an internal research instance of Claude. The 283-page lead paper targets structured lattice problems—including integral lattices and small-rank module lattices over power-of-two cyclotomic rings related to Ring-LWE and Module-LWE, the mathematical basis of NIST post-quantum standards ML-KEM and ML-DSA. Both Anthropic and the independent Cryptography Incident Review Group (CIRG) concluded the algorithms are strictly galactic, with asymptotic constants too large to threaten deployed cryptographic parameters.",
+  "significance": 4,
+  "significance_note": "a major asymptotic advance on a central problem of lattice cryptanalysis; galactic, so no practical threat",
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "parent": "thread-ai-frontier-math",
+  "related": [
+    {
+      "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
+      "rel": "same_topic"
+    }
+  ],
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Anthropic formal-math GitHub repo",
+      "url": "https://github.com/anthropics/formal-math/tree/main/lattices/papers"
+    },
+    {
+      "kind": "paper",
+      "label": "Lead paper PDF: Galactic quasi-polynomial quantum algorithms for integral and module lattices",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+    }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "found by agy"
+    },
+    {
+      "date": "2026-12-10",
+      "change": "migrated",
+      "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+    }
+  ]
+}

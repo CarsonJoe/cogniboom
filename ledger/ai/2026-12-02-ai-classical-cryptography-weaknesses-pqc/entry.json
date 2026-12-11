@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
+  "kind": "capability",
+  "title": "Anthropic and OpenAI disclose AI-found weaknesses in classical cryptography as NSA, CISA and major tech firms accelerate post-quantum shift",
+  "date": "2026-12-02",
+  "domain": "AI",
+  "summary": "On 2026-12-02 the NSA, CISA and ONCD alongside nine major technology companies—Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle—urged organizations to accelerate migration to NIST post-quantum cryptography standards. On 2026-12-05 Anthropic and OpenAI jointly disclosed that researchers testing unreleased frontier AI models at both labs had independently uncovered pre-existing mathematical weaknesses in some classical cryptography protecting internet traffic. Both labs reported the findings to the U.S. government and pulled forward their own post-quantum migrations to the first half of 2027, while stating that NIST's post-quantum standards are unaffected.",
+  "significance": 5,
+  "significance_note": "if as stated, weakens cryptography protecting most internet traffic: impact across every industry",
+  "verification": "corroborated",
+  "readiness": "research",
+  "ai_role": "major",
+  "parent": "thread-post-quantum-transition",
+  "related": [
+    {
+      "id": "2026-11-30-anthropic-claude-quantum-lattice-algorithms",
+      "rel": "same_topic"
+    }
+  ],
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "CISA / NSA / ONCD joint statement (Dec 2)",
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "found by agy"
+    },
+    {
+      "date": "2026-12-10",
+      "change": "migrated",
+      "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+    }
+  ]
+}

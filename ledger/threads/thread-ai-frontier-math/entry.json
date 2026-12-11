@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-20",
+  "domain": "Math",
+  "parent": null,
+  "related": [],
+  "found_by": [
+    "claude"
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "thread created during migration"
+    }
+  ],
+  "id": "thread-ai-frontier-math",
+  "kind": "thread",
+  "title": "AI settles frontier mathematics",
+  "summary": "Within three weeks, AI systems from Anthropic and OpenAI produced machine-checked results on problems that had resisted mathematicians for decades: the Riemann hypothesis, the smooth 4D Poincaré conjecture, and quasi-polynomial quantum algorithms for structured lattices."
+}

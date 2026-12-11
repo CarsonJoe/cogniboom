@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Cogniboom inbox: POST any text (a link, a request, anything) -> queued -> headless agent runs it in this repo.
-Also queues a scout run every SCOUT_EVERY seconds: an agent searches the web for breakthroughs (prompt: scout.md),
-rotating through whichever engines are installed so their finds can be compared (`found_by` in the data).
+Once a day every installed engine scouts the web for candidates in parallel (bench.py, prompt bench.md), then claude
+merges them into the ledger (prompt scout.md). After every run: archive.py scrapes sources, build.py rebuilds the index.
 
 Bound to localhost; `tailscale serve` exposes it to your tailnet only. Self-check: python3 server.py --test
 """
@@ -18,7 +18,7 @@ SCOUT_EVERY = 24 * 3600
 # Engines that can't push (codex, agy) get their edits committed and pushed by finish() below.
 ENGINES = {
     "claude": ["claude", "-p", "--permission-mode", "acceptEdits", "--allowedTools",
-               "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(git:*)"],
+               "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(git:*),Bash(python3 build.py:*)"],
     "codex": ["codex", "--search", "exec", "-s", "workspace-write", "-"],
     # agy: shell commands allowed only inside --sandbox (tested: no network, no writes outside the repo, home hidden),
     # hard stop before the server's own timeout.
@@ -38,17 +38,18 @@ def engine_of(name):
 
 
 def finish(engine, reply):
-    """Commit whatever the agent left uncommitted, unless it broke the data file."""
-    if not git("status", "--porcelain").stdout.strip():
-        return
-    try:
-        json.loads((REPO / "data" / "events.json").read_text())
-    except (OSError, ValueError) as e:
-        git("checkout", "--", "."), git("clean", "-fdq", "--", "data")
-        print(f"{engine}: discarded edits, events.json invalid: {e}", flush=True)
-        return
-    line = (reply.splitlines() or ["agent run"])[-1][:72]
-    git("add", "-A"), git("commit", "-qm", f"{engine}: {line}"), git("push", "-q")
+    """Scrape newly cited sources, rebuild the index, then commit and push whatever the agent left.
+    Returns build problems to append to the reply, if any (invalid entries are left out of the site's index)."""
+    py = lambda script: subprocess.run([sys.executable, script], cwd=REPO, capture_output=True, text=True, timeout=3000)
+    problems = ""
+    if (REPO / "build.py").exists():
+        py("archive.py")
+        b = py("build.py")
+        problems = "" if b.returncode == 0 else "\n\nbuild problems:\n" + b.stdout[-1500:]
+    if git("status", "--porcelain").stdout.strip():
+        line = (reply.splitlines() or ["agent run"])[-1][:72]
+        git("add", "-A"), git("commit", "-qm", f"{engine}: {line}"), git("push", "-q")
+    return problems
 
 
 def run(msg_file):
@@ -63,7 +64,7 @@ def run(msg_file):
         reply = "agent timeout"
     except FileNotFoundError:
         reply = f"{engine} is not installed"
-    finish(engine, reply)
+    reply += finish(engine, reply)
     (INBOX / "done" / msg_file.name).write_text(f"{msg}\n\n--- reply ---\n{reply}\n")
     msg_file.unlink()
     print(msg_file.name, "->", reply.splitlines()[-1][:200] if reply else "", flush=True)
@@ -81,19 +82,18 @@ def worker():
 
 
 def scout_due():
-    """Engine whose turn it is to scout, or None if the last scout was queued under SCOUT_EVERY ago."""
+    """True if the last daily scout was queued SCOUT_EVERY or longer ago."""
     scouts = sorted([*INBOX.glob("*.scout.*.txt"), *(INBOX / "done").glob("*.scout.*.txt")], key=lambda f: f.name)
-    if scouts and time.time() - int(scouts[-1].name.split(".")[0]) / 1e9 < SCOUT_EVERY:
-        return None
-    ready = [e for e, cmd in ENGINES.items() if shutil.which(cmd[0])]
-    return ready[len(scouts) % len(ready)] if ready else None
+    return not scouts or time.time() - int(scouts[-1].name.split(".")[0]) / 1e9 >= SCOUT_EVERY
 
 
 def scout_loop():
+    """Daily: every engine looks for candidates in parallel (bench.py, also the benchmark), then claude merges them."""
     while True:
-        engine = scout_due()
-        if engine:
-            enqueue((REPO / "scout.md").read_text().replace("{engine}", engine), f"scout.{engine}")
+        if scout_due():
+            subprocess.run([sys.executable, "bench.py"], cwd=REPO, timeout=5400)
+            today = time.strftime("%Y-%m-%d")
+            enqueue((REPO / "scout.md").read_text().replace("{date}", today), "scout.claude")
         time.sleep(3600)
 
 
@@ -141,11 +141,11 @@ def test():
         ENGINES[e] = ["echo", "{msg}"] if e == "agy" else ["cat"]
     assert engine_of("1.txt") == "claude" and engine_of("1.scout.codex.txt") == "codex"
     assert engine_of("1.agy.txt") == "agy" and engine_of("1.bogus.txt") == "claude"
-    assert scout_due() == "claude"  # no scouts yet: first engine
+    assert scout_due()  # never scouted
     (INBOX / "done" / f"{time.time_ns() - SCOUT_EVERY * 2 * 10**9}.scout.claude.txt").write_text("")
-    assert scout_due() == "codex"  # one old scout: next engine's turn
-    (INBOX / "done" / f"{time.time_ns()}.scout.codex.txt").write_text("")
-    assert scout_due() is None  # scouted just now
+    assert scout_due()  # last scout two days ago
+    (INBOX / "done" / f"{time.time_ns()}.scout.claude.txt").write_text("")
+    assert not scout_due()  # scouted just now
     (INBOX / "2.agy.txt").write_text("via argv")  # picked up by start(), like a resumed job
     start()
     for _ in range(50):

@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-04-ai-exotic-four-spheres-smooth-poincare",
+  "kind": "discovery",
+  "title": "AI models from OpenAI and Anthropic independently disprove the smooth 4D Poincaré conjecture",
+  "date": "2026-12-04",
+  "domain": "Math",
+  "summary": "On 2026-12-04 OpenAI posted six manuscripts, attributed to an unreleased internal model, constructing exotic four-spheres via Khovanov homology and nonabelian monopoles, with a Lean proof that a smooth 4-manifold exists that is homeomorphic but not diffeomorphic to S⁴. On 2026-12-07 a separate Lean counterexample produced by Anthropic mathematician Levent Alpöge with an internal Claude model, using a different monopole construction, was posted by Ciprian Manolescu. Andrew Sutherland (MIT) checked both Lean developments with multiple kernels and comparator: both pass.",
+  "significance": 4,
+  "significance_note": "settles a famous open problem of a field (last open case of the Poincaré conjecture); below a Millennium problem",
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "parent": "thread-ai-frontier-math",
+  "related": [],
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OpenAI math repo: Dec 4 entry",
+      "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+      "kind": "primary",
+      "label": "Alpöge/Claude Lean counterexample (Manolescu repo)",
+      "url": "https://github.com/manolesc/ExoticFourSphere"
+    },
+    {
+      "kind": "paper",
+      "label": "Sutherland (MIT): independent Lean checks",
+      "url": "https://math.mit.edu/~drew/exotic4sphere/"
+    },
+    {
+      "kind": "news",
+      "label": "DataCamp explainer",
+      "url": "https://www.datacamp.com/blog/4d-poincare-ai"
+    }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "found by claude"
+    },
+    {
+      "date": "2026-12-10",
+      "change": "migrated",
+      "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+    }
+  ]
+}

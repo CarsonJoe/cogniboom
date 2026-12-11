@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-10-alphafold-kinome-cell-signaling",
+  "kind": "release",
+  "title": "Google DeepMind and EMBL-EBI release AlphaFold Kinome, mapping over 150 million kinase signaling links",
+  "date": "2026-12-10",
+  "domain": "Biology",
+  "summary": "Google DeepMind, EMBL-EBI and collaborators at the Francis Crick Institute introduced AlphaFold Kinome, an AlphaFold 3-based model that predicts which protein kinases phosphorylate specific serine and threonine sites using 3D structures of full-length kinases, cofactors and substrates. Previously over 95% of catalogued phosphorylation sites lacked a known upstream kinase; the partners released more than 150 million pre-computed predictions across humans and five model organisms in the AlphaFold Database. In benchmarks the model outperforms wet-lab peptide-specificity screens and sequence-based models, transfers zero-shot across species, and guided in vivo validation of new mitotic substrates in fission yeast.",
+  "significance": 3,
+  "significance_note": "a proteome-scale resource for one field, like the original AlphaFold DB for a narrower problem",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "major",
+  "parent": null,
+  "related": [],
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Preprint: Structure-based prediction of kinase signalling across evolution",
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf"
+    }
+  ],
+  "logged": "2026-12-10",
+  "updated": "2026-12-10",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "change": "logged",
+      "note": "found by agy"
+    },
+    {
+      "date": "2026-12-10",
+      "change": "migrated",
+      "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+    }
+  ]
+}
