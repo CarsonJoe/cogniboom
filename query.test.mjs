@@ -18,4 +18,5 @@ assert.ok(matches(e, parse("ready:adopted")) && !matches(e, parse("ready:researc
 assert.ok(!matches(e, parse("s:5")) && !matches(e, parse("by:scout")) && !matches(e, parse("id:b")));
 assert.ok(matches({ ...e, found_by: ["codex"] }, parse("by:scout")));
 assert.ok(matches(e, parse("kind:breakthroughs")) && !matches({ ...e, kind: "release" }, parse("kind:breakthrough")));
+assert.ok(matches(e, parse("d:math,phys kind:release,disc")) && !matches(e, parse("d:math,space")));
 console.log("ok");

@@ -43,28 +43,35 @@
   </section>
 
   <section class="filters" id="filters" aria-label="Filters for the charts and the list">
-    <span class="seg" id="fSig" role="group" aria-label="Minimum significance">
-      <button data-v="0">All</button><button data-v="2">S2+</button><button data-v="3">S3+</button><button data-v="4">S4+</button><button data-v="5">S5</button></span>
-    <select id="fKind" aria-label="Kind">
-      <option value="">All kinds</option><option value="breakthrough" title="Discoveries and capabilities">Breakthroughs</option><option value="discovery">Discoveries</option>
-      <option value="capability">Capabilities</option><option value="release">Releases</option><option value="milestone">Milestones</option>
-      <option value="adoption">Adoption</option><option value="signal">Signals</option></select>
-    <select id="fDomain" aria-label="Domain"><option value="">All domains</option></select>
-    <select id="fV" aria-label="Verification">
-      <option value="">Any verification</option><option value="corroborated">Corroborated+</option><option value="documented">Documented+</option>
-      <option value="reviewed">Reviewed+</option><option value="replicated">Replicated</option><option value="disputed">Disputed</option></select>
-    <select id="fAi" aria-label="AI role">
-      <option value="">Any AI role</option><option value="led">AI-led</option><option value="tool">AI as a tool</option><option value="none">No AI</option></select>
-    <select id="fBy" aria-label="Found by">
-      <option value="">Found by anyone</option><option value="owner">Owner's picks</option><option value="scout">Scouts only</option></select>
-    <span class="summary" id="fSummary"></span>
+    <div class="fbar">
+      <span class="chips seg" data-k="t" role="group" aria-label="Time window">
+        <button data-v="7">7d</button><button data-v="30">30d</button><button data-v="90">90d</button><button data-v="365">1y</button><button data-v="">All</button></span>
+      <label class="pick"><span>Significance</span><select data-k="sig">
+        <option value="0">Any</option><option value="2">S2+</option><option value="3">S3+</option><option value="4">S4+</option><option value="5">S5</option></select></label>
+      <button class="fmore" id="fMore" aria-expanded="false" aria-controls="facets">Filters<b id="fCount"></b></button>
+      <span class="summary" id="fSummary"></span>
+    </div>
+    <div class="facets" id="facets" hidden>
+      <span class="lab">Kind</span>
+      <div class="chips" data-k="kind" data-multi><button data-v="">all</button><button data-v="discovery,capability" title="Discoveries and capabilities">breakthroughs</button><button data-v="discovery">discovery</button><button data-v="capability">capability</button><button data-v="release">release</button><button data-v="milestone">milestone</button><button data-v="adoption">adoption</button><button data-v="signal">signal</button></div>
+      <span class="lab">Domain</span>
+      <div class="chips" data-k="domain" data-multi id="fDomain"><button data-v="">all</button></div>
+      <span class="lab">Verified</span>
+      <div class="chips" data-k="v"><button data-v="">any</button><button data-v="corroborated">corroborated+</button><button data-v="documented">documented+</button><button data-v="reviewed">reviewed+</button><button data-v="replicated">replicated</button><button data-v="disputed">disputed</button></div>
+      <span class="lab">AI role</span>
+      <div class="chips" data-k="ai"><button data-v="">any</button><button data-v="led">AI-led</button><button data-v="tool">tool</button><button data-v="none">none</button></div>
+      <span class="lab">Found by</span>
+      <div class="chips" data-k="by"><button data-v="">anyone</button><button data-v="owner">owner's picks</button><button data-v="scout">scouts only</button></div>
+    </div>
   </section>
 
   <p id="fSummaryM"></p>
   <section class="card chart">
-    <div class="chart-head"><b id="chartTitle">Breakthroughs per week</b>
-      <span class="legend"><span><i style="background:var(--accent)"></i>AI-led</span><span><i style="background:var(--other)"></i>Other</span></span></div>
+    <div class="chart-head"><b id="chartTitle">Stories per week</b>
+      <span class="legend" id="legend"></span>
+      <span class="chips seg" data-k="chart" role="group" aria-label="Chart style"><button data-v="bars">Bars</button><button data-v="grid">Grid</button></span></div>
     <div class="bars" id="bars" role="img"></div>
+    <div class="grid" id="grid" role="img" hidden></div>
     <div class="axis" id="axis"></div>
   </section>
 
@@ -72,7 +79,9 @@
   <p class="note" id="domNote">By domain · 16 weeks, same scale · sorted by change, last 8 weeks vs the 8 before</p>
 
   <section class="latest">
-    <div class="latest-head"><h2 id="listTitle">Latest<small id="count"></small></h2></div>
+    <div class="latest-head"><h2 id="listTitle">Latest<small id="count"></small></h2>
+      <label class="pick"><span>Sort</span><select data-k="sort" id="fSort">
+        <option value="date">Newest</option><option value="sig">Significance</option><option value="updated">Recently updated</option></select></label></div>
     <span id="status"></span>
     <div id="list"></div>
   </section>
@@ -98,11 +107,15 @@ const fmtMonth = (t, year) => new Date(t).toLocaleDateString("en-GB", { month: "
 const docText = (e) => `${e.title}. ${e.summary} ${e.kind} ${e.domain}`;
 
 let all = [], byId = new Map(), kids = new Map(), view = "ledger";
-// Filter controls; each maps to a search key. Defaults are left out of the URL.
-const CONTROLS = { sig: ["fSig", "3"], kind: ["fKind", ""], domain: ["fDomain", ""], v: ["fV", ""], ai: ["fAi", ""], by: ["fBy", ""] };
-const state = { q: "", view: "ledger", ...Object.fromEntries(Object.entries(CONTROLS).map(([k, [, d]]) => [k, d])) };
-const KIND_LABEL = { "": "Stories", breakthrough: "Breakthroughs", discovery: "Discoveries", capability: "Capabilities", release: "Releases",
-                     milestone: "Milestones", adoption: "Adoption stories", signal: "Signals" };
+// Every control is a [data-k] element bound to state[k]. Defaults are left out of the URL.
+const DEFAULTS = { sig: "3", t: "", kind: "", domain: "", v: "", ai: "", by: "", sort: "date", chart: "bars" };
+const FILTERS = ["sig", "t", "kind", "domain", "v", "ai", "by"], FACETS = ["kind", "domain", "v", "ai", "by"];
+const state = { q: "", view: "ledger", ...DEFAULTS };
+const KIND_LABEL = { "": "Stories", "capability,discovery": "Breakthroughs", breakthrough: "Breakthroughs", discovery: "Discoveries",
+                     capability: "Capabilities", release: "Releases", milestone: "Milestones", adoption: "Adoption stories", signal: "Signals" };
+const AI_SCORE = { none: 0, tool: 1 / 3, major: 2 / 3, autonomous: 1 };
+// Grid cell: hue fixed at the accent, saturation = mean AI involvement, lightness = how many stories.
+const cell = (q, a) => `hsl(21 ${Math.round(6 + 82 * a)}% ${Math.round(92 - 54 * Math.sqrt(q))}%)`;
 
 // --- semantic search, entirely in the browser ---------------------------------------------------
 // ponytail: embeds every story on first search; fine for hundreds. Past a few thousand, have build.py
@@ -142,19 +155,46 @@ function counts(list, ws, filter = () => true) {
   return v;
 }
 
-function renderCharts(list, f) {
-  $("chartTitle").textContent = `${KIND_LABEL[f.kind] ?? "Stories"} per week${f.sig > 1 ? ` · S${f.sig}${f.sig < 5 ? "+" : ""}` : ""}`;
-
-  const ws = weeks(WEEKS), ai = counts(list, ws, (e) => AI_LED.has(e.ai_role)), ot = counts(list, ws, (e) => !AI_LED.has(e.ai_role));
-  const max = Math.max(1, ...ws.map((_, i) => ai[i] + ot[i])), px = (v) => Math.round((v / max) * 156);
-  $("bars").innerHTML = ws.map((w, i) => {
-    const tip = `Week of ${fmtDay(new Date(w).toISOString().slice(0, 10))}: ${ai[i]} AI-led, ${ot[i]} other`;
-    return `<div title="${esc(tip)}">${ai[i] + ot[i] ? `${ot[i] ? `<span class="ot" style="height:${px(ot[i])}px"></span>` : ""}${ai[i] ? `<span class="ai" style="height:${px(ai[i])}px"></span>` : ""}` : `<span class="nil"></span>`}</div>`;
+function renderGrid(list, ws) {
+  const start = ws[0], days = Math.round((Date.parse(new Date().toISOString().slice(0, 10)) - start) / DAY) + 1;
+  const n = Array(days).fill(0), ai = Array(days).fill(0), led = Array(days).fill(0);
+  for (const e of list) {
+    const i = Math.round((Date.parse(e.date) - start) / DAY);
+    if (i >= 0 && i < days) { n[i]++; ai[i] += AI_SCORE[e.ai_role] ?? 0; led[i] += AI_LED.has(e.ai_role); }
+  }
+  const max = Math.max(1, ...n);
+  $("grid").style.gridTemplateColumns = `repeat(${ws.length}, minmax(0, 1fr))`;
+  $("grid").innerHTML = n.map((c, i) => {
+    const tip = `${fmtDay(new Date(start + i * DAY).toISOString().slice(0, 10))}: ${c} ${c === 1 ? "story" : "stories"}${c ? `, ${led[i]} AI-led` : ""}`;
+    return `<i title="${esc(tip)}"${c ? ` style="background:${cell(c / max, ai[i] / c)}"` : ""}></i>`;
   }).join("");
-  $("axis").innerHTML = [0, 1, 2, 3].map((k) => Math.round((k * WEEKS) / 4)).map((i) => `<span>${fmtMonth(ws[i], i === 0)}</span>`).join("") + "<span>This week</span>";
-  $("bars").setAttribute("aria-label", `${$("chartTitle").textContent}, last ${WEEKS} weeks`);
+}
 
-  const thisWeek = ai[WEEKS - 1] + ot[WEEKS - 1];
+function renderCharts(list, f) {
+  const kinds = String(f.kind || "").split(",").sort().join(",");
+  $("chartTitle").textContent = `${KIND_LABEL[kinds] ?? "Stories"} per ${state.chart === "grid" ? "day" : "week"}${f.sig > 1 ? ` · S${f.sig}${f.sig < 5 ? "+" : ""}` : ""}`;
+
+  // A time window narrows the chart too, but never below 8 columns.
+  const span = state.t ? Math.min(WEEKS, Math.max(8, Math.ceil(state.t / 7))) : WEEKS;
+  const ws = weeks(span), ai = counts(list, ws, (e) => AI_LED.has(e.ai_role)), ot = counts(list, ws, (e) => !AI_LED.has(e.ai_role));
+  const grid = state.chart === "grid";
+  $("bars").hidden = grid; $("grid").hidden = !grid;
+  $("legend").innerHTML = grid
+    ? `<span>Fewer${[0.05, 0.3, 0.65, 1].map((q) => `<i style="background:${cell(q, 0.5)}"></i>`).join("")}More</span>
+       <span>No AI${[0, 1 / 3, 2 / 3, 1].map((a) => `<i style="background:${cell(0.6, a)}"></i>`).join("")}AI-led</span>`
+    : `<span><i style="background:var(--accent)"></i>AI-led</span><span><i style="background:var(--other)"></i>Other</span>`;
+  if (grid) renderGrid(list, ws);
+  else {
+    const max = Math.max(1, ...ws.map((_, i) => ai[i] + ot[i])), px = (v) => Math.round((v / max) * 156);
+    $("bars").innerHTML = ws.map((w, i) => {
+      const tip = `Week of ${fmtDay(new Date(w).toISOString().slice(0, 10))}: ${ai[i]} AI-led, ${ot[i]} other`;
+      return `<div title="${esc(tip)}">${ai[i] + ot[i] ? `${ot[i] ? `<span class="ot" style="height:${px(ot[i])}px"></span>` : ""}${ai[i] ? `<span class="ai" style="height:${px(ai[i])}px"></span>` : ""}` : `<span class="nil"></span>`}</div>`;
+    }).join("");
+  }
+  $("axis").innerHTML = [0, 1, 2, 3].map((k) => Math.round((k * span) / 4)).map((i) => `<span>${fmtMonth(ws[i], i === 0)}</span>`).join("") + "<span>This week</span>";
+  $(grid ? "grid" : "bars").setAttribute("aria-label", `${$("chartTitle").textContent}, last ${span} weeks`);
+
+  const thisWeek = ai[span - 1] + ot[span - 1];
   const last30 = list.filter((e) => Date.parse(e.date) > Date.now() - 30 * DAY);
   const share = last30.length ? Math.round((100 * last30.filter((e) => AI_LED.has(e.ai_role)).length) / last30.length) : 0;
   $("stats").innerHTML = `
@@ -226,22 +266,33 @@ let seq = 0;
 function readHash() {
   const h = new URLSearchParams(location.hash.slice(1));
   for (const k of Object.keys(state)) if (h.has(k)) state[k] = h.get(k);
+  state.kind = state.kind.replace("breakthrough", "discovery,capability");  // old links
   view = state.view === "threads" ? "threads" : "ledger";
 }
 function writeHash() {
   const h = new URLSearchParams();
   state.view = view;
-  for (const [k, v] of Object.entries(state)) if (v !== (CONTROLS[k]?.[1] ?? (k === "view" ? "ledger" : ""))) h.set(k, v);
+  for (const [k, v] of Object.entries(state)) if (v !== (DEFAULTS[k] ?? (k === "view" ? "ledger" : ""))) h.set(k, v);
   history.replaceState(null, "", h.size ? "#" + h : location.pathname);
 }
+const picked = (k) => new Set(state[k].split(",").filter(Boolean));
 function syncControls() {
-  for (const [k, [id, d]] of Object.entries(CONTROLS)) {
-    const el = $(id), set = state[k] !== d;
+  for (const el of document.querySelectorAll("[data-k]")) {
+    const k = el.dataset.k, set = picked(k);
     if (el.tagName === "SELECT") el.value = state[k];
-    else el.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.v === state[k]));
-    el.classList.toggle("set", set);
+    else el.querySelectorAll("button").forEach((b) => b.classList.toggle("on", el.dataset.multi != null && b.dataset.v
+      ? b.dataset.v.split(",").every((v) => set.has(v)) : b.dataset.v === state[k]));
+    el.classList.toggle("set", state[k] !== DEFAULTS[k]);
   }
+  const n = FACETS.filter((k) => state[k] !== DEFAULTS[k]).length;
+  $("fCount").textContent = n ? ` · ${n}` : "";
+  $("fMore").classList.toggle("set", n > 0);
   $("q").value = state.q;
+}
+function toggleFacets(open = $("facets").hidden) {
+  $("facets").hidden = !open;
+  $("fMore").setAttribute("aria-expanded", open);
+  $("filters").classList.toggle("open", open);
 }
 
 async function render() {
@@ -249,12 +300,14 @@ async function render() {
   state.q = $("q").value.trim();
   writeHash();
   // Controls first, then anything typed (typed keys win), e.g. control S3+ but typed "s:5".
-  const f = { ...Object.fromEntries(Object.entries(CONTROLS).map(([k]) => [k, k === "sig" ? +state[k] || 0 : state[k]]).filter(([, v]) => v)),
+  const after = state.t && new Date(Date.now() - state.t * DAY).toISOString().slice(0, 10);
+  const f = { ...Object.fromEntries(["kind", "domain", "v", "ai", "by"].map((k) => [k, state[k]]).filter(([, v]) => v)),
+              ...(+state.sig && { sig: +state.sig }), ...(after && { after }),
               ...Object.fromEntries(Object.entries(parse(state.q)).filter(([, v]) => v !== "")) };
   const stories = all.filter((e) => e.kind !== "thread"), ok = (e) => matches(e, f);
   const shown = stories.filter(ok);
   renderCharts(shown, f);
-  const hidden = stories.length - shown.length, custom = Object.entries(CONTROLS).some(([k, [, d]]) => state[k] !== d) || state.q;
+  const hidden = stories.length - shown.length, custom = FILTERS.some((k) => state[k] !== DEFAULTS[k]) || state.q;
   $("fSummaryM").innerHTML = $("fSummary").innerHTML = `${shown.length} of ${stories.length} stories${hidden ? ` · ${hidden} hidden by filters` : ""}${custom ? `<button id="fReset">Reset</button>` : ""}`;
 
   if (view === "threads" && !f.text && !f.sim) {
@@ -265,7 +318,9 @@ async function render() {
     return;
   }
   $("listTitle").firstChild.textContent = f.text || f.sim ? "Results" : "Latest";
-  let ranked = shown.map((e) => ({ e, score: null })).sort((a, b) => b.e.date.localeCompare(a.e.date));
+  $("fSort").disabled = !!(f.text || f.sim);  // search results rank by relevance
+  const key = { date: (e) => e.date, sig: (e) => `${e.significance || 0}${e.date}`, updated: (e) => e.updated || e.date }[state.sort] ?? ((e) => e.date);
+  let ranked = shown.map((e) => ({ e, score: null })).sort((a, b) => key(b.e).localeCompare(key(a.e)));
   if (f.sim || f.text) {
     if (!vecs && !modelFailed) ensureModel().then(() => run === seq && render());  // keyword results until it loads
     const v = vecs && (f.sim ? vecs.get(f.sim) : await queryVec(f.text));
@@ -309,19 +364,26 @@ document.querySelector("nav").addEventListener("click", (ev) => {
   ev.preventDefault();
   view = a.dataset.view; setNav(); render();
 });
-$("filters").addEventListener("change", (ev) => {
-  const k = Object.keys(CONTROLS).find((k) => CONTROLS[k][0] === ev.target.id);
+document.addEventListener("change", (ev) => {
+  const k = ev.target.dataset.k;
   if (k) { state[k] = ev.target.value; syncControls(); render(); }
 });
-$("fSummaryM").addEventListener("click", (ev) => { if (ev.target.id === "fReset") resetFilters(); });
 function resetFilters() {
-  for (const [k, [, d]] of Object.entries(CONTROLS)) state[k] = d;
+  for (const k of FILTERS) state[k] = DEFAULTS[k];
   state.q = ""; syncControls(); render();
 }
-$("filters").addEventListener("click", (ev) => {
-  const b = ev.target.closest("button");
-  if (b?.id === "fReset") resetFilters();
-  else if (b?.dataset.v != null) { state.sig = b.dataset.v; syncControls(); render(); }
+document.addEventListener("click", (ev) => {
+  if (ev.target.id === "fReset") return resetFilters();
+  if (ev.target.closest("#fMore")) return toggleFacets();
+  const b = ev.target.closest("[data-k] button");
+  if (!b) return;
+  const g = b.parentElement, k = g.dataset.k, v = b.dataset.v;
+  if (g.dataset.multi != null && v) {  // tags: toggle; a combined tag (breakthroughs) toggles all its parts
+    const s = picked(k), vs = v.split(","), on = vs.every((x) => s.has(x));
+    vs.forEach((x) => (on ? s.delete(x) : s.add(x)));
+    state[k] = [...s].join(",");
+  } else state[k] = state[k] === v ? DEFAULTS[k] : v;
+  syncControls(); render();
 });
 let timer;
 $("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 200); });
@@ -333,8 +395,10 @@ fetch("data/index.json", { cache: "no-store" }).then((r) => r.json()).then((d) =
   all = d.filter((e) => e && /^\d{4}-\d{2}-\d{2}$/.test(e.date));
   byId = new Map(all.map((e) => [e.id, e]));
   for (const e of all) { const p = byId.has(e.parent) ? e.parent : null; kids.set(p, [...(kids.get(p) || []), e]); }
-  for (const d of [...new Set(all.filter((e) => e.kind !== "thread").map((e) => e.domain))].sort()) $("fDomain").add(new Option(d, d.toLowerCase()));
+  $("fDomain").insertAdjacentHTML("beforeend", [...new Set(all.filter((e) => e.kind !== "thread").map((e) => e.domain))].sort()
+    .map((d) => `<button data-v="${esc(d.toLowerCase())}">${esc(d.toLowerCase())}</button>`).join(""));
   syncControls();
+  if (FACETS.some((k) => state[k] !== DEFAULTS[k])) toggleFacets(true);  // a shared link shows what it filters by
   render();
 });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");

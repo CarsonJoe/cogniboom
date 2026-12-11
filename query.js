@@ -19,12 +19,13 @@ export function parse(q) {
 }
 
 export const foundBy = (e) => e.found_by || ["owner"];
+const any = (list, test) => String(list).split(",").filter(Boolean).some(test);  // d:math,space = either
 const atLeast = (v, min) => (LADDER.includes(min) ? LADDER.indexOf(v) >= LADDER.indexOf(min) : v === min);
 
 export const matches = (e, f) =>
   (!f.id || e.id === f.id) &&
-  (!f.domain || String(e.domain).toLowerCase().startsWith(f.domain)) &&
-  (!f.kind || (f.kind.startsWith("breakthrough") ? BREAKTHROUGH.has(e.kind) : String(e.kind).startsWith(f.kind))) &&
+  (!f.domain || any(f.domain, (d) => String(e.domain).toLowerCase().startsWith(d))) &&
+  (!f.kind || any(f.kind, (k) => (k.startsWith("breakthrough") ? BREAKTHROUGH.has(e.kind) : String(e.kind).startsWith(k)))) &&
   (!f.v || atLeast(e.verification, f.v)) &&
   (!f.ready || String(e.readiness).startsWith(f.ready)) &&
   (!f.ai || (f.ai === "led" ? AI_LED.has(e.ai_role) : e.ai_role === f.ai)) &&

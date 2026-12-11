@@ -62,19 +62,45 @@
   .latest-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
   h2 { margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
   h2 small { font-size: 13px; font-weight: 400; color: var(--dim); letter-spacing: 0; margin-left: 10px; }
-  .filters { position: sticky; top: 0; z-index: 5; margin-top: 24px; padding: 12px 0; background: var(--page);
-             display: flex; flex-wrap: wrap; gap: 8px; align-items: center; border-bottom: 1px solid var(--line); }
-  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; background: var(--card); overflow: hidden; }
-  .seg button { font: 500 12px var(--mono); color: var(--dim); background: none; border: 0; border-left: 1px solid var(--line); padding: 7px 11px; cursor: pointer; }
-  .seg button:first-child { border-left: 0; }
+  .latest-head .pick { margin-left: auto; }
+  .filters { position: sticky; top: 0; z-index: 5; margin-top: 24px; padding: 12px 0; background: var(--page); border-bottom: 1px solid var(--line); }
+  .filters.open { position: static; }  /* an open panel would cover the list */
+  .fbar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+  /* segmented controls: one rounded track, the chosen value is ink */
+  .seg { display: inline-flex; padding: 2px; gap: 2px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+  .seg button { font: 500 12px var(--mono); color: var(--dim); background: none; border: 0; border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+  .seg button:hover { color: var(--ink); }
   .seg button.on { background: var(--ink); color: var(--page); }
-  .filters select { font: 13px var(--sans); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px;
-                    padding: 6px 28px 6px 10px; cursor: pointer; appearance: none;
-                    background-image: linear-gradient(45deg, transparent 50%, var(--dim) 50%), linear-gradient(135deg, var(--dim) 50%, transparent 50%);
-                    background-position: calc(100% - 14px) 50%, calc(100% - 10px) 50%; background-size: 4px 4px; background-repeat: no-repeat; }
-  .filters select.set, .seg.set { border-color: var(--ink); }
+  .pick { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; color: var(--dim); }
+  .pick select { font: 500 12px var(--mono); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px;
+                 padding: 7px 26px 7px 10px; cursor: pointer; appearance: none;
+                 background-image: linear-gradient(45deg, transparent 50%, var(--dim) 50%), linear-gradient(135deg, var(--dim) 50%, transparent 50%);
+                 background-position: calc(100% - 13px) 50%, calc(100% - 9px) 50%; background-size: 4px 4px; background-repeat: no-repeat; }
+  .pick select:disabled { opacity: .45; cursor: default; }
+  .pick select.set, .fmore.set { border-color: var(--ink); }
+  .fmore { font: 500 12px var(--mono); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; cursor: pointer; }
+  .fmore::after { content: " ▾"; color: var(--dim); }
+  .fmore[aria-expanded="true"]::after { content: " ▴"; }
+  .fmore b { font-weight: 500; color: var(--accent); }
   .filters .summary { margin-left: auto; font-size: 12px; color: var(--dim); }
-  .filters .summary button { font: inherit; color: var(--ink); background: none; border: 0; padding: 0; margin-left: 8px; cursor: pointer; border-bottom: 1px solid var(--line); }
+  .filters .summary button, #fSummaryM button { font: inherit; color: var(--ink); background: none; border: 0; padding: 0; margin-left: 8px; cursor: pointer; border-bottom: 1px solid var(--line); }
+  /* facet panel: a label column and rows of tags */
+  .facets { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 10px 16px; align-items: baseline; margin-top: 12px; padding: 16px 18px;
+            border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+  .facets[hidden] { display: none; }
+  .facets .lab { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--dim); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chips:not(.seg) button { font: 12px var(--mono); color: var(--dim); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; cursor: pointer; }
+  .chips:not(.seg) button:hover { color: var(--ink); border-color: var(--dim); }
+  .chips:not(.seg) button.on { color: var(--page); background: var(--ink); border-color: var(--ink); }
+  .chips:not(.seg) button[data-v="led"] { color: var(--accent); }
+  .chips:not(.seg) button[data-v="led"].on { color: #fff; background: var(--accent); border-color: var(--accent); }
+
+  .chart-head .legend { margin-left: auto; }
+  .legend i + i { margin-left: -4px; }
+  .grid { display: grid; grid-template-rows: repeat(7, auto); grid-auto-flow: column; gap: 3px; min-width: 620px; }
+  .grid[hidden], .bars[hidden] { display: none; }
+  .grid i { aspect-ratio: 1; max-height: 20px; border-radius: 3px; background: var(--faint); }
 
   .rw { display: grid; grid-template-columns: 96px minmax(0, 1fr) 200px; gap: 24px; padding: 22px 12px; border-bottom: 1px solid var(--line); cursor: pointer; }
   .rw:hover, .rw.open { background: var(--card); }
@@ -136,12 +162,22 @@
     h1 { font-size: 21px; }
     .stats .v { font-size: 30px; }
     /* filters: one swipeable row, summary under it */
-    .filters { position: static; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 16px -16px 0; padding: 10px 16px; border-bottom: 0; }
-    .filters::-webkit-scrollbar { display: none; }
-    .filters > * { flex: none; }
-    .filters .summary { display: none; }
+    .filters { position: static; margin: 16px 0 0; padding: 10px 0; border-bottom: 0; }
+    .filters .summary, .fbar .pick > span { display: none; }
+    /* thumb-sized targets; 16px selects stop iOS zooming on focus */
+    .fbar .seg { flex: 1 1 100%; }
+    .fbar .seg button { flex: 1; padding: 9px 0; }
+    .pick select { font-size: 16px; padding: 8px 28px 8px 12px; }
+    .fbar .pick, .fmore { flex: 1; }
+    .fbar .pick select { width: 100%; }
+    .fmore { padding: 10px 12px; font-size: 14px; }
+    .chips:not(.seg) button { padding: 7px 13px; font-size: 13px; }
+    .chart-head .seg button { padding: 7px 12px; }
+    .facets { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 14px; }
+    .facets .lab:not(:first-child) { margin-top: 8px; }
     #fSummaryM { display: block; margin: 0 0 4px; font-size: 12px; color: var(--dim); }
-    .bars, .axis { min-width: 0; }
+    .bars, .axis, .grid { min-width: 0; }
+    .chart-head .legend { margin-left: 0; order: 3; flex-basis: 100%; }
     .bars { gap: 2px; height: 120px; }
     .chart { padding: 18px 16px 14px; margin-top: 8px; }
     .doms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
