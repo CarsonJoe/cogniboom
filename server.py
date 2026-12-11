@@ -14,13 +14,14 @@ PORT = 8787
 SCOUT_EVERY = 24 * 3600
 # "{msg}" is replaced by the message; otherwise the message goes on stdin.
 # claude: files, web, git; no general shell, so a hostile web page can't run commands on the box.
-# codex: web search, writes only inside the repo, sandboxed shell. agy: Antigravity CLI, used once installed.
+# codex: web search, writes only inside the repo, sandboxed shell. agy: Antigravity CLI.
 # Engines that can't push (codex, agy) get their edits committed and pushed by finish() below.
 ENGINES = {
     "claude": ["claude", "-p", "--permission-mode", "acceptEdits", "--allowedTools",
                "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(git:*)"],
     "codex": ["codex", "--search", "exec", "-s", "workspace-write", "-"],
-    "agy": ["agy", "-p", "{msg}"],
+    # agy: auto-approves edits only, terminal sandboxed, hard stop before the server's own timeout.
+    "agy": ["agy", "-p", "{msg}", "--mode", "accept-edits", "--sandbox", "--print-timeout", "50m"],
 }
 jobs = queue.Queue()
 
