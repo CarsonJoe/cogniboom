@@ -144,8 +144,9 @@ When the owner sends a link:
   event list with story folders. The gut-feel 1–5 scores and the two interim rubrics are gone.
 - Scraped sources stay on the owner's machine (gitignored): the repo is public and the full texts aren't ours to publish.
 - The site has one filter bar driving the stats, charts and list together, kept in the URL hash: time window and a
-  significance dropdown up front, then a "Filters" panel of tags (kind and domain multi-select; verification, AI role,
-  found by single). Sort sits by the list. Default: S3+, all time, all kinds. "Breakthroughs" = discoveries + capabilities.
+  significance dropdown up front (one sticky row, phones too), then a "Filters" panel of tags (kind multi-select;
+  verification, AI role, found by single). Domains are picked by tapping the domain sparkline cards, which are drawn
+  from every filter except domain. Sort sits on the "Latest" line. Default: S3+, all time, all kinds. "Breakthroughs" = discoveries + capabilities.
 - The chart toggles Bars (weekly, AI-led vs other) and Grid (daily heatmap: lightness = story count, saturation =
   mean AI involvement none 0 / tool ⅓ / major ⅔ / autonomous 1, hue fixed at the accent).
 - 2026-12-10: site design is "Q · Graphite" (the owner's mockup): light, Inter + JetBrains Mono + VT323, one accent

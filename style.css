@@ -50,7 +50,11 @@
   .axis { display: flex; justify-content: space-between; margin-top: 10px; font-family: var(--mono); font-size: 11px; color: var(--dim); min-width: 620px; }
 
   .doms { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); overflow: hidden; }
-  .doms > div { padding: 16px 18px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 0 -1px -1px 0; }
+  .doms > button { font: inherit; color: inherit; text-align: left; background: none; border: 0; cursor: pointer; transition: opacity .15s; }
+  .doms > button:hover { background: var(--page); }
+  .doms > button.on { box-shadow: inset 0 0 0 2px var(--ink); }
+  .doms > button.off { opacity: .4; }
+  .doms > button { padding: 16px 18px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 0 -1px -1px 0; }
   .doms .h { display: flex; justify-content: space-between; font-size: 13px; }
   .doms .h span:first-child { font-weight: 500; }
   .doms .h span:last-child { font-family: var(--mono); font-size: 12px; color: var(--dim); }
@@ -59,7 +63,7 @@
   .note { margin: 8px 0 0; font-size: 12px; color: var(--dim); }
 
   .latest { margin-top: 64px; }
-  .latest-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
+  .latest-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
   h2 { margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
   h2 small { font-size: 13px; font-weight: 400; color: var(--dim); letter-spacing: 0; margin-left: 10px; }
   .latest-head .pick { margin-left: auto; }
@@ -162,26 +166,25 @@
     h1 { font-size: 21px; }
     .stats .v { font-size: 30px; }
     /* filters: one swipeable row, summary under it */
-    .filters { position: static; margin: 16px 0 0; padding: 10px 0; border-bottom: 0; }
+    /* filters: one sticky row of thumb-sized controls; 16px selects stop iOS zooming on focus */
+    .filters { margin: 12px -16px 0; padding: max(8px, env(safe-area-inset-top)) 16px 8px; }
     .filters .summary, .fbar .pick > span { display: none; }
-    /* thumb-sized targets; 16px selects stop iOS zooming on focus */
-    .fbar .seg { flex: 1 1 100%; }
-    .fbar .seg button { flex: 1; padding: 9px 0; }
-    .pick select { font-size: 16px; padding: 8px 28px 8px 12px; }
-    .fbar .pick, .fmore { flex: 1; }
-    .fbar .pick select { width: 100%; }
-    .fmore { padding: 10px 12px; font-size: 14px; }
+    .fbar { flex-wrap: nowrap; gap: 6px; }
+    .fbar .seg button { padding: 8px 6px; }
+    .fmore::after { content: none; }
+    .pick select { font-size: 16px; padding: 6px 26px 6px 10px; }
+    .fmore { flex: 1; min-width: 0; padding: 9px 8px; white-space: nowrap; }
     .chips:not(.seg) button { padding: 7px 13px; font-size: 13px; }
     .chart-head .seg button { padding: 7px 12px; }
     .facets { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 14px; }
     .facets .lab:not(:first-child) { margin-top: 8px; }
-    #fSummaryM { display: block; margin: 0 0 4px; font-size: 12px; color: var(--dim); }
+    #fSummaryM { display: block; margin: 8px 0 4px; font-size: 12px; color: var(--dim); }
     .bars, .axis, .grid { min-width: 0; }
     .chart-head .legend { margin-left: 0; order: 3; flex-basis: 100%; }
     .bars { gap: 2px; height: 120px; }
     .chart { padding: 18px 16px 14px; margin-top: 8px; }
     .doms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .doms > div { padding: 12px 14px; }
+    .doms > button { padding: 12px 14px; }
     .latest { margin-top: 40px; }
     /* story rows: full-width title; date + significance and the facts each become one line */
     .rw { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 18px 4px; }

@@ -47,15 +47,13 @@
       <span class="chips seg" data-k="t" role="group" aria-label="Time window">
         <button data-v="7">7d</button><button data-v="30">30d</button><button data-v="90">90d</button><button data-v="365">1y</button><button data-v="">All</button></span>
       <label class="pick"><span>Significance</span><select data-k="sig">
-        <option value="0">Any</option><option value="2">S2+</option><option value="3">S3+</option><option value="4">S4+</option><option value="5">S5</option></select></label>
+        <option value="0">S1+</option><option value="2">S2+</option><option value="3">S3+</option><option value="4">S4+</option><option value="5">S5</option></select></label>
       <button class="fmore" id="fMore" aria-expanded="false" aria-controls="facets">Filters<b id="fCount"></b></button>
       <span class="summary" id="fSummary"></span>
     </div>
     <div class="facets" id="facets" hidden>
       <span class="lab">Kind</span>
       <div class="chips" data-k="kind" data-multi><button data-v="">all</button><button data-v="discovery,capability" title="Discoveries and capabilities">breakthroughs</button><button data-v="discovery">discovery</button><button data-v="capability">capability</button><button data-v="release">release</button><button data-v="milestone">milestone</button><button data-v="adoption">adoption</button><button data-v="signal">signal</button></div>
-      <span class="lab">Domain</span>
-      <div class="chips" data-k="domain" data-multi id="fDomain"><button data-v="">all</button></div>
       <span class="lab">Verified</span>
       <div class="chips" data-k="v"><button data-v="">any</button><button data-v="corroborated">corroborated+</button><button data-v="documented">documented+</button><button data-v="reviewed">reviewed+</button><button data-v="replicated">replicated</button><button data-v="disputed">disputed</button></div>
       <span class="lab">AI role</span>
@@ -76,12 +74,12 @@
   </section>
 
   <section class="card doms" id="doms"></section>
-  <p class="note" id="domNote">By domain · 16 weeks, same scale · sorted by change, last 8 weeks vs the 8 before</p>
+  <p class="note" id="domNote">By domain · 16 weeks, same scale · sorted by change, last 8 weeks vs the 8 before · tap a domain to filter by it</p>
 
   <section class="latest">
     <div class="latest-head"><h2 id="listTitle">Latest<small id="count"></small></h2>
-      <label class="pick"><span>Sort</span><select data-k="sort" id="fSort">
-        <option value="date">Newest</option><option value="sig">Significance</option><option value="updated">Recently updated</option></select></label></div>
+      <label class="pick"><select data-k="sort" id="fSort" aria-label="Sort">
+        <option value="date">Newest</option><option value="sig">Significance</option><option value="updated">Updated</option></select></label></div>
     <span id="status"></span>
     <div id="list"></div>
   </section>
@@ -109,7 +107,7 @@ const docText = (e) => `${e.title}. ${e.summary} ${e.kind} ${e.domain}`;
 let all = [], byId = new Map(), kids = new Map(), view = "ledger";
 // Every control is a [data-k] element bound to state[k]. Defaults are left out of the URL.
 const DEFAULTS = { sig: "3", t: "", kind: "", domain: "", v: "", ai: "", by: "", sort: "date", chart: "bars" };
-const FILTERS = ["sig", "t", "kind", "domain", "v", "ai", "by"], FACETS = ["kind", "domain", "v", "ai", "by"];
+const FILTERS = ["sig", "t", "kind", "domain", "v", "ai", "by"], FACETS = ["kind", "v", "ai", "by"];
 const state = { q: "", view: "ledger", ...DEFAULTS };
 const KIND_LABEL = { "": "Stories", "capability,discovery": "Breakthroughs", breakthrough: "Breakthroughs", discovery: "Discoveries",
                      capability: "Capabilities", release: "Releases", milestone: "Milestones", adoption: "Adoption stories", signal: "Signals" };
@@ -202,16 +200,21 @@ function renderCharts(list, f) {
     <div><div class="l">AI-led, 30 days</div><div class="v" style="color:var(--accent)">${share}%</div></div>
     <div><div class="l">Domains</div><div class="v">${new Set(list.map((e) => e.domain)).size}</div></div>`;
 
-  const dws = weeks(DOM_WEEKS);
-  const doms = [...new Set(list.map((e) => e.domain))].map((d) => {
+}
+
+// Domain cards double as the domain filter, so they're drawn from every filter except domain.
+function renderDoms(list) {
+  const sel = picked("domain"), dws = weeks(DOM_WEEKS);
+  const doms = [...new Set(all.filter((e) => e.kind !== "thread").map((e) => e.domain))].map((d) => {
     const v = counts(list, dws, (e) => e.domain === d), a = v.slice(0, 8).reduce((x, y) => x + y, 0), b = v.slice(8).reduce((x, y) => x + y, 0);
     return { d, v, a, b, ch: a ? Math.round(((b - a) / a) * 100) : null };
-  }).filter((x) => x.a + x.b).sort((p, q) => (q.ch ?? Infinity) - (p.ch ?? Infinity) || q.b - p.b);
+  }).filter((x) => x.a + x.b || sel.has(x.d.toLowerCase())).sort((p, q) => (q.ch ?? Infinity) - (p.ch ?? Infinity) || q.b - p.b);
   const dmax = Math.max(1, ...doms.flatMap((x) => x.v));
   $("doms").innerHTML = doms.map((x, r) => {
     const hot = r < 2, label = x.ch === null ? "new" : `${x.ch >= 0 ? "+" : ""}${x.ch}%`;
-    return `<div><div class="h"><span>${esc(x.d.toLowerCase())}</span><span style="${hot ? "color:var(--accent)" : ""}">${label}</span></div>
-      <div class="spark">${x.v.map((v, k) => `<span style="height:${Math.max(2, Math.round((v / dmax) * 32))}px;background:${k >= 8 ? (hot ? "var(--accent)" : "var(--ink)") : "var(--other)"}"></span>`).join("")}</div></div>`;
+    const key = x.d.toLowerCase();
+    return `<button data-dom="${esc(key)}" class="${sel.has(key) ? "on" : sel.size ? "off" : ""}" aria-pressed="${sel.has(key)}"><div class="h"><span>${esc(x.d.toLowerCase())}</span><span style="${hot ? "color:var(--accent)" : ""}">${label}</span></div>
+      <div class="spark">${x.v.map((v, k) => `<span style="height:${Math.max(2, Math.round((v / dmax) * 32))}px;background:${k >= 8 ? (hot ? "var(--accent)" : "var(--ink)") : "var(--other)"}"></span>`).join("")}</div></button>`;
   }).join("");
   $("doms").hidden = $("domNote").hidden = !doms.length;
 }
@@ -307,6 +310,8 @@ async function render() {
   const stories = all.filter((e) => e.kind !== "thread"), ok = (e) => matches(e, f);
   const shown = stories.filter(ok);
   renderCharts(shown, f);
+  const { domain, ...noDomain } = f;
+  renderDoms(stories.filter((e) => matches(e, noDomain)));
   const hidden = stories.length - shown.length, custom = FILTERS.some((k) => state[k] !== DEFAULTS[k]) || state.q;
   $("fSummaryM").innerHTML = $("fSummary").innerHTML = `${shown.length} of ${stories.length} stories${hidden ? ` · ${hidden} hidden by filters` : ""}${custom ? `<button id="fReset">Reset</button>` : ""}`;
 
@@ -374,6 +379,8 @@ function resetFilters() {
 }
 document.addEventListener("click", (ev) => {
   if (ev.target.id === "fReset") return resetFilters();
+  const dom = ev.target.closest("[data-dom]");
+  if (dom) { const s = picked("domain"); s.delete(dom.dataset.dom) || s.add(dom.dataset.dom); state.domain = [...s].join(","); syncControls(); return render(); }
   if (ev.target.closest("#fMore")) return toggleFacets();
   const b = ev.target.closest("[data-k] button");
   if (!b) return;
@@ -395,8 +402,6 @@ fetch("data/index.json", { cache: "no-store" }).then((r) => r.json()).then((d) =
   all = d.filter((e) => e && /^\d{4}-\d{2}-\d{2}$/.test(e.date));
   byId = new Map(all.map((e) => [e.id, e]));
   for (const e of all) { const p = byId.has(e.parent) ? e.parent : null; kids.set(p, [...(kids.get(p) || []), e]); }
-  $("fDomain").insertAdjacentHTML("beforeend", [...new Set(all.filter((e) => e.kind !== "thread").map((e) => e.domain))].sort()
-    .map((d) => `<button data-v="${esc(d.toLowerCase())}">${esc(d.toLowerCase())}</button>`).join(""));
   syncControls();
   if (FACETS.some((k) => state[k] !== DEFAULTS[k])) toggleFacets(true);  // a shared link shows what it filters by
   render();
