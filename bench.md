@@ -12,7 +12,9 @@ phys.org, lab and company research blogs, agency and regulator announcements.
 Write candidates.json: a JSON array of up to 10 stories with the fields of entry.json in CLAUDE.md (id, kind, title,
 date, domain, summary, significance, significance_note, verification, readiness, ai_role, sources), plus `"why"`
 (2-3 sentences: why it matters and the main caveats) and `"rank"`: 1 for the one you judge most important.
-Skip anything dated outside the window. Cite only URLs you opened and saw load; never guess one. Every story needs
+Skip anything dated outside the window. A story's date is when the result was first made public anywhere,
+preprints included: a journal paper, press release or news piece about a result that first appeared before {start}
+is outside the window, however important. Cite only URLs you opened and saw load; never guess one. Every story needs
 a primary source.
 
 Finish with one line: how many candidates you wrote.

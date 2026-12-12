@@ -149,6 +149,10 @@ When the owner sends a link:
 
 - Frontier labs' statements about AI capability (risk reports, model launches) count as `domain: AI`. If the lab
   says AI did the research itself, use `ai_role: major` or `autonomous`.
+- 2026-12-12: scouts log only results first made public inside their window (preprint date counts). The old
+  exemption that let S3+ stories in "whatever their date" is gone, as is backfilling old preprints when their journal
+  paper comes out: per-period counts must reflect what appeared then, not what happened to get logged later. Owner
+  links are not limited by date. Two S2 backfills (free-electron entanglement 2025-04, Zuchongzhi 3.2 2026-07) were removed.
 - 2026-12-10: scouting started. Logging coverage jumps from here, so compare trends from this date on, or search
   `by:owner` for hand-picked stories only.
 - 2026-12-10: replaced the single magnitude score with kind + significance + verification + readiness, and the flat
