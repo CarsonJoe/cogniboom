@@ -17,7 +17,10 @@
     {
       "kind": "primary",
       "label": "OpenAI: Update-aware reasoning in an internal OpenAI model",
-      "url": "https://openai.com/safety-alignment/update-aware-reasoning/"
+      "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/01-openai-update-aware-reasoning-in-an-inte.txt"
     }
   ],
   "logged": "2026-12-11",

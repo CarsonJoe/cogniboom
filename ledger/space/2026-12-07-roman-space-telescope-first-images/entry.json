@@ -66,12 +66,18 @@
     {
       "kind": "primary",
       "label": "JPL: NASA's Roman successfully masks glare of nearby star Beta Carinae",
-      "url": "https://www.jpl.nasa.gov/news/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/"
+      "url": "https://www.jpl.nasa.gov/news/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/07-jpl-nasa-s-roman-successfully-masks-glar.txt"
     },
     {
       "kind": "primary",
       "label": "NASA: Roman Space Telescope first images revealed",
-      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
+      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/08-nasa-roman-space-telescope-first-images-.txt"
     }
   ],
   "logged": "2026-12-10",

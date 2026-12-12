@@ -17,7 +17,10 @@
     {
       "kind": "primary",
       "label": "MIT News: A better way to identify unknown molecules",
-      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
+      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/01-mit-news-a-better-way-to-identify-unknow.txt"
     }
   ],
   "logged": "2026-12-11",

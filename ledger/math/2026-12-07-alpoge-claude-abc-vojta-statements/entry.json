@@ -66,7 +66,10 @@
     {
       "kind": "news",
       "label": "Quanta: The AI Avalanche Continues to Sweep Over Math (2026-12-11)",
-      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/07-quanta-the-ai-avalanche-continues-to-swe.txt"
     }
   ],
   "logged": "2026-12-10",

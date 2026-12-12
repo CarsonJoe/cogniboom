@@ -17,7 +17,10 @@
     {
       "kind": "primary",
       "label": "ETH Zurich: Most of Europe continues to warm despite a weaker Atlantic current",
-      "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/december/most-of-europe-continues-to-warm-despite-a-weaker-atlantic-current.html"
+      "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/december/most-of-europe-continues-to-warm-despite-a-weaker-atlantic-current.html",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/01-eth-zurich-most-of-europe-continues-to-w.txt"
     }
   ],
   "logged": "2026-12-11",

@@ -80,12 +80,18 @@
    {
     "kind": "primary",
     "label": "FDA: FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
-    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency"
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/01-fda-fda-approves-first-treatment-for-pri.txt"
    },
    {
     "kind": "news",
     "label": "CASRAI: FDA approves Kindosys",
-    "url": "https://casrai.org/news/fda-approves-kindosys-primary-pyruvate-dehydrogenase-complex-deficiency-2026"
+    "url": "https://casrai.org/news/fda-approves-kindosys-primary-pyruvate-dehydrogenase-complex-deficiency-2026",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/02-casrai-fda-approves-kindosys.txt"
    }
   ],
   "logged": "2026-12-11",
@@ -178,7 +184,10 @@
    {
     "kind": "primary",
     "label": "Google DeepMind: AlphaFold Kinome, mapping the internal wiring of the cell",
-    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/02-google-deepmind-alphafold-kinome-mapping.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -262,7 +271,10 @@
    {
     "kind": "primary",
     "label": "MIT News: A better way to identify unknown molecules",
-    "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
+    "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/01-mit-news-a-better-way-to-identify-unknow.txt"
    }
   ],
   "logged": "2026-12-11",
@@ -295,7 +307,10 @@
    {
     "kind": "primary",
     "label": "ETH Zurich: Most of Europe continues to warm despite a weaker Atlantic current",
-    "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/december/most-of-europe-continues-to-warm-despite-a-weaker-atlantic-current.html"
+    "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/december/most-of-europe-continues-to-warm-despite-a-weaker-atlantic-current.html",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/01-eth-zurich-most-of-europe-continues-to-w.txt"
    }
   ],
   "logged": "2026-12-11",
@@ -400,7 +415,10 @@
    {
     "kind": "primary",
     "label": "OpenAI: Update-aware reasoning in an internal OpenAI model",
-    "url": "https://openai.com/safety-alignment/update-aware-reasoning/"
+    "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/01-openai-update-aware-reasoning-in-an-inte.txt"
    }
   ],
   "logged": "2026-12-11",
@@ -433,12 +451,18 @@
    {
     "kind": "primary",
     "label": "Arctic Report Card 2026",
-    "url": "https://arcticreportcard.org/"
+    "url": "https://arcticreportcard.org/",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/01-arctic-report-card-2026.txt"
    },
    {
     "kind": "news",
     "label": "Eos: The 2026 Arctic Report Card shows regional contrasts and grim milestones",
-    "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones"
+    "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/02-eos-the-2026-arctic-report-card-shows-re.txt"
    }
   ],
   "logged": "2026-12-11",
@@ -507,12 +531,18 @@
    {
     "kind": "primary",
     "label": "ATLAS briefing: ATLAS finds strongest evidence yet for Higgs decay to second-generation particles",
-    "url": "https://atlas.cern/Updates/Briefing/Higgs-dimuon-Run3"
+    "url": "https://atlas.cern/Updates/Briefing/Higgs-dimuon-Run3",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/01-atlas-briefing-atlas-finds-strongest-evi.txt"
    },
    {
     "kind": "news",
     "label": "CERN: ATLAS strengthens the case for the origin of mass",
-    "url": "https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/"
+    "url": "https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/02-cern-atlas-strengthens-the-case-for-the-.txt"
    }
   ],
   "logged": "2026-12-11",
@@ -605,7 +635,10 @@
    {
     "kind": "primary",
     "label": "NASA Science: NASA's IMAP reveals new structures at Solar System's edge",
-    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/01-nasa-science-nasa-s-imap-reveals-new-str.txt"
    }
   ],
   "logged": "2026-12-11",
@@ -638,12 +671,18 @@
    {
     "kind": "paper",
     "label": "arXiv 2612.13875: Storms are Brewing in Orion: multiple candidate exomoons transiting the super-Jupiter STORM 58",
-    "url": "https://arxiv.org/abs/2612.13875"
+    "url": "https://arxiv.org/abs/2612.13875",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/01-arxiv-2612-13875-storms-are-brewing-in-o.txt"
    },
    {
     "kind": "news",
     "label": "University of Cambridge: Signs of newborn moons spotted in Orion's 'jewel'",
-    "url": "https://www.cam.ac.uk/research/news/signs-of-newborn-moons-spotted-in-orions-jewel"
+    "url": "https://www.cam.ac.uk/research/news/signs-of-newborn-moons-spotted-in-orions-jewel",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/02-university-of-cambridge-signs-of-newborn.txt"
    }
   ],
   "logged": "2026-12-11",
@@ -761,7 +800,10 @@
    {
     "kind": "news",
     "label": "Quanta: The AI Avalanche Continues to Sweep Over Math (2026-12-11)",
-    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/07-quanta-the-ai-avalanche-continues-to-swe.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -952,12 +994,18 @@
    {
     "kind": "primary",
     "label": "JPL: NASA's Roman successfully masks glare of nearby star Beta Carinae",
-    "url": "https://www.jpl.nasa.gov/news/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/"
+    "url": "https://www.jpl.nasa.gov/news/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/07-jpl-nasa-s-roman-successfully-masks-glar.txt"
    },
    {
     "kind": "primary",
     "label": "NASA: Roman Space Telescope first images revealed",
-    "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
+    "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/08-nasa-roman-space-telescope-first-images-.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -1006,27 +1054,42 @@
    {
     "kind": "code",
     "label": "Lean source mirror with comparator check (CBirkbeck/resolutionOfSingularities)",
-    "url": "https://github.com/CBirkbeck/resolutionOfSingularities"
+    "url": "https://github.com/CBirkbeck/resolutionOfSingularities",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/01-lean-source-mirror-with-comparator-check.txt"
    },
    {
     "kind": "primary",
     "label": "Bhatt (IAS): overview of the resolution of singularities formalization",
-    "url": "https://www.math.ias.edu/~bhatt/resolutions/overview.pdf"
+    "url": "https://www.math.ias.edu/~bhatt/resolutions/overview.pdf",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/02-bhatt-ias-overview-of-the-resolution-of-.txt"
    },
    {
     "kind": "news",
     "label": "Quanta: The AI Avalanche Continues to Sweep Over Math (2026-12-11)",
-    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/03-quanta-the-ai-avalanche-continues-to-swe.txt"
    },
    {
     "kind": "news",
     "label": "Lean Weekly, 2026-12-06",
-    "url": "https://leanweekly.news/2026-12-06/"
+    "url": "https://leanweekly.news/2026-12-06/",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/04-lean-weekly-2026-12-06.txt"
    },
    {
     "kind": "news",
     "label": "AI/TLDR: anonymous Lean proof of resolution of singularities",
-    "url": "https://ai-tldr.dev/releases/bhatt-kollar-anonymous-lean-resolution-of-singularities/"
+    "url": "https://ai-tldr.dev/releases/bhatt-kollar-anonymous-lean-resolution-of-singularities/",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/05-ai-tldr-anonymous-lean-proof-of-resoluti.txt"
    }
   ],
   "logged": "2026-12-11",
@@ -1107,12 +1170,18 @@
    {
     "kind": "news",
     "label": "Quanta: The AI Avalanche Continues to Sweep Over Math (2026-12-11)",
-    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/07-quanta-the-ai-avalanche-continues-to-swe.txt"
    },
    {
     "kind": "news",
     "label": "The Next Web: OpenAI says its AI disproved the smooth 4D Poincaré conjecture",
-    "url": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof"
+    "url": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/08-the-next-web-openai-says-its-ai-disprove.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -1273,7 +1342,10 @@
    {
     "kind": "news",
     "label": "The Hacker News: OpenAI and Anthropic confirm internet cryptography weaknesses (Dec 5)",
-    "url": "https://www.thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    "url": "https://www.thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/05-the-hacker-news-openai-and-anthropic-con.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -1878,12 +1950,18 @@
    {
     "kind": "paper",
     "label": "arXiv 2607.01473: Surface code logical operations on a superconducting quantum processor",
-    "url": "https://arxiv.org/abs/2607.01473"
+    "url": "https://arxiv.org/abs/2607.01473",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/01-arxiv-2607-01473-surface-code-logical-op.txt"
    },
    {
     "kind": "primary",
     "label": "USTC news: Zuchongzhi 3.2 logical operations published in Science (2026-12-11)",
-    "url": "https://news.ustc.edu.cn/info/1056/97232.htm"
+    "url": "https://news.ustc.edu.cn/info/1056/97232.htm",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/02-ustc-news-zuchongzhi-3-2-logical-operati.txt"
    }
   ],
   "logged": "2026-12-11",
@@ -1916,12 +1994,18 @@
    {
     "kind": "primary",
     "label": "MPI for Multidisciplinary Sciences: Quantum entanglement between free electrons and photons generated for the first time (2026-12-09)",
-    "url": "https://www.mpinat.mpg.de/5383807/pr_2622"
+    "url": "https://www.mpinat.mpg.de/5383807/pr_2622",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/01-mpi-for-multidisciplinary-sciences-quant.txt"
    },
    {
     "kind": "paper",
     "label": "arXiv 2504.13047: Observation of quantum entanglement between free electrons and photons (Henke, Jeng, Sivis, Ropers)",
-    "url": "https://arxiv.org/abs/2504.13047"
+    "url": "https://arxiv.org/abs/2504.13047",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/02-arxiv-2504-13047-observation-of-quantum-.txt"
    }
   ],
   "logged": "2026-12-11",

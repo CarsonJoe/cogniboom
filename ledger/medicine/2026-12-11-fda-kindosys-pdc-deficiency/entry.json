@@ -17,12 +17,18 @@
     {
       "kind": "primary",
       "label": "FDA: FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency"
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/01-fda-fda-approves-first-treatment-for-pri.txt"
     },
     {
       "kind": "news",
       "label": "CASRAI: FDA approves Kindosys",
-      "url": "https://casrai.org/news/fda-approves-kindosys-primary-pyruvate-dehydrogenase-complex-deficiency-2026"
+      "url": "https://casrai.org/news/fda-approves-kindosys-primary-pyruvate-dehydrogenase-complex-deficiency-2026",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/02-casrai-fda-approves-kindosys.txt"
     }
   ],
   "logged": "2026-12-11",

@@ -50,7 +50,10 @@
     {
       "kind": "news",
       "label": "The Hacker News: OpenAI and Anthropic confirm internet cryptography weaknesses (Dec 5)",
-      "url": "https://www.thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+      "url": "https://www.thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/05-the-hacker-news-openai-and-anthropic-con.txt"
     }
   ],
   "logged": "2026-12-10",

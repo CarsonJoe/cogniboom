@@ -17,12 +17,18 @@
     {
       "kind": "paper",
       "label": "arXiv 2607.01473: Surface code logical operations on a superconducting quantum processor",
-      "url": "https://arxiv.org/abs/2607.01473"
+      "url": "https://arxiv.org/abs/2607.01473",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/01-arxiv-2607-01473-surface-code-logical-op.txt"
     },
     {
       "kind": "primary",
       "label": "USTC news: Zuchongzhi 3.2 logical operations published in Science (2026-12-11)",
-      "url": "https://news.ustc.edu.cn/info/1056/97232.htm"
+      "url": "https://news.ustc.edu.cn/info/1056/97232.htm",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/02-ustc-news-zuchongzhi-3-2-logical-operati.txt"
     }
   ],
   "logged": "2026-12-11",

@@ -65,12 +65,18 @@
     {
       "kind": "news",
       "label": "Quanta: The AI Avalanche Continues to Sweep Over Math (2026-12-11)",
-      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/07-quanta-the-ai-avalanche-continues-to-swe.txt"
     },
     {
       "kind": "news",
       "label": "The Next Web: OpenAI says its AI disproved the smooth 4D Poincaré conjecture",
-      "url": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof"
+      "url": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/08-the-next-web-openai-says-its-ai-disprove.txt"
     }
   ],
   "logged": "2026-12-10",

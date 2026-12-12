@@ -17,7 +17,10 @@
     {
       "kind": "primary",
       "label": "NASA Science: NASA's IMAP reveals new structures at Solar System's edge",
-      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/01-nasa-science-nasa-s-imap-reveals-new-str.txt"
     }
   ],
   "logged": "2026-12-11",

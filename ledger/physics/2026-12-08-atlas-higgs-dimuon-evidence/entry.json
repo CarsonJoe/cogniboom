@@ -17,12 +17,18 @@
     {
       "kind": "primary",
       "label": "ATLAS briefing: ATLAS finds strongest evidence yet for Higgs decay to second-generation particles",
-      "url": "https://atlas.cern/Updates/Briefing/Higgs-dimuon-Run3"
+      "url": "https://atlas.cern/Updates/Briefing/Higgs-dimuon-Run3",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/01-atlas-briefing-atlas-finds-strongest-evi.txt"
     },
     {
       "kind": "news",
       "label": "CERN: ATLAS strengthens the case for the origin of mass",
-      "url": "https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/"
+      "url": "https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/",
+      "status": 200,
+      "checked": "2026-12-11",
+      "archived": "sources/02-cern-atlas-strengthens-the-case-for-the-.txt"
     }
   ],
   "logged": "2026-12-11",
