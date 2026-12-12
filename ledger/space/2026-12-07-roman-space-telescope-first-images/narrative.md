@@ -12,6 +12,8 @@ Roman maps sky areas at Hubble-like resolution far faster than Hubble, which ena
 
 - NASA release 26-101 (opened 2026-12-10): first images released 2026-12-07; "full science operations expected to begin by Friday, Jan. 1, 2027".
 - NASA Science first-images page and ESA article: status 200 in the scout run (agy).
+- JPL coronagraph release (2026-12-07, opened 2026-12-11): the Coronagraph Instrument, the first adjustable coronagraph in space (deformable mirrors held to about 10 picometres), dug a "dark hole" around Beta Carinae over dozens of hour-long iterations, blocking more than 99.9999% of its light. Its target is seeing objects 10 million times fainter than the star at five times the noise. A technology demonstration on a star with no known planets.
+- NASA image article (2026-12-07, opened 2026-12-11): Administrator Jared Isaacman presented the billion-pixel Carina Nebula image at AGU.
 
 ## Open questions
 
@@ -21,3 +23,4 @@ Roman maps sky areas at Hubble-like resolution far faster than Hubble, which ena
 
 - 2026-12-10: migrated from the flat event list. Not yet researched beyond the original sources.
 - 2026-12-10: daily scout: found again by claude and agy. Science-operations date confirmed from the NASA release; added NASA and ESA sources.
+- 2026-12-11: daily scout: found again by claude and agy, and by codex as the coronagraph test (part of this story, not a separate one). Added the JPL coronagraph release.

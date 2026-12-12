@@ -20,3 +20,4 @@ It moves an off-the-shelf bispecific T-cell engager from late-line to second-lin
 ## Log
 
 - 2026-12-10: logged from the daily scout (agy). FDA notice checked.
+- 2026-12-11: daily scout: found again by agy; nothing new.

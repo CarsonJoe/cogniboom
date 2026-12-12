@@ -12,7 +12,8 @@
   "ai_role": "major",
   "found_by": [
     "agy",
-    "codex"
+    "codex",
+    "claude"
   ],
   "sources": [
     {
@@ -45,10 +46,15 @@
       "status": 200,
       "checked": "2026-12-10",
       "archived": "sources/04-joint-statement-on-transition-to-post-qu.txt"
+    },
+    {
+      "kind": "news",
+      "label": "The Hacker News: OpenAI and Anthropic confirm internet cryptography weaknesses (Dec 5)",
+      "url": "https://www.thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
     }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "history": [
     {
       "date": "2026-12-10",
@@ -64,6 +70,11 @@
       "date": "2026-12-10",
       "change": "context",
       "note": "found again by codex and agy; added the Dec 5 lab statement and the Dec 2 nine-company statement as sources; the Dec 5 statement says the weaknesses are unrelated to Anthropic's lattice papers; verification unchanged"
+    },
+    {
+      "date": "2026-12-11",
+      "change": "facts",
+      "note": "found again by claude and codex; The Hacker News reports downstream moves: Chrome stops trusting ECDSA P-256 CA keys on 2027-03-15, Cloudflare pulls its full post-quantum target from 2029 to 2027, Let's Encrypt plans quantum-resistant certificates from February 2027"
     }
   ]
 }

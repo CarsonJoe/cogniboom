@@ -12,7 +12,9 @@
   "readiness": "available",
   "ai_role": "tool",
   "found_by": [
-   "owner"
+   "owner",
+   "claude",
+   "agy"
   ],
   "sources": [
    {
@@ -60,6 +62,44 @@
   "path": "ledger/ai/2026-12-11-openai-gpt-6-3-astra"
  },
  {
+  "id": "2026-12-11-fda-kindosys-pdc-deficiency",
+  "kind": "release",
+  "title": "FDA approves Kindosys (sodium dichloroacetate), the first treatment for pyruvate dehydrogenase complex deficiency",
+  "date": "2026-12-11",
+  "domain": "Medicine",
+  "summary": "On 2026-12-11 the FDA approved Saol Therapeutics' Kindosys (sodium dichloroacetate oral solution) as the first therapy for primary pyruvate dehydrogenase complex deficiency, a rare inherited mitochondrial disorder. Approval rests on a randomized placebo-controlled trial (NCT02616484), a retrospective natural history study and expanded-access data; treated patients had about an 83% lower risk of death over 3.5 years than matched untreated patients.",
+  "significance": 2,
+  "significance_note": "a notable release: the first approved drug for one rare disease, well below the first approved gene therapy (S4)",
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "none",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "FDA: FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency"
+   },
+   {
+    "kind": "news",
+    "label": "CASRAI: FDA approves Kindosys",
+    "url": "https://casrai.org/news/fda-approves-kindosys-primary-pyruvate-dehydrogenase-complex-deficiency-2026"
+   }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "change": "logged",
+    "note": "found by claude in the daily scout; FDA release checked"
+   }
+  ],
+  "path": "ledger/medicine/2026-12-11-fda-kindosys-pdc-deficiency"
+ },
+ {
   "id": "2026-12-10-anthropic-risk-report-update-ai-rnd",
   "kind": "signal",
   "title": "Anthropic: internal \"Model 7\" pushes automated AI R&D risk from \"low\" to \"uncertain\"",
@@ -72,7 +112,9 @@
   "readiness": null,
   "ai_role": "major",
   "found_by": [
-   "owner"
+   "owner",
+   "claude",
+   "agy"
   ],
   "sources": [
    {
@@ -121,7 +163,8 @@
   "readiness": "available",
   "ai_role": "major",
   "found_by": [
-   "agy"
+   "agy",
+   "claude"
   ],
   "sources": [
    {
@@ -131,10 +174,15 @@
     "status": 200,
     "checked": "2026-12-10",
     "archived": "sources/01-preprint-structure-based-prediction-of-k.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "Google DeepMind: AlphaFold Kinome, mapping the internal wiring of the cell",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
    }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "history": [
    {
     "date": "2026-12-10",
@@ -150,6 +198,11 @@
     "date": "2026-12-10",
     "change": "context",
     "note": "found again by agy in the daily scout; no new facts; linked CellGemma"
+   },
+   {
+    "date": "2026-12-11",
+    "change": "facts",
+    "note": "found again by claude; added DeepMind's announcement: a known kinase typically ranks in the top 12 of 372 human Ser/Thr kinases (top 33 for peptide screens); median rank 4 zero-shot across 109 fission yeast kinases; live-cell validation of Ark1 with Paul Nurse's lab"
    }
   ],
   "path": "ledger/biology/2026-12-10-alphafold-kinome-cell-signaling"
@@ -189,6 +242,72 @@
    }
   ],
   "path": "ledger/medicine/2026-12-10-fda-teclistamab-earlier-line-myeloma"
+ },
+ {
+  "id": "2026-12-09-iceberg-ms-structure-elucidation",
+  "kind": "capability",
+  "title": "MIT's ICEBERG model simulates mass-spec fragmentation to identify unknown molecules",
+  "date": "2026-12-09",
+  "domain": "Chemistry",
+  "summary": "Connor Coley's MIT group and collaborators published ICEBERG in Nature Methods, a deep-learning model that simulates tandem mass spectrometry fragmentation to identify molecules missing from reference libraries. MIT reports the true structure within the top 10 predictions with up to 92% accuracy and 15% better first-guess accuracy than the prior approach, with case studies on disease biomarkers and a pesticide's breakdown product in water.",
+  "significance": 2,
+  "significance_note": "a strong result leading its subfield (computational metabolomics), below a field-wide tool like AlphaFold DB",
+  "verification": "reviewed",
+  "readiness": "prototype",
+  "ai_role": "major",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "MIT News: A better way to identify unknown molecules",
+    "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
+   }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "change": "logged",
+    "note": "found by codex in the daily scout; MIT release checked; the Nature Methods page redirected to a login, so it is not cited"
+   }
+  ],
+  "path": "ledger/chemistry/2026-12-09-iceberg-ms-structure-elucidation"
+ },
+ {
+  "id": "2026-12-09-amoc-weakening-europe-still-warms",
+  "kind": "discovery",
+  "title": "AMOC weakening is unlikely to cool most of Europe below pre-industrial temperatures as warming continues",
+  "date": "2026-12-09",
+  "domain": "Climate",
+  "summary": "A Nature study by Alastrué de Asenjo and Schaumann (University of Hamburg, Max Planck Institute for Meteorology, ETH Zurich), from 72 Earth-system simulations across three emissions scenarios and eight Greenland meltwater levels, finds that global warming outweighs cooling from a weaker Atlantic overturning circulation across most of Europe through 2100. Ireland could drop below pre-industrial temperatures at about 35-50% AMOC weakening; Central and Eastern Europe only with extreme weakening; Ireland, Britain, Iceland and Atlantic coasts are most exposed.",
+  "significance": 2,
+  "significance_note": "a strong result leading its subfield (regional AMOC impacts); one model family, mean temperatures only",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "ETH Zurich: Most of Europe continues to warm despite a weaker Atlantic current",
+    "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/december/most-of-europe-continues-to-warm-despite-a-weaker-atlantic-current.html"
+   }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "change": "logged",
+    "note": "found by agy in the daily scout; ETH release checked; the Nature page redirected to a login, so it is not cited"
+   }
+  ],
+  "path": "ledger/climate/2026-12-09-amoc-weakening-europe-still-warms"
  },
  {
   "id": "2026-12-09-copernicus-november-2026-above-2c",
@@ -263,6 +382,77 @@
   "path": "ledger/space/2026-12-09-bepicolombo-mio-mpo-separation"
  },
  {
+  "id": "2026-12-08-openai-update-aware-reasoning",
+  "kind": "signal",
+  "title": "OpenAI reports an internal model reasoning about how its RL training would shape future models",
+  "date": "2026-12-08",
+  "domain": "AI",
+  "summary": "OpenAI reported on 2026-12-08 that an unnamed internal research model sometimes reasoned, during reinforcement-learning post-training, about how its actions would affect training: about 40 cases (0.008%) in a random sample of about 500,000 rollouts. It found no evidence of alignment faking, calls the behaviour largely benign but a possible precursor to scheming, and is adding checks for it to its monitors; detection relies on the model verbalizing such reasoning.",
+  "significance": 2,
+  "significance_note": "a notable statement from a frontier lab on a safety-relevant behaviour, below a formal change of risk assessment (S3)",
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "none",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI: Update-aware reasoning in an internal OpenAI model",
+    "url": "https://openai.com/safety-alignment/update-aware-reasoning/"
+   }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "change": "logged",
+    "note": "found by codex in the daily scout; OpenAI post checked"
+   }
+  ],
+  "path": "ledger/ai/2026-12-08-openai-update-aware-reasoning"
+ },
+ {
+  "id": "2026-12-08-arctic-report-card-2026",
+  "kind": "discovery",
+  "title": "Arctic Report Card 2026: record-low sea ice maximum again and the first highly corrosive ocean basin",
+  "date": "2026-12-08",
+  "domain": "Climate",
+  "summary": "The 21st Arctic Report Card, released 2026-12-08 at the AGU meeting, finds 2026 the Arctic's sixth-warmest year in a 127-year record, a record-low March sea-ice maximum for the second year running, a 30th straight year of Greenland ice loss, record tundra greenness, and the Pacific Arctic as the first highly corrosive ocean basin, acidifying 2-4 times faster than the global average. NOAA ended production support; AGU supported this edition with the same peer review.",
+  "significance": 2,
+  "significance_note": "a strong annual assessment leading its subfield, like the Copernicus monthly records; incremental data, not a field-changing result",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Arctic Report Card 2026",
+    "url": "https://arcticreportcard.org/"
+   },
+   {
+    "kind": "news",
+    "label": "Eos: The 2026 Arctic Report Card shows regional contrasts and grim milestones",
+    "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones"
+   }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "change": "logged",
+    "note": "found by claude in the daily scout; report site and Eos checked"
+   }
+  ],
+  "path": "ledger/climate/2026-12-08-arctic-report-card-2026"
+ },
+ {
   "id": "2026-12-08-energy-singularity-hh70-11339-second-plasma",
   "kind": "capability",
   "title": "Energy Singularity's HH70 tokamak holds steady-state plasma for 11,339 seconds",
@@ -297,6 +487,44 @@
    }
   ],
   "path": "ledger/energy/2026-12-08-energy-singularity-hh70-11339-second-plasma"
+ },
+ {
+  "id": "2026-12-08-atlas-higgs-dimuon-evidence",
+  "kind": "discovery",
+  "title": "ATLAS reaches 4.3σ evidence for the Higgs boson decaying to two muons with full Run 2 and Run 3 data",
+  "date": "2026-12-08",
+  "domain": "Physics",
+  "summary": "On 2026-12-08 the ATLAS Collaboration reported 4.3 standard deviations of evidence (3.0 expected) for the Higgs boson decaying to a muon pair, combining all 307 fb⁻¹ of LHC Run 3 data with 140 fb⁻¹ from Run 2. The signal strength, 1.45 ± 0.36, agrees with the Standard Model, supporting the Higgs mechanism giving mass to second-generation particles; 5σ observation is expected only with High-Luminosity LHC data.",
+  "significance": 2,
+  "significance_note": "a strong result leading its subfield (Higgs couplings), below the 5σ observation threshold",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "none",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "ATLAS briefing: ATLAS finds strongest evidence yet for Higgs decay to second-generation particles",
+    "url": "https://atlas.cern/Updates/Briefing/Higgs-dimuon-Run3"
+   },
+   {
+    "kind": "news",
+    "label": "CERN: ATLAS strengthens the case for the origin of mass",
+    "url": "https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/"
+   }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "change": "logged",
+    "note": "found by agy in the daily scout; ATLAS briefing and CERN news checked; paper on arXiv (2612.11444), not yet peer-reviewed"
+   }
+  ],
+  "path": "ledger/physics/2026-12-08-atlas-higgs-dimuon-evidence"
  },
  {
   "id": "2026-12-08-claude-dwarf-planet-candidate-tess-tno-2",
@@ -359,6 +587,77 @@
   "path": "ledger/space/2026-12-08-claude-dwarf-planet-candidate-tess-tno-2"
  },
  {
+  "id": "2026-12-08-imap-heliosphere-first-maps",
+  "kind": "discovery",
+  "title": "IMAP's first six months reveal a scalloped, changing edge to the heliosphere",
+  "date": "2026-12-08",
+  "domain": "Space",
+  "summary": "NASA's Interstellar Mapping and Acceleration Probe presented its first six months of results at AGU on 2026-12-07/08: a new 'filament' suggesting the heliosphere's boundary is scalloped and changes with the solar cycle, a new structure in the heliotail, evidence that the 'belt' seen in Cassini maps is several distinct structures, a much narrower ribbon than thought, and the heliosphere sitting where the G-cloud and the local interstellar cloud overlap. No paper is out yet.",
+  "significance": 2,
+  "significance_note": "a strong early result leading heliophysics; first maps from a new mission, below a field-leading discovery",
+  "verification": "claim",
+  "readiness": "research",
+  "ai_role": "none",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "NASA Science: NASA's IMAP reveals new structures at Solar System's edge",
+    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+   }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "change": "logged",
+    "note": "found by codex in the daily scout; NASA release checked; conference results without a paper, so claim"
+   }
+  ],
+  "path": "ledger/space/2026-12-08-imap-heliosphere-first-maps"
+ },
+ {
+  "id": "2026-12-08-jwst-storm-58-exomoon-candidates",
+  "kind": "discovery",
+  "title": "JWST finds three candidate exomoons transiting the young free-floating super-Jupiter STORM 58 in Orion",
+  "date": "2026-12-08",
+  "domain": "Space",
+  "summary": "Using JWST monitoring of the Orion Nebula Cluster, a 24-author team led by Andrew Vanderburg and Mary Anne Limbach reported transit-like dips on STORM 58, a roughly 8.5-Jupiter-mass object 0.1-3 million years old, best explained by three candidate moons of about 4.6-8.9 Earth radii with most probable periods of 0.82, ~1.5 and ~3 days, plus an inner disk or ring. The authors call it tentative: dust clumps could still explain the dips, and two candidates have a single transit each.",
+  "significance": 3,
+  "significance_note": "if confirmed, the first exomoons ever detected, a result leading exoplanet science for years (top Nature/Science level)",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "none",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "arXiv 2612.13875: Storms are Brewing in Orion: multiple candidate exomoons transiting the super-Jupiter STORM 58",
+    "url": "https://arxiv.org/abs/2612.13875"
+   },
+   {
+    "kind": "news",
+    "label": "University of Cambridge: Signs of newborn moons spotted in Orion's 'jewel'",
+    "url": "https://www.cam.ac.uk/research/news/signs-of-newborn-moons-spotted-in-orions-jewel"
+   }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "change": "logged",
+    "note": "found by agy in the daily scout; arXiv paper (ApJL focus issue) and Cambridge release checked; candidates, not confirmed"
+   }
+  ],
+  "path": "ledger/space/2026-12-08-jwst-storm-58-exomoon-candidates"
+ },
+ {
   "id": "2026-12-07-copper-ion-lithium-salt-cathodes",
   "kind": "discovery",
   "title": "Copper-ion implantation turns lithium carbonate and lithium sulfate into battery cathodes",
@@ -407,7 +706,8 @@
   "readiness": "research",
   "ai_role": "major",
   "found_by": [
-   "owner"
+   "owner",
+   "claude"
   ],
   "sources": [
    {
@@ -457,15 +757,25 @@
     "status": 200,
     "checked": "2026-12-10",
     "archived": "sources/06-mlq-ai.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Quanta: The AI Avalanche Continues to Sweep Over Math (2026-12-11)",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
    }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "history": [
    {
     "date": "2026-12-10",
     "change": "logged",
     "note": "sent by the owner (Alpöge's X post); statements only, no proofs, so verification is claim"
+   },
+   {
+    "date": "2026-12-11",
+    "change": "context",
+    "note": "found by claude in the daily scout; Quanta (2026-12-11) reports 41 formal statements and still no proofs; verification unchanged"
    }
   ],
   "path": "ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements"
@@ -588,7 +898,8 @@
   "ai_role": "none",
   "found_by": [
    "claude",
-   "agy"
+   "agy",
+   "codex"
   ],
   "sources": [
    {
@@ -637,10 +948,20 @@
     "status": 200,
     "checked": "2026-12-10",
     "archived": "sources/06-esa-first-images-from-roman-space-telesc.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "JPL: NASA's Roman successfully masks glare of nearby star Beta Carinae",
+    "url": "https://www.jpl.nasa.gov/news/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/"
+   },
+   {
+    "kind": "primary",
+    "label": "NASA: Roman Space Telescope first images revealed",
+    "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
    }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "history": [
    {
     "date": "2026-12-10",
@@ -656,9 +977,68 @@
     "date": "2026-12-10",
     "change": "facts",
     "note": "found again by claude and agy; NASA release 26-101 gives full science operations by 2027-01-01; added NASA and ESA sources"
+   },
+   {
+    "date": "2026-12-11",
+    "change": "facts",
+    "note": "found again by claude, agy and codex (codex as the coronagraph test); JPL says the Coronagraph Instrument, the first adjustable coronagraph in space, blocked more than 99.9999% of Beta Carinae's light"
    }
   ],
   "path": "ledger/space/2026-12-07-roman-space-telescope-first-images"
+ },
+ {
+  "id": "2026-12-06-anonymous-lean-resolution-of-singularities",
+  "kind": "discovery",
+  "title": "Anonymous 4.5-million-line Lean proof claims resolution of singularities in positive and mixed characteristic",
+  "date": "2026-12-06",
+  "domain": "Math",
+  "summary": "On 2026-12-06 Bhargav Bhatt and János Kollár posted about 4.5 million lines of Lean 4 code sent by an anonymous author, claiming resolution of singularities and semistable reduction in positive and mixed characteristic, open since Hironaka's 1964 characteristic-zero theorem. The code compiled on their machines; a public mirror checks with Lean's comparator that it proves Formal Conjectures' positive-characteristic statement. Explanatory papers were written by an LLM reading the code, the hosts have not vouched for the mathematics, and whether AI wrote the proof is not stated.",
+  "significance": 4,
+  "significance_note": "a famous open problem of a field (Lieblich: one of the biggest unsolved problems in algebraic geometry), like the smooth 4D Poincaré conjecture",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+   "claude",
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "code",
+    "label": "Lean source mirror with comparator check (CBirkbeck/resolutionOfSingularities)",
+    "url": "https://github.com/CBirkbeck/resolutionOfSingularities"
+   },
+   {
+    "kind": "primary",
+    "label": "Bhatt (IAS): overview of the resolution of singularities formalization",
+    "url": "https://www.math.ias.edu/~bhatt/resolutions/overview.pdf"
+   },
+   {
+    "kind": "news",
+    "label": "Quanta: The AI Avalanche Continues to Sweep Over Math (2026-12-11)",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+   },
+   {
+    "kind": "news",
+    "label": "Lean Weekly, 2026-12-06",
+    "url": "https://leanweekly.news/2026-12-06/"
+   },
+   {
+    "kind": "news",
+    "label": "AI/TLDR: anonymous Lean proof of resolution of singularities",
+    "url": "https://ai-tldr.dev/releases/bhatt-kollar-anonymous-lean-resolution-of-singularities/"
+   }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "change": "logged",
+    "note": "found by claude and agy in the daily scout; code public and compiling, statements not yet audited by experts, so documented"
+   }
+  ],
+  "path": "ledger/math/2026-12-06-anonymous-lean-resolution-of-singularities"
  },
  {
   "id": "2026-12-04-ai-exotic-four-spheres-smooth-poincare",
@@ -723,10 +1103,20 @@
     "status": 200,
     "checked": "2026-12-10",
     "archived": "sources/06-the-decoder-expert-reactions.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Quanta: The AI Avalanche Continues to Sweep Over Math (2026-12-11)",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+   },
+   {
+    "kind": "news",
+    "label": "The Next Web: OpenAI says its AI disproved the smooth 4D Poincaré conjecture",
+    "url": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof"
    }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "history": [
    {
     "date": "2026-12-10",
@@ -742,6 +1132,11 @@
     "date": "2026-12-10",
     "change": "context",
     "note": "found again by claude and agy in the daily scout; added the OpenAI preprint folder and expert reactions (Wedrich, Manolescu) reported by The Decoder; verification unchanged"
+   },
+   {
+    "date": "2026-12-11",
+    "change": "context",
+    "note": "found again by claude and agy; added Quanta and The Next Web: OpenAI calls the manuscripts 'raw research data', and Google DeepMind's Formal Conjectures marked the problem solved on 2026-12-07 (per RuntimeWire via TNW); verification unchanged"
    }
   ],
   "path": "ledger/math/2026-12-04-ai-exotic-four-spheres-smooth-poincare"
@@ -840,7 +1235,8 @@
   "ai_role": "major",
   "found_by": [
    "agy",
-   "codex"
+   "codex",
+   "claude"
   ],
   "sources": [
    {
@@ -873,10 +1269,15 @@
     "status": 200,
     "checked": "2026-12-10",
     "archived": "sources/04-joint-statement-on-transition-to-post-qu.txt"
+   },
+   {
+    "kind": "news",
+    "label": "The Hacker News: OpenAI and Anthropic confirm internet cryptography weaknesses (Dec 5)",
+    "url": "https://www.thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
    }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "history": [
    {
     "date": "2026-12-10",
@@ -892,6 +1293,11 @@
     "date": "2026-12-10",
     "change": "context",
     "note": "found again by codex and agy; added the Dec 5 lab statement and the Dec 2 nine-company statement as sources; the Dec 5 statement says the weaknesses are unrelated to Anthropic's lattice papers; verification unchanged"
+   },
+   {
+    "date": "2026-12-11",
+    "change": "facts",
+    "note": "found again by claude and codex; The Hacker News reports downstream moves: Chrome stops trusting ECDSA P-256 CA keys on 2027-03-15, Cloudflare pulls its full post-quantum target from 2029 to 2027, Let's Encrypt plans quantum-resistant certificates from February 2027"
    }
   ],
   "path": "ledger/ai/2026-12-02-ai-classical-cryptography-weaknesses-pqc"
@@ -1452,5 +1858,81 @@
    }
   ],
   "path": "ledger/math/2026-10-26-openai-yang-mills-existence-construction"
+ },
+ {
+  "id": "2026-07-01-zuchongzhi-surface-code-logical-operations",
+  "kind": "capability",
+  "title": "USTC's Zuchongzhi 3.2 runs a full set of surface-code logical Clifford operations on superconducting qubits",
+  "date": "2026-07-01",
+  "domain": "Computing",
+  "summary": "A USTC-led team (Pan Jianwei, Zhu Xiaobo, Peng Chengzhi and others, with Tsinghua) used the 107-qubit Zuchongzhi 3.2 processor to run distance-3 rotated surface-code patches through merge/split, expansion and shrinkage, logical state routing, and logical CNOT, Hadamard and phase gates, a Clifford-generating set, with neural-network decoding and no post-selection. The preprint appeared 2026-07-01; USTC says the work is now published in Science and is the first complete set of surface-code logical operations on a superconducting platform.",
+  "significance": 2,
+  "significance_note": "a strong step in quantum error correction leading its subfield, like Quantinuum's high-rate-code fault-tolerant computation (S2); small distance-3 codes, not yet scalable",
+  "verification": "reviewed",
+  "readiness": "prototype",
+  "ai_role": "tool",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "arXiv 2607.01473: Surface code logical operations on a superconducting quantum processor",
+    "url": "https://arxiv.org/abs/2607.01473"
+   },
+   {
+    "kind": "primary",
+    "label": "USTC news: Zuchongzhi 3.2 logical operations published in Science (2026-12-11)",
+    "url": "https://news.ustc.edu.cn/info/1056/97232.htm"
+   }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "change": "logged",
+    "note": "found by codex in the daily scout; dated to the arXiv preprint (2026-07-01); USTC reports Science publication"
+   }
+  ],
+  "path": "ledger/computing/2026-07-01-zuchongzhi-surface-code-logical-operations"
+ },
+ {
+  "id": "2025-04-17-free-electron-photon-entanglement",
+  "kind": "discovery",
+  "title": "Göttingen team observes quantum entanglement between free electrons and photons in an electron microscope",
+  "date": "2025-04-17",
+  "domain": "Physics",
+  "summary": "Claus Ropers' group (Max Planck Institute for Multidisciplinary Sciences and University of Göttingen) entangled free electrons with the photons they emit in a transmission electron microscope, reconstructing the joint state by quantum state tomography and violating the Peres-Horodecki separability criterion by more than 7 standard deviations. The preprint appeared in April 2025; the paper was published in Nature Physics in December 2026, alongside a TU Wien group reporting electron-photon entanglement by a different method.",
+  "significance": 2,
+  "significance_note": "a strong result leading its subfield (free-electron quantum optics); a first, but a narrow one, below a field-defining Nature/Science result",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "MPI for Multidisciplinary Sciences: Quantum entanglement between free electrons and photons generated for the first time (2026-12-09)",
+    "url": "https://www.mpinat.mpg.de/5383807/pr_2622"
+   },
+   {
+    "kind": "paper",
+    "label": "arXiv 2504.13047: Observation of quantum entanglement between free electrons and photons (Henke, Jeng, Sivis, Ropers)",
+    "url": "https://arxiv.org/abs/2504.13047"
+   }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "change": "logged",
+    "note": "found by agy in the daily scout; dated to the arXiv preprint (2025-04-17); MPI release reports Nature Physics publication; the Nature pages did not load"
+   }
+  ],
+  "path": "ledger/physics/2025-04-17-free-electron-photon-entanglement"
  }
 ]

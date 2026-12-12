@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-08-atlas-higgs-dimuon-evidence",
+  "kind": "discovery",
+  "title": "ATLAS reaches 4.3σ evidence for the Higgs boson decaying to two muons with full Run 2 and Run 3 data",
+  "date": "2026-12-08",
+  "domain": "Physics",
+  "summary": "On 2026-12-08 the ATLAS Collaboration reported 4.3 standard deviations of evidence (3.0 expected) for the Higgs boson decaying to a muon pair, combining all 307 fb⁻¹ of LHC Run 3 data with 140 fb⁻¹ from Run 2. The signal strength, 1.45 ± 0.36, agrees with the Standard Model, supporting the Higgs mechanism giving mass to second-generation particles; 5σ observation is expected only with High-Luminosity LHC data.",
+  "significance": 2,
+  "significance_note": "a strong result leading its subfield (Higgs couplings), below the 5σ observation threshold",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "none",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "ATLAS briefing: ATLAS finds strongest evidence yet for Higgs decay to second-generation particles",
+      "url": "https://atlas.cern/Updates/Briefing/Higgs-dimuon-Run3"
+    },
+    {
+      "kind": "news",
+      "label": "CERN: ATLAS strengthens the case for the origin of mass",
+      "url": "https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/"
+    }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "change": "logged",
+      "note": "found by agy in the daily scout; ATLAS briefing and CERN news checked; paper on arXiv (2612.11444), not yet peer-reviewed"
+    }
+  ]
+}

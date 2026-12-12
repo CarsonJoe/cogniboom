@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-06-anonymous-lean-resolution-of-singularities",
+  "kind": "discovery",
+  "title": "Anonymous 4.5-million-line Lean proof claims resolution of singularities in positive and mixed characteristic",
+  "date": "2026-12-06",
+  "domain": "Math",
+  "summary": "On 2026-12-06 Bhargav Bhatt and János Kollár posted about 4.5 million lines of Lean 4 code sent by an anonymous author, claiming resolution of singularities and semistable reduction in positive and mixed characteristic, open since Hironaka's 1964 characteristic-zero theorem. The code compiled on their machines; a public mirror checks with Lean's comparator that it proves Formal Conjectures' positive-characteristic statement. Explanatory papers were written by an LLM reading the code, the hosts have not vouched for the mathematics, and whether AI wrote the proof is not stated.",
+  "significance": 4,
+  "significance_note": "a famous open problem of a field (Lieblich: one of the biggest unsolved problems in algebraic geometry), like the smooth 4D Poincaré conjecture",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+    "claude",
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "code",
+      "label": "Lean source mirror with comparator check (CBirkbeck/resolutionOfSingularities)",
+      "url": "https://github.com/CBirkbeck/resolutionOfSingularities"
+    },
+    {
+      "kind": "primary",
+      "label": "Bhatt (IAS): overview of the resolution of singularities formalization",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/overview.pdf"
+    },
+    {
+      "kind": "news",
+      "label": "Quanta: The AI Avalanche Continues to Sweep Over Math (2026-12-11)",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+    },
+    {
+      "kind": "news",
+      "label": "Lean Weekly, 2026-12-06",
+      "url": "https://leanweekly.news/2026-12-06/"
+    },
+    {
+      "kind": "news",
+      "label": "AI/TLDR: anonymous Lean proof of resolution of singularities",
+      "url": "https://ai-tldr.dev/releases/bhatt-kollar-anonymous-lean-resolution-of-singularities/"
+    }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "change": "logged",
+      "note": "found by claude and agy in the daily scout; code public and compiling, statements not yet audited by experts, so documented"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2026-07-01-zuchongzhi-surface-code-logical-operations",
+  "kind": "capability",
+  "title": "USTC's Zuchongzhi 3.2 runs a full set of surface-code logical Clifford operations on superconducting qubits",
+  "date": "2026-07-01",
+  "domain": "Computing",
+  "summary": "A USTC-led team (Pan Jianwei, Zhu Xiaobo, Peng Chengzhi and others, with Tsinghua) used the 107-qubit Zuchongzhi 3.2 processor to run distance-3 rotated surface-code patches through merge/split, expansion and shrinkage, logical state routing, and logical CNOT, Hadamard and phase gates, a Clifford-generating set, with neural-network decoding and no post-selection. The preprint appeared 2026-07-01; USTC says the work is now published in Science and is the first complete set of surface-code logical operations on a superconducting platform.",
+  "significance": 2,
+  "significance_note": "a strong step in quantum error correction leading its subfield, like Quantinuum's high-rate-code fault-tolerant computation (S2); small distance-3 codes, not yet scalable",
+  "verification": "reviewed",
+  "readiness": "prototype",
+  "ai_role": "tool",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "label": "arXiv 2607.01473: Surface code logical operations on a superconducting quantum processor",
+      "url": "https://arxiv.org/abs/2607.01473"
+    },
+    {
+      "kind": "primary",
+      "label": "USTC news: Zuchongzhi 3.2 logical operations published in Science (2026-12-11)",
+      "url": "https://news.ustc.edu.cn/info/1056/97232.htm"
+    }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "change": "logged",
+      "note": "found by codex in the daily scout; dated to the arXiv preprint (2026-07-01); USTC reports Science publication"
+    }
+  ]
+}

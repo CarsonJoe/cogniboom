@@ -13,6 +13,8 @@ The smooth 4D Poincaré conjecture was the last open dimension of the Poincaré 
 - OpenAI preprint folder (opened 2026-12-10): README and paper.pdf for "Exotic four-spheres detected by Khovanov homology", dated 2026-12-04, claiming infinitely many independent exotic homotopy four-spheres. The README does not mention Lean.
 - The Decoder (2026-12-06, Matthias Bastian, citing Nature; opened 2026-12-10): Paul Wedrich (Hamburg) says one of the two arguments appears verified in Lean. Ciprian Manolescu (Stanford) says the work draws partly on his research but "involves some new ideas". Independent review is pending.
 - Sutherland (MIT): both Lean developments pass multiple kernels and comparator (see What happened).
+- The Next Web (2026-12-07, opened 2026-12-11): citing RuntimeWire, OpenAI's Lean proof covers only the existence of an exotic four-sphere, not "infinitely many" or the exact Yamabe invariant. OpenAI calls the manuscripts "a form of raw research data, rather than polished academic papers." Google DeepMind's Formal Conjectures moved the problem to "solved" on 2026-12-07.
+- Quanta (2026-12-11, opened 2026-12-11): OpenAI produced "multiple proofs" of the exotic sphere's existence and also formalized Freedman's 1981 result that the reduction needs. Kim Morrison (Lean FRO): "Wow."
 
 ## Open questions
 
@@ -23,3 +25,4 @@ The smooth 4D Poincaré conjecture was the last open dimension of the Poincaré 
 
 - 2026-12-10: migrated from the flat event list. Not yet researched beyond the original sources.
 - 2026-12-10: daily scout: found again by claude and agy. Added the OpenAI preprint folder and The Decoder's expert reactions. Verification unchanged. Linked the invariant subspace counterexample (2026-12-02).
+- 2026-12-11: daily scout: found again by claude and agy. Added Quanta and The Next Web (Lean scope, Formal Conjectures status). Verification unchanged.

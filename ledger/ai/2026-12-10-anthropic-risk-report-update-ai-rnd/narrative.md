@@ -16,3 +16,4 @@ A frontier lab reports early autonomous AI research contributions and has delaye
 ## Log
 
 - 2026-12-10: migrated from the flat event list. Not yet researched beyond the original sources.
+- 2026-12-11: daily scout: found again by claude and agy; nothing new. agy also cited an Anthropic PDF whose text could not be extracted, so it is not cited.

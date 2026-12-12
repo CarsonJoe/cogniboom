@@ -11,7 +11,8 @@
   "readiness": "available",
   "ai_role": "major",
   "found_by": [
-    "agy"
+    "agy",
+    "claude"
   ],
   "sources": [
     {
@@ -21,10 +22,15 @@
       "status": 200,
       "checked": "2026-12-10",
       "archived": "sources/01-preprint-structure-based-prediction-of-k.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "Google DeepMind: AlphaFold Kinome, mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
     }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "history": [
     {
       "date": "2026-12-10",
@@ -40,6 +46,11 @@
       "date": "2026-12-10",
       "change": "context",
       "note": "found again by agy in the daily scout; no new facts; linked CellGemma"
+    },
+    {
+      "date": "2026-12-11",
+      "change": "facts",
+      "note": "found again by claude; added DeepMind's announcement: a known kinase typically ranks in the top 12 of 372 human Ser/Thr kinases (top 33 for peptide screens); median rank 4 zero-shot across 109 fission yeast kinases; live-cell validation of Ark1 with Paul Nurse's lab"
     }
   ]
 }

@@ -11,7 +11,9 @@
   "readiness": null,
   "ai_role": "major",
   "found_by": [
-    "owner"
+    "owner",
+    "claude",
+    "agy"
   ],
   "sources": [
     {

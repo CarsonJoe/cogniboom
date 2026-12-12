@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-09-amoc-weakening-europe-still-warms",
+  "kind": "discovery",
+  "title": "AMOC weakening is unlikely to cool most of Europe below pre-industrial temperatures as warming continues",
+  "date": "2026-12-09",
+  "domain": "Climate",
+  "summary": "A Nature study by Alastrué de Asenjo and Schaumann (University of Hamburg, Max Planck Institute for Meteorology, ETH Zurich), from 72 Earth-system simulations across three emissions scenarios and eight Greenland meltwater levels, finds that global warming outweighs cooling from a weaker Atlantic overturning circulation across most of Europe through 2100. Ireland could drop below pre-industrial temperatures at about 35-50% AMOC weakening; Central and Eastern Europe only with extreme weakening; Ireland, Britain, Iceland and Atlantic coasts are most exposed.",
+  "significance": 2,
+  "significance_note": "a strong result leading its subfield (regional AMOC impacts); one model family, mean temperatures only",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "ETH Zurich: Most of Europe continues to warm despite a weaker Atlantic current",
+      "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/december/most-of-europe-continues-to-warm-despite-a-weaker-atlantic-current.html"
+    }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "change": "logged",
+      "note": "found by agy in the daily scout; ETH release checked; the Nature page redirected to a login, so it is not cited"
+    }
+  ]
+}

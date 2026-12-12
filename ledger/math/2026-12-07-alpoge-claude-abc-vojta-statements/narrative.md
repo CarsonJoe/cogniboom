@@ -46,6 +46,9 @@ paper was conditional on the Hodge, Tate and Fontaine–Mazur conjectures (i10x)
 - Track record: the RH Lean proof was certified by Lean FRO and Mathlib within a day of release. A Nacionale piece
   (HTTP 403, not read) reportedly reviews his earlier Jacobian and Navier–Stokes claims and says one still has a gap.
   Those stories are not in the ledger yet.
+- Quanta (2026-12-11, opened 2026-12-11): Alpöge and an anonymous colleague say they solved at least eight important
+  number theory problems "heavily using Claude" via a new definition. As of writing he had released 41 formal theorem
+  statements and no proofs.
 
 ## Open questions
 
@@ -60,3 +63,4 @@ paper was conditional on the Hodge, Tate and Fontaine–Mazur conjectures (i10x)
 - 2026-12-10: logged from the owner's link. Read the post via fxtwitter and confirmed that the archive and homepage
   load. Read four news reports (Vibe Math Lab, MLQ.ai, i10x, ForkLog) and Raw Story. Nacionale and technology.org
   returned 403. No proofs exist yet, so verification is `claim`.
+- 2026-12-11: daily scout: found by claude. Added Quanta; still statements only, verification unchanged.

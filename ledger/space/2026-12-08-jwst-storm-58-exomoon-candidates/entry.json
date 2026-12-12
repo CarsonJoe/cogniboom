@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-08-jwst-storm-58-exomoon-candidates",
+  "kind": "discovery",
+  "title": "JWST finds three candidate exomoons transiting the young free-floating super-Jupiter STORM 58 in Orion",
+  "date": "2026-12-08",
+  "domain": "Space",
+  "summary": "Using JWST monitoring of the Orion Nebula Cluster, a 24-author team led by Andrew Vanderburg and Mary Anne Limbach reported transit-like dips on STORM 58, a roughly 8.5-Jupiter-mass object 0.1-3 million years old, best explained by three candidate moons of about 4.6-8.9 Earth radii with most probable periods of 0.82, ~1.5 and ~3 days, plus an inner disk or ring. The authors call it tentative: dust clumps could still explain the dips, and two candidates have a single transit each.",
+  "significance": 3,
+  "significance_note": "if confirmed, the first exomoons ever detected, a result leading exoplanet science for years (top Nature/Science level)",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "none",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "label": "arXiv 2612.13875: Storms are Brewing in Orion: multiple candidate exomoons transiting the super-Jupiter STORM 58",
+      "url": "https://arxiv.org/abs/2612.13875"
+    },
+    {
+      "kind": "news",
+      "label": "University of Cambridge: Signs of newborn moons spotted in Orion's 'jewel'",
+      "url": "https://www.cam.ac.uk/research/news/signs-of-newborn-moons-spotted-in-orions-jewel"
+    }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "change": "logged",
+      "note": "found by agy in the daily scout; arXiv paper (ApJL focus issue) and Cambridge release checked; candidates, not confirmed"
+    }
+  ]
+}

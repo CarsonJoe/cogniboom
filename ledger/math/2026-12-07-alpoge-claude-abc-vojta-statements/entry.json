@@ -11,7 +11,8 @@
   "readiness": "research",
   "ai_role": "major",
   "found_by": [
-    "owner"
+    "owner",
+    "claude"
   ],
   "sources": [
     {
@@ -61,15 +62,25 @@
       "status": 200,
       "checked": "2026-12-10",
       "archived": "sources/06-mlq-ai.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Quanta: The AI Avalanche Continues to Sweep Over Math (2026-12-11)",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
     }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "history": [
     {
       "date": "2026-12-10",
       "change": "logged",
       "note": "sent by the owner (Alpöge's X post); statements only, no proofs, so verification is claim"
+    },
+    {
+      "date": "2026-12-11",
+      "change": "context",
+      "note": "found by claude in the daily scout; Quanta (2026-12-11) reports 41 formal statements and still no proofs; verification unchanged"
     }
   ]
 }

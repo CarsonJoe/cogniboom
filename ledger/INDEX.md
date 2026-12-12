@@ -4,18 +4,27 @@ One line per story: path | date | kind | significance | verification | readiness
 Links are indented beneath: → stored on this story, ← derived from a later one. Read this before adding anything.
 
 - ledger/ai/2026-12-11-openai-gpt-6-3-astra | 2026-12-11 | release | S2 | documented | available | OpenAI releases GPT-6.3 Astra, with a day-long "persistent mode" and native audio and video input
+- ledger/medicine/2026-12-11-fda-kindosys-pdc-deficiency | 2026-12-11 | release | S2 | reviewed | available | FDA approves Kindosys (sodium dichloroacetate), the first treatment for pyruvate dehydrogenase complex deficiency
 - ledger/ai/2026-12-10-anthropic-risk-report-update-ai-rnd | 2026-12-10 | signal | S3 | claim | - | Anthropic: internal "Model 7" pushes automated AI R&D risk from "low" to "uncertain"
 - ledger/biology/2026-12-10-alphafold-kinome-cell-signaling | 2026-12-10 | release | S3 | documented | available | Google DeepMind and EMBL-EBI release AlphaFold Kinome, mapping over 150 million kinase signaling links
 - ledger/medicine/2026-12-10-fda-teclistamab-earlier-line-myeloma | 2026-12-10 | release | S2 | reviewed | available | FDA approves teclistamab monotherapy for earlier-line multiple myeloma after MajesTEC-9
+- ledger/chemistry/2026-12-09-iceberg-ms-structure-elucidation | 2026-12-09 | capability | S2 | reviewed | prototype | MIT's ICEBERG model simulates mass-spec fragmentation to identify unknown molecules
+- ledger/climate/2026-12-09-amoc-weakening-europe-still-warms | 2026-12-09 | discovery | S2 | reviewed | research | AMOC weakening is unlikely to cool most of Europe below pre-industrial temperatures as warming continues
 - ledger/climate/2026-12-09-copernicus-november-2026-above-2c | 2026-12-09 | discovery | S2 | documented | research | Copernicus: November 2026 is the first month on record above 2°C over pre-industrial
 - ledger/space/2026-12-09-bepicolombo-mio-mpo-separation | 2026-12-09 | milestone | S2 | corroborated | - | BepiColombo's two orbiters separate at Mercury
+- ledger/ai/2026-12-08-openai-update-aware-reasoning | 2026-12-08 | signal | S2 | claim | - | OpenAI reports an internal model reasoning about how its RL training would shape future models
+- ledger/climate/2026-12-08-arctic-report-card-2026 | 2026-12-08 | discovery | S2 | reviewed | research | Arctic Report Card 2026: record-low sea ice maximum again and the first highly corrosive ocean basin
 - ledger/energy/2026-12-08-energy-singularity-hh70-11339-second-plasma | 2026-12-08 | capability | S2 | claim | prototype | Energy Singularity's HH70 tokamak holds steady-state plasma for 11,339 seconds
+- ledger/physics/2026-12-08-atlas-higgs-dimuon-evidence | 2026-12-08 | discovery | S2 | documented | research | ATLAS reaches 4.3σ evidence for the Higgs boson decaying to two muons with full Run 2 and Run 3 data
 - ledger/space/2026-12-08-claude-dwarf-planet-candidate-tess-tno-2 | 2026-12-08 | capability | S2 | corroborated | research | Claude, prompted by a PhD student, runs its own TESS archive search and finds dwarf planet candidate TESS TNO-2
+- ledger/space/2026-12-08-imap-heliosphere-first-maps | 2026-12-08 | discovery | S2 | claim | research | IMAP's first six months reveal a scalloped, changing edge to the heliosphere
+- ledger/space/2026-12-08-jwst-storm-58-exomoon-candidates | 2026-12-08 | discovery | S3 | documented | research | JWST finds three candidate exomoons transiting the young free-floating super-Jupiter STORM 58 in Orion
 - ledger/materials/2026-12-07-copper-ion-lithium-salt-cathodes | 2026-12-07 | discovery | S2 | reviewed | research | Copper-ion implantation turns lithium carbonate and lithium sulfate into battery cathodes
 - ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements | 2026-12-07 | discovery | S4 | claim | research | Alpöge claims Claude-aided proofs of abc, Vojta and effective Mordell; only statements released
 - ledger/math/2026-12-07-gemini-symmetric-q-stability-lean | 2026-12-07 | discovery | S2 | documented | research | Google researchers prove Yu's symmetric q-stability conjecture for Boolean functions on [1/2, 9] with Gemini, in Lean
 - ledger/neuroscience/2026-12-07-engineered-t-cells-populate-healthy-brain | 2026-12-07 | discovery | S2 | reviewed | research | Engineered T cells populate the healthy mouse brain and clear Alzheimer's plaques
 - ledger/space/2026-12-07-roman-space-telescope-first-images | 2026-12-07 | milestone | S3 | documented | - | NASA releases first images from the Nancy Grace Roman Space Telescope
+- ledger/math/2026-12-06-anonymous-lean-resolution-of-singularities | 2026-12-06 | discovery | S4 | documented | research | Anonymous 4.5-million-line Lean proof claims resolution of singularities in positive and mixed characteristic
 - ledger/math/2026-12-04-ai-exotic-four-spheres-smooth-poincare | 2026-12-04 | discovery | S4 | replicated | research | AI models from OpenAI and Anthropic independently disprove the smooth 4D Poincaré conjecture
 - ledger/medicine/2026-12-03-fda-tirabrutinib-pcnsl | 2026-12-03 | release | S2 | reviewed | available | FDA approves tirabrutinib, the first therapy specifically indicated for primary CNS lymphoma
 - ledger/physics/2026-12-03-toba-petroseismic-magma-volume | 2026-12-03 | discovery | S2 | reviewed | research | Petroseismic imaging puts about 270 km³ of magma beneath Toba
@@ -30,3 +39,5 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/materials/2026-11-27-lateral-quantum-dot-infrared-detectors | 2026-11-27 | discovery | S2 | reviewed | prototype | Lateral colloidal quantum dot design hits 70% mid-wave infrared efficiency without a light-blocking top electrode
 - ledger/math/2026-11-20-ai-riemann-hypothesis-lean-proof | 2026-11-20 | discovery | S5 | replicated | research | Riemann hypothesis proved in Lean with Claude; Lean FRO and Mathlib certify the proof
 - ledger/math/2026-10-26-openai-yang-mills-existence-construction | 2026-10-26 | discovery | S4 | replicated | research | OpenAI model constructs four-dimensional quantum Yang–Mills theory in Lean, without the mass gap
+- ledger/computing/2026-07-01-zuchongzhi-surface-code-logical-operations | 2026-07-01 | capability | S2 | reviewed | prototype | USTC's Zuchongzhi 3.2 runs a full set of surface-code logical Clifford operations on superconducting qubits
+- ledger/physics/2025-04-17-free-electron-photon-entanglement | 2025-04-17 | discovery | S2 | reviewed | research | Göttingen team observes quantum entanglement between free electrons and photons in an electron microscope

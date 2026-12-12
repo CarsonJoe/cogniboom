@@ -12,7 +12,8 @@
   "ai_role": "none",
   "found_by": [
     "claude",
-    "agy"
+    "agy",
+    "codex"
   ],
   "sources": [
     {
@@ -61,10 +62,20 @@
       "status": 200,
       "checked": "2026-12-10",
       "archived": "sources/06-esa-first-images-from-roman-space-telesc.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "JPL: NASA's Roman successfully masks glare of nearby star Beta Carinae",
+      "url": "https://www.jpl.nasa.gov/news/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/"
+    },
+    {
+      "kind": "primary",
+      "label": "NASA: Roman Space Telescope first images revealed",
+      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
     }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "history": [
     {
       "date": "2026-12-10",
@@ -80,6 +91,11 @@
       "date": "2026-12-10",
       "change": "facts",
       "note": "found again by claude and agy; NASA release 26-101 gives full science operations by 2027-01-01; added NASA and ESA sources"
+    },
+    {
+      "date": "2026-12-11",
+      "change": "facts",
+      "note": "found again by claude, agy and codex (codex as the coronagraph test); JPL says the Coronagraph Instrument, the first adjustable coronagraph in space, blocked more than 99.9999% of Beta Carinae's light"
     }
   ]
 }

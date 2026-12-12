@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-11-fda-kindosys-pdc-deficiency",
+  "kind": "release",
+  "title": "FDA approves Kindosys (sodium dichloroacetate), the first treatment for pyruvate dehydrogenase complex deficiency",
+  "date": "2026-12-11",
+  "domain": "Medicine",
+  "summary": "On 2026-12-11 the FDA approved Saol Therapeutics' Kindosys (sodium dichloroacetate oral solution) as the first therapy for primary pyruvate dehydrogenase complex deficiency, a rare inherited mitochondrial disorder. Approval rests on a randomized placebo-controlled trial (NCT02616484), a retrospective natural history study and expanded-access data; treated patients had about an 83% lower risk of death over 3.5 years than matched untreated patients.",
+  "significance": 2,
+  "significance_note": "a notable release: the first approved drug for one rare disease, well below the first approved gene therapy (S4)",
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "none",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "FDA: FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency"
+    },
+    {
+      "kind": "news",
+      "label": "CASRAI: FDA approves Kindosys",
+      "url": "https://casrai.org/news/fda-approves-kindosys-primary-pyruvate-dehydrogenase-complex-deficiency-2026"
+    }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "change": "logged",
+      "note": "found by claude in the daily scout; FDA release checked"
+    }
+  ]
+}

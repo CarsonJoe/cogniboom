@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-08-imap-heliosphere-first-maps",
+  "kind": "discovery",
+  "title": "IMAP's first six months reveal a scalloped, changing edge to the heliosphere",
+  "date": "2026-12-08",
+  "domain": "Space",
+  "summary": "NASA's Interstellar Mapping and Acceleration Probe presented its first six months of results at AGU on 2026-12-07/08: a new 'filament' suggesting the heliosphere's boundary is scalloped and changes with the solar cycle, a new structure in the heliotail, evidence that the 'belt' seen in Cassini maps is several distinct structures, a much narrower ribbon than thought, and the heliosphere sitting where the G-cloud and the local interstellar cloud overlap. No paper is out yet.",
+  "significance": 2,
+  "significance_note": "a strong early result leading heliophysics; first maps from a new mission, below a field-leading discovery",
+  "verification": "claim",
+  "readiness": "research",
+  "ai_role": "none",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "NASA Science: NASA's IMAP reveals new structures at Solar System's edge",
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+    }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "change": "logged",
+      "note": "found by codex in the daily scout; NASA release checked; conference results without a paper, so claim"
+    }
+  ]
+}

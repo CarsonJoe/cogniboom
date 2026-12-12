@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-08-arctic-report-card-2026",
+  "kind": "discovery",
+  "title": "Arctic Report Card 2026: record-low sea ice maximum again and the first highly corrosive ocean basin",
+  "date": "2026-12-08",
+  "domain": "Climate",
+  "summary": "The 21st Arctic Report Card, released 2026-12-08 at the AGU meeting, finds 2026 the Arctic's sixth-warmest year in a 127-year record, a record-low March sea-ice maximum for the second year running, a 30th straight year of Greenland ice loss, record tundra greenness, and the Pacific Arctic as the first highly corrosive ocean basin, acidifying 2-4 times faster than the global average. NOAA ended production support; AGU supported this edition with the same peer review.",
+  "significance": 2,
+  "significance_note": "a strong annual assessment leading its subfield, like the Copernicus monthly records; incremental data, not a field-changing result",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Arctic Report Card 2026",
+      "url": "https://arcticreportcard.org/"
+    },
+    {
+      "kind": "news",
+      "label": "Eos: The 2026 Arctic Report Card shows regional contrasts and grim milestones",
+      "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones"
+    }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "change": "logged",
+      "note": "found by claude in the daily scout; report site and Eos checked"
+    }
+  ]
+}

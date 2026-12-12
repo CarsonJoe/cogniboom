@@ -18,6 +18,7 @@ Frontier AI models independently surfaced cryptanalytic weaknesses serious enoug
   - Both labs are migrating in H1 2027, with critical systems sooner.
   - Methods and timelines are withheld.
   - The weaknesses are unrelated to Anthropic's lattice-cryptography papers.
+- The Hacker News (2026-12-05, Swati Khandelwal; opened 2026-12-11): downstream moves after the disclosures. Chrome will stop trusting certificate-authority keys using ECDSA P-256 on 2027-03-15; Cloudflare moved its full post-quantum target from 2029 to 2027; Let's Encrypt aims to offer quantum-resistant certificates from early February 2027. The labs still have not said which algorithms are affected, whether a quantum computer is needed, or what an attack costs.
 - The White House PDF of the statement loaded, but its text could not be extracted, so it is not cited.
 
 ## Open questions
@@ -30,3 +31,4 @@ Frontier AI models independently surfaced cryptanalytic weaknesses serious enoug
 
 - 2026-12-10: migrated from the flat event list. Not yet researched beyond the original sources.
 - 2026-12-10: daily scout: found again by codex and agy. Added the lab statements as primary sources. Verification unchanged (corroborated: government agencies acted on the disclosure; no technical details are public).
+- 2026-12-11: daily scout: found again by claude and codex. Added The Hacker News with the Chrome, Cloudflare and Let's Encrypt dates.

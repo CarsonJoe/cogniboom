@@ -1,0 +1,37 @@
+{
+  "id": "2025-04-17-free-electron-photon-entanglement",
+  "kind": "discovery",
+  "title": "Göttingen team observes quantum entanglement between free electrons and photons in an electron microscope",
+  "date": "2025-04-17",
+  "domain": "Physics",
+  "summary": "Claus Ropers' group (Max Planck Institute for Multidisciplinary Sciences and University of Göttingen) entangled free electrons with the photons they emit in a transmission electron microscope, reconstructing the joint state by quantum state tomography and violating the Peres-Horodecki separability criterion by more than 7 standard deviations. The preprint appeared in April 2025; the paper was published in Nature Physics in December 2026, alongside a TU Wien group reporting electron-photon entanglement by a different method.",
+  "significance": 2,
+  "significance_note": "a strong result leading its subfield (free-electron quantum optics); a first, but a narrow one, below a field-defining Nature/Science result",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "none",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "MPI for Multidisciplinary Sciences: Quantum entanglement between free electrons and photons generated for the first time (2026-12-09)",
+      "url": "https://www.mpinat.mpg.de/5383807/pr_2622"
+    },
+    {
+      "kind": "paper",
+      "label": "arXiv 2504.13047: Observation of quantum entanglement between free electrons and photons (Henke, Jeng, Sivis, Ropers)",
+      "url": "https://arxiv.org/abs/2504.13047"
+    }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "change": "logged",
+      "note": "found by agy in the daily scout; dated to the arXiv preprint (2025-04-17); MPI release reports Nature Physics publication; the Nature pages did not load"
+    }
+  ]
+}

@@ -30,3 +30,4 @@ A point update, not a new model class, but it moves the frontier on agentic codi
 ## Log
 
 - 2026-12-11: logged from the owner's link (OpenAI X post). Read the post via fxtwitter, the announcement, the system card (partly) and the Vals Code Migration leaderboard. No earlier OpenAI model release is in the ledger, so no links. ai_role `tool`: OpenAI does not say the model built itself.
+- 2026-12-11: daily scout: found again by claude and agy; nothing beyond the existing sources.

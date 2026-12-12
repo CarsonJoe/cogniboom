@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-09-iceberg-ms-structure-elucidation",
+  "kind": "capability",
+  "title": "MIT's ICEBERG model simulates mass-spec fragmentation to identify unknown molecules",
+  "date": "2026-12-09",
+  "domain": "Chemistry",
+  "summary": "Connor Coley's MIT group and collaborators published ICEBERG in Nature Methods, a deep-learning model that simulates tandem mass spectrometry fragmentation to identify molecules missing from reference libraries. MIT reports the true structure within the top 10 predictions with up to 92% accuracy and 15% better first-guess accuracy than the prior approach, with case studies on disease biomarkers and a pesticide's breakdown product in water.",
+  "significance": 2,
+  "significance_note": "a strong result leading its subfield (computational metabolomics), below a field-wide tool like AlphaFold DB",
+  "verification": "reviewed",
+  "readiness": "prototype",
+  "ai_role": "major",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "MIT News: A better way to identify unknown molecules",
+      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
+    }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-11",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "change": "logged",
+      "note": "found by codex in the daily scout; MIT release checked; the Nature Methods page redirected to a login, so it is not cited"
+    }
+  ]
+}
