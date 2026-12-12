@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-12-openai-schanuel-conjecture-transcendence",
+  "kind": "discovery",
+  "title": "OpenAI model claims proofs of Schanuel's conjecture, Mumford–Tate for abelian varieties and the independence of odd zeta values",
+  "date": "2026-12-12",
+  "domain": "Math",
+  "summary": "On 2026-12-12 OpenAI posted eight manuscripts, attributed to an internal model, built on a new \"arithmetic tensor geometry\" that grew out of its tensor and matrix-multiplication work. They claim Schanuel's conjecture (so e, π, log π, e^π, π^e are algebraically independent), the p-adic Schanuel conjecture, algebraic independence of π, ζ(3), ζ(5), …, the Mumford–Tate conjecture for abelian varieties, and the Leopoldt and Gross–Kuz'min conjectures. Lean proofs cover the complex and p-adic Schanuel statements, the zeta-value results and the Leopoldt rank formulas, but not Mumford–Tate or the tensor bounds; no independent check has been reported.",
+  "significance": 4,
+  "significance_note": "Schanuel's conjecture is the central open problem of transcendence theory, like the smooth 4D Poincaré conjecture; Mumford–Tate and odd zeta values push toward S5, but when two levels fit the lower one is taken",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+    "owner"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OpenAI math repo: history (2026-12-12 batch)",
+      "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+      "kind": "paper",
+      "label": "OpenAI: Schanuel's conjecture (preprint)",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "OpenAI: Arithmetic tensor geometry (preprint)",
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf"
+    },
+    {
+      "kind": "data",
+      "label": "OpenAI math repo: CONTENTS (abstracts)",
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/CONTENTS.md"
+    },
+    {
+      "kind": "code",
+      "label": "OpenAI Lean scope, family 382",
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/docs/382.md"
+    },
+    {
+      "kind": "code",
+      "label": "OpenAI Lean proof: Transcendence/Schanuel.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/OAI/NumberTheory/Transcendence/Schanuel.lean"
+    },
+    {
+      "kind": "code",
+      "label": "OpenAI comparator config: Schanuel.json",
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/ComparatorChallenges/Schanuel.json"
+    },
+    {
+      "kind": "news",
+      "label": "MLQ.ai: OpenAI posts claimed proofs of Schanuel's and abc conjectures",
+      "url": "https://mlq.ai/news/openai-posts-claimed-proofs-of-schanuels-and-abc-conjectures/"
+    },
+    {
+      "kind": "news",
+      "label": "Chip Dispatch: OpenAI claims Lean-verified proofs of Schanuel, abc and Riemann",
+      "url": "https://chipdispatch.com/articles/openai-claims-lean-verified-proofs-of-schanuel-abc-and-riemann"
+    },
+    {
+      "kind": "post",
+      "label": "kimmonismus on X (the owner's lead)",
+      "url": "https://x.com/kimmonismus/status/2131805215082828086"
+    }
+  ],
+  "logged": "2026-12-12",
+  "updated": "2026-12-12",
+  "history": [
+    {
+      "date": "2026-12-12",
+      "change": "logged",
+      "note": "sent by the owner (kimmonismus post); primary source is openai/math history.md and the family 382 preprints; Lean proofs public, no independent check, so documented"
+    }
+  ]
+}

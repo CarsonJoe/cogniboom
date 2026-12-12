@@ -1,6 +1,29 @@
-# Alpöge claims Claude-aided proofs of abc, Vojta and effective Mordell; only statements released
+# abc, Vojta and effective Zilber–Pink claimed proved by AI: Alpöge's Claude statements, then OpenAI's Lean proofs
 
 ## What happened
+
+### OpenAI's proofs (2026-12-12)
+
+On 2026-12-12 (repo merge 17:28 UTC per MLQ.ai) OpenAI's `openai/math` repository added 12 manuscripts in three
+families, all with preprint folders dated 2026-12-11. MLQ.ai and Chip Dispatch say they are attributed to an unnamed
+internal model; the repo describes no human involvement. Two families overlap this story:
+- Family 383 (Diophantine): "The abc conjecture" (explicit bound c ≤ K_ε·rad(abc)^(1+ε) with a computable least
+  K_ε for rational ε, and abc over every number field); "Vojta's conjecture and strong Bombieri–Lang" (effective
+  truncated Vojta, Lang's geometric conjecture, strong Bombieri–Lang over finitely generated fields of characteristic
+  zero); "Effective Zilber–Pink for mixed Shimura varieties".
+- Family 384: "The extended Riemann hypothesis for Dedekind zeta functions" (every number field; the rational case
+  is RH, already proved in Lean on 2026-11-20).
+
+The third family (Schanuel's conjecture, Mumford–Tate, odd zeta values, Leopoldt) is a separate story:
+2026-12-12-openai-schanuel-conjecture-transcendence.
+
+`history.md` has an N.B. noting that on 2026-12-07 Alpöge announced that he and a colleague "had used Claude to obtain
+results on several of the problems treated here" (families 383 and 384), sharing formal Lean statements, and that
+"We wanted to share our own approach". OpenAI ties its approach to a connection between number theory and the
+Euclidean geometry of tensors, which grew out of its 2026-11-24 tensor results (MLQ.ai). It does not say whether its
+Lean statements are Alpöge's.
+
+### Alpöge's claim (2026-12-07)
 
 On 2026-12-07 (23:21 UTC), Levent Alpöge, the Anthropic mathematician behind the Claude-produced Lean proof of the
 Riemann hypothesis (2026-11-20), posted on X that, a few days after the GRH result, he and an anonymous colleague
@@ -50,10 +73,22 @@ paper was conditional on the Hodge, Tate and Fontaine–Mazur conjectures (i10x)
   number theory problems "heavily using Claude" via a new definition. As of writing he had released 41 formal theorem
   statements and no proofs.
 
+- OpenAI Lean (opened 2026-12-12): `lean/docs/383.md` and `384.md` say Lean covers abc (`ClassicalABC`,
+  `EffectiveABC`, `SharpHigherABC`), truncated/effective Vojta, effective Zilber–Pink and ERH for all number fields
+  (plus RH and GRH for primitive Dirichlet characters). The `ComparatorChallenges/*.lean` files are statements ending
+  in `sorry`; the comparator configs (e.g. `ClassicalABC.json`) point each to a solution module and allow only
+  `propext`, `Quot.sound` and `Classical.choice`. The solution entry modules read here (`ABC/Main.lean`,
+  `ExtendedRiemannHypothesis/FormalConjectures.lean`) have real proofs and no `sorry` or `axiom`; their imports were
+  not read, and nothing was compiled here. Lean 4.34.1, Mathlib pinned to `d13f23b`.
+- Lean scope gap: the `CONTENTS.md` blurb for the Vojta paper says rational points on genus ≥ 2 curves are bounded in
+  terms of the genus and number field alone; the 383 scope page says its finiteness result does not give such a bound.
+- MLQ.ai and Chip Dispatch (2026-12-12): no independent mathematician had publicly reviewed OpenAI's results.
+
 ## Open questions
 
-- Release of proofs, ideally full Lean proofs that compile against Mathlib. That would move verification to
-  `documented`, and to `replicated` once Lean FRO or Mathlib certify them as they did for RH.
+- An independent comparator / multi-kernel check of OpenAI's proofs (as Sutherland and Lean FRO did for RH and the
+  exotic four-sphere) would move verification to `replicated`. Do the formal statements say what the conjectures say?
+- Alpöge's own proofs, still unreleased, and whether OpenAI's statements match his.
 - Who the co-author is, and what the "right definition" is.
 - Overlap with Scholze et al. on "absolute shtuki" and with Mochizuki's IUT, if any.
 - Whether the Lean statements actually say what the post claims (see the Yang–Mills story, 2026-10-26-openai-yang-mills-existence-construction, where the Lean statement turned out narrower than the headline).
@@ -64,3 +99,6 @@ paper was conditional on the Hodge, Tate and Fontaine–Mazur conjectures (i10x)
   load. Read four news reports (Vibe Math Lab, MLQ.ai, i10x, ForkLog) and Raw Story. Nacionale and technology.org
   returned 403. No proofs exist yet, so verification is `claim`.
 - 2026-12-11: daily scout: found by claude. Added Quanta; still statements only, verification unchanged.
+- 2026-12-12: owner sent a post (kimmonismus) about OpenAI's 12-paper batch. Read openai/math history.md,
+  CONTENTS.md, the 383/384 scope pages, comparator configs and solution entry modules, plus MLQ.ai and Chip Dispatch.
+  Same claims as Alpöge's, so merged here (as with the 4D Poincaré story). Public proofs: `claim` → `documented`.

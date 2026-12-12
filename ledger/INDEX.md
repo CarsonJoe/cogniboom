@@ -3,6 +3,7 @@
 One line per story: path | date | kind | significance | verification | readiness | title.
 Links are indented beneath: → stored on this story, ← derived from a later one. Read this before adding anything.
 
+- ledger/math/2026-12-12-openai-schanuel-conjecture-transcendence | 2026-12-12 | discovery | S4 | documented | research | OpenAI model claims proofs of Schanuel's conjecture, Mumford–Tate for abelian varieties and the independence of odd zeta values
 - ledger/ai/2026-12-11-openai-gpt-6-3-astra | 2026-12-11 | release | S2 | documented | available | OpenAI releases GPT-6.3 Astra, with a day-long "persistent mode" and native audio and video input
 - ledger/medicine/2026-12-11-fda-kindosys-pdc-deficiency | 2026-12-11 | release | S2 | reviewed | available | FDA approves Kindosys (sodium dichloroacetate), the first treatment for pyruvate dehydrogenase complex deficiency
 - ledger/ai/2026-12-10-anthropic-risk-report-update-ai-rnd | 2026-12-10 | signal | S3 | claim | - | Anthropic: internal "Model 7" pushes automated AI R&D risk from "low" to "uncertain"
@@ -20,7 +21,7 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/space/2026-12-08-imap-heliosphere-first-maps | 2026-12-08 | discovery | S2 | claim | research | IMAP's first six months reveal a scalloped, changing edge to the heliosphere
 - ledger/space/2026-12-08-jwst-storm-58-exomoon-candidates | 2026-12-08 | discovery | S3 | documented | research | JWST finds three candidate exomoons transiting the young free-floating super-Jupiter STORM 58 in Orion
 - ledger/materials/2026-12-07-copper-ion-lithium-salt-cathodes | 2026-12-07 | discovery | S2 | reviewed | research | Copper-ion implantation turns lithium carbonate and lithium sulfate into battery cathodes
-- ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements | 2026-12-07 | discovery | S4 | claim | research | Alpöge claims Claude-aided proofs of abc, Vojta and effective Mordell; only statements released
+- ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements | 2026-12-07 | discovery | S4 | documented | research | abc, Vojta and effective Zilber–Pink claimed proved by AI: Alpöge's Claude statements, then OpenAI's Lean proofs
 - ledger/math/2026-12-07-gemini-symmetric-q-stability-lean | 2026-12-07 | discovery | S2 | documented | research | Google researchers prove Yu's symmetric q-stability conjecture for Boolean functions on [1/2, 9] with Gemini, in Lean
 - ledger/neuroscience/2026-12-07-engineered-t-cells-populate-healthy-brain | 2026-12-07 | discovery | S2 | reviewed | research | Engineered T cells populate the healthy mouse brain and clear Alzheimer's plaques
 - ledger/space/2026-12-07-roman-space-telescope-first-images | 2026-12-07 | milestone | S3 | documented | - | NASA releases first images from the Nancy Grace Roman Space Telescope

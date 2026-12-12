@@ -1,13 +1,13 @@
 {
   "id": "2026-12-07-alpoge-claude-abc-vojta-statements",
   "kind": "discovery",
-  "title": "Alpöge claims Claude-aided proofs of abc, Vojta and effective Mordell; only statements released",
+  "title": "abc, Vojta and effective Zilber–Pink claimed proved by AI: Alpöge's Claude statements, then OpenAI's Lean proofs",
   "date": "2026-12-07",
   "domain": "Math",
-  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Roth, effective Mordell/Shafarevich, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties, a candidate notion of \"absolute shtuki\", and a new proof of ERH/Artin/Dedekind. He released only a statements archive, reported to be 41 Lean files whose proofs are all `sorry`. As of 2026-12-10 no proofs or paper are public and no one has checked the claims.",
+  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties and a new proof of ERH, releasing only Lean statements (41 files, all `sorry`). On 2026-12-12 OpenAI posted its own manuscripts on the same problems (abc over every number field with a computable constant, effective Vojta and strong Bombieri–Lang, effective Zilber–Pink, ERH for Dedekind zeta functions), attributed to an internal model, with public Lean proofs of the headline statements set up for the comparator checker. No independent check of either has been reported yet.",
   "significance": 4,
   "significance_note": "the abc conjecture is a famous open problem of number theory, like the smooth 4D Poincaré conjecture; the list goes further, but when two levels fit the lower one is taken",
-  "verification": "claim",
+  "verification": "documented",
   "readiness": "research",
   "ai_role": "major",
   "found_by": [
@@ -70,10 +70,50 @@
       "status": 200,
       "checked": "2026-12-11",
       "archived": "sources/07-quanta-the-ai-avalanche-continues-to-swe.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "OpenAI math repo: history (2026-12-12 batch)",
+      "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+      "kind": "paper",
+      "label": "OpenAI: The abc conjecture (preprint)",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "OpenAI: The extended Riemann hypothesis for Dedekind zeta functions (preprint)",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+    },
+    {
+      "kind": "code",
+      "label": "OpenAI Lean scope, family 383 (Diophantine)",
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/docs/383.md"
+    },
+    {
+      "kind": "code",
+      "label": "OpenAI Lean scope, family 384 (ERH)",
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/docs/384.md"
+    },
+    {
+      "kind": "code",
+      "label": "OpenAI Lean proof: ABC/Main.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/OAI/NumberTheory/ABC/Main.lean"
+    },
+    {
+      "kind": "code",
+      "label": "OpenAI comparator config: ClassicalABC.json",
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/ComparatorChallenges/ClassicalABC.json"
+    },
+    {
+      "kind": "news",
+      "label": "MLQ.ai: OpenAI posts claimed proofs of Schanuel's and abc conjectures",
+      "url": "https://mlq.ai/news/openai-posts-claimed-proofs-of-schanuels-and-abc-conjectures/"
     }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "history": [
     {
       "date": "2026-12-10",
@@ -84,6 +124,16 @@
       "date": "2026-12-11",
       "change": "context",
       "note": "found by claude in the daily scout; Quanta (2026-12-11) reports 41 formal statements and still no proofs; verification unchanged"
+    },
+    {
+      "date": "2026-12-12",
+      "change": "verification",
+      "note": "claim → documented: OpenAI posted manuscripts and public Lean proofs (comparator configs, entry modules sorry-free) of abc, effective Vojta, effective Zilber–Pink and ERH for Dedekind zeta (openai/math history.md, lean/docs/383.md and 384.md); no independent check yet. Sent by the owner via a post about OpenAI's batch"
+    },
+    {
+      "date": "2026-12-12",
+      "change": "facts",
+      "note": "title and summary rewritten to cover OpenAI's independent proofs of the same statements"
     }
   ]
 }
