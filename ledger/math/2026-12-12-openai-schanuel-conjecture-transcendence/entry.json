@@ -17,52 +17,81 @@
     {
       "kind": "primary",
       "label": "OpenAI math repo: history (2026-12-12 batch)",
-      "url": "https://github.com/openai/math/blob/main/history.md"
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "status": 200,
+      "checked": "2026-12-12",
+      "archived": "sources/01-openai-math-repo-history-2026-12-12-batc.txt"
     },
     {
       "kind": "paper",
       "label": "OpenAI: Schanuel's conjecture (preprint)",
-      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "status": 200,
+      "checked": "2026-12-12",
+      "archived": "sources/02-openai-schanuel-s-conjecture-preprint.txt"
     },
     {
       "kind": "paper",
       "label": "OpenAI: Arithmetic tensor geometry (preprint)",
-      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf"
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf",
+      "status": 200,
+      "checked": "2026-12-12",
+      "archived": "sources/03-openai-arithmetic-tensor-geometry-prepri.txt"
     },
     {
       "kind": "data",
       "label": "OpenAI math repo: CONTENTS (abstracts)",
-      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/CONTENTS.md"
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/CONTENTS.md",
+      "status": 200,
+      "checked": "2026-12-12",
+      "archived": "sources/04-openai-math-repo-contents-abstracts.txt"
     },
     {
       "kind": "code",
       "label": "OpenAI Lean scope, family 382",
-      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/docs/382.md"
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/docs/382.md",
+      "status": 200,
+      "checked": "2026-12-12",
+      "archived": "sources/05-openai-lean-scope-family-382.txt"
     },
     {
       "kind": "code",
       "label": "OpenAI Lean proof: Transcendence/Schanuel.lean",
-      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/OAI/NumberTheory/Transcendence/Schanuel.lean"
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/OAI/NumberTheory/Transcendence/Schanuel.lean",
+      "status": 200,
+      "checked": "2026-12-12",
+      "archived": "sources/06-openai-lean-proof-transcendence-schanuel.txt"
     },
     {
       "kind": "code",
       "label": "OpenAI comparator config: Schanuel.json",
-      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/ComparatorChallenges/Schanuel.json"
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/ComparatorChallenges/Schanuel.json",
+      "status": 200,
+      "checked": "2026-12-12",
+      "archived": "sources/07-openai-comparator-config-schanuel-json.txt"
     },
     {
       "kind": "news",
       "label": "MLQ.ai: OpenAI posts claimed proofs of Schanuel's and abc conjectures",
-      "url": "https://mlq.ai/news/openai-posts-claimed-proofs-of-schanuels-and-abc-conjectures/"
+      "url": "https://mlq.ai/news/openai-posts-claimed-proofs-of-schanuels-and-abc-conjectures/",
+      "status": 200,
+      "checked": "2026-12-12",
+      "archived": "sources/08-mlq-ai-openai-posts-claimed-proofs-of-sc.txt"
     },
     {
       "kind": "news",
       "label": "Chip Dispatch: OpenAI claims Lean-verified proofs of Schanuel, abc and Riemann",
-      "url": "https://chipdispatch.com/articles/openai-claims-lean-verified-proofs-of-schanuel-abc-and-riemann"
+      "url": "https://chipdispatch.com/articles/openai-claims-lean-verified-proofs-of-schanuel-abc-and-riemann",
+      "status": 403,
+      "checked": "2026-12-12"
     },
     {
       "kind": "post",
       "label": "kimmonismus on X (the owner's lead)",
-      "url": "https://x.com/kimmonismus/status/2131805215082828086"
+      "url": "https://x.com/kimmonismus/status/2131805215082828086",
+      "status": 200,
+      "checked": "2026-12-12",
+      "archived": "sources/10-kimmonismus-on-x-the-owner-s-lead.txt"
     }
   ],
   "logged": "2026-12-12",
