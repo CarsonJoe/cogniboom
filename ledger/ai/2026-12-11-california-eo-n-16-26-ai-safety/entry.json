@@ -24,7 +24,10 @@
     {
       "kind": "primary",
       "label": "California Executive Order N-16-26 (signed)",
-      "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
+      "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+      "status": 200,
+      "checked": "2026-12-12",
+      "archived": "sources/01-california-executive-order-n-16-26-signe.txt"
     }
   ],
   "logged": "2026-12-12",

@@ -138,7 +138,10 @@
    {
     "kind": "primary",
     "label": "California Executive Order N-16-26 (signed)",
-    "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
+    "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+    "status": 200,
+    "checked": "2026-12-12",
+    "archived": "sources/01-california-executive-order-n-16-26-signe.txt"
    }
   ],
   "logged": "2026-12-12",
@@ -676,7 +679,10 @@
    {
     "kind": "primary",
     "label": "Energy Singularity: HH70 sets new world record for longest tokamak discharge",
-    "url": "https://energysingularity.cn/en/news/index.php/2026/12/11/hh70-sets-new-world-record-for-longest-tokamak-discharge/"
+    "url": "https://energysingularity.cn/en/news/index.php/2026/12/11/hh70-sets-new-world-record-for-longest-tokamak-discharge/",
+    "status": 200,
+    "checked": "2026-12-12",
+    "archived": "sources/02-energy-singularity-hh70-sets-new-world-r.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -1011,12 +1017,18 @@
    {
     "kind": "data",
     "label": "Michael Rubinstein: independent Lean check of OpenAI's ERH proof (family 384)",
-    "url": "https://mrubinst.github.io/openai-erh-lean-check/"
+    "url": "https://mrubinst.github.io/openai-erh-lean-check/",
+    "status": 200,
+    "checked": "2026-12-12",
+    "archived": "sources/16-michael-rubinstein-independent-lean-chec.txt"
    },
    {
     "kind": "code",
     "label": "openai/math PR #8: December 12 manuscripts and Lean formalizations",
-    "url": "https://github.com/openai/math/pull/8"
+    "url": "https://github.com/openai/math/pull/8",
+    "status": 200,
+    "checked": "2026-12-12",
+    "archived": "sources/17-openai-math-pr-8-december-12-manuscripts.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -1190,7 +1202,10 @@
    {
     "kind": "paper",
     "label": "arXiv:2612.11444, Measurement of the H→μ⁺μ⁻ decay in pp collisions with the ATLAS detector",
-    "url": "https://arxiv.org/abs/2612.11444"
+    "url": "https://arxiv.org/abs/2612.11444",
+    "status": 200,
+    "checked": "2026-12-12",
+    "archived": "sources/03-arxiv-2612-11444-measurement-of-the-h-de.txt"
    }
   ],
   "logged": "2026-12-11",

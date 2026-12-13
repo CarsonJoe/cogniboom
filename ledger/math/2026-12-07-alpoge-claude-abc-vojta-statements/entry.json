@@ -138,12 +138,18 @@
     {
       "kind": "data",
       "label": "Michael Rubinstein: independent Lean check of OpenAI's ERH proof (family 384)",
-      "url": "https://mrubinst.github.io/openai-erh-lean-check/"
+      "url": "https://mrubinst.github.io/openai-erh-lean-check/",
+      "status": 200,
+      "checked": "2026-12-12",
+      "archived": "sources/16-michael-rubinstein-independent-lean-chec.txt"
     },
     {
       "kind": "code",
       "label": "openai/math PR #8: December 12 manuscripts and Lean formalizations",
-      "url": "https://github.com/openai/math/pull/8"
+      "url": "https://github.com/openai/math/pull/8",
+      "status": 200,
+      "checked": "2026-12-12",
+      "archived": "sources/17-openai-math-pr-8-december-12-manuscripts.txt"
     }
   ],
   "logged": "2026-12-10",

@@ -26,7 +26,10 @@
     {
       "kind": "primary",
       "label": "Energy Singularity: HH70 sets new world record for longest tokamak discharge",
-      "url": "https://energysingularity.cn/en/news/index.php/2026/12/11/hh70-sets-new-world-record-for-longest-tokamak-discharge/"
+      "url": "https://energysingularity.cn/en/news/index.php/2026/12/11/hh70-sets-new-world-record-for-longest-tokamak-discharge/",
+      "status": 200,
+      "checked": "2026-12-12",
+      "archived": "sources/02-energy-singularity-hh70-sets-new-world-r.txt"
     }
   ],
   "logged": "2026-12-10",

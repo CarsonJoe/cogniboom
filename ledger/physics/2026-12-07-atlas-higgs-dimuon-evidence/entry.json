@@ -34,7 +34,10 @@
     {
       "kind": "paper",
       "label": "arXiv:2612.11444, Measurement of the H→μ⁺μ⁻ decay in pp collisions with the ATLAS detector",
-      "url": "https://arxiv.org/abs/2612.11444"
+      "url": "https://arxiv.org/abs/2612.11444",
+      "status": 200,
+      "checked": "2026-12-12",
+      "archived": "sources/03-arxiv-2612-11444-measurement-of-the-h-de.txt"
     }
   ],
   "logged": "2026-12-11",
