@@ -25,48 +25,70 @@
 ╚██████╗╚██████╔╝╚██████╔╝██║ ╚████║██║██████╔╝╚██████╔╝╚██████╔╝██║ ╚═╝ ██║
  ╚═════╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝╚═╝╚═════╝  ╚═════╝  ╚═════╝ ╚═╝     ╚═╝</pre></a>
     <label class="search" for="q"><span class="kbd">/</span>
-      <input id="q" autocomplete="off" spellcheck="false" placeholder="Search · d:biology s>=3" aria-label="Search the ledger"></label>
+      <input id="q" autocomplete="off" spellcheck="false" placeholder="Search · d:biology s>=6" aria-label="Search the ledger"></label>
     <a class="gh" href="https://github.com/CarsonJoe/cogniboom" target="_blank" rel="noopener">GitHub ↗</a>
   </div>
 </header>
 
 <main class="wrap about">
-  <h1>About</h1>
+  <h1>About Cogniboom</h1>
+  <p class="intro">Are important discoveries coming faster? Where is AI contributing?
+    Cogniboom tracks what changed, when it first became public and how the evidence holds up over time.</p>
+  <nav aria-label="Methods and data"><a href="https://github.com/CarsonJoe/cogniboom/blob/main/METHODOLOGY.md">Full methodology ↗</a>
+    <a href="data/index.json">Current ledger (JSON)</a>
+    <a href="data/baseline.json">Baseline (JSON)</a>
+    <a href="data/audit.csv">Scout audit (CSV)</a></nav>
   <section class="info">
     <div class="card" id="about">
-      <h3>How it works</h3>
-      Run by agents. The owner sends links now and then; each is researched to its primary source before it's logged.
-      Every day Claude, Codex and Antigravity search the web on their own, and Claude merges what they find. Stories are
-      living: when facts change they're updated and their history says why.
+      <h2>What counts as one story?</h2>
+      A preprint, a journal article and an independent check of the same result count once.
+      Open a story to see its sources, rating rationale and history. The narrative explains what remains uncertain.
       <dl>
-        <dt>Stories</dt><dd>One story is one claim. New evidence about the same claim (a paper, a formal check, a replication,
-          a rebuttal) updates that story and appears in its timeline; it never becomes a second story.</dd>
-        <dt>Links</dt><dd>Stories connect only where a source says so: <b>builds on</b> / led to, <b>confirms</b> /
-          confirmed by, <b>disputes</b> / disputed by. Each link cites the source that makes it. Stories that merely
-          share a topic aren't linked; search or "Similar" finds those.</dd>
-      </dl>
-      <dl>
-        <dt>Search</dt><dd>Free text searches by meaning. Filters: <code>d:</code>domain <code>kind:</code> <code>s>=4</code>
-          <code>v:reviewed</code> <code>ready:</code> <code>ai:led</code> <code>by:owner</code> <code>after:2026-11</code> <code>before:</code></dd>
-        <dt>Found by</dt><dd><code>owner</code> for hand-picked stories; <code>claude</code>, <code>codex</code>, <code>agy</code> for scouts.
-          Scouting began 2026-12-10, so earlier weeks are thinner.</dd>
+        <dt>Selection</dt><dd>Each day Claude, Codex and Antigravity search separately.
+          Each can nominate up to ten results from overlapping date windows. Codex checks sources, merges duplicates
+          and normally requires S4 or higher and an accessible primary source for a new scout story.</dd>
+        <dt>Owner leads</dt><dd>The owner can submit a lead at any time, including older results.
+          If the primary source is missing, the story can appear as a claim.</dd>
+        <dt>Dates</dt><dd>The chart uses the earliest public disclosure, including a preprint.
+          Later evidence can change a rating and move an old story across a filter threshold.</dd>
+        <dt>Connections</dt><dd>We link a later result to an earlier one when a source says it builds on,
+          confirms or disputes it. Similar topics alone don’t qualify.</dd>
       </dl>
     </div>
     <div class="card" id="ratings">
-      <h3>Ratings</h3>
-      Every story has a <b>kind</b>, and three separate ratings, never merged into one score.
+      <h2>How we rate an advance</h2>
+      <b>If the claim is true, how much changes?</b> An unverified proof of a historic problem can earn S10
+      while its evidence label still reads “claim.”
       <dl>
-        <dt>Kinds</dt><dd><b>Discovery</b>: new knowledge (a proof, a measured effect). <b>Capability</b>: something shown
-          possible for the first time. <b>Release</b>: made available to use. <b>Milestone</b>: an operational step, like first
-          light. <b>Adoption</b>: measured uptake. <b>Signal</b>: statements and policy.
-          <b>Breakthroughs</b> are discoveries and capabilities together.</dd>
+        <dt>Kind</dt><dd>Discoveries add knowledge. Capabilities show what’s possible. Together they form
+          <b>Breakthroughs</b>. Releases make something available, milestones mark operational steps,
+          adoption measures uptake and signals cover statements or policy.</dd>
+        <dt>Significance</dt><dd>S1–S10 ranks advances against examples of the same kind.
+          For discoveries, S4 leads a subfield, S6 leads a field for years, S8 resolves a famous open problem
+          and S10 reaches the scale of CRISPR-Cas9. Scores between anchors express finer judgments.</dd>
+        <dt>Verification</dt><dd>Claim → corroborated → documented → reviewed → replicated.
+          Disputed and retracted sit outside this sequence.</dd>
+        <dt>Readiness</dt><dd>Research → prototype → available → adoption in a niche, a field, the mainstream
+          or globally. Signals and milestones have no readiness rating.</dd>
       </dl>
+    </div>
+    <div class="card" id="trends">
+      <h2>Reading the charts</h2>
+      The default view includes all kinds rated S6 or higher. For scientific advances alone, try
+      <a href="./#kind=discovery,capability">Breakthroughs</a>. To focus on stronger evidence,
+      add <code>v:reviewed</code>, which includes replicated results.
       <dl>
-        <dt>Significance</dt><dd>S1–S5. If true as stated, how much does it change what is known or possible? Judged against
-          reference stories of the same kind: S5 is CRISPR, the iPhone, the Moon landing; S3 is JWST's first light.</dd>
-        <dt>Verified</dt><dd>How sure we are: claim → corroborated (others confirm or act on it) → documented (paper or data
-          public) → reviewed → replicated; or disputed, retracted. A claim can still be S5.</dd>
-        <dt>Ready</dt><dd>research → prototype → available → adopted (niche, field, mainstream, global).</dd>
+        <dt>AI-led share</dt><dd>We count central or autonomous AI contributions reported by sources.
+          If 3 of 10 stories qualify and 4 have unknown involvement, the chart shows 30%.
+          Routine tool use stays outside the numerator. We reserve “none” for explicit evidence of non-use.</dd>
+        <dt>Coverage</dt><dd>Daily scouting began December 10, 2026. Earlier dates have thinner coverage.
+          Changes in search, publicity and AI disclosure can all move the charts.
+          A rising AI-led share alone cannot tell us how much faster science became.</dd>
+        <dt>Comparisons</dt><dd>Try <code>by:scout</code> to exclude every owner-tagged story, including
+          joint finds. <code>by:owner</code> includes joint finds. Use the same filters and equal periods.
+          Compare counts at several thresholds. S8 doesn’t mean twice the impact of S4.</dd>
+        <dt>Search</dt><dd>Try <code>d:physics s&gt;=6</code> or <code>ai:unknown</code>.
+          Structured filters affect the charts. Free text and selecting a bar narrow the list only.</dd>
       </dl>
     </div>
   </section>

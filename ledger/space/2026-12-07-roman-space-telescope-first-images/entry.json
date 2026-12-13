@@ -5,11 +5,11 @@
   "date": "2026-12-07",
   "domain": "Space",
   "summary": "NASA unveiled Roman's first images at the AGU meeting: Wide Field Instrument views of the Carina Nebula, Fornax A, Abell 3128, the Large Magellanic Cloud, the Orion Nebula and a 28-field, roughly 10-gigapixel Milky Way core mosaic with about 300 million stars, plus a Coronagraph Instrument test suppressing the light of Beta Carinae. The telescope launched on 2026-08-30; commissioning continues and full science operations are expected to begin by 2027-01-01.",
-  "significance": 3,
+  "significance": 6,
   "significance_note": "flagship observatory first light, comparable to JWST's first images",
   "verification": "documented",
   "readiness": null,
-  "ai_role": "none",
+  "ai_role": "unknown",
   "found_by": [
     "claude",
     "agy",

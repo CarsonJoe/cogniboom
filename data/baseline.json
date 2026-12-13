@@ -1,0 +1,593 @@
+{
+ "2026-12-12-openai-schanuel-conjecture-transcendence": {
+  "date": "2026-12-12",
+  "logged": "2026-12-12",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 8,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "owner",
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": true
+ },
+ "2026-12-11-california-eo-n-16-26-ai-safety": {
+  "date": "2026-12-11",
+  "logged": "2026-12-12",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 6,
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 1,
+  "legacy": true
+ },
+ "2026-12-11-openai-gpt-6-3-astra": {
+  "date": "2026-12-11",
+  "logged": "2026-12-11",
+  "domain": "AI",
+  "kind": "release",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "tool",
+  "found_by": [
+   "owner",
+   "claude",
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": true
+ },
+ "2026-12-11-fda-kindosys-pdc-deficiency": {
+  "date": "2026-12-11",
+  "logged": "2026-12-11",
+  "domain": "Medicine",
+  "kind": "release",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "codex",
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": true
+ },
+ "2026-12-10-anthropic-risk-report-update-ai-rnd": {
+  "date": "2026-12-10",
+  "logged": "2026-12-10",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 6,
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "major",
+  "found_by": [
+   "owner",
+   "claude",
+   "agy",
+   "codex"
+  ],
+  "lag_days": 0,
+  "legacy": true
+ },
+ "2026-12-10-alphafold-kinome-cell-signaling": {
+  "date": "2026-12-10",
+  "logged": "2026-12-10",
+  "domain": "Biology",
+  "kind": "release",
+  "significance": 6,
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "major",
+  "found_by": [
+   "agy",
+   "claude"
+  ],
+  "lag_days": 0,
+  "legacy": true
+ },
+ "2026-12-10-fda-teclistamab-earlier-line-myeloma": {
+  "date": "2026-12-10",
+  "logged": "2026-12-10",
+  "domain": "Medicine",
+  "kind": "release",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": true
+ },
+ "2026-12-09-iceberg-ms-structure-elucidation": {
+  "date": "2026-12-09",
+  "logged": "2026-12-11",
+  "domain": "Chemistry",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "prototype",
+  "ai_role": "major",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 2,
+  "legacy": true
+ },
+ "2026-12-09-amoc-weakening-europe-still-warms": {
+  "date": "2026-12-09",
+  "logged": "2026-12-11",
+  "domain": "Climate",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 2,
+  "legacy": true
+ },
+ "2026-12-09-copernicus-november-2026-above-2c": {
+  "date": "2026-12-09",
+  "logged": "2026-12-10",
+  "domain": "Climate",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 1,
+  "legacy": true
+ },
+ "2026-12-09-bepicolombo-mio-mpo-separation": {
+  "date": "2026-12-09",
+  "logged": "2026-12-10",
+  "domain": "Space",
+  "kind": "milestone",
+  "significance": 4,
+  "verification": "corroborated",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "codex"
+  ],
+  "lag_days": 1,
+  "legacy": true
+ },
+ "2026-12-08-openai-update-aware-reasoning": {
+  "date": "2026-12-08",
+  "logged": "2026-12-11",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 3,
+  "legacy": true
+ },
+ "2026-12-08-arctic-report-card-2026": {
+  "date": "2026-12-08",
+  "logged": "2026-12-11",
+  "domain": "Climate",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 3,
+  "legacy": true
+ },
+ "2026-12-08-energy-singularity-hh70-11339-second-plasma": {
+  "date": "2026-12-08",
+  "logged": "2026-12-10",
+  "domain": "Energy",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "agy"
+  ],
+  "lag_days": 2,
+  "legacy": true
+ },
+ "2026-12-08-claude-dwarf-planet-candidate-tess-tno-2": {
+  "date": "2026-12-08",
+  "logged": "2026-12-10",
+  "domain": "Space",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "corroborated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "owner"
+  ],
+  "lag_days": 2,
+  "legacy": true
+ },
+ "2026-12-08-imap-heliosphere-first-maps": {
+  "date": "2026-12-08",
+  "logged": "2026-12-11",
+  "domain": "Space",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 3,
+  "legacy": true
+ },
+ "2026-12-08-jwst-storm-58-exomoon-candidates": {
+  "date": "2026-12-08",
+  "logged": "2026-12-11",
+  "domain": "Space",
+  "kind": "discovery",
+  "significance": 6,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 3,
+  "legacy": true
+ },
+ "2026-12-07-copper-ion-lithium-salt-cathodes": {
+  "date": "2026-12-07",
+  "logged": "2026-12-10",
+  "domain": "Materials",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 3,
+  "legacy": true
+ },
+ "2026-12-07-alpoge-claude-abc-vojta-statements": {
+  "date": "2026-12-07",
+  "logged": "2026-12-10",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 8,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "owner",
+   "claude",
+   "agy"
+  ],
+  "lag_days": 3,
+  "legacy": true
+ },
+ "2026-12-07-gemini-symmetric-q-stability-lean": {
+  "date": "2026-12-07",
+  "logged": "2026-12-11",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "owner"
+  ],
+  "lag_days": 4,
+  "legacy": true
+ },
+ "2026-12-07-engineered-t-cells-populate-healthy-brain": {
+  "date": "2026-12-07",
+  "logged": "2026-12-10",
+  "domain": "Neuroscience",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 3,
+  "legacy": true
+ },
+ "2026-12-07-atlas-higgs-dimuon-evidence": {
+  "date": "2026-12-07",
+  "logged": "2026-12-11",
+  "domain": "Physics",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy",
+   "claude"
+  ],
+  "lag_days": 4,
+  "legacy": true
+ },
+ "2026-12-07-roman-space-telescope-first-images": {
+  "date": "2026-12-07",
+  "logged": "2026-12-10",
+  "domain": "Space",
+  "kind": "milestone",
+  "significance": 6,
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "agy",
+   "codex"
+  ],
+  "lag_days": 3,
+  "legacy": true
+ },
+ "2026-12-06-anonymous-lean-resolution-of-singularities": {
+  "date": "2026-12-06",
+  "logged": "2026-12-11",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 8,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+   "claude",
+   "agy"
+  ],
+  "lag_days": 5,
+  "legacy": true
+ },
+ "2026-12-04-ai-exotic-four-spheres-smooth-poincare": {
+  "date": "2026-12-04",
+  "logged": "2026-12-10",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 8,
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "claude",
+   "agy"
+  ],
+  "lag_days": 6,
+  "legacy": true
+ },
+ "2026-12-03-fda-tirabrutinib-pcnsl": {
+  "date": "2026-12-03",
+  "logged": "2026-12-10",
+  "domain": "Medicine",
+  "kind": "release",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 7,
+  "legacy": true
+ },
+ "2026-12-03-toba-petroseismic-magma-volume": {
+  "date": "2026-12-03",
+  "logged": "2026-12-10",
+  "domain": "Physics",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 7,
+  "legacy": true
+ },
+ "2026-12-02-ai-classical-cryptography-weaknesses-pqc": {
+  "date": "2026-12-02",
+  "logged": "2026-12-10",
+  "domain": "AI",
+  "kind": "capability",
+  "significance": 10,
+  "verification": "corroborated",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "agy",
+   "codex",
+   "claude"
+  ],
+  "lag_days": 8,
+  "legacy": true
+ },
+ "2026-12-02-claude-invariant-subspace-problem-hilbert": {
+  "date": "2026-12-02",
+  "logged": "2026-12-10",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 8,
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 8,
+  "legacy": true
+ },
+ "2026-12-02-rarefaction-shock-waves-dense-vapour": {
+  "date": "2026-12-02",
+  "logged": "2026-12-10",
+  "domain": "Physics",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 8,
+  "legacy": true
+ },
+ "2026-12-02-bennu-abiotic-phosphoesters": {
+  "date": "2026-12-02",
+  "logged": "2026-12-10",
+  "domain": "Space",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 8,
+  "legacy": true
+ },
+ "2026-12-02-esa-gaia-data-release-4": {
+  "date": "2026-12-02",
+  "logged": "2026-12-10",
+  "domain": "Space",
+  "kind": "release",
+  "significance": 6,
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy",
+   "codex"
+  ],
+  "lag_days": 8,
+  "legacy": true
+ },
+ "2026-12-01-deepmind-cellgemma": {
+  "date": "2026-12-01",
+  "logged": "2026-12-10",
+  "domain": "Biology",
+  "kind": "release",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "major",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 9,
+  "legacy": true
+ },
+ "2026-12-01-quantinuum-helios-high-rate-code-ftqc": {
+  "date": "2026-12-01",
+  "logged": "2026-12-10",
+  "domain": "Computing",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 9,
+  "legacy": true
+ },
+ "2026-11-30-anthropic-claude-quantum-lattice-algorithms": {
+  "date": "2026-11-30",
+  "logged": "2026-12-10",
+  "domain": "Computing",
+  "kind": "discovery",
+  "significance": 8,
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 10,
+  "legacy": true
+ },
+ "2026-11-27-lateral-quantum-dot-infrared-detectors": {
+  "date": "2026-11-27",
+  "logged": "2026-12-10",
+  "domain": "Materials",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 13,
+  "legacy": true
+ },
+ "2026-11-20-ai-riemann-hypothesis-lean-proof": {
+  "date": "2026-11-20",
+  "logged": "2026-12-10",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 10,
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 20,
+  "legacy": true
+ },
+ "2026-10-26-openai-yang-mills-existence-construction": {
+  "date": "2026-10-26",
+  "logged": "2026-12-10",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 8,
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 45,
+  "legacy": true
+ }
+}

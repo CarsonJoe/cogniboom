@@ -6,7 +6,7 @@ create or edit anything except candidates.json.
 
 Task: find the most important scientific and technological news made public between {start} and {end}, of every
 kind in CLAUDE.md (discoveries, capabilities, releases, milestones, adoption, signals), across every domain, not
-only AI. Search widely: journals (Nature, Science, Cell, NEJM, The Lancet), arXiv, bioRxiv/medRxiv, Quanta,
+only AI. This workspace intentionally has no ledger. Skip ledger lookup, builds and commits. Use S1–S10. Search widely: journals (Nature, Science, Cell, NEJM, The Lancet), arXiv, bioRxiv/medRxiv, Quanta,
 phys.org, lab and company research blogs, agency and regulator announcements.
 
 Write candidates.json: a JSON array of up to 10 stories with the fields of entry.json in CLAUDE.md (id, kind, title,

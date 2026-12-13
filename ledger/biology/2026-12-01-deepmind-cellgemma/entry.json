@@ -5,7 +5,7 @@
   "date": "2026-12-01",
   "domain": "Biology",
   "summary": "Google DeepMind released CellGemma under Apache 2.0. It is built on the Gemma 4 E4B architecture, was trained on more than 564 million cell states, and predicts gene-expression changes after drugs, cytokines or genetic perturbations. Google reports it was the only model in its study to beat the population-average baseline on all 32 benchmark evaluations. In a proof of concept, drugs it prioritised raised GPNMB on thyroid cancer cells and made them killable by GPNMB CAR T cells.",
-  "significance": 2,
+  "significance": 4,
   "significance_note": "a notable open model for one field (virtual-cell perturbation prediction); below AlphaFold DB-class field-wide tools",
   "verification": "documented",
   "readiness": "available",

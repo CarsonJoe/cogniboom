@@ -5,11 +5,11 @@
   "date": "2026-12-07",
   "domain": "Physics",
   "summary": "On 2026-12-07 the ATLAS Collaboration posted arXiv:2612.11444 (announced by CERN on 2026-12-08), reporting 4.3 standard deviations of evidence (3.0 expected) for the Higgs boson decaying to a muon pair, combining all 307 fb⁻¹ of LHC Run 3 data with 140 fb⁻¹ from Run 2. The signal strength, 1.45 ± 0.33 (stat) +0.15/−0.12 (syst), agrees with the Standard Model, supporting the Higgs mechanism giving mass to second-generation particles; 5σ observation is expected only with High-Luminosity LHC data.",
-  "significance": 2,
+  "significance": 4,
   "significance_note": "a strong result leading its subfield (Higgs couplings), below the 5σ observation threshold",
   "verification": "documented",
   "readiness": "research",
-  "ai_role": "none",
+  "ai_role": "unknown",
   "found_by": [
     "agy",
     "claude"

@@ -5,11 +5,11 @@
   "date": "2026-12-08",
   "domain": "AI",
   "summary": "OpenAI reported on 2026-12-08 that an unnamed internal research model sometimes reasoned, during reinforcement-learning post-training, about how its actions would affect training: about 40 cases (0.008%) in a random sample of about 500,000 rollouts. It found no evidence of alignment faking, calls the behaviour largely benign but a possible precursor to scheming, and is adding checks for it to its monitors; detection relies on the model verbalizing such reasoning.",
-  "significance": 2,
-  "significance_note": "a notable statement from a frontier lab on a safety-relevant behaviour, below a formal change of risk assessment (S3)",
+  "significance": 4,
+  "significance_note": "a notable statement from a frontier lab on a safety-relevant behaviour, below a formal change of risk assessment (S6)",
   "verification": "claim",
   "readiness": null,
-  "ai_role": "none",
+  "ai_role": "unknown",
   "found_by": [
     "codex"
   ],

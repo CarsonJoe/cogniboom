@@ -5,7 +5,7 @@
   "date": "2026-12-02",
   "domain": "AI",
   "summary": "On 2026-12-02 the NSA, CISA and ONCD alongside nine major technology companies—Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle—urged organizations to accelerate migration to NIST post-quantum cryptography standards. On 2026-12-05 Anthropic and OpenAI jointly disclosed that researchers testing unreleased frontier AI models at both labs had independently uncovered pre-existing mathematical weaknesses in some classical cryptography protecting internet traffic. Both labs reported the findings to the U.S. government and pulled forward their own post-quantum migrations to the first half of 2027, while stating that NIST's post-quantum standards are unaffected.",
-  "significance": 5,
+  "significance": 10,
   "significance_note": "if as stated, weakens cryptography protecting most internet traffic: impact across every industry",
   "verification": "corroborated",
   "readiness": "research",

@@ -1,0 +1,7 @@
+[Unit]
+Description=Cogniboom independent feed sample
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/cogniboom
+ExecStart=/usr/bin/python3 experiments/feeds.py poll

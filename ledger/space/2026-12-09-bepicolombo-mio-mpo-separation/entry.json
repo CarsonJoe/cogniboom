@@ -5,11 +5,11 @@
   "date": "2026-12-09",
   "domain": "Space",
   "summary": "On the night of 9–10 December 2026 ESA and JAXA's BepiColombo released Japan's Mio orbiter from ESA's Mercury Planetary Orbiter in orbit around Mercury. Doppler data, Mio's first signal at Usuda and MPO telemetry confirmed the separation, and health checks on 10 December confirmed success. Science operations are due to start in April 2027; orbit insertion on 21 November had been cut short by a software glitch, leaving a 75-hour orbit.",
-  "significance": 2,
+  "significance": 4,
   "significance_note": "a significant mission step (second mission to orbit Mercury, first with two orbiters); below a flagship observatory's first light",
   "verification": "corroborated",
   "readiness": null,
-  "ai_role": "none",
+  "ai_role": "unknown",
   "found_by": [
     "claude",
     "codex"

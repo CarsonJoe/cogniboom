@@ -5,11 +5,11 @@
   "date": "2026-12-01",
   "domain": "Computing",
   "summary": "A Quantinuum-led team (Natalie C. Brown and 24 co-authors) reports an end-to-end demonstration of universal fault-tolerant quantum computation on the 98-qubit trapped-ion Helios processor using Bring's [[30,8,3]] hyperbolic code, which stores 8 logical qubits in 30 physical qubits. BP+OSD decoding ran in real time on an NVIDIA GPU over a low-latency link, and non-Clifford gates used resource states from a [[7,1,3]] colour code teleported in via code surgery. The arXiv preprint (2612.02257) is not yet peer-reviewed.",
-  "significance": 2,
+  "significance": 4,
   "significance_note": "a strong subfield result: first reported universal FT computation with a high-rate code and real-time decoding; below the first below-threshold surface-code memories",
   "verification": "documented",
   "readiness": "prototype",
-  "ai_role": "none",
+  "ai_role": "unknown",
   "found_by": [
     "claude"
   ],

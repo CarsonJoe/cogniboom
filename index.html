@@ -25,7 +25,7 @@
 ╚██████╗╚██████╔╝╚██████╔╝██║ ╚████║██║██████╔╝╚██████╔╝╚██████╔╝██║ ╚═╝ ██║
  ╚═════╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝╚═╝╚═════╝  ╚═════╝  ╚═════╝ ╚═╝     ╚═╝</pre></a>
     <label class="search" for="q"><span class="kbd">/</span>
-      <input id="q" autocomplete="off" spellcheck="false" placeholder="Search · d:biology s>=3" aria-label="Search the ledger"></label>
+      <input id="q" autocomplete="off" spellcheck="false" placeholder="Search · d:biology s>=6" aria-label="Search the ledger"></label>
     <a class="gh" href="https://github.com/CarsonJoe/cogniboom" target="_blank" rel="noopener">GitHub ↗</a>
   </div>
 </header>
@@ -37,7 +37,7 @@
       <span class="chips seg" data-k="t" role="group" aria-label="Time window">
         <button data-v="7">7d</button><button data-v="30">30d</button><button data-v="90">90d</button><button data-v="365">1y</button><button data-v="">All</button></span>
       <label class="pick"><span>Significance</span><select data-k="sig">
-        <option value="0">S1+</option><option value="2">S2+</option><option value="3">S3+</option><option value="4">S4+</option><option value="5">S5</option></select></label>
+        <option value="0">S1+</option><option value="2">S2+</option><option value="3">S3+</option><option value="4">S4+</option><option value="5">S5+</option><option value="6">S6+</option><option value="7">S7+</option><option value="8">S8+</option><option value="9">S9+</option><option value="10">S10</option></select></label>
       <button class="fmore" id="fMore" aria-expanded="false" aria-controls="facets">Filters<b id="fCount"></b></button>
     </div>
     <div class="facets" id="facets" hidden>
@@ -46,7 +46,7 @@
       <span class="lab">Verified</span>
       <div class="chips" data-k="v"><button data-v="">any</button><button data-v="corroborated">corroborated+</button><button data-v="documented">documented+</button><button data-v="reviewed">reviewed+</button><button data-v="replicated">replicated</button><button data-v="disputed">disputed</button></div>
       <span class="lab">AI role</span>
-      <div class="chips" data-k="ai"><button data-v="">any</button><button data-v="led">AI-led</button><button data-v="tool">tool</button><button data-v="none">none</button></div>
+      <div class="chips" data-k="ai"><button data-v="">any</button><button data-v="led">AI-led</button><button data-v="tool">tool</button><button data-v="unknown">unknown</button><button data-v="none">none</button></div>
       <span class="lab">Found by</span>
       <div class="chips" data-k="by"><button data-v="">anyone</button><button data-v="owner">owner's picks</button><button data-v="scout">scouts only</button></div>
       <div class="freset"><button id="fReset">Reset filters</button></div>
@@ -64,7 +64,7 @@
     <div class="tip" id="selInfo" aria-live="polite" hidden></div>
     <div class="chart-foot"><span class="legend" id="legend"></span>
       <label class="pick" id="gmPick" hidden><select data-k="gm" aria-label="Colour days by">
-        <option value="n">Count</option><option value="sig">Significance</option><option value="ai">AI share</option></select></label></div>
+        <option value="n">Count</option><option value="sig">Significance</option><option value="ai">AI-led share</option></select></label></div>
   </section>
 
   <section class="card dom-card" id="domCard" aria-label="By domain, same window and scale as the chart above; change is the window's second half against its first. Tap a domain to filter by it.">
@@ -77,7 +77,7 @@
       <label class="pick"><select data-k="sort" id="fSort" aria-label="Sort">
         <option value="date">Newest</option><option value="sig">Significance</option><option value="updated">Updated</option></select></label></div>
     <span id="status"></span>
-    <div id="list"></div>
+    <div id="list"></div><button id="nextRows" hidden>Show more</button>
   </section>
 
 </main>
@@ -103,7 +103,7 @@ const docText = (e) => `${e.title}. ${e.summary} ${e.kind} ${e.domain}`;
 let all = [], byId = new Map(), back = new Map();  // back: id -> links other stories make to it
 const INVERSE = { builds_on: "led to", confirms: "confirmed by", disputes: "disputed by" };
 // Every control is a [data-k] element bound to state[k]. Defaults are left out of the URL.
-const DEFAULTS = { sig: "3", t: "", at: "", kind: "", domain: "", v: "", ai: "", by: "", sort: "date", chart: "bars", gm: "n" };
+const DEFAULTS = { sig: "6", t: "", at: "", kind: "", domain: "", v: "", ai: "", by: "", sort: "date", chart: "bars", gm: "n" };
 const FILTERS = ["sig", "t", "at", "kind", "domain", "v", "ai", "by"], FACETS = ["kind", "v", "ai", "by"];
 const state = { q: "", unseen: "", ...DEFAULTS };
 const KIND_LABEL = { "": "Stories", "capability,discovery": "Breakthroughs", breakthrough: "Breakthroughs", discovery: "Discoveries",
@@ -111,7 +111,7 @@ const KIND_LABEL = { "": "Stories", "capability,discovery": "Breakthroughs", bre
 // Grid: one value per day on one ramp, 0..1. AI-led share uses the accent, the others ink.
 const GRID = {
   n: { lo: "Fewer", hi: "More", q: (d, max) => Math.sqrt(d.n / max) },
-  sig: { lo: "S1", hi: "S5", q: (d) => (d.sig / d.n - 1) / 4 },
+  sig: { lo: "S1", hi: "S10", q: (d) => (d.sig / d.n - 1) / 9 },
   ai: { lo: "0%", hi: "100% AI-led", q: (d) => d.led / d.n },
 };
 const cell = (q) => (state.gm === "ai" ? `hsl(21 85% ${Math.round(90 - 52 * q)}%)` : `hsl(240 5% ${Math.round(84 - 68 * q)}%)`);
@@ -164,8 +164,30 @@ function renderNewBar() {
 }
 
 // --- semantic search, entirely in the browser ---------------------------------------------------
-// ponytail: embeds every story on first search; fine for hundreds. Past a few thousand, have build.py
-// precompute data/embeddings.json with the same model and load it instead.
+// Bound model work on large ledgers. Rank matches by term rarity, with a title boost.
+let termIndex;
+function termRank(rows, text, similar) {
+  const terms = s => new Set(s.toLowerCase().match(/[\p{L}\p{N}]{2,}/gu) || []);
+  if (!termIndex) {
+    termIndex = new Map();
+    for (const e of all) {
+      const title = terms(e.title);
+      for (const word of terms(docText(e))) {
+        if (!termIndex.has(word)) termIndex.set(word, new Map());
+        termIndex.get(word).set(e.id, title.has(word) ? 2 : 1);
+      }
+    }
+  }
+  const scores = new Map();
+  for (const word of terms(similar ? docText(similar) : text)) {
+    const hits = termIndex.get(word);
+    if (!hits || (similar && hits.size > all.length / 5)) continue;
+    const weight = Math.log(1 + all.length / hits.size);
+    for (const [id, boost] of hits) scores.set(id, (scores.get(id) || 0) + weight * boost);
+  }
+  return rows.filter(x => x.e !== similar && scores.has(x.e.id))
+    .sort((a,b) => scores.get(b.e.id) - scores.get(a.e.id));
+}
 let embedder, vecs, modelFailed = false;
 function ensureModel() {
   embedder ??= (async () => {
@@ -261,11 +283,11 @@ function drawCharts() {
   $("bars").hidden = grid; $("grid").hidden = !grid; $("gmPick").hidden = !grid;
 
   const kinds = String(f.kind || "").split(",").sort().join(",");
-  $("chartTitle").textContent = `${KIND_LABEL[kinds] ?? "Stories"} per ${grid ? "day" : unit}${f.sig > 1 ? ` · S${f.sig}${f.sig < 5 ? "+" : ""}` : ""}`;
+  $("chartTitle").textContent = `${KIND_LABEL[kinds] ?? "Stories"} per ${grid ? "day" : unit}${f.sig > 1 ? ` · S${f.sig}${f.sig < 10 ? "+" : ""}` : ""}`;
   const m = GRID[state.gm] ?? GRID.n;
   $("legend").innerHTML = grid
     ? `<span>${m.lo}${[0, 1 / 3, 2 / 3, 1].map((q) => `<i style="background:${cell(q)}"></i>`).join("")}${m.hi}</span>`
-    : `<span><i style="background:var(--accent)"></i>AI-led</span><span><i style="background:var(--other)"></i>Other</span>`;
+    : `<span><i style="background:var(--accent)"></i>AI-led</span><span><i style="background:var(--other)"></i>Other or unknown</span>`;
 
   // Bars: also gives the y scale the domain cards share.
   const d = tally(list, slots, unit), doms = domTally(domList, slots, unit);
@@ -456,7 +478,7 @@ function row(e, score) {
   const tag = fresh.get(e.id), lastChange = (e.history || []).at(-1);
   return `<article class="rw${tag ? " fresh" : ""}" data-id="${esc(e.id)}">
     <span class="when"><span class="mono dim" style="font-size:12px">${esc(fmtDay(e.date))}</span>
-      <span class="pips" aria-label="significance ${sig} of 5">${[1, 2, 3, 4, 5].map((k) => `<span class="${k <= sig ? "on" : ""}"></span>`).join("")}</span>
+      <span class="pips" aria-label="significance ${sig} of 10">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((k) => `<span class="${k <= sig ? "on" : ""}"></span>`).join("")}</span>
       <span class="sig" title="${esc(e.significance_note || "")}">S${sig}</span></span>
     <span class="body">
       <span class="meta">${tag === "new" ? `<span class="tag">new</span>` : ""}
@@ -468,6 +490,7 @@ function row(e, score) {
       <span class="title">${esc(e.title)}</span>
       <span class="tldr">${esc(e.summary)}</span>
       <span class="detail">
+        <span class="why">AI role · ${esc(e.ai_role)}</span>
         ${e.significance_note ? `<span class="why">S${sig}: ${esc(e.significance_note)}</span>` : ""}
         <span class="row">${(e.sources || []).map((s) => {
           const dead = s.status != null && s.status !== 200;
@@ -493,11 +516,13 @@ let seq = 0;
 function readHash() {
   const h = new URLSearchParams(location.hash.slice(1));
   for (const k of Object.keys(state)) if (h.has(k)) state[k] = h.get(k);
+  if (!h.has("scale") && h.has("sig") && +state.sig <= 5) state.sig = String(+state.sig * 2);
   state.kind = state.kind.replace("breakthrough", "discovery,capability");  // old links
 }
 function writeHash() {
   const h = new URLSearchParams();
   for (const [k, v] of Object.entries(state)) if (v !== (DEFAULTS[k] ?? "")) h.set(k, v);
+  if (h.has("sig")) h.set("scale", "10");
   history.replaceState(null, "", h.size ? "#" + h : location.pathname);
 }
 const picked = (k) => new Set(state[k].split(",").filter(Boolean));
@@ -523,7 +548,7 @@ async function render() {
   const run = ++seq;
   state.q = $("q").value.trim();
   writeHash();
-  // Controls first, then anything typed (typed keys win), e.g. control S3+ but typed "s:5".
+  // Controls first, then anything typed (typed keys win), e.g. control S6+ but typed "s:8".
   const after = state.t && new Date(Date.now() - state.t * DAY).toISOString().slice(0, 10);
   const fAll = { ...Object.fromEntries(["kind", "domain", "v", "ai", "by"].map((k) => [k, state[k]]).filter(([, v]) => v)),
               ...(+state.sig && { sig: +state.sig }), ...(after && { after }),
@@ -542,23 +567,37 @@ async function render() {
   const listOk = state.unseen ? (e) => ok(e) && fresh.has(e.id) : ok;
   $("listTitle").firstChild.textContent = f.text || f.sim ? "Results" : sel ? periodLabel(...sel) : "Latest";
   $("fSort").disabled = !!(f.text || f.sim);  // search results rank by relevance
-  const key = { date: (e) => e.date, sig: (e) => `${e.significance || 0}${e.date}`, updated: (e) => e.updated || e.date }[state.sort] ?? ((e) => e.date);
+  const key = { date: (e) => e.date, sig: (e) => `${String(e.significance || 0).padStart(2, "0")}${e.date}`, updated: (e) => e.updated || e.date }[state.sort] ?? ((e) => e.date);
   let ranked = shown.filter(listOk).map((e) => ({ e, score: null })).sort((a, b) => key(b.e).localeCompare(key(a.e)));
   if (f.sim || f.text) {
-    if (!vecs && !modelFailed) ensureModel().then(() => run === seq && render());  // keyword results until it loads
-    const v = vecs && (f.sim ? vecs.get(f.sim) : await queryVec(f.text));
-    if (run !== seq) return;
-    if (v) {
-      ranked = shown.filter(listOk).filter((e) => e.id !== f.sim)
-        .map((e) => ({ e, score: dot(v, vecs.get(e.id)) + (f.text ? 0.1 * keywordHits(e, f.text) : 0) }))
-        .filter((x) => x.score > 0.2).sort((a, b) => b.score - a.score);
-    } else if (f.text) {
-      ranked = ranked.filter((x) => keywordHits(x.e, f.text));
+    if (all.length > 300) {
+      $("status").textContent = "Ranking by shared terms";
+      ranked = termRank(ranked, f.text, byId.get(f.sim));
+    } else {
+      if (!vecs && !modelFailed) ensureModel().then(() => run === seq && render());  // keyword results until it loads
+      const v = vecs && (f.sim ? vecs.get(f.sim) : await queryVec(f.text));
+      if (run !== seq) return;
+      if (v) {
+        ranked = shown.filter(listOk).filter((e) => e.id !== f.sim)
+          .map((e) => ({ e, score: dot(v, vecs.get(e.id)) + (f.text ? 0.1 * keywordHits(e, f.text) : 0) }))
+          .filter((x) => x.score > 0.2).sort((a, b) => b.score - a.score);
+      } else if (f.text) {
+        ranked = ranked.filter((x) => keywordHits(x.e, f.text));
+      }
     }
-  }
+  } else if (all.length > 300) $("status").textContent = "";
   $("count").textContent = `${ranked.length} ${ranked.length === 1 ? "story" : "stories"}`;
-  $("list").innerHTML = ranked.length ? ranked.map((x) => row(x.e, x.score)).join("")
+  $("list").innerHTML = ranked.length ? ranked.slice(0, 100).map((x) => row(x.e, x.score)).join("")
     : `<p class="empty">${state.unseen ? "You're all caught up." : sel ? `Nothing in ${esc(periodLabel(...sel))} with these filters. Pick another bar or clear the selection.` : `No stories match. ${hidden ? "Try lowering the significance filter or pressing Reset." : ""}`}</p>`;
+  let offset = 100;
+  const next = $("nextRows");
+  next.hidden = ranked.length <= offset;
+  next.onclick = () => {
+    $("list").insertAdjacentHTML("beforeend", ranked.slice(offset, offset + 100).map(x => row(x.e, x.score)).join(""));
+    offset += 100;
+    next.hidden = ranked.length <= offset;
+    watchRows();
+  };
   watchRows();
 }
 

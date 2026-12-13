@@ -11,7 +11,7 @@ For every candidate, decide one outcome:
 - `update`: already in the ledger (check ledger/INDEX.md and grep). Add the engine to `found_by`, and add anything
   new: facts, sources, a change of verification, all recorded in history and the narrative.
 - `duplicate`: the same story as another candidate today; merge into that one.
-- `rejected`: no primary source you can open, wrong, too minor (below significance 2), or dated before the window
+- `rejected`: no primary source you can open, wrong, too minor (below S4 on the ten-point scale), or dated before the window
   (`start` in results.json). The date is the first public appearance (CLAUDE.md), preprints included, so a result
   whose preprint or first announcement predates the window is rejected whatever its significance, even if its journal
   paper or press release falls inside it. This keeps each period's count to what appeared in that period. (New
@@ -21,4 +21,11 @@ Then write bench/{date}/merge.json: an array of
 `{"engine": ..., "rank": ..., "title": ..., "outcome": ..., "story": "<id or null>", "reason": "<one line>"}`, one per
 candidate. This is how the engines get compared over time, so be exact about which candidates were the same story.
 
-Run `python3 build.py`, fix any problems, commit and push. Finish with one line: how many new, updated, rejected.
+Use S1–S10. Do not average scout scores. Judge against the fixed anchors. For each new story
+include the prior best result and the material advance in the significance rationale.
+Run `python3 build.py` and fix any problems. The server handles commit and push. Finish with one line: how many new, updated, rejected.
+
+After a successful build run `python3 audit.py --review`. When it prints a review, save its output
+and a short interpretation in bench/{date}/review.md. Check changes in scout mix, elapsed time,
+full slots, S6+ picks, disagreement and lag. Treat this as a quality check. Do not infer acceleration,
+change anchors or start extra agent runs. Otherwise skip review.

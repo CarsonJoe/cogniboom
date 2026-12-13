@@ -5,11 +5,11 @@
   "date": "2026-11-27",
   "domain": "Materials",
   "summary": "University of Chicago researchers published in Nature Photonics a lateral photovoltaic architecture for mercury telluride (HgTe) colloidal quantum dot infrared detectors that places asymmetric interdigitated metal electrodes side-by-side instead of in a vertical stack. Removing the top electrode eliminates light blockage and creates optical resonances, achieving 70% external quantum efficiency at a 4 µm mid-wave infrared wavelength with background-limited performance at 160 K and 95% stability retention after seven months. Tuning dot size adapts the same solution-processed layout across short-, mid- and long-wave infrared bands.",
-  "significance": 2,
+  "significance": 4,
   "significance_note": "a strong result leading its subfield (colloidal quantum-dot infrared detectors)",
   "verification": "reviewed",
   "readiness": "prototype",
-  "ai_role": "none",
+  "ai_role": "unknown",
   "found_by": [
     "agy"
   ],

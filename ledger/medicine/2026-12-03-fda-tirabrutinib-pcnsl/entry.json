@@ -5,11 +5,11 @@
   "date": "2026-12-03",
   "domain": "Medicine",
   "summary": "On 2026-12-03 the FDA granted accelerated approval to tirabrutinib (Velexbru, Deciphera), an oral BTK inhibitor, for adults with primary central nervous system lymphoma after at least one prior regimen including high-dose methotrexate. In the single-arm phase 2 PROSPECT trial (47 patients) the overall response rate was 68% and the median duration of response 9.3 months. The FDA calls it the first approved treatment specifically indicated for this cancer; a confirmatory trial is under way.",
-  "significance": 2,
+  "significance": 4,
   "significance_note": "a notable approval: first drug labelled for a rare cancer, on a small single-arm trial; below a first-in-class therapy for a common disease",
   "verification": "reviewed",
   "readiness": "available",
-  "ai_role": "none",
+  "ai_role": "unknown",
   "found_by": [
     "claude"
   ],

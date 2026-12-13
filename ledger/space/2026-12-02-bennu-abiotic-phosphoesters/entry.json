@@ -5,11 +5,11 @@
   "date": "2026-12-02",
   "domain": "Space",
   "summary": "A Nature paper by Hirakawa, Takano, Koga and colleagues reports methyl and ethyl phosphoesters, carbon–oxygen–phosphorus compounds central to biochemistry, at about 30–200 pmol per gram in OSIRIS-REx samples of asteroid Bennu, the first such compounds reported in extraterrestrial material. Lab experiments formed methyl phosphate from inorganic phosphate and methanol, supporting formation by evaporation of phosphate-rich fluids in Bennu's parent body. The finding does not imply life on Bennu.",
-  "significance": 2,
+  "significance": 4,
   "significance_note": "a strong astrobiology result (first abiotic phosphoesters from space); below results that change origin-of-life models",
   "verification": "reviewed",
   "readiness": "research",
-  "ai_role": "none",
+  "ai_role": "unknown",
   "found_by": [
     "codex"
   ],

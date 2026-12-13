@@ -5,11 +5,11 @@
   "date": "2026-12-11",
   "domain": "AI",
   "summary": "On 2026-12-11 Governor Gavin Newsom signed Executive Order N-16-26, directing state agencies to prepare now to enforce newly introduced AI safety bills: draft metrics on automated AI R&D to inform a cap on recursive self-improvement, guidance on emergency shutdown protocols for frontier developers, and expedited cryptographic upgrades for critical infrastructure. It cites AI threats to encryption and the AI developers' joint statement, and gives the Department of Technology 72 hours to start retiring weak encryption in state systems. The order creates no enforceable rights; the caps depend on legislation.",
-  "significance": 3,
-  "significance_note": "between a frontier lab changing its risk assessment (S3) and a government reshaping policy because of a capability (S4); mostly preparatory pending legislation, so the lower level",
+  "significance": 6,
+  "significance_note": "between a frontier lab changing its risk assessment (S6) and a government reshaping policy because of a capability (S8); mostly preparatory pending legislation, so the lower level",
   "verification": "documented",
   "readiness": null,
-  "ai_role": "none",
+  "ai_role": "unknown",
   "links": [
     {
       "rel": "builds_on",

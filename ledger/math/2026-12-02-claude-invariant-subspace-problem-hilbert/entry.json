@@ -5,7 +5,7 @@
   "date": "2026-12-02",
   "domain": "Math",
   "summary": "On 2026-12-02 Anthropic published a paper and Lean 4 formalization, both written by an internal Claude research model, giving a bounded operator (a contraction) on ℓ² whose only closed invariant subspaces are {0} and ℓ². That is a negative answer to the invariant subspace problem for Hilbert space. Anthropic researchers say they read and confirmed the argument, and the Lean proof checks with Comparator and the nanoda kernel from standard axioms. On 2026-12-05 Lua Viana Reis registered on Palomar a ported copy that builds on it to give an operator with no non-trivial closed invariant subset, checked with the nanoda and con-ron kernels.",
-  "significance": 4,
+  "significance": 8,
   "significance_note": "settles a famous open problem of a field (the central open question of operator theory since the mid-20th century), comparable to the smooth 4D Poincaré disproof",
   "verification": "replicated",
   "readiness": "research",

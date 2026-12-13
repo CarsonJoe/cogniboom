@@ -3,11 +3,11 @@
 throwaway copy of the repo with no ledger and no git history, so each searches blind and overlap means something. Writes bench/<end>/results.json with each
 engine's candidates, run time, and whether every cited URL actually loads.
 
-The daily scout runs it with days=7, then claude merges the candidates (scout.md).
+The daily scout runs it with days=7, then Codex merges the candidates (scout.md).
 
 Usage on opi: python3 bench.py [days=7] [engine ...]   (run from the repo; takes up to an hour)
 """
-import datetime, json, pathlib, shutil, subprocess, sys, tempfile, time, urllib.request
+import argparse, datetime, json, pathlib, shutil, subprocess, sys, tempfile, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import server
 
@@ -27,8 +27,9 @@ def url_status(url):
 
 def run(engine, prompt):
     work = pathlib.Path(tempfile.mkdtemp(prefix=f"bench-{engine}-")) / "repo"
-    shutil.copytree(server.REPO, work, ignore=shutil.ignore_patterns(".git", ".inbox", "bench", "ledger"))
-    (work / "data" / "index.json").write_text("[]\n")  # blind: no ledger, no index, no git history, nothing to push
+    work.mkdir()
+    for name in ("CLAUDE.md", "AGENTS.md", "bench.md"):
+        shutil.copyfile(server.REPO / name, work / name)
     subprocess.run(["git", "init", "-q"], cwd=work)  # fresh, empty repo: codex refuses to run outside one
     spec = server.ENGINES[engine]
     cmd = [prompt if a == "{msg}" else a for a in spec]
@@ -52,18 +53,24 @@ def run(engine, prompt):
 
 
 if __name__ == "__main__":
-    days = int(sys.argv[1]) if len(sys.argv) > 1 else 7
-    end = datetime.date.today()
-    start = end - datetime.timedelta(days=days)
-    engines = sys.argv[2:] or [e for e, spec in server.ENGINES.items() if shutil.which(spec[0])]
+    parser = argparse.ArgumentParser()
+    parser.add_argument("days", nargs="?", type=int, default=7)
+    parser.add_argument("engines", nargs="*")
+    parser.add_argument("--end", type=datetime.date.fromisoformat, default=datetime.date.today())
+    args = parser.parse_args()
+    end = args.end
+    start = end - datetime.timedelta(days=args.days)
+    engines = args.engines or [e for e, spec in server.ENGINES.items() if shutil.which(spec[0])]
     template = (server.REPO / "bench.md").read_text().replace("{start}", str(start)).replace("{end}", str(end))
+    protocol = {"scale": 10, "revision": server.git("rev-parse", "HEAD").stdout.strip(),
+                "started_utc": datetime.datetime.now(datetime.timezone.utc).isoformat()}
     with ThreadPoolExecutor(len(engines)) as pool:
         results = dict(pool.map(lambda e: run(e, template.replace("{engine}", e)), engines))
     out = server.REPO / "bench" / str(end) / "results.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     if out.exists():  # rerunning some engines on the same day: keep the others' results
         results = {**json.loads(out.read_text())["engines"], **results}
-    out.write_text(json.dumps({"start": str(start), "end": str(end), "engines": results},
+    out.write_text(json.dumps({"protocol": protocol, "start": str(start), "end": str(end), "engines": results},
                               indent=2, ensure_ascii=False) + "\n")
     for e, r in results.items():
         ok = sum(1 for c in r["candidates"] for s in c.get("sources", []) if s["status"] == 200)

@@ -5,7 +5,7 @@
   "date": "2026-12-06",
   "domain": "Math",
   "summary": "On 2026-12-06 Bhargav Bhatt and János Kollár posted about 4.5 million lines of Lean 4 code sent by an anonymous author, claiming resolution of singularities and semistable reduction in positive and mixed characteristic, open since Hironaka's 1964 characteristic-zero theorem. The code compiled on their machines; a public mirror checks with Lean's comparator that it proves Formal Conjectures' positive-characteristic statement. Explanatory papers were written by an LLM reading the code, the hosts have not vouched for the mathematics, and whether AI wrote the proof is not stated.",
-  "significance": 4,
+  "significance": 8,
   "significance_note": "a famous open problem of a field (Lieblich: one of the biggest unsolved problems in algebraic geometry), like the smooth 4D Poincaré conjecture",
   "verification": "documented",
   "readiness": "research",

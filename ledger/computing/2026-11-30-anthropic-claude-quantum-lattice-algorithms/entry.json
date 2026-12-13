@@ -5,7 +5,7 @@
   "date": "2026-11-30",
   "domain": "Computing",
   "summary": "Anthropic published four papers and a machine-checked Lean 4 formalization on GitHub detailing quasi-polynomial-time quantum algorithms discovered by an internal research instance of Claude. The 283-page lead paper targets structured lattice problems—including integral lattices and small-rank module lattices over power-of-two cyclotomic rings related to Ring-LWE and Module-LWE, the mathematical basis of NIST post-quantum standards ML-KEM and ML-DSA. Both Anthropic and the independent Cryptography Incident Review Group (CIRG) concluded the algorithms are strictly galactic, with asymptotic constants too large to threaten deployed cryptographic parameters.",
-  "significance": 4,
+  "significance": 8,
   "significance_note": "a major asymptotic advance on a central problem of lattice cryptanalysis; galactic, so no practical threat",
   "verification": "replicated",
   "readiness": "research",

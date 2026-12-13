@@ -1,3 +1,4 @@
 .inbox/
 __pycache__/
 ledger/*/*/sources/
+.experiments/

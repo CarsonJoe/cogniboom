@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Cogniboom inbox: POST any text (a link, a request, anything) -> queued -> headless agent runs it in this repo.
-Once a day every installed engine scouts the web for candidates in parallel (bench.py, prompt bench.md), then claude
+Once a day every installed engine scouts the web for candidates in parallel (bench.py, prompt bench.md), then Codex
 merges them into the ledger (prompt scout.md). After every run: archive.py scrapes sources, build.py rebuilds the index.
 
 Bound to localhost; `tailscale serve` exposes it to your tailnet only. Self-check: python3 server.py --test
@@ -34,7 +34,7 @@ def git(*a):
 
 def engine_of(name):
     parts = name.split(".")
-    return parts[-2] if len(parts) > 2 and parts[-2] in ENGINES else "claude"
+    return parts[-2] if len(parts) > 2 and parts[-2] in ENGINES else "codex"
 
 
 def finish(engine, reply):
@@ -70,7 +70,7 @@ def run(msg_file):
     print(msg_file.name, "->", reply.splitlines()[-1][:200] if reply else "", flush=True)
 
 
-def enqueue(body, tag="claude"):
+def enqueue(body, tag="codex"):
     f = INBOX / f"{time.time_ns()}.{tag}.txt"
     f.write_bytes(body if isinstance(body, bytes) else body.encode())
     jobs.put(f)
@@ -88,12 +88,17 @@ def scout_due():
 
 
 def scout_loop():
-    """Daily: every engine looks for candidates in parallel (bench.py, also the benchmark), then claude merges them."""
+    """Daily: every engine looks for candidates in parallel (bench.py, also the benchmark), then Codex merges them."""
     while True:
         if scout_due():
-            subprocess.run([sys.executable, "bench.py"], cwd=REPO, timeout=5400)
             today = time.strftime("%Y-%m-%d")
-            enqueue((REPO / "scout.md").read_text().replace("{date}", today), "scout.claude")
+            try:
+                subprocess.run([sys.executable, "bench.py", "7", "--end", today],
+                               cwd=REPO, timeout=5400, check=True)
+            except (subprocess.SubprocessError, OSError) as error:
+                print("Scout failed", error, flush=True)
+            else:
+                enqueue((REPO / "scout.md").read_text().replace("{date}", today), "scout.codex")
         time.sleep(3600)
 
 
@@ -114,7 +119,7 @@ class Handler(BaseHTTPRequestHandler):
         n = int(self.headers.get("Content-Length") or 0)
         if not 0 < n <= 20_000:
             return self._send(400, "body must be 1-20000 bytes")
-        engine = self.headers.get("X-Engine", "claude")
+        engine = self.headers.get("X-Engine", "codex")
         if engine not in ENGINES:
             return self._send(400, f"X-Engine must be one of {', '.join(ENGINES)}")
         enqueue(self.rfile.read(n), engine)
@@ -139,8 +144,8 @@ def test():
     (INBOX / "1.txt").write_text("left over from a crash")
     for e in ENGINES:  # stand-ins that echo the message they got, by stdin or argument
         ENGINES[e] = ["echo", "{msg}"] if e == "agy" else ["cat"]
-    assert engine_of("1.txt") == "claude" and engine_of("1.scout.codex.txt") == "codex"
-    assert engine_of("1.agy.txt") == "agy" and engine_of("1.bogus.txt") == "claude"
+    assert engine_of("1.txt") == "codex" and engine_of("1.scout.codex.txt") == "codex"
+    assert engine_of("1.agy.txt") == "agy" and engine_of("1.bogus.txt") == "codex"
     assert scout_due()  # never scouted
     (INBOX / "done" / f"{time.time_ns() - SCOUT_EVERY * 2 * 10**9}.scout.claude.txt").write_text("")
     assert scout_due()  # last scout two days ago

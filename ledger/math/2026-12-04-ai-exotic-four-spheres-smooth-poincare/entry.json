@@ -5,7 +5,7 @@
   "date": "2026-12-04",
   "domain": "Math",
   "summary": "On 2026-12-04 OpenAI posted six manuscripts, attributed to an unreleased internal model, constructing exotic four-spheres via Khovanov homology and nonabelian monopoles, with a Lean proof that a smooth 4-manifold exists that is homeomorphic but not diffeomorphic to S⁴. On 2026-12-07 a separate Lean counterexample produced by Anthropic mathematician Levent Alpöge with an internal Claude model, using a different monopole construction, was posted by Ciprian Manolescu. Andrew Sutherland (MIT) checked both Lean developments with multiple kernels and comparator: both pass.",
-  "significance": 4,
+  "significance": 8,
   "significance_note": "settles a famous open problem of a field (last open case of the Poincaré conjecture); below a Millennium problem",
   "verification": "replicated",
   "readiness": "research",

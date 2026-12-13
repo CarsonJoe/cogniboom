@@ -5,7 +5,7 @@
   "date": "2026-11-20",
   "domain": "Math",
   "summary": "Levent Alpöge released a roughly 17-million-line Lean library, produced with Anthropic's Claude, proving Mathlib's statement of the Riemann hypothesis and the generalized Riemann hypothesis for Dirichlet L-functions. On 2026-11-21 the Lean FRO and Mathlib Initiative issued a joint statement that both statement and proof check correctly across several independent kernels. A shorter Lean proof followed on 2026-11-25.",
-  "significance": 5,
+  "significance": 10,
   "significance_note": "a Millennium Prize problem, the reference point for a historic discovery",
   "verification": "replicated",
   "readiness": "research",

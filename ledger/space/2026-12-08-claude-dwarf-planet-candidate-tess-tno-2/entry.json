@@ -5,7 +5,7 @@
   "date": "2026-12-08",
   "domain": "Space",
   "summary": "University of Toronto PhD student Nolan Koblischke says Claude Fable 5.2 wrote its own shift-and-stack pipeline, searched public TESS images and, in under five hours, found a bright trans-Neptunian object roughly 700–900 km across. It then recovered the object in ZTF and Pan-STARRS data. An MIT team led by Te Han had found the same object independently with conventional methods (TESS TNO-2, arXiv 2611.18452, 13 Nov). Koblischke's Subaru and INT measurements tightened the orbit about fourfold; Wikipedia reports the provisional designation 2010 WD81.",
-  "significance": 2,
+  "significance": 4,
   "significance_note": "a new large dwarf-planet candidate, comparable to 2017 OF201; the new part is an AI running the whole archival search itself, but human astronomers found the object in parallel",
   "verification": "corroborated",
   "readiness": "research",

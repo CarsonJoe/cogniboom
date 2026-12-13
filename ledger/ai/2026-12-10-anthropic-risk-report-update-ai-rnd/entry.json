@@ -5,7 +5,7 @@
   "date": "2026-12-10",
   "domain": "AI",
   "summary": "Anthropic updated its August 2026 Risk Report because its current best internal model (\"Model 7\") is substantially more capable than the models that report covered. It moved AI R&D risk from \"low\" to \"uncertain\" and misalignment risk from \"very low\" to \"low\". Anthropic says models do not yet build their successors from scratch, but it has seen cases where a model developed a production-quality improvement on its own from start to finish.",
-  "significance": 3,
+  "significance": 6,
   "significance_note": "a frontier lab formally raising its AI R&D risk level; below a published capability result",
   "verification": "claim",
   "readiness": null,

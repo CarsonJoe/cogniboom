@@ -5,11 +5,11 @@
   "date": "2026-12-09",
   "domain": "Climate",
   "summary": "A Nature study by Alastrué de Asenjo and Schaumann (University of Hamburg, Max Planck Institute for Meteorology, ETH Zurich), from 72 Earth-system simulations across three emissions scenarios and eight Greenland meltwater levels, finds that global warming outweighs cooling from a weaker Atlantic overturning circulation across most of Europe through 2100. Ireland could drop below pre-industrial temperatures at about 35-50% AMOC weakening; Central and Eastern Europe only with extreme weakening; Ireland, Britain, Iceland and Atlantic coasts are most exposed.",
-  "significance": 2,
+  "significance": 4,
   "significance_note": "a strong result leading its subfield (regional AMOC impacts); one model family, mean temperatures only",
   "verification": "reviewed",
   "readiness": "research",
-  "ai_role": "none",
+  "ai_role": "unknown",
   "found_by": [
     "agy"
   ],
