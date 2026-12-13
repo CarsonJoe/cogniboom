@@ -3,7 +3,7 @@
 throwaway copy of the repo with no ledger and no git history, so each searches blind and overlap means something. Writes bench/<end>/results.json with each
 engine's candidates, run time, and whether every cited URL actually loads.
 
-The daily scout runs it with days=7, then Codex merges the candidates (scout.md).
+The daily scout runs it with days=7, then Claude merges the candidates (scout.md).
 
 Usage on opi: python3 bench.py [days=7] [engine ...]   (run from the repo; takes up to an hour)
 """

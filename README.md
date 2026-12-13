@@ -4,13 +4,13 @@
 
 A living ledger of important scientific and technological news, run by agents. Send it anything from your phone:
 a post to research and log, or "make the charts bigger". A headless agent on your server does it in this repo and
-pushes. Once a day Claude Code, Codex and the Antigravity CLI each scout the web blind, and Codex merges their finds.
+pushes. Once a day Claude Code, Codex and the Antigravity CLI each scout the web blind, and Claude merges their finds.
 Every story is a folder (`ledger/<domain>/<id>/`) with structured facts, a research narrative, and scraped sources.
 GitHub Pages serves cogniboom.com, with filters, sourced links between stories and in-browser search.
 
 ```
 iPhone share sheet / typed message → Shortcut → POST https://opi-desktop.tail64afee.ts.net:8443   (Tailscale only)
-  → server.py queues it → `codex exec` in this repo → agent edits, commits, pushes → GitHub Pages
+  → server.py queues it → `claude -p` in this repo → agent edits, commits, pushes → GitHub Pages
 ```
 
 | File | Role |
@@ -21,7 +21,7 @@ iPhone share sheet / typed message → Shortcut → POST https://opi-desktop.tai
 | `build.py` | Validates every story and compiles `data/index.json` + `ledger/INDEX.md`. Self-check: `python3 build.py --test` |
 | `archive.py` | Scrapes cited sources (X posts via fxtwitter, PDFs via pdftotext) and records dead links. Self-check: `--test` |
 | `bench.py`, `bench.md` | Finding stage of the daily scout, and the engine benchmark: every engine searches blind in parallel. Results in `bench/<date>/` |
-| `scout.md` | Merging stage: Codex turns the candidates into stories and writes `bench/<date>/merge.json` |
+| `scout.md` | Merging stage: Claude turns the candidates into stories and writes `bench/<date>/merge.json` |
 | `index.html`, `query.js` | The site and its search syntax. Self-check: `node query.test.mjs` |
 
 ## 1. GitHub repo and Pages
@@ -46,7 +46,7 @@ git clone github-cogniboom:CarsonJoe/cogniboom.git ~/cogniboom && cd ~/cogniboom
 curl -fsSL https://claude.ai/install.sh | bash && ~/.local/bin/claude   # log in once, then exit
 git push --dry-run                                # confirm push auth works without a prompt
 python3 server.py --test
-~/.local/bin/codex login                          # default author; re-run when its token expires
+~/.local/bin/codex login                          # optional scout; re-run when its token expires
 agy                                               # optional: Antigravity CLI, sign in once interactively
 ```
 

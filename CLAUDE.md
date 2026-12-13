@@ -12,7 +12,7 @@ Keep the data consistent over time, so trends are real and not artifacts of how 
 - **Owner message**: usually a link (often an X post), sometimes a request to change the site. A link is a *lead*,
   not a source: research it (see "Investigating a lead"). Owner-sent stories get `"owner"` in `found_by`.
 - **Daily scout**: claude, codex and agy each search the web blind for candidates (`bench.py`, prompt `bench.md`);
-  then a Codex run merges them into the ledger (prompt `scout.md`).
+  then a Claude run merges them into the ledger (prompt `scout.md`).
 - After every run the server runs `archive.py` (scrapes every cited source into the story's `sources/` and records
   whether each link loads) and `build.py` (validates every story, rebuilds the index), then commits and pushes.
 
@@ -115,7 +115,7 @@ work independently of AI use, publicity, prestige, scout rank and recent ledger 
 
 From 2026-12-13, old S1–S5 anchors map to S2,4,6,8,10. Old histories, narratives and raw bench
 records retain their original units. Legacy unsubstantiated none became unknown. This schema migration
-doesn't change editorial history or updated dates. Codex is the default author and merger. Keep
+doesn't change editorial history or updated dates. Claude is the default author and merger. Keep
 owner submissions immediate. Run no extra agents for measurement. See METHODOLOGY.md for the automatic audit.
 
 ### narrative.md
