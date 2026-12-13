@@ -99,3 +99,34 @@ Replies: open `https://opi-desktop.tail64afee.ts.net:8443` in Safari to see the 
   as a dedicated user that only owns this repo. To let it run builds or scripts, add `Bash` to `AGENT` in `server.py`.
 - Messages are saved to `.inbox/` before running, resume after a restart, and keep their replies in `.inbox/done/`.
 - Bulk import: `for u in $(cat urls.txt); do curl -s --data "$u" localhost:8787; done`
+
+## Local semantic search
+
+The Orange Pi uses Python 3.10, NumPy, ONNX Runtime 1.23.2 (CPU) and tokenizers 0.21.4.
+From the checkout, install missing packages privately and download the pinned files once.
+
+```sh
+mkdir -p .experiments/models
+python3 -m pip install --target .experiments/packages numpy onnxruntime==1.23.2 tokenizers==0.21.4
+rev=751bff37182d3f1213fa05d7196b954e230abad9
+for f in tokenizer.json onnx/model_quantized.onnx; do
+  curl -fsSL "https://huggingface.co/Xenova/all-MiniLM-L6-v2/resolve/$rev/$f" -o ".experiments/models/${f##*/}"
+done
+python3 build.py
+node search.test.mjs
+```
+
+[semantic.py](semantic.py) verifies SHA-256 before inference. The local SQLite cache stores one
+int8 vector per version and exact input. Text is truncated to 256 tokens and mean pooled.
+The public binary starts with a 32-byte digest of the model version, ordered IDs and input text,
+then 384 signed bytes per story. The browser checks the digest and normalizes each row.
+Increment VERSION in Python and search.js together when changing representation or preprocessing.
+A missing or misaligned index leaves keyword ranking and sourced tree branches available.
+
+- `python3 semantic.py find "description of the result"` returns up to three candidate IDs.
+- `python3 semantic.py review 2026-12-12` checks a whole nomination file against today's ledger.
+- `python3 experiments/retrieval.py` replays a fixed historical sample using the pre-merge Git snapshot.
+- For `python3 semantic.py benchmark`, also download `onnx/model.onnx` from the same revision.
+
+The search model and browser runtime come from Hugging Face and jsDelivr on demand.
+Story vectors are served by GitHub Pages. No remote inference endpoint is required.

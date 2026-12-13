@@ -81,6 +81,15 @@
   </section>
 
 </main>
+<dialog id="tree" aria-labelledby="treeTitle">
+  <div class="treeHead"><h2 id="treeTitle">Story tree</h2><button id="treeBack">← Back</button>
+    <button id="treeClose" autofocus>Close</button></div>
+  <div class="treeKey"><span>Sourced link</span>
+    <label><input type="checkbox" id="suggest" checked> Similar topics</label></div>
+  <p class="treeHint">Choose a branch to explore the full ledger. Dashed suggestions indicate shared subject matter only.</p>
+  <div class="canopy"><div id="focusStory"></div><div id="branches"></div></div>
+  <div id="treeNote" role="status"></div>
+</dialog>
 <footer>
   <div class="wrap"><span>Cogniboom · a living ledger, run by agents</span>
     <span><a href="about.html">About &amp; ratings</a> · <a href="https://github.com/CarsonJoe/cogniboom" target="_blank" rel="noopener">Source and data on GitHub ↗</a> · <a href="https://github.com/CarsonJoe/cogniboom/tree/main/ledger" target="_blank" rel="noopener">Browse the ledger ↗</a></span></div>
@@ -90,16 +99,13 @@
 import { parse, matches, foundBy, AI_LED, BREAKTHROUGH } from "./query.js";
 
 const PHONE = matchMedia("(max-width: 760px)"), DAY = 864e5;
-const MODEL = "Xenova/all-MiniLM-L6-v2";
-const LIB = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3/dist/transformers.min.js";
+import { docText, storyVectors, queryVector, dot } from "./search.js";
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const safeUrl = (u) => (/^https?:\/\//i.test(u) ? esc(u) : "#");
 const weekStart = (d) => { const t = new Date(d + "T00:00:00Z"); t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7)); return t.getTime(); };
 const fmtDay = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "2-digit", month: "short", timeZone: "UTC" });
 const fmtMonth = (t, year) => new Date(t).toLocaleDateString("en-GB", { month: "short", ...(year && { year: "numeric" }), timeZone: "UTC" });
-const docText = (e) => `${e.title}. ${e.summary} ${e.kind} ${e.domain}`;
-
 let all = [], byId = new Map(), back = new Map();  // back: id -> links other stories make to it
 const INVERSE = { builds_on: "led to", confirms: "confirmed by", disputes: "disputed by" };
 // Every control is a [data-k] element bound to state[k]. Defaults are left out of the URL.
@@ -164,7 +170,7 @@ function renderNewBar() {
 }
 
 // --- semantic search, entirely in the browser ---------------------------------------------------
-// Bound model work on large ledgers. Rank matches by term rarity, with a title boost.
+// Offline fallback. Rank matches by term rarity, with a title boost.
 let termIndex;
 function termRank(rows, text, similar) {
   const terms = s => new Set(s.toLowerCase().match(/[\p{L}\p{N}]{2,}/gu) || []);
@@ -188,33 +194,10 @@ function termRank(rows, text, similar) {
   return rows.filter(x => x.e !== similar && scores.has(x.e.id))
     .sort((a,b) => scores.get(b.e.id) - scores.get(a.e.id));
 }
-let embedder, vecs, modelFailed = false;
-function ensureModel() {
-  embedder ??= (async () => {
-    $("status").textContent = "loading search model…";
-    const { pipeline } = await import(LIB);
-    const ext = await pipeline("feature-extraction", MODEL);
-    const out = (await ext(all.map(docText), { pooling: "mean", normalize: true })).tolist();
-    vecs = new Map(all.map((e, i) => [e.id, out[i]]));
-    $("status").textContent = "";
-    return ext;
-  })().catch((err) => { modelFailed = true; $("status").textContent = "semantic search unavailable, matching keywords"; console.error(err); });
-  return embedder;
-}
-const dot = (a, b) => a.reduce((s, x, i) => s + x * b[i], 0);
 const keywordHits = (e, text) => {
   const hay = docText(e).toLowerCase();
   return text.toLowerCase().split(/\s+/).filter((w) => w.length > 2 && hay.includes(w)).length;
 };
-let qvec = { text: null, v: null };
-async function queryVec(text) {
-  if (qvec.text === text) return qvec.v;
-  const ext = await ensureModel();
-  const v = ext && (await ext(text, { pooling: "mean", normalize: true })).tolist()[0];
-  qvec = { text, v };
-  return v;
-}
-
 // --- charts -------------------------------------------------------------------------------------
 // One time window drives the main chart and every domain card, so they share an x and a y scale. Dragging or
 // swiping pans it; ctrl-scroll or a pinch (trackpad or touch) zooms it (view state only). Clicking a bar or day selects
@@ -469,11 +452,13 @@ new ResizeObserver(([e]) => {
 }).observe($("plot"));
 
 // --- the list -----------------------------------------------------------------------------------
+function connections(e) {
+  return [...(e.links || []).map(l => ({rel:l.rel.replace("_", " "), id:l.id, src:l.source})), ...(back.get(e.id) || [])]
+    .filter(l => byId.has(l.id));
+}
 function row(e, score) {
   const sig = e.significance || 0;
-  // Links both ways: the ones this story makes (builds on X) and the ones later stories make to it (led to Y).
-  const links = [...(e.links || []).map((l) => ({ rel: l.rel.replace("_", " "), id: l.id, src: l.source })), ...(back.get(e.id) || [])]
-    .filter((l) => byId.has(l.id));
+  const links = connections(e);
   const bad = e.verification === "disputed" || e.verification === "retracted";
   const tag = fresh.get(e.id), lastChange = (e.history || []).at(-1);
   return `<article class="rw${tag ? " fresh" : ""}" data-id="${esc(e.id)}">
@@ -502,6 +487,7 @@ function row(e, score) {
         ${(e.history || []).length ? `<ol class="history">${e.history.map((h) => `<li><span class="mono">${esc(fmtDay(h.date))}</span>
           <span class="k">${esc(h.change)}</span> ${esc(h.note || "")}</li>`).join("")}</ol>` : ""}
         <span class="row"><button data-narr="${esc(e.path)}">Narrative</button>
+          <button data-tree="${esc(e.id)}">Story tree</button>
           <button data-q="sim:${esc(e.id)}">Similar</button></span>
         <span class="more"></span>
       </span>
@@ -569,37 +555,92 @@ async function render() {
   $("fSort").disabled = !!(f.text || f.sim);  // search results rank by relevance
   const key = { date: (e) => e.date, sig: (e) => `${String(e.significance || 0).padStart(2, "0")}${e.date}`, updated: (e) => e.updated || e.date }[state.sort] ?? ((e) => e.date);
   let ranked = shown.filter(listOk).map((e) => ({ e, score: null })).sort((a, b) => key(b.e).localeCompare(key(a.e)));
+  $("status").textContent = "";
   if (f.sim || f.text) {
-    if (all.length > 300) {
-      $("status").textContent = "Ranking by shared terms";
-      ranked = termRank(ranked, f.text, byId.get(f.sim));
-    } else {
-      if (!vecs && !modelFailed) ensureModel().then(() => run === seq && render());  // keyword results until it loads
-      const v = vecs && (f.sim ? vecs.get(f.sim) : await queryVec(f.text));
+    const similar = byId.get(f.sim);
+    const fallback = termRank(ranked, f.text, similar);
+    ranked = fallback;
+    $("status").textContent = "Loading semantic matches…";
+    storyVectors(all).then(async vectors => {
       if (run !== seq) return;
-      if (v) {
-        ranked = shown.filter(listOk).filter((e) => e.id !== f.sim)
-          .map((e) => ({ e, score: dot(v, vecs.get(e.id)) + (f.text ? 0.1 * keywordHits(e, f.text) : 0) }))
-          .filter((x) => x.score > 0.2).sort((a, b) => b.score - a.score);
-      } else if (f.text) {
-        ranked = ranked.filter((x) => keywordHits(x.e, f.text));
-      }
-    }
-  } else if (all.length > 300) $("status").textContent = "";
-  $("count").textContent = `${ranked.length} ${ranked.length === 1 ? "story" : "stories"}`;
-  $("list").innerHTML = ranked.length ? ranked.slice(0, 100).map((x) => row(x.e, x.score)).join("")
-    : `<p class="empty">${state.unseen ? "You're all caught up." : sel ? `Nothing in ${esc(periodLabel(...sel))} with these filters. Pick another bar or clear the selection.` : `No stories match. ${hidden ? "Try lowering the significance filter or pressing Reset." : ""}`}</p>`;
-  let offset = 100;
-  const next = $("nextRows");
-  next.hidden = ranked.length <= offset;
-  next.onclick = () => {
-    $("list").insertAdjacentHTML("beforeend", ranked.slice(offset, offset + 100).map(x => row(x.e, x.score)).join(""));
-    offset += 100;
+      const v = similar ? vectors.get(f.sim) : await queryVector(f.text);
+      if (run !== seq) return;
+      const results = shown.filter(listOk).filter(e => e.id !== f.sim)
+        .map(e => ({e, score: dot(v,vectors.get(e.id)) + (f.text ? 0.1 * keywordHits(e,f.text) : 0)}))
+        .filter(x => x.score > 0.2).sort((a,b) => b.score - a.score);
+      $("status").textContent = "";
+      showResults(results.length ? results : fallback);
+    }).catch(err => {
+      if (run === seq) $("status").textContent = "Semantic search unavailable · showing keyword matches";
+      console.warn(err);
+    });
+  }
+  showResults(ranked);
+
+  function showResults(ranked) {
+    $("count").textContent = `${ranked.length} ${ranked.length === 1 ? "story" : "stories"}`;
+    $("list").innerHTML = ranked.length ? ranked.slice(0, 100).map((x) => row(x.e, x.score)).join("")
+      : `<p class="empty">${state.unseen ? "You're all caught up." : sel ? `Nothing in ${esc(periodLabel(...sel))} with these filters. Pick another bar or clear the selection.` : `No stories match. ${hidden ? "Try lowering the significance filter or pressing Reset." : ""}`}</p>`;
+    let offset = 100;
+    const next = $("nextRows");
     next.hidden = ranked.length <= offset;
+    next.onclick = () => {
+      $("list").insertAdjacentHTML("beforeend", ranked.slice(offset, offset + 100).map(x => row(x.e, x.score)).join(""));
+      offset += 100;
+      next.hidden = ranked.length <= offset;
+      watchRows();
+    };
     watchRows();
-  };
-  watchRows();
+  }
 }
+
+// A one-hop view across the whole ledger. Suggestions never become ledger links.
+const tree = $("tree"), trail = [];
+let treeSeq = 0;
+async function explore(id) {
+  const e = byId.get(id);
+  if (!e) return;
+  const revision = ++treeSeq;
+  if (!tree.open) {
+    trail.length = 0;
+    $("suggest").checked = true;
+    tree.showModal();
+  }
+  if (trail.at(-1) !== id) trail.push(id);
+  $("treeBack").disabled = trail.length < 2;
+  const links = connections(e);
+  const seenIDs = new Set([id, ...links.map(l => l.id)]);
+  const label = s => `<small>${esc(s.domain)} · ${esc(s.date)} · S${s.significance}</small>${esc(s.title)}`;
+  $("focusStory").innerHTML = `${label(e)}<p>${esc(e.summary)}</p>
+    <a href="./#sig=0&scale=10&q=id%3A${encodeURIComponent(id)}" target="_blank" rel="noopener">View story ↗</a>`;
+  function paint(nodes) {
+    $("branches").innerHTML = nodes.map(l => `<div class="branch ${l.src ? "" : "suggestion"}">
+      <div>${esc(l.rel)} ${l.src ? `· <a href="${safeUrl(l.src)}" target="_blank" rel="noopener">source ↗</a>` : ""}</div>
+      <button data-focus="${esc(l.id)}">${label(byId.get(l.id))}</button></div>`).join("");
+  }
+  paint(links);
+  tree.scrollTop = 0;
+  $("treeNote").textContent = links.length ? "" : "No sourced connections yet.";
+  if (!$("suggest").checked) return;
+  try {
+    const vectors = await storyVectors(all);
+    if (revision !== treeSeq) return;
+    const nearby = all.filter(s => !seenIDs.has(s.id))
+      .map(s => ({id:s.id, rel:"Similar topic", score:dot(vectors.get(id), vectors.get(s.id))}))
+      .filter(s => s.score >= 0.38).sort((a,b) => b.score - a.score).slice(0,4);
+    paint([...links,...nearby]);
+    if (!nearby.length) $("treeNote").textContent += " No close suggestions.";
+  } catch {
+    $("treeNote").textContent += " Similarity index unavailable.";
+  }
+}
+tree.addEventListener("click", ev => {
+  const b = ev.target.closest("[data-focus]");
+  if (b) { explore(b.dataset.focus); $("treeBack").focus(); }
+});
+$("treeBack").onclick = () => { trail.pop(); explore(trail.at(-1)); };
+$("treeClose").onclick = () => tree.close();
+$("suggest").onchange = () => explore(trail.at(-1));
 
 async function toggleMore(btn, key, make) {
   const more = btn.closest(".detail").querySelector(".more");
@@ -610,6 +651,7 @@ async function toggleMore(btn, key, make) {
 $("list").addEventListener("click", (ev) => {
   if (ev.target.closest("a")) return;  // source links open normally
   const b = ev.target.closest("button");
+  if (b?.dataset.tree) return explore(b.dataset.tree);
   if (b?.dataset.q) { $("q").value = b.dataset.q; render(); scrollTo({ top: $("list").offsetTop - 120, behavior: "smooth" }); return; }
   if (b?.dataset.narr) return toggleMore(b, "narr", async () => {
     const r = await fetch(`${b.dataset.narr}/narrative.md`, { cache: "no-store" });

@@ -18,7 +18,7 @@ SCOUT_EVERY = 24 * 3600
 # Engines that can't push (codex, agy) get their edits committed and pushed by finish() below.
 ENGINES = {
     "claude": ["claude", "-p", "--permission-mode", "acceptEdits", "--allowedTools",
-               "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(git:*),Bash(python3 build.py:*),Bash(python3 audit.py --review),Bash(python3 experiments/feeds.py report),Bash(python3 experiments/feeds.py report --labs)"],
+               "Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,Bash(git:*),Bash(python3 build.py:*),Bash(python3 semantic.py find:*),Bash(python3 semantic.py review:*),Bash(python3 audit.py --review),Bash(python3 experiments/feeds.py report),Bash(python3 experiments/feeds.py report --labs)"],
     "codex": ["codex", "--search", "exec", "-s", "workspace-write", "-"],
     # agy: shell commands allowed only inside --sandbox (tested: no network, no writes outside the repo, home hidden),
     # hard stop before the server's own timeout.

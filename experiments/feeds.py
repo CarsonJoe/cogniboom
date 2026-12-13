@@ -129,8 +129,7 @@ def poll(db):
         print(name, len(records), error, flush=True)
 
 
-def compare(db, folder, panel=PANEL):
-    run = json.loads((folder / "results.json").read_text())
+def inventory(db, run, panel):
     cutoff = run.get("protocol", {}).get("started_utc")
     # Prospective comparisons require a poll before scouting began.
     sources = ",".join("?" for _ in panel)
@@ -144,6 +143,12 @@ def compare(db, folder, panel=PANEL):
             (*panel, run["start"], run["end"]+"Z", end)):
         if re.fullmatch(r"\d{4}-\d{2}-\d{2}", published[:10]):
             pool.setdefault(identity, (published, title, seen))
+    return prospective, end, pool
+
+
+def compare(db, folder, panel=PANEL):
+    run = json.loads((folder / "results.json").read_text())
+    prospective, end, pool = inventory(db, run, panel)
     # Freeze the ranking before reading nominations. Ties prefer newer posts then URL.
     def rank(identity):
         published, title, _ = pool[identity]
@@ -197,6 +202,29 @@ def freeze(db, root, panel=PANEL, suffix=""):
             out.write_text(json.dumps(result, indent=2) + "\n")
 
 
+def semantic_pairs(db, folder, panel):
+    """For each nomination record its closest feed headline for later manual validation."""
+    import sys
+    sys.path.insert(0, str(ROOT))
+    from semantic import PRIVATE, VERSION, vectors, unit
+    run = json.loads((folder / "results.json").read_text())
+    prospective, _, pool = inventory(db, run, panel)
+    ids = [k for k in pool if pool[k][1]]
+    nominations = [(engine, c) for engine, result in run["engines"].items()
+                   for c in result["candidates"] if c.get("title")]
+    result = {"model":VERSION, "prospective":prospective, "pairs":[]}
+    if not ids or not nominations:
+        return result
+    texts = [pool[k][1] for k in ids] + [c["title"] for _, c in nominations]
+    with sqlite3.connect(PRIVATE / "vectors.sqlite", timeout=30) as cache:
+        mat = unit(vectors(texts, cache)[0])
+    for (engine,c), scores in zip(nominations, mat[len(ids):] @ mat[:len(ids)].T):
+        i = int(scores.argmax())
+        result["pairs"].append(dict(engine=engine, rank=c["rank"], identity=ids[i],
+            cosine=round(float(scores[i]),4), cited=ids[i] in {key(s["url"]) for s in c["sources"]}))
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("action", choices=["poll","report"])
@@ -208,6 +236,13 @@ def main():
         poll(db)
         freeze(db, ROOT)
         freeze(db, ROOT, LABS, ".labs")
+        if (ROOT / ".experiments/models/model_quantized.onnx").exists():
+            for path in sorted((ROOT / "bench").glob("*/merge.json"))[-7:]:
+                for group, tag in ((PANEL, ""), (LABS, ".labs")):
+                    saved = ROOT / ".experiments" / (path.parent.name + tag + ".json")
+                    pairs = saved.with_suffix(".semantic.json")
+                    if saved.exists() and not pairs.exists():
+                        pairs.write_text(json.dumps(semantic_pairs(db, path.parent, group), indent=2))
         return
     for row in db.execute("SELECT source,count(*),min(published),max(published),min(seen) FROM finds GROUP BY source"):
         if row[0] in panel:

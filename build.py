@@ -123,6 +123,12 @@ if __name__ == "__main__":
     if "--test" in sys.argv:
         sys.exit(test())
     good, errors = build()
+    if not errors and (ROOT / ".experiments/models/model_quantized.onnx").exists():
+        try:
+            from semantic import publish
+            publish(good)
+        except Exception as error:
+            print(f"Semantic index unavailable, keyword fallback enabled: {error}", file=sys.stderr)
     print(f"{len(good)} entries indexed" + (f", {len(errors)} problems:" if errors else ""))
     for x in errors:
         print("  " + x)

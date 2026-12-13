@@ -3,6 +3,11 @@ Daily scout, merging stage. This message comes from the inbox server on the owne
 Read CLAUDE.md first. Then read bench/{date}/results.json: candidate stories that claude, codex and agy each found
 on their own today, with whether each cited link loaded (`status`).
 
+Before editing, run `python3 semantic.py review {date}` once. Each line identifies a scout/rank
+and up to three nearest story IDs. Check plausible matches, plus the usual source and name searches.
+A high score can mean a different result on the same topic. Check the underlying claim before merging.
+If local inference is unavailable, continue with targeted searches. Never use experiment feed matches.
+
 For every candidate, decide one outcome:
 - `new`: not in the ledger (a new claim, not new evidence about one already there), and worth it. Create its story
   folder (entry.json, narrative.md). Add `links` to earlier stories only where one of its sources says it builds on,

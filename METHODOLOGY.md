@@ -44,7 +44,7 @@ For a period and fixed filters, count distinct story IDs whose **first public da
 
 **AI-led share** divides the count graded major or autonomous by all matching stories, including unknown. An empty period has no defined share. Report the unknown fraction alongside the share. Three AI-led and four unknown out of ten give 30% recorded AI-led and 40% unknown. If all four unknowns qualified, the share would be 70%. This sensitivity check assumes the known labels are correct. It is not a confidence interval or an estimate of time saved.
 
-The default is all kinds, all dates, S6+. Structured filters affect charts and list. Domain cards omit the domain filter. Selecting a bar, typing free text or restricting to unseen items affects the list only. Free text uses in-browser semantic search up to 300 entries with a keyword fallback, then shared-term ranking on larger ledgers. For reproducible counts use structured fields.
+The default is all kinds, all dates, S6+. Structured filters affect charts and list. Domain cards omit the domain filter. Selecting a bar, typing free text or restricting to unseen items affects the list only. Free text ranks stories by cosine similarity plus 0.1 per matching query term longer than two characters, with shared-term ranking as fallback. A match score is a ranking aid, not a probability. For reproducible counts use structured fields.
 
 ## Reproduce a comparison
 
@@ -99,6 +99,19 @@ For one engine, divide shared by stories to describe overlap and split_s6 by sha
 
 Every 30 completed ten-point windows the regular merger reviews the two halves using `python3 audit.py --review`. Watch for changing engines, runtimes, full slots, disagreement and logging delay. Daily windows overlap. Compare nonoverlapping windows for separate date samples. Search results and model versions can change, so saved nominations support replay of calculations but rerunning a search may yield different results.
 
+## Similarity and duplicate checks
+
+The build encodes each title, summary, kind and domain with a pinned quantized MiniLM model.
+The browser encodes only free-text queries. Similar and Story tree use precomputed vectors.
+The tree shows one step at a time across all stories, regardless of active filters. Solid branches
+represent cited connections. Up to four additional dashed branches show cosine similarity of
+at least 0.38. This display cutoff was chosen by inspecting examples. It has no statistical interpretation.
+
+After blind nomination, the merger sees up to three nearby records per candidate. An owner lead can
+be checked the same way. These suggestions supplement source and name searches. A match requires
+the same underlying claim. No score triggers an automatic merge or link. Retrieval can change which
+earlier records an editor finds, so monitor duplicate decisions across this change.
+
 ## Independent experiments
 
 The [experiment protocol](experiments/README.md) keeps both pilots separate from editorial selection.
@@ -113,3 +126,5 @@ The [experiment protocol](experiments/README.md) keeps both pilots separate from
 - **December 13.** The old S1–S5 anchors became S2, S4, S6, S8 and S10. The default moved from S3+ to S6+. Raw historical records retain original units. Legacy “none” labels became unknown. Baseline legacy rows capture migration-day judgments. The independent pilots began. Claude was restored as default merger after a brief configuration change to Codex.
 
 A rise in recorded breakthroughs can reflect broader discovery, changing disclosure, shifting editorial standards or real progress. Stronger evidence for acceleration would include consistent changes across stable samples, domains and thresholds. Attributing a change to AI also requires a credible comparison with what would have happened without it.
+
+- **December 13, semantic search.** Added local suggestions for duplicate checks and a separate comparison of feed headlines with nominations. Existing URL overlap definitions remain unchanged.

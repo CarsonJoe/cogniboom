@@ -254,3 +254,50 @@
 @media (max-width: 760px) {
     .chart-foot { flex-wrap: wrap; }
 }
+
+/* Story tree. Sourced connections stay visible without the similarity index. */
+#tree { width: min(950px, 95vw); max-height: 90dvh; padding: 24px; color: var(--ink); background: var(--page);
+  border: 1px solid var(--line); border-radius: 16px; overscroll-behavior: contain; }
+#tree::backdrop { background: #18181b78; }
+.treeHead, .treeKey, .treeKey label { display:flex; align-items:center; gap:12px; flex-wrap: wrap; }
+.treeHead h2 { margin-right: auto; }
+#tree button { color: inherit; background: var(--card); font: inherit; border: 1px solid var(--line); cursor: pointer; }
+#tree button:hover:not(:disabled) { border-color: var(--ink); }
+.treeHead button { padding: 6px 12px; border-radius: 22px; font-size: 13px !important; }
+#tree button:disabled { opacity: .4; cursor: default; }
+.treeKey, #treeNote, .treeHint { color: var(--dim); font-size: 13px; line-height: 1.5; }
+.treeKey { margin-top: 18px; gap: 20px; }
+.treeKey label { gap: 5px; cursor: pointer; }
+.treeKey input { accent-color: var(--ink); }
+.treeKey span::before, .treeKey label::before { content: ""; display:inline-block; width: 26px; border-top: 2px solid; vertical-align: middle; margin-right: 6px; }
+.treeKey label::before { border-top-style: dashed; }
+.treeHint { margin: 4px 0 18px; }
+.canopy { display: grid; grid-template-columns: 4fr 5fr; align-items: center; overflow-wrap: anywhere; }
+#focusStory { padding: 20px; background: var(--ink); color: white; font-size: 17px; font-weight: 600; line-height: 1.4; border-radius: 12px; }
+#focusStory p { font-size: 14px; line-height: 1.55; font-weight: 400; color: var(--line); }
+#tree a { color: inherit; text-decoration: underline; text-underline-offset: 3px; font: 12px var(--mono); }
+#tree small { display: block; font: 12px var(--mono); opacity: .75; margin-bottom: 6px; }
+#branches { margin-left: 28px; position: relative; }
+#branches:not(:empty)::before { content:""; position:absolute; width:28px; right:100%; top:50%; border-top:1px solid var(--dim); }
+.branch { position: relative; padding: 6px 0 6px 28px; }
+.branch::before, .branch::after { content:""; position:absolute; left:0; height:50%; border-left:1px solid var(--dim); }
+.branch::before { top:0; width:28px; border-bottom:1px solid var(--dim); }
+.branch::after { bottom:0; }
+.branch:first-child::before { border-left:0; }
+.branch:last-child::after { display:none; }
+.branch.suggestion::before { border-bottom-style:dashed; }
+.branch div { font:12px var(--mono); color:var(--dim); margin-bottom:5px; }
+#tree .branch button { text-align:left; border-radius:9px; width:100%; font: 500 14px/1.4 var(--sans); padding: 12px; }
+#tree .suggestion button { border-style:dashed; }
+#treeNote:not(:empty) { margin-top: 12px; }
+@media (max-width:760px) {
+  #tree { padding: 14px; }
+  .treeHead { gap: 6px; }
+  .treeHead h2 { font-size: 17px; }
+  .treeKey { gap: 8px; }
+  .canopy { display: block; }
+  #focusStory { padding: 14px; font-size: 15px; }
+  #branches { margin-left: 12px; }
+  #branches:not(:empty)::before { display:none; }
+  .branch:first-child::before { border-left:1px solid var(--dim); }
+}

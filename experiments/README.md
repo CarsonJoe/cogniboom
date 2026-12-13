@@ -62,3 +62,17 @@ The author had seen ledger context. Three differences were intermediate odd scor
 on the old scale. The two-point difference was a cryptography disclosure framed as a signal.
 These scores measure consistency with earlier judgments. They cannot validate future impact.
 Use a fresh context and unseen cases for an independent replication. No scheduled model runs.
+
+## Semantic comparisons · December 13, 2026
+
+After a prospective comparison freezes, the next poll saves a separate local
+`DATE.semantic.json` or `DATE.labs.semantic.json` beside the exact-match result. Each nomination
+gets its nearest eligible feed headline, cosine and whether the nomination cited that item.
+There is no minimum score here. Even unrelated items have a nearest neighbor. Validate pairs by
+reading both claims before estimating agreement. Never add these pairs to exact-match totals.
+
+Run `python3 experiments/retrieval.py` with the local model and Git history to repeat the
+Dec 12 editor lookup test. Against 37 pre-merge stories at d29a102, 22 of 23 nominations
+for existing stories ranked the eventual ID first and all 23 placed it among the first three.
+There were 12 distinct targets. New and rejected nominations were excluded. This measures
+retrieval of known matches in a small retrospective sample, not false merges or precision.
