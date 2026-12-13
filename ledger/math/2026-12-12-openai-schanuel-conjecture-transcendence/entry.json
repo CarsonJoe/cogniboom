@@ -11,7 +11,8 @@
   "readiness": "research",
   "ai_role": "autonomous",
   "found_by": [
-    "owner"
+    "owner",
+    "agy"
   ],
   "sources": [
     {
@@ -101,6 +102,11 @@
       "date": "2026-12-12",
       "change": "logged",
       "note": "sent by the owner (kimmonismus post); primary source is openai/math history.md and the family 382 preprints; Lean proofs public, no independent check, so documented"
+    },
+    {
+      "date": "2026-12-12",
+      "change": "context",
+      "note": "found by agy in the daily scout; nothing new (Rubinstein's independent check covers only the ERH family 384, not 382)"
     }
   ]
 }

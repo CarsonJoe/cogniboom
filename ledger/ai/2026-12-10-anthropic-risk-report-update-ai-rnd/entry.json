@@ -13,7 +13,8 @@
   "found_by": [
     "owner",
     "claude",
-    "agy"
+    "agy",
+    "codex"
   ],
   "sources": [
     {
@@ -40,6 +41,11 @@
       "date": "2026-12-10",
       "change": "logged",
       "note": "found by owner"
+    },
+    {
+      "date": "2026-12-12",
+      "change": "context",
+      "note": "found by codex in the daily scout (and again by claude and agy); nothing new"
     },
     {
       "date": "2026-12-10",

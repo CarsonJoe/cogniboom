@@ -83,6 +83,18 @@ paper was conditional on the Hodge, Tate and Fontaine–Mazur conjectures (i10x)
 - Lean scope gap: the `CONTENTS.md` blurb for the Vojta paper says rational points on genus ≥ 2 curves are bounded in
   terms of the genus and number field alone; the 383 scope page says its finiteness result does not give such a bound.
 - MLQ.ai and Chip Dispatch (2026-12-12): no independent mathematician had publicly reviewed OpenAI's results.
+- openai/math PR #8 (opened 2026-12-12): merged 2026-12-12 as commit `0a7d702`; adds "12 manuscripts in families
+  382–384" and 27 Comparator challenges. Its verification section says: "Lean and Comparator were not run while
+  preparing this PR."
+- Michael Rubinstein's check page (opened 2026-12-12, last updated 22:19 UTC, run by Claude Code on his university
+  compute): covers family 384 only (RH, GRH, ERH, and the Hecke/Artin existence theorems). With Lean 4.34.1 and
+  Mathlib `d13f23b7`, all 1083 modules build and replay in `leanchecker`; Comparator passes `ExtendedRiemannHypothesis.json`
+  and `HeckeArtin.json`; the exported proof passes nanoda, con-ron, con-leche, the Lean kernel and the paranoid kernel,
+  and lean4lean replays 820,536 declarations. Axioms: only `propext`, `Classical.choice`, `Quot.sound`. Caveats it
+  states: statement fidelity was checked by hand; the challenge file is a modified copy from the Formal Conjectures
+  project; Mathlib's `dedekindZeta` is only the series, so the statement quantifies over any holomorphic continuation;
+  it says nothing about the manuscript or other results. So ERH is machine-checked by an outside party; abc, Vojta and
+  Zilber–Pink are not.
 
 ## Open questions
 
@@ -102,3 +114,8 @@ paper was conditional on the Hodge, Tate and Fontaine–Mazur conjectures (i10x)
 - 2026-12-12: owner sent a post (kimmonismus) about OpenAI's 12-paper batch. Read openai/math history.md,
   CONTENTS.md, the 383/384 scope pages, comparator configs and solution entry modules, plus MLQ.ai and Chip Dispatch.
   Same claims as Alpöge's, so merged here (as with the 4D Poincaré story). Public proofs: `claim` → `documented`.
+- 2026-12-12: daily scout: found by claude and agy (agy and claude each as two candidates, ERH and abc). Read PR #8
+  and Rubinstein's independent ERH check. ERH is now independently machine-checked, but the story's headline (abc)
+  is not, so verification stays `documented`. A Daily AI Brief piece citing Scientific American says outside
+  mathematicians found bugs "that may be easily fixable" in some proofs; its update is dated 13 December and names no
+  one, so it is not used.

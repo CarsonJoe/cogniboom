@@ -12,7 +12,8 @@
   "readiness": "research",
   "ai_role": "autonomous",
   "found_by": [
-   "owner"
+   "owner",
+   "agy"
   ],
   "sources": [
    {
@@ -102,9 +103,54 @@
     "date": "2026-12-12",
     "change": "logged",
     "note": "sent by the owner (kimmonismus post); primary source is openai/math history.md and the family 382 preprints; Lean proofs public, no independent check, so documented"
+   },
+   {
+    "date": "2026-12-12",
+    "change": "context",
+    "note": "found by agy in the daily scout; nothing new (Rubinstein's independent check covers only the ERH family 384, not 382)"
    }
   ],
   "path": "ledger/math/2026-12-12-openai-schanuel-conjecture-transcendence"
+ },
+ {
+  "id": "2026-12-11-california-eo-n-16-26-ai-safety",
+  "kind": "signal",
+  "title": "California executive order prepares caps on AI recursive self-improvement, emergency model shutdowns and a fast exit from weak encryption",
+  "date": "2026-12-11",
+  "domain": "AI",
+  "summary": "On 2026-12-11 Governor Gavin Newsom signed Executive Order N-16-26, directing state agencies to prepare now to enforce newly introduced AI safety bills: draft metrics on automated AI R&D to inform a cap on recursive self-improvement, guidance on emergency shutdown protocols for frontier developers, and expedited cryptographic upgrades for critical infrastructure. It cites AI threats to encryption and the AI developers' joint statement, and gives the Department of Technology 72 hours to start retiring weak encryption in state systems. The order creates no enforceable rights; the caps depend on legislation.",
+  "significance": 3,
+  "significance_note": "between a frontier lab changing its risk assessment (S3) and a government reshaping policy because of a capability (S4); mostly preparatory pending legislation, so the lower level",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "none",
+  "links": [
+   {
+    "rel": "builds_on",
+    "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
+    "source": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
+   }
+  ],
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "California Executive Order N-16-26 (signed)",
+    "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
+   }
+  ],
+  "logged": "2026-12-12",
+  "updated": "2026-12-12",
+  "history": [
+   {
+    "date": "2026-12-12",
+    "change": "logged",
+    "note": "found by agy in the daily scout; signed order read in full"
+   }
+  ],
+  "path": "ledger/ai/2026-12-11-california-eo-n-16-26-ai-safety"
  },
  {
   "id": "2026-12-11-openai-gpt-6-3-astra",
@@ -181,7 +227,9 @@
   "readiness": "available",
   "ai_role": "none",
   "found_by": [
-   "claude"
+   "claude",
+   "codex",
+   "agy"
   ],
   "sources": [
    {
@@ -208,6 +256,11 @@
     "date": "2026-12-11",
     "change": "logged",
     "note": "found by claude in the daily scout; FDA release checked"
+   },
+   {
+    "date": "2026-12-12",
+    "change": "context",
+    "note": "found again by codex and agy in the daily scout; nothing new"
    }
   ],
   "path": "ledger/medicine/2026-12-11-fda-kindosys-pdc-deficiency"
@@ -227,7 +280,8 @@
   "found_by": [
    "owner",
    "claude",
-   "agy"
+   "agy",
+   "codex"
   ],
   "sources": [
    {
@@ -254,6 +308,11 @@
     "date": "2026-12-10",
     "change": "logged",
     "note": "found by owner"
+   },
+   {
+    "date": "2026-12-12",
+    "change": "context",
+    "note": "found by codex in the daily scout (and again by claude and agy); nothing new"
    },
    {
     "date": "2026-12-10",
@@ -480,7 +539,8 @@
   "readiness": null,
   "ai_role": "none",
   "found_by": [
-   "claude"
+   "claude",
+   "codex"
   ],
   "sources": [
    {
@@ -499,6 +559,11 @@
     "date": "2026-12-10",
     "change": "logged",
     "note": "found by claude; ESA live page checked"
+   },
+   {
+    "date": "2026-12-12",
+    "change": "context",
+    "note": "found by codex in the daily scout; nothing new"
    }
   ],
   "path": "ledger/space/2026-12-09-bepicolombo-mio-mpo-separation"
@@ -586,17 +651,18 @@
  {
   "id": "2026-12-08-energy-singularity-hh70-11339-second-plasma",
   "kind": "capability",
-  "title": "Energy Singularity's HH70 tokamak holds steady-state plasma for 11,339 seconds",
+  "title": "Energy Singularity's HH70 tokamak holds steady-state plasma for hours, reaching a 19,835-second tokamak record",
   "date": "2026-12-08",
   "domain": "Energy",
-  "summary": "Shanghai company Energy Singularity says its all-high-temperature-superconducting tokamak HH70 sustained steady-state plasma for 11,339 seconds (about 3 h 9 min) at an electron temperature of 0.9 keV (about 10 million °C), in its 10,534th shot. The company calls it the first 10,000-second-scale steady-state operation by a commercially built fusion device. No paper has been published.",
+  "summary": "Shanghai company Energy Singularity says its all-high-temperature-superconducting tokamak HH70 sustained steady-state plasma for 11,339 seconds at about 0.9 keV in shot 10,534 (announced 2026-12-08), then 19,835 seconds (about 5 h 30 min) at 18.7 kA in shot 10,699 (announced 2026-12-11). The company says the second run beats TRIAM-1M's 18,974-second tokamak record from 2003. Both figures are self-reported; no paper or independent measurement has been published.",
   "significance": 2,
-  "significance_note": "a large jump in tokamak pulse length (the company's own previous best was 1,337 s) but at plasma conditions far from fusion; a significant step, below a fusion-gain milestone",
+  "significance_note": "a large jump in tokamak pulse length and a 23-year-old duration record, but at plasma conditions far from fusion; a significant step, below a fusion-gain milestone",
   "verification": "claim",
   "readiness": "prototype",
   "ai_role": "none",
   "found_by": [
-   "claude"
+   "claude",
+   "agy"
   ],
   "sources": [
    {
@@ -606,62 +672,28 @@
     "status": 200,
     "checked": "2026-12-10",
     "archived": "sources/01-energy-singularity-hh70-achieves-steady-.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "Energy Singularity: HH70 sets new world record for longest tokamak discharge",
+    "url": "https://energysingularity.cn/en/news/index.php/2026/12/11/hh70-sets-new-world-record-for-longest-tokamak-discharge/"
    }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "history": [
    {
     "date": "2026-12-10",
     "change": "logged",
     "note": "found by claude; company post checked"
+   },
+   {
+    "date": "2026-12-12",
+    "change": "facts",
+    "note": "found by agy: company post of 2026-12-11 reports 19,835 s in shot 10,699 (18.7 kA, 1.422 GJ), beating TRIAM-1M's 18,974 s (2003). Same machine and long-pulse campaign three days on, so recorded here rather than as a second story; title and summary updated; verification stays claim"
    }
   ],
   "path": "ledger/energy/2026-12-08-energy-singularity-hh70-11339-second-plasma"
- },
- {
-  "id": "2026-12-08-atlas-higgs-dimuon-evidence",
-  "kind": "discovery",
-  "title": "ATLAS reaches 4.3σ evidence for the Higgs boson decaying to two muons with full Run 2 and Run 3 data",
-  "date": "2026-12-08",
-  "domain": "Physics",
-  "summary": "On 2026-12-08 the ATLAS Collaboration reported 4.3 standard deviations of evidence (3.0 expected) for the Higgs boson decaying to a muon pair, combining all 307 fb⁻¹ of LHC Run 3 data with 140 fb⁻¹ from Run 2. The signal strength, 1.45 ± 0.36, agrees with the Standard Model, supporting the Higgs mechanism giving mass to second-generation particles; 5σ observation is expected only with High-Luminosity LHC data.",
-  "significance": 2,
-  "significance_note": "a strong result leading its subfield (Higgs couplings), below the 5σ observation threshold",
-  "verification": "documented",
-  "readiness": "research",
-  "ai_role": "none",
-  "found_by": [
-   "agy"
-  ],
-  "sources": [
-   {
-    "kind": "primary",
-    "label": "ATLAS briefing: ATLAS finds strongest evidence yet for Higgs decay to second-generation particles",
-    "url": "https://atlas.cern/Updates/Briefing/Higgs-dimuon-Run3",
-    "status": 200,
-    "checked": "2026-12-11",
-    "archived": "sources/01-atlas-briefing-atlas-finds-strongest-evi.txt"
-   },
-   {
-    "kind": "news",
-    "label": "CERN: ATLAS strengthens the case for the origin of mass",
-    "url": "https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/",
-    "status": 200,
-    "checked": "2026-12-11",
-    "archived": "sources/02-cern-atlas-strengthens-the-case-for-the-.txt"
-   }
-  ],
-  "logged": "2026-12-11",
-  "updated": "2026-12-11",
-  "history": [
-   {
-    "date": "2026-12-11",
-    "change": "logged",
-    "note": "found by agy in the daily scout; ATLAS briefing and CERN news checked; paper on arXiv (2612.11444), not yet peer-reviewed"
-   }
-  ],
-  "path": "ledger/physics/2026-12-08-atlas-higgs-dimuon-evidence"
  },
  {
   "id": "2026-12-08-claude-dwarf-planet-candidate-tess-tno-2",
@@ -845,7 +877,7 @@
   "title": "abc, Vojta and effective Zilber–Pink claimed proved by AI: Alpöge's Claude statements, then OpenAI's Lean proofs",
   "date": "2026-12-07",
   "domain": "Math",
-  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties and a new proof of ERH, releasing only Lean statements (41 files, all `sorry`). On 2026-12-12 OpenAI posted its own manuscripts on the same problems (abc over every number field with a computable constant, effective Vojta and strong Bombieri–Lang, effective Zilber–Pink, ERH for Dedekind zeta functions), attributed to an internal model, with public Lean proofs of the headline statements set up for the comparator checker. No independent check of either has been reported yet.",
+  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties and a new proof of ERH, releasing only Lean statements (41 files, all `sorry`). On 2026-12-12 OpenAI posted its own manuscripts on the same problems (abc over every number field with a computable constant, effective Vojta and strong Bombieri–Lang, effective Zilber–Pink, ERH for Dedekind zeta functions), attributed to an internal model, with public Lean proofs of the headline statements set up for the comparator checker. The same day Michael Rubinstein (Waterloo) independently compiled OpenAI's ERH Lean proof and passed it through Comparator and five independent kernels with only standard axioms; the abc, Vojta and Zilber–Pink proofs have not been independently checked, and no mathematician has reviewed the manuscripts.",
   "significance": 4,
   "significance_note": "the abc conjecture is a famous open problem of number theory, like the smooth 4D Poincaré conjecture; the list goes further, but when two levels fit the lower one is taken",
   "verification": "documented",
@@ -853,7 +885,8 @@
   "ai_role": "major",
   "found_by": [
    "owner",
-   "claude"
+   "claude",
+   "agy"
   ],
   "sources": [
    {
@@ -974,6 +1007,16 @@
     "status": 200,
     "checked": "2026-12-12",
     "archived": "sources/15-mlq-ai-openai-posts-claimed-proofs-of-sc.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Michael Rubinstein: independent Lean check of OpenAI's ERH proof (family 384)",
+    "url": "https://mrubinst.github.io/openai-erh-lean-check/"
+   },
+   {
+    "kind": "code",
+    "label": "openai/math PR #8: December 12 manuscripts and Lean formalizations",
+    "url": "https://github.com/openai/math/pull/8"
    }
   ],
   "logged": "2026-12-10",
@@ -998,6 +1041,11 @@
     "date": "2026-12-12",
     "change": "facts",
     "note": "title and summary rewritten to cover OpenAI's independent proofs of the same statements"
+   },
+   {
+    "date": "2026-12-12",
+    "change": "facts",
+    "note": "daily scout (claude, agy): Michael Rubinstein's page (2026-12-12) reports OpenAI's ERH proof compiles (1083 modules), passes Comparator and five independent kernels plus lean4lean, standard axioms only; it covers family 384 only. PR #8 says Lean and Comparator were not run when it was prepared. Verification stays documented: the story's headline abc/Vojta/Zilber–Pink proofs have no independent check"
    }
   ],
   "path": "ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements"
@@ -1105,6 +1153,61 @@
    }
   ],
   "path": "ledger/neuroscience/2026-12-07-engineered-t-cells-populate-healthy-brain"
+ },
+ {
+  "id": "2026-12-07-atlas-higgs-dimuon-evidence",
+  "kind": "discovery",
+  "title": "ATLAS reaches 4.3σ evidence for the Higgs boson decaying to two muons with full Run 2 and Run 3 data",
+  "date": "2026-12-07",
+  "domain": "Physics",
+  "summary": "On 2026-12-07 the ATLAS Collaboration posted arXiv:2612.11444 (announced by CERN on 2026-12-08), reporting 4.3 standard deviations of evidence (3.0 expected) for the Higgs boson decaying to a muon pair, combining all 307 fb⁻¹ of LHC Run 3 data with 140 fb⁻¹ from Run 2. The signal strength, 1.45 ± 0.33 (stat) +0.15/−0.12 (syst), agrees with the Standard Model, supporting the Higgs mechanism giving mass to second-generation particles; 5σ observation is expected only with High-Luminosity LHC data.",
+  "significance": 2,
+  "significance_note": "a strong result leading its subfield (Higgs couplings), below the 5σ observation threshold",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "none",
+  "found_by": [
+   "agy",
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "ATLAS briefing: ATLAS finds strongest evidence yet for Higgs decay to second-generation particles",
+    "url": "https://atlas.cern/Updates/Briefing/Higgs-dimuon-Run3",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/01-atlas-briefing-atlas-finds-strongest-evi.txt"
+   },
+   {
+    "kind": "news",
+    "label": "CERN: ATLAS strengthens the case for the origin of mass",
+    "url": "https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/",
+    "status": 200,
+    "checked": "2026-12-11",
+    "archived": "sources/02-cern-atlas-strengthens-the-case-for-the-.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "arXiv:2612.11444, Measurement of the H→μ⁺μ⁻ decay in pp collisions with the ATLAS detector",
+    "url": "https://arxiv.org/abs/2612.11444"
+   }
+  ],
+  "logged": "2026-12-11",
+  "updated": "2026-12-12",
+  "history": [
+   {
+    "date": "2026-12-11",
+    "change": "logged",
+    "note": "found by agy in the daily scout; ATLAS briefing and CERN news checked; paper on arXiv (2612.11444), not yet peer-reviewed"
+   },
+   {
+    "date": "2026-12-12",
+    "change": "correction",
+    "note": "found again by claude; date 2026-12-08 → 2026-12-07, the arXiv v1 submission date (opened arXiv:2612.11444), so the id and folder moved too; signal-strength uncertainty split into stat and syst as the abstract gives it"
+   }
+  ],
+  "path": "ledger/physics/2026-12-07-atlas-higgs-dimuon-evidence"
  },
  {
   "id": "2026-12-07-roman-space-telescope-first-images",

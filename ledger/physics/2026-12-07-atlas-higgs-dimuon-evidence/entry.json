@@ -1,17 +1,18 @@
 {
-  "id": "2026-12-08-atlas-higgs-dimuon-evidence",
+  "id": "2026-12-07-atlas-higgs-dimuon-evidence",
   "kind": "discovery",
   "title": "ATLAS reaches 4.3σ evidence for the Higgs boson decaying to two muons with full Run 2 and Run 3 data",
-  "date": "2026-12-08",
+  "date": "2026-12-07",
   "domain": "Physics",
-  "summary": "On 2026-12-08 the ATLAS Collaboration reported 4.3 standard deviations of evidence (3.0 expected) for the Higgs boson decaying to a muon pair, combining all 307 fb⁻¹ of LHC Run 3 data with 140 fb⁻¹ from Run 2. The signal strength, 1.45 ± 0.36, agrees with the Standard Model, supporting the Higgs mechanism giving mass to second-generation particles; 5σ observation is expected only with High-Luminosity LHC data.",
+  "summary": "On 2026-12-07 the ATLAS Collaboration posted arXiv:2612.11444 (announced by CERN on 2026-12-08), reporting 4.3 standard deviations of evidence (3.0 expected) for the Higgs boson decaying to a muon pair, combining all 307 fb⁻¹ of LHC Run 3 data with 140 fb⁻¹ from Run 2. The signal strength, 1.45 ± 0.33 (stat) +0.15/−0.12 (syst), agrees with the Standard Model, supporting the Higgs mechanism giving mass to second-generation particles; 5σ observation is expected only with High-Luminosity LHC data.",
   "significance": 2,
   "significance_note": "a strong result leading its subfield (Higgs couplings), below the 5σ observation threshold",
   "verification": "documented",
   "readiness": "research",
   "ai_role": "none",
   "found_by": [
-    "agy"
+    "agy",
+    "claude"
   ],
   "sources": [
     {
@@ -29,15 +30,25 @@
       "status": 200,
       "checked": "2026-12-11",
       "archived": "sources/02-cern-atlas-strengthens-the-case-for-the-.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "arXiv:2612.11444, Measurement of the H→μ⁺μ⁻ decay in pp collisions with the ATLAS detector",
+      "url": "https://arxiv.org/abs/2612.11444"
     }
   ],
   "logged": "2026-12-11",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "history": [
     {
       "date": "2026-12-11",
       "change": "logged",
       "note": "found by agy in the daily scout; ATLAS briefing and CERN news checked; paper on arXiv (2612.11444), not yet peer-reviewed"
+    },
+    {
+      "date": "2026-12-12",
+      "change": "correction",
+      "note": "found again by claude; date 2026-12-08 → 2026-12-07, the arXiv v1 submission date (opened arXiv:2612.11444), so the id and folder moved too; signal-strength uncertainty split into stat and syst as the abstract gives it"
     }
   ]
 }

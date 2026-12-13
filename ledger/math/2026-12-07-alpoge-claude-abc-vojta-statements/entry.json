@@ -4,7 +4,7 @@
   "title": "abc, Vojta and effective Zilber–Pink claimed proved by AI: Alpöge's Claude statements, then OpenAI's Lean proofs",
   "date": "2026-12-07",
   "domain": "Math",
-  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties and a new proof of ERH, releasing only Lean statements (41 files, all `sorry`). On 2026-12-12 OpenAI posted its own manuscripts on the same problems (abc over every number field with a computable constant, effective Vojta and strong Bombieri–Lang, effective Zilber–Pink, ERH for Dedekind zeta functions), attributed to an internal model, with public Lean proofs of the headline statements set up for the comparator checker. No independent check of either has been reported yet.",
+  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties and a new proof of ERH, releasing only Lean statements (41 files, all `sorry`). On 2026-12-12 OpenAI posted its own manuscripts on the same problems (abc over every number field with a computable constant, effective Vojta and strong Bombieri–Lang, effective Zilber–Pink, ERH for Dedekind zeta functions), attributed to an internal model, with public Lean proofs of the headline statements set up for the comparator checker. The same day Michael Rubinstein (Waterloo) independently compiled OpenAI's ERH Lean proof and passed it through Comparator and five independent kernels with only standard axioms; the abc, Vojta and Zilber–Pink proofs have not been independently checked, and no mathematician has reviewed the manuscripts.",
   "significance": 4,
   "significance_note": "the abc conjecture is a famous open problem of number theory, like the smooth 4D Poincaré conjecture; the list goes further, but when two levels fit the lower one is taken",
   "verification": "documented",
@@ -12,7 +12,8 @@
   "ai_role": "major",
   "found_by": [
     "owner",
-    "claude"
+    "claude",
+    "agy"
   ],
   "sources": [
     {
@@ -133,6 +134,16 @@
       "status": 200,
       "checked": "2026-12-12",
       "archived": "sources/15-mlq-ai-openai-posts-claimed-proofs-of-sc.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Michael Rubinstein: independent Lean check of OpenAI's ERH proof (family 384)",
+      "url": "https://mrubinst.github.io/openai-erh-lean-check/"
+    },
+    {
+      "kind": "code",
+      "label": "openai/math PR #8: December 12 manuscripts and Lean formalizations",
+      "url": "https://github.com/openai/math/pull/8"
     }
   ],
   "logged": "2026-12-10",
@@ -157,6 +168,11 @@
       "date": "2026-12-12",
       "change": "facts",
       "note": "title and summary rewritten to cover OpenAI's independent proofs of the same statements"
+    },
+    {
+      "date": "2026-12-12",
+      "change": "facts",
+      "note": "daily scout (claude, agy): Michael Rubinstein's page (2026-12-12) reports OpenAI's ERH proof compiles (1083 modules), passes Comparator and five independent kernels plus lean4lean, standard axioms only; it covers family 384 only. PR #8 says Lean and Comparator were not run when it was prepared. Verification stays documented: the story's headline abc/Vojta/Zilber–Pink proofs have no independent check"
     }
   ]
 }

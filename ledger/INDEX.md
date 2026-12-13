@@ -4,6 +4,8 @@ One line per story: path | date | kind | significance | verification | readiness
 Links are indented beneath: → stored on this story, ← derived from a later one. Read this before adding anything.
 
 - ledger/math/2026-12-12-openai-schanuel-conjecture-transcendence | 2026-12-12 | discovery | S4 | documented | research | OpenAI model claims proofs of Schanuel's conjecture, Mumford–Tate for abelian varieties and the independence of odd zeta values
+- ledger/ai/2026-12-11-california-eo-n-16-26-ai-safety | 2026-12-11 | signal | S3 | documented | - | California executive order prepares caps on AI recursive self-improvement, emergency model shutdowns and a fast exit from weak encryption
+  → builds on 2026-12-02-ai-classical-cryptography-weaknesses-pqc
 - ledger/ai/2026-12-11-openai-gpt-6-3-astra | 2026-12-11 | release | S2 | documented | available | OpenAI releases GPT-6.3 Astra, with a day-long "persistent mode" and native audio and video input
 - ledger/medicine/2026-12-11-fda-kindosys-pdc-deficiency | 2026-12-11 | release | S2 | reviewed | available | FDA approves Kindosys (sodium dichloroacetate), the first treatment for pyruvate dehydrogenase complex deficiency
 - ledger/ai/2026-12-10-anthropic-risk-report-update-ai-rnd | 2026-12-10 | signal | S3 | claim | - | Anthropic: internal "Model 7" pushes automated AI R&D risk from "low" to "uncertain"
@@ -15,8 +17,7 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/space/2026-12-09-bepicolombo-mio-mpo-separation | 2026-12-09 | milestone | S2 | corroborated | - | BepiColombo's two orbiters separate at Mercury
 - ledger/ai/2026-12-08-openai-update-aware-reasoning | 2026-12-08 | signal | S2 | claim | - | OpenAI reports an internal model reasoning about how its RL training would shape future models
 - ledger/climate/2026-12-08-arctic-report-card-2026 | 2026-12-08 | discovery | S2 | reviewed | research | Arctic Report Card 2026: record-low sea ice maximum again and the first highly corrosive ocean basin
-- ledger/energy/2026-12-08-energy-singularity-hh70-11339-second-plasma | 2026-12-08 | capability | S2 | claim | prototype | Energy Singularity's HH70 tokamak holds steady-state plasma for 11,339 seconds
-- ledger/physics/2026-12-08-atlas-higgs-dimuon-evidence | 2026-12-08 | discovery | S2 | documented | research | ATLAS reaches 4.3σ evidence for the Higgs boson decaying to two muons with full Run 2 and Run 3 data
+- ledger/energy/2026-12-08-energy-singularity-hh70-11339-second-plasma | 2026-12-08 | capability | S2 | claim | prototype | Energy Singularity's HH70 tokamak holds steady-state plasma for hours, reaching a 19,835-second tokamak record
 - ledger/space/2026-12-08-claude-dwarf-planet-candidate-tess-tno-2 | 2026-12-08 | capability | S2 | corroborated | research | Claude, prompted by a PhD student, runs its own TESS archive search and finds dwarf planet candidate TESS TNO-2
 - ledger/space/2026-12-08-imap-heliosphere-first-maps | 2026-12-08 | discovery | S2 | claim | research | IMAP's first six months reveal a scalloped, changing edge to the heliosphere
 - ledger/space/2026-12-08-jwst-storm-58-exomoon-candidates | 2026-12-08 | discovery | S3 | documented | research | JWST finds three candidate exomoons transiting the young free-floating super-Jupiter STORM 58 in Orion
@@ -24,12 +25,14 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements | 2026-12-07 | discovery | S4 | documented | research | abc, Vojta and effective Zilber–Pink claimed proved by AI: Alpöge's Claude statements, then OpenAI's Lean proofs
 - ledger/math/2026-12-07-gemini-symmetric-q-stability-lean | 2026-12-07 | discovery | S2 | documented | research | Google researchers prove Yu's symmetric q-stability conjecture for Boolean functions on [1/2, 9] with Gemini, in Lean
 - ledger/neuroscience/2026-12-07-engineered-t-cells-populate-healthy-brain | 2026-12-07 | discovery | S2 | reviewed | research | Engineered T cells populate the healthy mouse brain and clear Alzheimer's plaques
+- ledger/physics/2026-12-07-atlas-higgs-dimuon-evidence | 2026-12-07 | discovery | S2 | documented | research | ATLAS reaches 4.3σ evidence for the Higgs boson decaying to two muons with full Run 2 and Run 3 data
 - ledger/space/2026-12-07-roman-space-telescope-first-images | 2026-12-07 | milestone | S3 | documented | - | NASA releases first images from the Nancy Grace Roman Space Telescope
 - ledger/math/2026-12-06-anonymous-lean-resolution-of-singularities | 2026-12-06 | discovery | S4 | documented | research | Anonymous 4.5-million-line Lean proof claims resolution of singularities in positive and mixed characteristic
 - ledger/math/2026-12-04-ai-exotic-four-spheres-smooth-poincare | 2026-12-04 | discovery | S4 | replicated | research | AI models from OpenAI and Anthropic independently disprove the smooth 4D Poincaré conjecture
 - ledger/medicine/2026-12-03-fda-tirabrutinib-pcnsl | 2026-12-03 | release | S2 | reviewed | available | FDA approves tirabrutinib, the first therapy specifically indicated for primary CNS lymphoma
 - ledger/physics/2026-12-03-toba-petroseismic-magma-volume | 2026-12-03 | discovery | S2 | reviewed | research | Petroseismic imaging puts about 270 km³ of magma beneath Toba
 - ledger/ai/2026-12-02-ai-classical-cryptography-weaknesses-pqc | 2026-12-02 | capability | S5 | corroborated | research | Anthropic and OpenAI disclose AI-found weaknesses in classical cryptography as NSA, CISA and major tech firms accelerate post-quantum shift
+  ← led to 2026-12-11-california-eo-n-16-26-ai-safety
 - ledger/math/2026-12-02-claude-invariant-subspace-problem-hilbert | 2026-12-02 | discovery | S4 | replicated | research | Claude constructs a counterexample to the invariant subspace problem on Hilbert space, with a Lean proof
 - ledger/physics/2026-12-02-rarefaction-shock-waves-dense-vapour | 2026-12-02 | discovery | S2 | reviewed | research | TU Delft generates and measures rarefaction shock waves, predicted more than 80 years ago
 - ledger/space/2026-12-02-bennu-abiotic-phosphoesters | 2026-12-02 | discovery | S2 | reviewed | research | Bennu samples hold phosphoesters, the first found in extraterrestrial material

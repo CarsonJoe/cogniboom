@@ -11,7 +11,9 @@
   "readiness": "available",
   "ai_role": "none",
   "found_by": [
-    "claude"
+    "claude",
+    "codex",
+    "agy"
   ],
   "sources": [
     {
@@ -38,6 +40,11 @@
       "date": "2026-12-11",
       "change": "logged",
       "note": "found by claude in the daily scout; FDA release checked"
+    },
+    {
+      "date": "2026-12-12",
+      "change": "context",
+      "note": "found again by codex and agy in the daily scout; nothing new"
     }
   ]
 }
