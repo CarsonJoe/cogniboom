@@ -29,6 +29,12 @@ class AuditTests(unittest.TestCase):
                 (folder / "merge.json").write_text(json.dumps(decisions))
             entry = dict(id="a", date=date, logged=date, found_by=["owner"], significance=6)
             self.assertEqual(audit.write(root, [entry]), [])
+            bad = dict(start=date,end=date,engines={"agy":dict(seconds=1,candidates=[dict(rank=5,significance=6)])})
+            original = (folder / "results.json").read_text()
+            (folder / "results.json").write_text(json.dumps(bad))
+            with self.assertRaisesRegex(ValueError, "ranks"):
+                audit.rows(folder)
+            (folder / "results.json").write_text(original)
             self.assertEqual(audit.write(root, [dict(entry, significance=9)]), [])
             self.assertEqual(json.loads((root / "data/baseline.json").read_text())["a"]["significance"], 6)
             output = io.StringIO()

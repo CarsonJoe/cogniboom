@@ -589,5 +589,50 @@
   ],
   "lag_days": 45,
   "legacy": true
+ },
+ "2026-12-11-antarctic-ice-shelf-tipping-thresholds": {
+  "date": "2026-12-11",
+  "logged": "2026-12-13",
+  "domain": "Climate",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 2,
+  "legacy": false
+ },
+ "2026-12-10-swiss-re-waymo-220m-mile-safety-study": {
+  "date": "2026-12-10",
+  "logged": "2026-12-13",
+  "domain": "Robotics",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "corroborated",
+  "readiness": "adopted-niche",
+  "ai_role": "major",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 3,
+  "legacy": false
+ },
+ "2026-12-08-anthropic-cryptanalysis-usage-policy": {
+  "date": "2026-12-08",
+  "logged": "2026-12-13",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 5,
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 5,
+  "legacy": false
  }
 }

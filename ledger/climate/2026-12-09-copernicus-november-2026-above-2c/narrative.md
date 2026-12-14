@@ -11,6 +11,7 @@ Copernicus's monthly bulletin (page dated 2026-12-09) reports, from ERA5 reanaly
 ## Evidence
 
 - Copernicus bulletin (opened 2026-12-10). It notes November was "not the hottest month on record in absolute terms", and the ECMWF director says exceeding 2°C "does not mean that the Paris Agreement's long-term threshold has been crossed."
+- Copernicus analysis page (11 Dec, opened 2026-12-13): repeats the figures and adds that the +1.16°C anomaly against 1991–2020 is the largest for any month (previous: 0.93°C, September 2023), Niño 3.4 SST reached a record 30.02°C (anomaly +3.30°C), and September–November was the warmest boreal autumn on record.
 - Not yet checked against other datasets (NOAA, NASA GISS, Berkeley Earth), which publish later.
 
 ## Open questions
@@ -20,3 +21,4 @@ Copernicus's monthly bulletin (page dated 2026-12-09) reports, from ERA5 reanaly
 ## Log
 
 - 2026-12-10: logged from the daily scout (claude). Copernicus bulletin checked.
+- 2026-12-13: daily scout: found again by codex and agy. Added the Copernicus analysis page; no NOAA/NASA/Berkeley figures yet, so verification stays documented.

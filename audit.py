@@ -13,12 +13,20 @@ def rows(folder):
     scale = raw.get("protocol", {}).get("scale", 5)
     if scale not in (5, 10):
         raise ValueError("invalid significance scale")
+    for x in merged:
+        if x["outcome"] not in ("new","update","duplicate","rejected"):
+            raise ValueError("invalid merge outcome")
+        if (x["outcome"] == "rejected") == bool(x["story"]):
+            raise ValueError("rejections need a null ID and accepted nominations need an ID")
     decisions = {(x["engine"], x["rank"]): x for x in merged}
     if len(decisions) != len(merged):
         raise ValueError("duplicate decision")
     picks = defaultdict(dict)
     output = []
     for engine, run in raw["engines"].items():
+        ranks = [c["rank"] for c in run["candidates"]]
+        if len(ranks) > 10 or any(type(r) is not int for r in ranks) or sorted(ranks) != list(range(1,len(ranks)+1)):
+            raise ValueError(f"{engine} ranks must run consecutively from 1 through at most 10")
         scores = []
         for c in sorted(run["candidates"], key=lambda c: c["rank"]):
             decision = decisions.pop((engine, c["rank"]))

@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-08-anthropic-cryptanalysis-usage-policy",
+  "kind": "signal",
+  "title": "Anthropic bars Claude from developing new attacks on widely used cryptography",
+  "date": "2026-12-08",
+  "domain": "AI",
+  "summary": "On 8 December 2026 Anthropic changed its Usage Policy to prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on, citing the accelerating mathematical capabilities of advanced models. Matching safeguards went live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 for all customers, including the Cyber Verification Program, and Anthropic says they may block some legitimate number theory and complexity research. The change came three days after Anthropic and OpenAI disclosed AI-found weaknesses in classical cryptography.",
+  "significance": 5,
+  "significance_note": "beyond a notable statement (S4): a binding policy and deployed safeguards closing a research area to all customers because of a model capability; below a frontier lab formally changing its risk assessment (S6), since it is a usage restriction expected to touch under 0.006% of sessions",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "links": [
+    {
+      "rel": "builds_on",
+      "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
+      "source": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/"
+    }
+  ],
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Claude changelog: Updates to our Usage Policy and cyber safeguards for cryptanalysis (8 Dec)",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "status": 200,
+      "checked": "2026-12-13",
+      "archived": "sources/01-claude-changelog-updates-to-our-usage-po.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Help Net Security: OpenAI and Anthropic AI models found cryptography flaws (7 Dec, updated 9 Dec with the safeguards)",
+      "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+      "status": 200,
+      "checked": "2026-12-13",
+      "archived": "sources/02-help-net-security-openai-and-anthropic-a.txt"
+    }
+  ],
+  "logged": "2026-12-13",
+  "updated": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "change": "logged",
+      "note": "found by claude in the daily scout; Claude changelog and Help Net Security checked"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-10-swiss-re-waymo-220m-mile-safety-study",
+  "kind": "capability",
+  "title": "Swiss Re finds 95% fewer injury claims across 220.7 million Waymo driverless miles",
+  "date": "2026-12-10",
+  "domain": "Robotics",
+  "summary": "On 10 December 2026 reinsurer Swiss Re published its third and largest study of Waymo's insurance claims: across 220.7 million rider-only miles in Atlanta, Austin, Los Angeles, Phoenix and the San Francisco Bay Area (2019 to March 2026), the Waymo Driver had 95.2% fewer bodily injury and 93.7% fewer property damage liability claims than human drivers in the same zip codes, against Swiss Re's benchmark of over 300 billion insured miles. The reduction stays above 90% against model-year 2020+ cars with driver-assistance features and the best-performing human cohort.",
+  "significance": 4,
+  "significance_note": "a strong result leading its subfield (S4): the prior best was Swiss Re's 2024 study of 25.3 million miles; the advance is 8.7x the exposure and >90% reductions held against modern ADAS cars and the lowest-risk drivers; same method and finding as before, five US metros, keep it below S6",
+  "verification": "corroborated",
+  "readiness": "adopted-niche",
+  "ai_role": "major",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Swiss Re: 220 million autonomous miles: what insurance claims data shows about Waymo's safety (10 Dec)",
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "status": 200,
+      "checked": "2026-12-13",
+      "archived": "sources/01-swiss-re-220-million-autonomous-miles-wh.txt"
+    },
+    {
+      "kind": "post",
+      "label": "Waymo blog: New Swiss Re study at 220 million miles (10 Dec)",
+      "url": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+      "status": 200,
+      "checked": "2026-12-13",
+      "archived": "sources/02-waymo-blog-new-swiss-re-study-at-220-mil.txt"
+    }
+  ],
+  "logged": "2026-12-13",
+  "updated": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "change": "logged",
+      "note": "found by agy in the daily scout; Swiss Re summary page and Waymo blog checked; full study is behind a download form"
+    }
+  ]
+}

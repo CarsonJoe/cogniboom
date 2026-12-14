@@ -301,3 +301,4 @@
   #branches:not(:empty)::before { display:none; }
   .branch:first-child::before { border-left:1px solid var(--dim); }
 }
+#compareNote { padding: 0 18px 12px; font: 11px/1.5 var(--mono); }

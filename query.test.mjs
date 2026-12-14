@@ -20,3 +20,12 @@ assert.ok(matches({ ...e, found_by: ["codex"] }, parse("by:scout")));
 assert.ok(matches(e, parse("kind:breakthroughs")) && !matches({ ...e, kind: "release" }, parse("kind:breakthrough")));
 assert.ok(matches(e, parse("d:math,phys kind:release,disc")) && !matches(e, parse("d:math,space")));
 console.log("ok");
+
+import {rollingStart,comparisonRange,domainChange} from "./query.js";
+const now = Date.parse("2026-12-13T23:50:00Z");
+assert.equal(rollingStart(7,now),"2026-12-07");
+const week = comparisonRange(Date.parse("2026-11-01"),Date.parse("2026-12-14"),{after:rollingStart(7,now)});
+assert.equal(week.days,3);
+const entries = [6,7,8,10,11,14].map(n=>({date:"2026-12-"+String(n).padStart(2,"0")}));
+assert.deepEqual(domainChange(entries,week),{a:2,b:1,ch:-50});
+assert.equal(comparisonRange(week.from,week.to,{before:"2026-12-08"}).days,0);

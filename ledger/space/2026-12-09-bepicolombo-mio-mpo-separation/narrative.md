@@ -18,6 +18,7 @@ BepiColombo is the second mission to orbit Mercury, after MESSENGER, and the fir
 ## Evidence
 
 - ESA live page (opened 2026-12-10): timeline above. The separation was confirmed independently through JAXA's and ESA's ground stations.
+- ESA arrival article (10 Dec, opened 2026-12-13): separation at 23:47 CET on 9 December, 8,847 km above Mercury's surface; preliminary Doppler and first signals were later confirmed by full telemetry and health checks. A new route to Mio's science orbit was planned after the shortened insertion burn without extra burns (last burn 7 December); MPO is to reach its 480 x 1,500 km science orbit in about three months (March 2027), with science for both from April 2027.
 
 ## Open questions
 
@@ -26,3 +27,5 @@ BepiColombo is the second mission to orbit Mercury, after MESSENGER, and the fir
 ## Log
 
 - 2026-12-10: logged from the daily scout (claude). ESA live page checked.
+- 2026-12-12: found by codex in the daily scout; nothing new.
+- 2026-12-13: daily scout: found again by claude and codex. Added ESA's arrival article.

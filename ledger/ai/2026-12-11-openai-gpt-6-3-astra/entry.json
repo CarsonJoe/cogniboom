@@ -13,7 +13,8 @@
   "found_by": [
     "owner",
     "claude",
-    "agy"
+    "agy",
+    "codex"
   ],
   "sources": [
     {
@@ -56,6 +57,11 @@
       "date": "2026-12-11",
       "change": "logged",
       "note": "sent by the owner (OpenAI X post); OpenAI announcement, system card and Vals AI leaderboard checked"
+    },
+    {
+      "date": "2026-12-13",
+      "change": "context",
+      "note": "found again by claude and codex in the daily scout; nothing beyond the existing sources"
     }
   ]
 }

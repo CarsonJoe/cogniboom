@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-11-antarctic-ice-shelf-tipping-thresholds",
+  "kind": "discovery",
+  "title": "Earth system model puts melt tipping points for the Ross and Filchner–Ronne ice shelves at about 4.1°C and 5.5°C of warming",
+  "date": "2026-12-11",
+  "domain": "Climate",
+  "summary": "A British Antarctic Survey-led study in Nature Climate Change (Naughten, Mitcham et al., 11 December 2026) used the UK Earth System Model, which includes a full Antarctic Ice Sheet, to give what the authors call the first estimates of the global warming that would trigger abrupt increases in melting beneath Antarctica's two largest ice shelves: about 4.1°C for Ross and 5.5°C for Filchner–Ronne, each ±1.3°C. Crossing them would commit tens of centimetres of extra sea-level rise over centuries, and Paris-consistent decarbonisation could avoid both.",
+  "significance": 4,
+  "significance_note": "a strong result leading its subfield (S4): before this there were no warming-threshold estimates for these shelves (per BAS); the advance is the first such thresholds, from an Earth system model with a full Antarctic Ice Sheet; single model and wide uncertainty keep it below S6",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "British Antarctic Survey: New study identifies critical climate tipping points for Antarctica's two largest ice shelves (11 Dec)",
+      "url": "https://www.bas.ac.uk/news/new-study-identifies-critical-climate-tipping-points-for-antarcticas-two-largest-ice-shelves/",
+      "status": 200,
+      "checked": "2026-12-13",
+      "archived": "sources/01-british-antarctic-survey-new-study-ident.txt"
+    },
+    {
+      "kind": "news",
+      "label": "phys.org: BAS release on Antarctica's largest ice shelves (11 Dec)",
+      "url": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html",
+      "status": 403,
+      "checked": "2026-12-13"
+    }
+  ],
+  "logged": "2026-12-13",
+  "updated": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "change": "logged",
+      "note": "found by claude in the daily scout; BAS release and phys.org checked; the Nature Climate Change article redirected to a login"
+    }
+  ]
+}

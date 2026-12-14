@@ -170,7 +170,8 @@
   "found_by": [
    "owner",
    "claude",
-   "agy"
+   "agy",
+   "codex"
   ],
   "sources": [
    {
@@ -213,9 +214,57 @@
     "date": "2026-12-11",
     "change": "logged",
     "note": "sent by the owner (OpenAI X post); OpenAI announcement, system card and Vals AI leaderboard checked"
+   },
+   {
+    "date": "2026-12-13",
+    "change": "context",
+    "note": "found again by claude and codex in the daily scout; nothing beyond the existing sources"
    }
   ],
   "path": "ledger/ai/2026-12-11-openai-gpt-6-3-astra"
+ },
+ {
+  "id": "2026-12-11-antarctic-ice-shelf-tipping-thresholds",
+  "kind": "discovery",
+  "title": "Earth system model puts melt tipping points for the Ross and Filchner–Ronne ice shelves at about 4.1°C and 5.5°C of warming",
+  "date": "2026-12-11",
+  "domain": "Climate",
+  "summary": "A British Antarctic Survey-led study in Nature Climate Change (Naughten, Mitcham et al., 11 December 2026) used the UK Earth System Model, which includes a full Antarctic Ice Sheet, to give what the authors call the first estimates of the global warming that would trigger abrupt increases in melting beneath Antarctica's two largest ice shelves: about 4.1°C for Ross and 5.5°C for Filchner–Ronne, each ±1.3°C. Crossing them would commit tens of centimetres of extra sea-level rise over centuries, and Paris-consistent decarbonisation could avoid both.",
+  "significance": 4,
+  "significance_note": "a strong result leading its subfield (S4): before this there were no warming-threshold estimates for these shelves (per BAS); the advance is the first such thresholds, from an Earth system model with a full Antarctic Ice Sheet; single model and wide uncertainty keep it below S6",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "British Antarctic Survey: New study identifies critical climate tipping points for Antarctica's two largest ice shelves (11 Dec)",
+    "url": "https://www.bas.ac.uk/news/new-study-identifies-critical-climate-tipping-points-for-antarcticas-two-largest-ice-shelves/",
+    "status": 200,
+    "checked": "2026-12-13",
+    "archived": "sources/01-british-antarctic-survey-new-study-ident.txt"
+   },
+   {
+    "kind": "news",
+    "label": "phys.org: BAS release on Antarctica's largest ice shelves (11 Dec)",
+    "url": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html",
+    "status": 403,
+    "checked": "2026-12-13"
+   }
+  ],
+  "logged": "2026-12-13",
+  "updated": "2026-12-13",
+  "history": [
+   {
+    "date": "2026-12-13",
+    "change": "logged",
+    "note": "found by claude in the daily scout; BAS release and phys.org checked; the Nature Climate Change article redirected to a login"
+   }
+  ],
+  "path": "ledger/climate/2026-12-11-antarctic-ice-shelf-tipping-thresholds"
  },
  {
   "id": "2026-12-11-fda-kindosys-pdc-deficiency",
@@ -422,6 +471,50 @@
   "path": "ledger/medicine/2026-12-10-fda-teclistamab-earlier-line-myeloma"
  },
  {
+  "id": "2026-12-10-swiss-re-waymo-220m-mile-safety-study",
+  "kind": "capability",
+  "title": "Swiss Re finds 95% fewer injury claims across 220.7 million Waymo driverless miles",
+  "date": "2026-12-10",
+  "domain": "Robotics",
+  "summary": "On 10 December 2026 reinsurer Swiss Re published its third and largest study of Waymo's insurance claims: across 220.7 million rider-only miles in Atlanta, Austin, Los Angeles, Phoenix and the San Francisco Bay Area (2019 to March 2026), the Waymo Driver had 95.2% fewer bodily injury and 93.7% fewer property damage liability claims than human drivers in the same zip codes, against Swiss Re's benchmark of over 300 billion insured miles. The reduction stays above 90% against model-year 2020+ cars with driver-assistance features and the best-performing human cohort.",
+  "significance": 4,
+  "significance_note": "a strong result leading its subfield (S4): the prior best was Swiss Re's 2024 study of 25.3 million miles; the advance is 8.7x the exposure and >90% reductions held against modern ADAS cars and the lowest-risk drivers; same method and finding as before, five US metros, keep it below S6",
+  "verification": "corroborated",
+  "readiness": "adopted-niche",
+  "ai_role": "major",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Swiss Re: 220 million autonomous miles: what insurance claims data shows about Waymo's safety (10 Dec)",
+    "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+    "status": 200,
+    "checked": "2026-12-13",
+    "archived": "sources/01-swiss-re-220-million-autonomous-miles-wh.txt"
+   },
+   {
+    "kind": "post",
+    "label": "Waymo blog: New Swiss Re study at 220 million miles (10 Dec)",
+    "url": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+    "status": 200,
+    "checked": "2026-12-13",
+    "archived": "sources/02-waymo-blog-new-swiss-re-study-at-220-mil.txt"
+   }
+  ],
+  "logged": "2026-12-13",
+  "updated": "2026-12-13",
+  "history": [
+   {
+    "date": "2026-12-13",
+    "change": "logged",
+    "note": "found by agy in the daily scout; Swiss Re summary page and Waymo blog checked; full study is behind a download form"
+   }
+  ],
+  "path": "ledger/robotics/2026-12-10-swiss-re-waymo-220m-mile-safety-study"
+ },
+ {
   "id": "2026-12-09-iceberg-ms-structure-elucidation",
   "kind": "capability",
   "title": "MIT's ICEBERG model simulates mass-spec fragmentation to identify unknown molecules",
@@ -506,7 +599,9 @@
   "readiness": "research",
   "ai_role": "unknown",
   "found_by": [
-   "claude"
+   "claude",
+   "codex",
+   "agy"
   ],
   "sources": [
    {
@@ -516,15 +611,28 @@
     "status": 200,
     "checked": "2026-12-10",
     "archived": "sources/01-copernicus-november-2026-is-the-first-mo.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Copernicus: November 2026 analysis, first month over 2°C (11 Dec)",
+    "url": "https://climate.copernicus.eu/november-2026-first-month-over-2degc-above-pre-industrial-levels",
+    "status": 200,
+    "checked": "2026-12-13",
+    "archived": "sources/02-copernicus-november-2026-analysis-first-.txt"
    }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "history": [
    {
     "date": "2026-12-10",
     "change": "logged",
     "note": "found by claude; Copernicus bulletin checked"
+   },
+   {
+    "date": "2026-12-13",
+    "change": "context",
+    "note": "found again by codex and agy; added Copernicus's 11 Dec analysis page (record Niño 3.4 SST of 30.02°C, warmest boreal autumn on record); verification unchanged, no other datasets yet"
    }
   ],
   "path": "ledger/climate/2026-12-09-copernicus-november-2026-above-2c"
@@ -553,10 +661,18 @@
     "status": 200,
     "checked": "2026-12-10",
     "archived": "sources/01-esa-latest-updates-bepicolombo-s-arrival.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "ESA: Arrival: BepiColombo becomes first two-spacecraft mission at Mercury (10 Dec)",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+    "status": 200,
+    "checked": "2026-12-13",
+    "archived": "sources/02-esa-arrival-bepicolombo-becomes-first-tw.txt"
    }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "history": [
    {
     "date": "2026-12-10",
@@ -567,9 +683,65 @@
     "date": "2026-12-12",
     "change": "context",
     "note": "found by codex in the daily scout; nothing new"
+   },
+   {
+    "date": "2026-12-13",
+    "change": "context",
+    "note": "found again by claude and codex; added ESA's 10 Dec arrival article (separation 8,847 km above Mercury; MPO science orbit 480 x 1,500 km expected March 2027); verification unchanged"
    }
   ],
   "path": "ledger/space/2026-12-09-bepicolombo-mio-mpo-separation"
+ },
+ {
+  "id": "2026-12-08-anthropic-cryptanalysis-usage-policy",
+  "kind": "signal",
+  "title": "Anthropic bars Claude from developing new attacks on widely used cryptography",
+  "date": "2026-12-08",
+  "domain": "AI",
+  "summary": "On 8 December 2026 Anthropic changed its Usage Policy to prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on, citing the accelerating mathematical capabilities of advanced models. Matching safeguards went live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 for all customers, including the Cyber Verification Program, and Anthropic says they may block some legitimate number theory and complexity research. The change came three days after Anthropic and OpenAI disclosed AI-found weaknesses in classical cryptography.",
+  "significance": 5,
+  "significance_note": "beyond a notable statement (S4): a binding policy and deployed safeguards closing a research area to all customers because of a model capability; below a frontier lab formally changing its risk assessment (S6), since it is a usage restriction expected to touch under 0.006% of sessions",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "links": [
+   {
+    "rel": "builds_on",
+    "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
+    "source": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/"
+   }
+  ],
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Claude changelog: Updates to our Usage Policy and cyber safeguards for cryptanalysis (8 Dec)",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "status": 200,
+    "checked": "2026-12-13",
+    "archived": "sources/01-claude-changelog-updates-to-our-usage-po.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Help Net Security: OpenAI and Anthropic AI models found cryptography flaws (7 Dec, updated 9 Dec with the safeguards)",
+    "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+    "status": 200,
+    "checked": "2026-12-13",
+    "archived": "sources/02-help-net-security-openai-and-anthropic-a.txt"
+   }
+  ],
+  "logged": "2026-12-13",
+  "updated": "2026-12-13",
+  "history": [
+   {
+    "date": "2026-12-13",
+    "change": "logged",
+    "note": "found by claude in the daily scout; Claude changelog and Help Net Security checked"
+   }
+  ],
+  "path": "ledger/ai/2026-12-08-anthropic-cryptanalysis-usage-policy"
  },
  {
   "id": "2026-12-08-openai-update-aware-reasoning",

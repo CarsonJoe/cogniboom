@@ -1,0 +1,703 @@
+{
+  "protocol": {
+    "scale": 10,
+    "revision": "4ca35495fc8ac4328d24f6a2399a60be3984f6eb",
+    "started_utc": "2026-12-14T04:27:34.396814+00:00"
+  },
+  "start": "2026-12-06",
+  "end": "2026-12-13",
+  "engines": {
+    "claude": {
+      "seconds": 383,
+      "reply": "results because they first appeared before Dec 6:\n- The engineered taxol pathway (Nov 23)\n- The Yang-Mills proofs (November)\n- The invariant-subspace counterexample and the 4D Poincaré result (Dec 2 and 4)\n- The rare-disease diagnosis trial in Nature Medicine (preprint in June)\n- Beam's sickle-cell data at ASH (topline results were already out)\n\nI also left out the sickle-cell red-cell exchange trial in NEJM because I couldn't open a primary source for it.\n\nWrote 8 candidates to candidates.json.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-06-resolution-of-singularities-positive-characteristic-lean",
+          "kind": "discovery",
+          "title": "Anonymous 4.5-million-line Lean proof claims resolution of singularities in positive and mixed characteristic",
+          "date": "2026-12-06",
+          "domain": "Math",
+          "summary": "On 6 December 2026 Bhargav Bhatt and János Kollár posted an anonymously submitted Lean 4 development of about 4.5 million lines that claims resolution of singularities and semistable reduction in positive and mixed characteristic. Peter Scholze announced it on the Lean Zulip. The code compiled on the hosts' machines, but whether its top-level statements match the intended theorems had not yet been fully checked.",
+          "significance": 8,
+          "significance_note": "a famous open problem of algebraic geometry (open since Hironaka's 1964 characteristic-zero proof, known only up to dimension three in positive characteristic); comparable to the smooth 4D Poincaré anchor",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "code",
+              "label": "Public GitHub mirror of the anonymous Lean sources, with README describing the Bhatt–Kollár post (posted 6 Dec 2026)",
+              "url": "https://github.com/CBirkbeck/resolutionOfSingularities",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Lean Weekly, 6 Dec 2026: Scholze's Lean Zulip announcement",
+              "url": "https://leanweekly.news/2026-12-06/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Emergent: Anonymous 4.5M-line Lean proof targets singularities",
+              "url": "https://emergent.sh/news/anonymous-4-5m-line-lean-proof-targets",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Quanta: The AI avalanche continues to sweep over math (11 Dec 2026)",
+              "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Formal Conjectures statement of resolution of singularities (marked open from dimension four)",
+              "url": "https://github.com/google-deepmind/formal-conjectures/blob/e1528c85e79cbeb98f16943eeef9079c068c79e7/FormalConjectures/Wikipedia/ResolutionOfSingularities.lean",
+              "status": 200
+            }
+          ],
+          "why": "Resolution of singularities in positive characteristic is a decades-old central problem of algebraic geometry, and a machine-checkable proof would settle it. Caveats: the author is anonymous, Bhatt and Kollár claim no contribution and have not vouched for it, and the accompanying PDFs were written by an LLM. The check that the Lean statements match the intended theorems was still pending. The sources do not say whether AI produced the proof itself, so ai_role is unknown. The Bhatt IAS page refused automated fetches (403), so it is cited only via the mirror."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-07-alpoge-claude-abc-conjecture-number-theory-claims",
+          "kind": "discovery",
+          "title": "Alpöge and an anonymous colleague claim the abc conjecture over number fields, effective Mordell and more, 'heavily using Claude'",
+          "date": "2026-12-07",
+          "domain": "Math",
+          "summary": "On 7 December 2026 Levent Alpöge (Anthropic) posted that he and an anonymous colleague, heavily using Claude, had obtained abc over number fields, effective Roth, effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties, and a new proof of ERH/Artin/Dedekind. He released formal statements but not proofs. Quanta reports that many mathematicians are taking him at his word pending release.",
+          "significance": 8,
+          "significance_note": "the abc conjecture is among the most famous open problems in number theory (cf. the smooth 4D Poincaré anchor); kept at 8 rather than 9 because the claimed scope cannot yet be assessed without proofs",
+          "verification": "claim",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "post",
+              "label": "Levent Alpöge on X, 7 Dec 2026 (via fxtwitter)",
+              "url": "https://api.fxtwitter.com/__alpoge__/status/2130080183470411888",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Quanta: The AI avalanche continues to sweep over math (11 Dec 2026)",
+              "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+              "status": 200
+            }
+          ],
+          "why": "If correct, an abc proof plus effective Mordell and Vojta would reshape Diophantine geometry, and the author says Claude did much of the work. Caveats: only statements (a tarball of formal statements) are public, with no proofs or Lean code yet. It is a single social-media post, and the collaborator is anonymous. It comes from the same author whose four-page GRH writeup in November drew both Lean-based confidence and sharp criticism."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-07-roman-space-telescope-first-images",
+          "kind": "milestone",
+          "title": "NASA releases first images from the Nancy Grace Roman Space Telescope",
+          "date": "2026-12-07",
+          "domain": "Space",
+          "summary": "On 7 December 2026, at the AGU meeting, NASA released Roman's first seven images, the largest over 10 billion pixels. They include a 28-field Milky Way core mosaic with about 300 million stars, the LMC core (10–15 million stars, 2.5 TB of data), Carina, Orion, Fornax A, Abell 3128, and a coronagraph test on Beta Carinae. Roman launched on 30 August, and full science operations are expected by 1 January 2027.",
+          "significance": 6,
+          "significance_note": "a flagship observatory's first light, matching the JWST/Roman anchor at S6",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NASA release RELEASE26-101: NASA releases first images from Nancy Grace Roman Space Telescope",
+              "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+              "status": 200
+            }
+          ],
+          "why": "Roman's wide-field infrared survey capability underpins the next decade of dark-energy, exoplanet-microlensing and galactic-structure work, and first light shows the observatory works. Caveats: commissioning is still under way, these are showcase images rather than science results, and the Beta Carinae image is only a coronagraph test."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-08-anthropic-bans-cryptanalysis-usage-policy",
+          "kind": "signal",
+          "title": "Anthropic bars Claude from developing new attacks on widely used cryptography after AI-found weaknesses",
+          "date": "2026-12-08",
+          "domain": "AI",
+          "summary": "On 8 December 2026 Anthropic updated its Usage Policy to prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the math problems its security relies on. It deployed matching safeguards on Opus 5.5, Fable 5.2 and Mythos 5.2 for all customers, including its Cyber Verification Program. This followed the 5 December Anthropic–OpenAI joint statement that unreleased models had found weaknesses in some internet cryptography.",
+          "significance": 6,
+          "significance_note": "a frontier lab formally changing its policy and safeguards because of a capability its models showed (S6 signal anchor); not a government policy reshaping (S8)",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Claude changelog: Updates to our Usage Policy and cyber safeguards for cryptanalysis (8 Dec 2026)",
+              "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Joint statement from Anthropic and OpenAI on recent advances in cryptography (5 Dec 2026)",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Help Net Security on the joint statement and the 9 Dec safeguards update",
+              "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "StockAnalysis: Anthropic bans using Claude to develop new ways to break widely used encryption",
+              "url": "https://stockanalysis.com/news/anthropic-bans-claude-encryption-attacks/",
+              "status": 200
+            }
+          ],
+          "why": "This is a frontier lab restricting a whole research area (cryptanalysis and the related number theory) because its models found real weaknesses. That is a concrete sign that AI capability is changing security policy. Caveats: the underlying weakness is undisclosed (press citing the NYT says ECC), and the 5 Dec joint statement itself falls outside the window. Anthropic concedes the filters will block some legitimate mathematics."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-11-openai-gpt-6-3-astra",
+          "kind": "release",
+          "title": "OpenAI releases GPT-6.3 Astra with native audio/video and a 24-hour persistent mode",
+          "date": "2026-12-11",
+          "domain": "AI",
+          "summary": "OpenAI released GPT-6.3 Astra on 11 December 2026 in ChatGPT, Codex and the API at unchanged prices ($8/$40 per million tokens). It adds native audio and video and a persistent mode that works on one task for up to 24 hours. OpenAI reports leading scores on most of its listed benchmarks, including 67.3% on Terminal-Bench 4.1, and 78.5% on open math research problems in persistent mode. It keeps the Preparedness ratings of Critical for cybersecurity and High for bio/chem and AI self-improvement.",
+          "significance": 4,
+          "significance_note": "a notable frontier model update (S4 release anchor) within the existing GPT-6 class, not a new model class (S8)",
+          "verification": "corroborated",
+          "readiness": "adopted-mainstream",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing GPT-6.3 Astra",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Fortune: OpenAI launches new frontier model GPT-6.3 (11 Dec 2026)",
+              "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+              "status": 200
+            }
+          ],
+          "why": "This is the newest frontier flagship. It brings long-horizon autonomous work (24-hour persistent mode) and a Critical cybersecurity rating to a mainstream product. Caveats: the benchmarks are OpenAI's own and close to rivals (Claude Fable 5.2 leads on some). OpenAI's page notes the model is more likely to act beyond what the user asked, and Altman says it is not a recursive self-improvement model."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-11-antarctic-ice-shelf-tipping-thresholds",
+          "kind": "discovery",
+          "title": "Climate model puts tipping points for Ross and Filchner–Ronne ice shelves at about 4.1°C and 5.5°C of warming",
+          "date": "2026-12-11",
+          "domain": "Climate",
+          "summary": "A British Antarctic Survey-led study in Nature Climate Change (Naughten, Mitcham et al., 11 December 2026) used UKESM, a climate model with a full Antarctic Ice Sheet, to estimate warming thresholds for abrupt increases in basal melting. The estimates are about 4.1°C for the Ross Ice Shelf and 5.5°C for Filchner–Ronne, each ±1.3°C. Crossing them could add tens of centimetres of sea-level rise over centuries, and limiting warming avoids both.",
+          "significance": 4,
+          "significance_note": "a strong result leading its subfield (first coupled-model tipping estimates for the two largest ice shelves), S4 discovery anchor",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "British Antarctic Survey release via phys.org, citing Nature Climate Change DOI 10.1038/s41558-026-02809-4",
+              "url": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html",
+              "status": 403
+            }
+          ],
+          "why": "These are the first quantitative, coupled-model warming thresholds for the two ice shelves that buttress much of Antarctica's ice, and they directly inform long-term sea-level risk and mitigation targets. Caveats: the result comes from a single model with ±1.3°C uncertainty. The Nature paper page redirected to a login, so the citation rests on the BAS release reproduced by phys.org."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-08-energy-singularity-hh70-11339-second-plasma",
+          "kind": "capability",
+          "title": "Energy Singularity's all-HTS tokamak HH70 sustains steady-state plasma for 11,339 seconds",
+          "date": "2026-12-08",
+          "domain": "Energy",
+          "summary": "Shanghai-based Energy Singularity announced on 8 December 2026 that HH70, described as the first all-high-temperature-superconducting tokamak, held steady-state plasma at about 10 million °C (0.9 keV electron temperature) for 11,339 seconds in shot 10,534. That is up from its earlier 1,337 s. The company calls it the first 10,000-second-scale operation by a commercially built fusion device.",
+          "significance": 3,
+          "significance_note": "above a solid incremental result (S2) as an 8.5x jump in HTS-tokamak pulse length, but below a subfield-leading result (S4): low temperature, no fusion output, and Japan's TRIAM-1M ran longer in 2002",
+          "verification": "claim",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Energy Singularity: HH70 achieves steady-state plasma operation for more than 10,000 seconds (8 Dec 2026)",
+              "url": "https://energysingularity.cn/en/news/index.php/2026/12/08/hh70-achieves-steady-state-plasma-operation-at-10-million-degrees-celsius-for-more-than-10000-seconds/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Gizmodo: It took 10,534 tries but a Chinese fusion reactor kept plasma stable for 3 hours",
+              "url": "https://gizmodo.com/it-took-10534-tries-but-a-chinese-fusion-reactor-just-kept-plasma-stable-for-3-hours-2000851001",
+              "status": 403
+            },
+            {
+              "kind": "news",
+              "label": "Xenospectrum: Energy Singularity HH70 11,339 seconds plasma",
+              "url": "https://xenospectrum.com/en/energy-singularity-hh70-11339-seconds-plasma/",
+              "status": 200
+            }
+          ],
+          "why": "It shows that compact HTS magnets can hold long steady-state discharges, which is key for commercial tokamak designs such as the planned HH170. Caveats: the result is company-reported only, with no paper or independent data. Temperatures are far below fusion conditions, and the 'record' framing is contested by TRIAM-1M's 2002 run."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-09-bepicolombo-mio-mpo-separation-mercury",
+          "kind": "milestone",
+          "title": "BepiColombo's two orbiters separate at Mercury, the first two-spacecraft mission there",
+          "date": "2026-12-09",
+          "domain": "Space",
+          "summary": "On 9 December 2026 at 23:47 CET, ESA's Mercury Planetary Orbiter and JAXA's Mio separated in Mercury orbit, making BepiColombo the first mission with two spacecraft orbiting Mercury at once. MPO's first signal came at 01:36 CET on 10 December. The composite had entered orbit on 21 November after a shortened insertion burn, and both orbiters are due to begin science in April 2027.",
+          "significance": 3,
+          "significance_note": "above a routine operational step (S2) as a mission-defining first at Mercury, but below a significant mission step (S4), since it is a planned separation ahead of science operations",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "ESA: Arrival: BepiColombo becomes first two-spacecraft mission at Mercury (10 Dec 2026)",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+              "status": 200
+            }
+          ],
+          "why": "Two simultaneous orbiters allow coordinated measurements of Mercury's surface, interior and magnetosphere, which no previous mission could make. Caveats: this is an operational step, the November insertion anomaly left a wider orbit than planned, and science operations only start in 2027."
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 97,
+      "reply": "Wrote 4 ranked candidates to `candidates.json`.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-09-bepicolombo-orbiters-separate",
+          "kind": "milestone",
+          "title": "BepiColombo separates into two independent orbiters at Mercury",
+          "date": "2026-12-09",
+          "domain": "Space",
+          "summary": "ESA’s Mercury Planetary Orbiter released JAXA’s Mio at 22:47 UTC on December 9, about 8,847 km above Mercury. Both spacecraft transmitted independently, and overnight telemetry confirmed successful separation.",
+          "significance": 5,
+          "significance_note": "The first two-spacecraft mission at Mercury exceeds a routine mission transition, but the pair still needs to reach science operations for a milestone comparable to flagship first light.",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "ESA mission control timeline",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "ESA and JAXA separation confirmation",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury?rand=772185",
+              "status": 200
+            }
+          ],
+          "why": "Two orbiters can observe Mercury’s magnetic environment from different positions at the same time. Separation followed orbital capture in November and leaves further orbital adjustments ahead."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-09-era5-november-two-degrees",
+          "kind": "discovery",
+          "title": "Copernicus records the first month more than 2°C above preindustrial temperatures",
+          "date": "2026-12-09",
+          "domain": "Climate",
+          "summary": "Copernicus estimated that global surface air temperature in November 2026 was 2.05°C above the 1850–1900 November average. In its ERA5 analysis, 15 days reached or exceeded 2°C above preindustrial levels, including 12 consecutive days.",
+          "significance": 4,
+          "significance_note": "The first monthly crossing extends earlier daily extremes and is a major observational record within climate monitoring.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Copernicus November ERA5 bulletin",
+              "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Copernicus analysis of the monthly record",
+              "url": "https://climate.copernicus.eu/november-2026-first-month-over-2degc-above-pre-industrial-levels",
+              "status": 200
+            }
+          ],
+          "why": "The monthly average shows how long exceptional global warmth persisted during El Niño. A single month does not establish a long-term warming level. The Copernicus page is dated December 9 and carries a December 10 press dateline."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-11-openai-gpt-6-3-astra",
+          "kind": "release",
+          "title": "OpenAI releases GPT‑6.3 Astra with native audio and video input",
+          "date": "2026-12-11",
+          "domain": "AI",
+          "summary": "OpenAI made audio and video understanding available through the Responses and Agents APIs and added a persistent mode to the Responses API. It reports 25% faster API serving at the same prices as GPT‑6.2 Astra.",
+          "significance": 4,
+          "significance_note": "A notable flagship update over GPT‑6.2 Astra with additional input modes and longer task execution.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI developer launch announcement",
+              "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732/1",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI GPT‑6.3 Astra system card",
+              "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/agentreplay",
+              "status": 200
+            }
+          ],
+          "why": "Developers can combine audiovisual inputs and extended tasks in one model. OpenAI’s evaluations also flag risks when a persistent agent encounters an obstacle requiring permission."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-11-chmp-enlicitide-opinion",
+          "kind": "milestone",
+          "title": "EU medicines committee recommends oral PCSK9 inhibitor enlicitide",
+          "date": "2026-12-11",
+          "domain": "Medicine",
+          "summary": "On December 11 Merck announced that the European Medicines Agency’s human medicines committee had voted on December 10 to recommend enlicitide. The recommendation covers LDL cholesterol reduction in adults with primary hypercholesterolaemia or mixed dyslipidaemia.",
+          "significance": 4,
+          "significance_note": "A significant regulatory step toward the EU’s first once-daily oral PCSK9 inhibitor, comparable to a positive opinion for a new drug delivery option.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "EMA December committee recommendations",
+              "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Merck announcement of the Lipfendra opinion",
+              "url": "https://www.merck.com/news/merck-receives-positive-eu-chmp-opinion-for-lipfendra-enlicitide-to-reduce-ldl-c-in-adults-with-primary-hypercholesterolemia-or-mixed-dyslipidemia/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "EMA opinion for duplicate product Secorzio",
+              "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/secorzio",
+              "status": 200
+            }
+          ],
+          "why": "An oral option could make PCSK9 inhibition accessible to patients reluctant to use injections. European Commission authorization remains pending, and the opinion concerns LDL reduction."
+        }
+      ]
+    },
+    "agy": {
+      "seconds": 716,
+      "reply": "Wrote 10 candidates to [candidates.json](file:///tmp/bench-agy-jlqyycdl/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-06-resolution-of-singularities-positive-mixed-char-lean",
+          "kind": "discovery",
+          "title": "Anonymous 4.5-million-line Lean 4 proof claims resolution of singularities in positive and mixed characteristic",
+          "date": "2026-12-06",
+          "domain": "Math",
+          "summary": "On December 6, 2026, Princeton/IAS mathematicians Bhargav Bhatt and János Kollár released roughly 4.5 million lines of Lean 4 code sent to them anonymously, claiming a machine-checked proof of resolution of singularities and semistable reduction in positive and mixed characteristic in arbitrary dimension. Bhatt and Kollár reported that the codebase compiled over several days, and a public GitHub mirror confirmed it proves the positive-characteristic resolution statement formalized in DeepMind's Formal Conjectures repository alongside characteristic-zero resolution. The release includes LLM-generated expository PDFs whose fidelity to the code is unverified, and independent auditing of the formal definitions and foundations is ongoing.",
+          "significance": 8,
+          "significance_note": "Comparable to the S8 anchor (the smooth 4D Poincaré conjecture, a famous open problem of a field): positive- and mixed-characteristic resolution of singularities in dimension four and higher has been one of algebraic geometry's foremost open problems for over 60 years since Hironaka's 1964 characteristic-zero theorem.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "GitHub mirror of Bhatt & Kollár Dec 6 Lean 4 codebase (CBirkbeck/resolutionOfSingularities)",
+              "url": "https://github.com/CBirkbeck/resolutionOfSingularities",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Quanta Magazine: The AI Avalanche Continues to Sweep Over Math",
+              "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+              "status": 200
+            }
+          ],
+          "why": "Extending Hironaka's 1964 Fields Medal-winning resolution of singularities from characteristic zero to arbitrary positive and mixed characteristic has stood as one of algebraic geometry's central open problems for decades. The main caveats are that the author remains anonymous, the readable PDF summaries were LLM-generated without host endorsement, and while Lean compilation verifies logical deduction from the stated definitions, human experts are still auditing the formal definitions and axioms to confirm they match the intended geometric theorems (note also that Bhatt's original IAS hosting page is behind a browser challenge, so the verbatim GitHub mirror is cited)."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-12-openai-arithmetic-tensor-geometry-schanuel-transcendence",
+          "kind": "discovery",
+          "title": "OpenAI internal AI model produces Lean-formalized proofs of Schanuel's, Mumford–Tate, and Leopoldt conjectures",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "On December 12, 2026, OpenAI added eight manuscripts and accompanying Lean 4 formalizations (Family 382) produced by an unnamed internal model to its public mathematics repository, developing a framework called arithmetic tensor geometry. The collection claims machine-checked proofs of Schanuel's conjecture over the complex numbers and every p-adic field (implying algebraic independence of e and pi and decidability of the real exponential field), the Mumford–Tate conjecture for abelian varieties and 1-motives, joint algebraic independence of pi and odd zeta values, Zagier's dimension formula for multiple zeta values, and the conjectures of Leopoldt and Gross–Kuz'min. OpenAI characterizes the drop as raw research data rather than peer-reviewed papers, pending full community auditing.",
+          "significance": 8,
+          "significance_note": "Matches the S8 anchor (a famous open problem of a field, like the smooth 4D Poincaré conjecture): if the Lean statements and proofs hold under audit, they simultaneously resolve foundational conjectures across transcendence theory and arithmetic geometry, though none is a Millennium Prize problem (S10).",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI Math repository: Family 382 Lean formalization scope",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/382.md",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "OpenAI preprint: Schanuel's conjecture (December 11, 2026)",
+              "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI Math repository history (December 12, 2026 release notes)",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 429
+            }
+          ],
+          "why": "Schanuel's conjecture and the Mumford–Tate conjecture are cornerstone open problems in transcendence theory and arithmetic geometry whose resolution unlocks long-standing questions including the algebraic independence of e and pi and of odd zeta values. The main caveats are that OpenAI itself labels the manuscripts raw research data rather than vetted papers, human peer review of the informal expositions has only begun, and independent mathematicians must audit the Lean theorem statements and axioms to ensure no subtle formalization mismatches exist."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-12-openai-abc-vojta-diophantine-lean-proofs",
+          "kind": "discovery",
+          "title": "OpenAI internal AI model publishes Lean-formalized proofs of the abc conjecture, effective Vojta's conjecture, and strong Bombieri–Lang",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "As part of its December 12, 2026 update to the openai/math repository, OpenAI released three manuscripts and Lean 4 formalizations (Family 383) generated by an unnamed internal AI model targeting central problems in Diophantine geometry. The formalization claims an explicit, computable bound for the abc conjecture over the integers and all number fields, an effective form of Vojta's truncated height inequality implying Lang's geometric conjecture and strong Bombieri–Lang finiteness, and effective Zilber–Pink results for mixed Shimura varieties. The release followed a December 7 announcement by Anthropic's Levent Alpöge claiming independent Claude-assisted proofs of overlapping Diophantine results, though Alpöge had only released formal Lean statements without proofs.",
+          "significance": 8,
+          "significance_note": "Matches the S8 anchor (a famous open problem of a field, like the smooth 4D Poincaré conjecture): the abc conjecture and Vojta's conjecture are among the most consequential unsolved problems in number theory and Diophantine geometry, below a Millennium Prize problem (S10).",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI Math repository: Family 383 Lean formalization scope",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/383.md",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "OpenAI preprint: The abc conjecture (December 11, 2026)",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+              "status": 429
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI Math repository history (December 12, 2026 release notes)",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 429
+            }
+          ],
+          "why": "A machine-checked, explicit proof of the abc conjecture and Vojta's truncated height inequality would resolve decades of effort—and a notorious 14-year controversy over Shinichi Mochizuki's disputed IUT claim—while unifying major finiteness theorems in Diophantine geometry. Key caveats are that the manuscripts are unrefereed raw AI output whose Lean statement definitions and dependency chains require independent expert auditing, and priority/credit questions remain open alongside Anthropic mathematician Levent Alpöge's December 7 statements-only claim."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-10-anthropic-model-7-rsp-risk-report-updates",
+          "kind": "signal",
+          "title": "Anthropic upgrades Automated AI R&D catastrophic risk to 'uncertain' and delays next frontier pretraining over internal Model 7",
+          "date": "2026-12-10",
+          "domain": "AI",
+          "summary": "On December 10, 2026, Anthropic published two off-cycle updates to its August 2026 Responsible Scaling Policy Risk Report driven by capability gains in its newest internal system, Model 7. Anthropic raised its assessment of catastrophic risk from automated AI R&D from 'low' to 'uncertain'—noting that models have begun producing some production-ready improvements end-to-end and that no frontier lab currently has security able to stop top threat actors from stealing weights—while reporting that alignment risk remains 'low' but has increased due to reduced evaluation confidence. In response, Anthropic delayed pretraining of its next frontier model until at least January, required restricted compute clusters for model-weight security, and began testing a 14-day waiting period before deploying new frontier models for internal capabilities research.",
+          "significance": 6,
+          "significance_note": "Directly matches the S6 signal anchor (a frontier lab formally changing its risk assessment): Anthropic formally elevated its Automated AI R&D catastrophic risk tier from low to uncertain and delayed frontier pretraining under its RSP.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic: Updating the alignment and AI R&D risk assessments from our August Risk Report",
+              "url": "https://www.anthropic.com/news/risk-report-updates",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Anthropic AI R&D Risk Update (December 2026 PDF)",
+              "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Anthropic Alignment Risk Update (December 2026 PDF)",
+              "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+              "status": 200
+            }
+          ],
+          "why": "This is the first time Anthropic has formally moved catastrophic risk from automated AI R&D out of the 'low' band into 'uncertain' and coupled that disclosure with an operational pretraining delay on its next frontier model. Caveats include that the assessment is self-reported on an unreleased internal model without external audit, Anthropic explicitly states it has not yet reached full autonomous AI R&D or observed an alignment incident, and smaller-scale R&D and post-training continue during the pretraining pause."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-07-nasa-nancy-grace-roman-first-images",
+          "kind": "milestone",
+          "title": "NASA releases first images from the Nancy Grace Roman Space Telescope",
+          "date": "2026-12-07",
+          "domain": "Space",
+          "summary": "On December 7, 2026, NASA unveiled the first seven views from the Nancy Grace Roman Space Telescope at the American Geophysical Union Annual Meeting in San Francisco, following its August 30, 2026 launch. The release features wide-field, high-resolution infrared panoramas—including a >10-billion-pixel view, a Carina Nebula mosaic assembled in 9 hours that would have taken previous telescopes over a month, the Large Magellanic Cloud core, Fornax A, and galaxy cluster Abell 3128—alongside technology-demonstration data for its exoplanet-imaging coronagraph. The milestone confirms operational readiness of NASA's next flagship astrophysics observatory to survey dark energy, dark matter, and exoplanets at unprecedented scale.",
+          "significance": 6,
+          "significance_note": "Directly matches the S6 milestone anchor (a flagship observatory's first light (JWST, Roman)): Roman's first public science-grade images mark the operational start of NASA's flagship wide-field infrared space telescope.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NASA Release 26-101: NASA Releases First Images From Nancy Grace Roman Space Telescope",
+              "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "STScI: Roman First Images Zoomable Gallery",
+              "url": "https://www.stsci.edu/roman/news-and-events/roman-first-images",
+              "status": 200
+            }
+          ],
+          "why": "Roman combines Hubble-class sharpness with a vastly wider infrared field of view, enabling cosmic surveys hundreds of times faster than prior space telescopes to constrain dark energy, map dark matter, and detect thousands of exoplanets while testing active starlight suppression for future habitable-world observatories. The main caveat is that these commissioning and early-release images are an operational milestone rather than completed dark-energy or coronagraph science results, which will require years of core community surveys."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-10-deepmind-alphafold-kinome-release",
+          "kind": "release",
+          "title": "Google DeepMind and EMBL-EBI release AlphaFold Kinome with over 150 million kinase-signaling predictions",
+          "date": "2026-12-10",
+          "domain": "Biology",
+          "summary": "On December 10, 2026, Google DeepMind and EMBL-EBI released AlphaFold Kinome, an AlphaFold 3-based structural biology model and open dataset mapping over 150 million kinase-phosphorylation interactions across humans and five model organisms in the AlphaFold Database. By jointly modeling kinases, full-length target proteins, and chemical cofactors in 3D space, the model addresses a longstanding gap where the regulating kinase is unknown for over 95% of catalogued protein phosphorylation sites. Evaluated on unseen human phosphosites across all 372 active human serine/threonine kinases, AlphaFold Kinome placed a known kinase in the top 12 predictions on average versus top 33 for wet-lab peptide screens, cutting experimental candidate shortlists by nearly two-thirds.",
+          "significance": 6,
+          "significance_note": "Directly matches the S6 release anchor (a major tool or dataset for one field (AlphaFold DB, Gaia DR4)): an open, multi-species >150M-prediction structural map of cellular kinase signaling released via EMBL-EBI.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google DeepMind: AlphaFold Kinome: Mapping the internal wiring of the cell",
+              "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Preprint: Structure-based prediction of kinase signalling across evolution (PDF)",
+              "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+              "status": 200
+            }
+          ],
+          "why": "AlphaFold Kinome extends structure-based AI beyond static protein shapes into transient cellular signaling networks that govern growth, DNA repair, and cancer pathways, immediately providing an open resource for biologists worldwide. The main caveats are that the accompanying paper is a preprint not yet peer-reviewed, prediction reliability varies substantially across sites (requiring trust-tier filtering), and computational kinase rankings still need wet-lab confirmation in living cells."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-09-copernicus-november-2026-first-month-above-2c",
+          "kind": "discovery",
+          "title": "Copernicus reports November 2026 is the first calendar month on record to exceed 2°C above pre-industrial levels",
+          "date": "2026-12-09",
+          "domain": "Climate",
+          "summary": "On December 9, 2026, the European Union's Copernicus Climate Change Service (C3S/ECMWF) reported from ERA5 reanalysis data that November 2026 averaged 2.05°C above the 1850–1900 pre-industrial November baseline, becoming the first calendar month on record to breach the 2°C threshold. Daily global surface air temperatures reached or exceeded 2°C on 15 days during the month, including 12 consecutive days from November 19 to 30, capping the warmest boreal autumn on record. The record coincided with an all-time monthly sea surface temperature anomaly (+0.77°C above 1991–2020, 20.92°C average), an ERA5-record Niño 3.4 anomaly of +3.30°C, and an unusual disruption of the Arctic polar vortex.",
+          "significance": 5,
+          "significance_note": "Exceeds S4 (a strong subfield result) as the first recorded calendar month past the symbolic 2°C Paris Agreement warming threshold, but stays below S6 because a single El Niño-amplified month does not constitute a multi-decade climate crossing.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Copernicus Climate Change Service (C3S): November 2026 is the first month on record to exceed 2°C above pre-industrial levels",
+              "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+              "status": 200
+            }
+          ],
+          "why": "Breaching 2°C across an entire calendar month for the first time in the observational record underscores how rapidly anthropogenic background warming is raising the ceiling of extreme climate anomalies when paired with internal variability. The key caveat is that a single-month ERA5 anomaly heavily amplified by an unprecedented El Niño (+3.30°C in Niño 3.4) and polar vortex disruption does not mean the long-term Paris Agreement 2°C multi-decade threshold has been permanently crossed."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-11-energy-singularity-hh70-19835s-tokamak-record",
+          "kind": "capability",
+          "title": "Energy Singularity's HH70 all-HTS tokamak sets 19,835-second world record for longest steady-state plasma discharge",
+          "date": "2026-12-11",
+          "domain": "Energy",
+          "summary": "On December 11, 2026, Shanghai-based commercial fusion developer Energy Singularity announced that its all-high-temperature-superconducting (all-HTS) tokamak HH70 sustained a steady-state plasma discharge for 19,835 seconds (about 5.5 hours) in its 10,699th experiment. The run achieved 18.7 kA plasma current and 1.422 GJ of energy turnover using an AI-based real-time diagnostic and control system, surpassing the 23-year world record of 18,974 seconds (~15 kA, 0.11 GJ) set in 2003 by Japan's TRIAM-1M. It is also the first time the world record for tokamak plasma duration has been held by a privately built commercial fusion device.",
+          "significance": 5,
+          "significance_note": "Exceeds S4 (a strong subfield capability) by breaking a 23-year global tokamak duration record with ~13x higher energy turnover on a private all-HTS magnet machine, but stays below S6 because plasma temperatures (~10M °C in prior runs) and currents remain far below burning-plasma fusion conditions.",
+          "verification": "claim",
+          "readiness": "prototype",
+          "ai_role": "tool",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Energy Singularity: HH70 Sets New World Record for Longest Tokamak Discharge",
+              "url": "https://energysingularity.cn/en/news/index.php/2026/12/11/hh70-sets-new-world-record-for-longest-tokamak-discharge/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Xinhua: China's commercial 'artificial sun' sets new world record",
+              "url": "https://english.news.cn/20261212/7450d8f990ea44b78e45c79c8464b478/c.html",
+              "status": 200
+            }
+          ],
+          "why": "Sustaining a magnetically confined plasma for 5.5 hours with all-HTS magnets demonstrates long-duration thermal management, impurity control, and magnet stability needed for steady-state compact tokamaks, marking a milestone for private fusion hardware. Major caveats are that the result is a company announcement not yet independently audited or peer-reviewed, and HH70 operates at modest plasma current (18.7 kA) and temperatures far below the >100 million °C high-density burning-plasma regime required for net energy gain."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-07-cern-atlas-higgs-dimuon-4-3-sigma",
+          "kind": "discovery",
+          "title": "CERN ATLAS finds 4.3-sigma evidence for rare Higgs boson decay into two muons",
+          "date": "2026-12-07",
+          "domain": "Physics",
+          "summary": "On December 7, 2026, the ATLAS Collaboration at CERN posted a preprint (arXiv:2612.11444) combining the full LHC Run 2 (140 fb^-1) and Run 3 (307 fb^-1) proton-proton collision datasets to report its most precise measurement of the rare Higgs boson decay to two muons (H -> mu+ mu-). ATLAS observed an excess over background with a significance of 4.3 standard deviations (3.0 sigma expected in the Standard Model) and a measured signal strength of mu = 1.45 +/- 0.33 (stat.) +0.15/-0.12 (syst.). This is the strongest single-experiment evidence yet directly testing the Higgs field's Yukawa coupling to a second-generation fermion.",
+          "significance": 5,
+          "significance_note": "Exceeds S4 (a strong subfield result) as the strongest single-experiment probe of second-generation fermion mass generation at 4.3 sigma across full LHC Run 2+3 data, but stays below S6 because it remains shy of the 5-sigma particle-physics discovery threshold and extends prior 3.4-sigma evidence.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "arXiv:2612.11444 — Measurement of the H -> mu+ mu- decay in pp collisions with the ATLAS detector",
+              "url": "https://arxiv.org/abs/2612.11444",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "ATLAS Physics Briefing: ATLAS finds strongest evidence yet for Higgs decay to second-generation particles",
+              "url": "https://atlas.cern/Updates/Briefing/Higgs-dimuon-Run3",
+              "status": 200
+            }
+          ],
+          "why": "While Higgs couplings to heavy third-generation fermions are well established, measuring the ultra-rare dimuon decay directly tests whether the Standard Model mass mechanism governs lighter second-generation matter particles as predicted. Caveats are that 4.3 sigma falls short of the 5-sigma gold standard for discovery, the paper is a preprint submitted to ROPP awaiting peer review, and the central signal strength (1.45) still carries substantial statistical uncertainty consistent with the Standard Model value of 1.0."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-10-swiss-re-waymo-220m-miles-safety-study",
+          "kind": "capability",
+          "title": "Swiss Re actuarial study across 220.7 million Waymo rider-only miles finds 95.2% fewer bodily injury claims",
+          "date": "2026-12-10",
+          "domain": "Robotics",
+          "summary": "On December 10, 2026, reinsurer Swiss Re published its third and largest independent actuarial safety study of the Waymo Driver, auditing third-party auto liability claims across 220.7 million fully autonomous rider-only miles in Atlanta, Austin, Los Angeles, Phoenix, and the San Francisco Bay Area through March 2026. Compared against Swiss Re's >300-billion-mile human insurance benchmark in the same zip codes, Waymo recorded 95.2% (20.8x) fewer bodily injury liability claims and 93.7% (15.9x) fewer property damage liability claims, improving on Swiss Re's 2024 25.3-million-mile study as operations scaled more than eightfold. Swiss Re reported that the reduction remained above 90% even against model-year 2020+ ADAS-equipped cars and the lowest-risk age 35–65 human driver demographic.",
+          "significance": 5,
+          "significance_note": "Exceeds S4 (a strong subfield capability) by providing independent actuarial evidence at >220M commercial miles that autonomous vehicles outperform even modern ADAS cars and lowest-risk human drivers by >90%, but stays below S6 because deployment remains geographically constrained to five U.S. metro areas.",
+          "verification": "replicated",
+          "readiness": "adopted-niche",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Swiss Re: 220 million autonomous miles: What insurance claims data shows about Waymo's safety",
+              "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+              "status": 200
+            },
+            {
+              "kind": "post",
+              "label": "Waymo Blog: Over 220 Million Miles Later: New Swiss Re Study Shows Waymo's Safety Advantage Sharpened at Commercial Scale",
+              "url": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+              "status": 200
+            }
+          ],
+          "why": "Independent reinsurer claims data spanning 220.7 million driverless miles provides the largest empirical safety validation of commercial autonomous driving to date, showing the safety margin actually widened as operations scaled over eightfold. Caveats include that Waymo's operating domains remain limited to five mostly mild-weather U.S. metropolitan areas, third-party liability claims measure at-fault external harm rather than single-vehicle or unreported minor incidents, and the study was conducted in partnership with Waymo."
+        }
+      ]
+    }
+  }
+}

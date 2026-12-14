@@ -67,8 +67,9 @@
         <option value="n">Count</option><option value="sig">Significance</option><option value="ai">AI-led share</option></select></label></div>
   </section>
 
-  <section class="card dom-card" id="domCard" aria-label="By domain, same window and scale as the chart above; change is the window's second half against its first. Tap a domain to filter by it.">
+  <section class="card dom-card" id="domCard" aria-label="By domain, same window and scale as the chart above; change compares equal numbers of days at each end. Tap a domain to filter by it.">
     <div class="doms" id="doms"></div>
+    <div id="compareNote" class="dim"></div>
   </section>
 
   <section class="latest">
@@ -96,7 +97,7 @@
 </footer>
 
 <script type="module">
-import { parse, matches, foundBy, AI_LED, BREAKTHROUGH } from "./query.js";
+import { parse, matches, foundBy, AI_LED, BREAKTHROUGH, rollingStart, comparisonRange, domainChange } from "./query.js";
 
 const PHONE = matchMedia("(max-width: 760px)"), DAY = 864e5;
 import { docText, storyVectors, queryVector, dot } from "./search.js";
@@ -222,9 +223,9 @@ function clampWin(w) {
   const days = Math.round(Math.min(Math.max(w.days, 7), most));
   return { ...w, days, end: Math.min(hi, Math.max(lo + days * DAY, Math.round(w.end / DAY) * DAY)) };
 }
-function defaultWin() {  // the time filter's span, or everything logged (capped), never under 4 weeks
+function defaultWin() {  // the time filter's span, or everything logged (capped), at least a week
   const { lo, hi } = bounds(), cap = (PHONE.matches ? 20 : 52) * 7;
-  return clampWin({ end: hi, days: state.t ? Math.max(+state.t, 28) : Math.min(cap, (hi - lo) / DAY), t: state.t });
+  return clampWin({ end: hi, days: state.t ? +state.t : Math.min(cap, (hi - lo) / DAY), t: state.t });
 }
 function selRange() {  // [from, to) in ms, or null
   const [a, b = a] = (state.at || "").split("..");
@@ -250,7 +251,7 @@ const periodLabel = (from, to) => {  // to is exclusive
   if (UNIT.month.start(from) === from && UNIT.month.next(from) === to) return fmtMonth(from, true);
   return `${a} – ${b}`;
 };
-const statLine = (x) => `${x.n} ${x.n === 1 ? "story" : "stories"}${x.n ? ` · ${x.led} AI-led · avg S${(x.sig / x.n).toFixed(1)}` : ""}`;
+const statLine = (x) => `${x.n} ${x.n === 1 ? "story" : "stories"}${x.n ? ` · ${x.led} AI-led (${Math.round(x.led*100/x.n)}%) · ${x.unknown} unknown (${Math.round(x.unknown*100/x.n)}%) · avg S${(x.sig / x.n).toFixed(1)}` : ""}`;
 
 function renderCharts(list, f, domList) { chartData = { list, f, domList }; drawCharts(); }
 function drawCharts() {
@@ -273,7 +274,12 @@ function drawCharts() {
     : `<span><i style="background:var(--accent)"></i>AI-led</span><span><i style="background:var(--other)"></i>Other or unknown</span>`;
 
   // Bars: also gives the y scale the domain cards share.
-  const d = tally(list, slots, unit), doms = domTally(domList, slots, unit);
+  const range = comparisonRange(start, win.end, f);
+  const doms = domTally(domList, slots, unit, range);
+  const d = tally(list, slots, unit);
+  $("compareNote").textContent = range.days
+    ? `Change · ${periodLabel(range.lastStart,range.to)} vs ${periodLabel(range.from,range.firstEnd)} · ${range.days}d each`
+    : "Change needs at least two dates.";
   const ymax = Math.max(1, ...d.map((x) => x.n), ...doms.flatMap((x) => x.v.map((y) => y.n)));
   chartData.d = d;
   if (grid) {
@@ -295,27 +301,27 @@ function drawCharts() {
   $("axis").innerHTML = ticks.map((s, k) => `<span>${long ? fmtMonth(s.t, k === 0) : fmtDay(iso(s.t))}</span>`).join("")
     + `<span>${atNow ? (grid || unit === "day" ? "Today" : `This ${unit}`) : fmtDay(iso(win.end - DAY))}</span>`;
   $("plot").setAttribute("aria-label", `${$("chartTitle").textContent}, ${periodLabel(start, win.end)}. Arrow keys move the selection or pan; plus and minus zoom; 0 fits.`);
-  renderDoms(doms, slots, ymax, inSel);
+  renderDoms(doms, slots, ymax, inSel, range);
   showHover();
 }
 
-// Domain cards share the window, buckets and y scale; "change" compares the window's second half to its first.
-// They double as the domain filter, so they're drawn from every filter except domain.
-function domTally(list, slots, unit) {
-  const sel = picked("domain"), half = Math.floor(slots.length / 2);
-  return [...new Set(all.map((e) => e.domain))].map((dom) => {
-    const v = tally(list, slots, unit, (e) => e.domain === dom), sum = (a) => a.reduce((x, y) => x + y.n, 0);
-    const a = sum(v.slice(0, half)), b = sum(v.slice(half));
-    return { dom, v, a, b, ch: a ? Math.round(((b - a) / a) * 100) : null };
-  }).filter((x) => x.a + x.b || sel.has(x.dom.toLowerCase())).sort((p, q) => (q.ch ?? Infinity) - (p.ch ?? Infinity) || q.b - p.b);
+// Keep the middle day in the sparkline, but omit it from odd-length comparisons.
+function domTally(list, slots, unit, range) {
+  const sel = picked("domain");
+  return [...new Set(all.map(e => e.domain))].map(dom => {
+    const entries = list.filter(e => e.domain === dom);
+    const v = tally(entries, slots, unit);
+    return {dom, v, ...domainChange(entries, range)};
+  }).filter(x => x.v.some(y => y.n) || sel.has(x.dom.toLowerCase()))
+    .sort((p,q) => (q.ch ?? (q.b ? Infinity : -Infinity)) - (p.ch ?? (p.b ? Infinity : -Infinity)) || q.b-p.b);
 }
-function renderDoms(doms, slots, ymax, inSel) {
-  const sel = picked("domain"), half = Math.floor(slots.length / 2), H = PHONE.matches ? 32 : 40;
+function renderDoms(doms, slots, ymax, inSel, range) {
+  const sel = picked("domain"), H = PHONE.matches ? 32 : 40;
   const gap = slots.length > 40 ? 0 : 1;
   $("doms").innerHTML = doms.map((x, r) => {
     const hot = r < 2 && x.b > 0, label = x.ch === null ? (x.b ? "new" : "—") : `${x.ch >= 0 ? "+" : ""}${x.ch}%`, key = x.dom.toLowerCase();
     return `<button data-dom="${esc(key)}" class="${sel.has(key) ? "on" : sel.size ? "off" : ""}" aria-pressed="${sel.has(key)}"><div class="h"><span>${esc(key)}</span><span style="${hot ? "color:var(--accent)" : ""}">${label}</span></div>
-      <div class="spark" style="height:${H}px;gap:${gap}px">${x.v.map((y, k) => `<span data-i="${k}" class="${inSel(slots[k]) ? "sel" : ""}"><i style="height:${y.n ? Math.max(2, Math.round((y.n / ymax) * H)) : 1}px;background:${!y.n ? "var(--faint)" : k >= half ? (hot ? "var(--accent)" : "var(--ink)") : "var(--other)"}"></i></span>`).join("")}</div></button>`;
+      <div class="spark" style="height:${H}px;gap:${gap}px">${x.v.map((y, k) => `<span data-i="${k}" class="${inSel(slots[k]) ? "sel" : ""}"><i style="height:${y.n ? Math.max(2, Math.round((y.n / ymax) * H)) : 1}px;background:${!y.n ? "var(--faint)" : slots[k].t >= range.lastStart ? (hot ? "var(--accent)" : "var(--ink)") : "var(--other)"}"></i></span>`).join("")}</div></button>`;
   }).join("");
   $("domCard").hidden = !doms.length;
 }
@@ -324,7 +330,7 @@ function renderDoms(doms, slots, ymax, inSel) {
 // tapping or clicking pins the same card to the selected period, with a ✕ and domain chips that filter.
 function tipHTML(from, to, pinned) {
   const inside = chartData.list.filter((e) => { const t = Date.parse(e.date); return t >= from && t < to; });
-  const x = inside.reduce((a, e) => ({ n: a.n + 1, led: a.led + AI_LED.has(e.ai_role), sig: a.sig + (e.significance || 0) }), { n: 0, led: 0, sig: 0 });
+  const x = inside.reduce((a, e) => ({ n: a.n + 1, led: a.led + AI_LED.has(e.ai_role), unknown: a.unknown + (e.ai_role === "unknown"), sig: a.sig + (e.significance || 0) }), { n: 0, led: 0, unknown: 0, sig: 0 });
   const by = Object.entries(inside.reduce((a, e) => ({ ...a, [e.domain]: (a[e.domain] || 0) + 1 }), {})).sort((p, q) => q[1] - p[1]);
   return `<div class="h"><b>${esc(periodLabel(from, to))}</b>${pinned ? `<button class="clear" data-clearsel aria-label="Clear the selection">✕</button>` : ""}</div>
     <div class="dim">${statLine(x)}</div>
@@ -535,7 +541,7 @@ async function render() {
   state.q = $("q").value.trim();
   writeHash();
   // Controls first, then anything typed (typed keys win), e.g. control S6+ but typed "s:8".
-  const after = state.t && new Date(Date.now() - state.t * DAY).toISOString().slice(0, 10);
+  const after = state.t && rollingStart(+state.t);
   const fAll = { ...Object.fromEntries(["kind", "domain", "v", "ai", "by"].map((k) => [k, state[k]]).filter(([, v]) => v)),
               ...(+state.sig && { sig: +state.sig }), ...(after && { after }),
               ...Object.fromEntries(Object.entries(parse(state.q)).filter(([, v]) => v !== "")) };

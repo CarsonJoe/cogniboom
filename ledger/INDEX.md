@@ -7,14 +7,18 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/ai/2026-12-11-california-eo-n-16-26-ai-safety | 2026-12-11 | signal | S6 | documented | - | California executive order prepares caps on AI recursive self-improvement, emergency model shutdowns and a fast exit from weak encryption
   → builds on 2026-12-02-ai-classical-cryptography-weaknesses-pqc
 - ledger/ai/2026-12-11-openai-gpt-6-3-astra | 2026-12-11 | release | S4 | documented | available | OpenAI releases GPT-6.3 Astra, with a day-long "persistent mode" and native audio and video input
+- ledger/climate/2026-12-11-antarctic-ice-shelf-tipping-thresholds | 2026-12-11 | discovery | S4 | reviewed | research | Earth system model puts melt tipping points for the Ross and Filchner–Ronne ice shelves at about 4.1°C and 5.5°C of warming
 - ledger/medicine/2026-12-11-fda-kindosys-pdc-deficiency | 2026-12-11 | release | S4 | reviewed | available | FDA approves Kindosys (sodium dichloroacetate), the first treatment for pyruvate dehydrogenase complex deficiency
 - ledger/ai/2026-12-10-anthropic-risk-report-update-ai-rnd | 2026-12-10 | signal | S6 | claim | - | Anthropic: internal "Model 7" pushes automated AI R&D risk from "low" to "uncertain"
 - ledger/biology/2026-12-10-alphafold-kinome-cell-signaling | 2026-12-10 | release | S6 | documented | available | Google DeepMind and EMBL-EBI release AlphaFold Kinome, mapping over 150 million kinase signaling links
 - ledger/medicine/2026-12-10-fda-teclistamab-earlier-line-myeloma | 2026-12-10 | release | S4 | reviewed | available | FDA approves teclistamab monotherapy for earlier-line multiple myeloma after MajesTEC-9
+- ledger/robotics/2026-12-10-swiss-re-waymo-220m-mile-safety-study | 2026-12-10 | capability | S4 | corroborated | adopted-niche | Swiss Re finds 95% fewer injury claims across 220.7 million Waymo driverless miles
 - ledger/chemistry/2026-12-09-iceberg-ms-structure-elucidation | 2026-12-09 | capability | S4 | reviewed | prototype | MIT's ICEBERG model simulates mass-spec fragmentation to identify unknown molecules
 - ledger/climate/2026-12-09-amoc-weakening-europe-still-warms | 2026-12-09 | discovery | S4 | reviewed | research | AMOC weakening is unlikely to cool most of Europe below pre-industrial temperatures as warming continues
 - ledger/climate/2026-12-09-copernicus-november-2026-above-2c | 2026-12-09 | discovery | S4 | documented | research | Copernicus: November 2026 is the first month on record above 2°C over pre-industrial
 - ledger/space/2026-12-09-bepicolombo-mio-mpo-separation | 2026-12-09 | milestone | S4 | corroborated | - | BepiColombo's two orbiters separate at Mercury
+- ledger/ai/2026-12-08-anthropic-cryptanalysis-usage-policy | 2026-12-08 | signal | S5 | documented | - | Anthropic bars Claude from developing new attacks on widely used cryptography
+  → builds on 2026-12-02-ai-classical-cryptography-weaknesses-pqc
 - ledger/ai/2026-12-08-openai-update-aware-reasoning | 2026-12-08 | signal | S4 | claim | - | OpenAI reports an internal model reasoning about how its RL training would shape future models
 - ledger/climate/2026-12-08-arctic-report-card-2026 | 2026-12-08 | discovery | S4 | reviewed | research | Arctic Report Card 2026: record-low sea ice maximum again and the first highly corrosive ocean basin
 - ledger/energy/2026-12-08-energy-singularity-hh70-11339-second-plasma | 2026-12-08 | capability | S4 | claim | prototype | Energy Singularity's HH70 tokamak holds steady-state plasma for hours, reaching a 19,835-second tokamak record
@@ -33,6 +37,7 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/physics/2026-12-03-toba-petroseismic-magma-volume | 2026-12-03 | discovery | S4 | reviewed | research | Petroseismic imaging puts about 270 km³ of magma beneath Toba
 - ledger/ai/2026-12-02-ai-classical-cryptography-weaknesses-pqc | 2026-12-02 | capability | S10 | corroborated | research | Anthropic and OpenAI disclose AI-found weaknesses in classical cryptography as NSA, CISA and major tech firms accelerate post-quantum shift
   ← led to 2026-12-11-california-eo-n-16-26-ai-safety
+  ← led to 2026-12-08-anthropic-cryptanalysis-usage-policy
 - ledger/math/2026-12-02-claude-invariant-subspace-problem-hilbert | 2026-12-02 | discovery | S8 | replicated | research | Claude constructs a counterexample to the invariant subspace problem on Hilbert space, with a Lean proof
 - ledger/physics/2026-12-02-rarefaction-shock-waves-dense-vapour | 2026-12-02 | discovery | S4 | reviewed | research | TU Delft generates and measures rarefaction shock waves, predicted more than 80 years ago
 - ledger/space/2026-12-02-bennu-abiotic-phosphoesters | 2026-12-02 | discovery | S4 | reviewed | research | Bennu samples hold phosphoesters, the first found in extraterrestrial material

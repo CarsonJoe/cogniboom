@@ -94,9 +94,8 @@ Replies: open `https://opi-desktop.tail64afee.ts.net:8443` in Safari to see the 
 
 ## Notes
 
-- The agent can read, write, browse and run `git`, but has no general shell. That narrows what a hostile web page
-  could trick it into, but it isn't a hard sandbox (git options can run commands). For real isolation, run the service
-  as a dedicated user that only owns this repo. To let it run builds or scripts, add `Bash` to `AGENT` in `server.py`.
+- Claude is the default editor. See the engine-specific command lines in `server.py` for permitted tools,
+  including local builds, audit reports and duplicate checks. Run the service as a dedicated user.
 - Messages are saved to `.inbox/` before running, resume after a restart, and keep their replies in `.inbox/done/`.
 - Bulk import: `for u in $(cat urls.txt); do curl -s --data "$u" localhost:8787; done`
 

@@ -175,10 +175,10 @@ When the owner sends a link:
   from every filter except domain. Sort sits on the "Latest" line. Default: S6+, all time, all kinds. "Breakthroughs" = discoveries + capabilities.
 - 2026-12-11: the charts are interactive. One time window drives the main chart and the domain cards (same buckets,
   same y scale, so a domain bar is its share of the main bar). Drag/swipe pans, ctrl-scroll or pinch zooms (no zoom buttons); buckets
-  go day → week → month with zoom. Default window fits the logged data. Clicking a bar or day selects that period
+  go day → week → month with zoom. All-time view initially shows up to 20 weeks on phones or 52 weeks on larger screens. Clicking a bar or day selects that period
   (`at` in the hash, shift-click extends) and narrows the list only, never the charts. Chart details are one
   floating card over the chart (never moves the page): hover shows it, tap/click pins it to the selection.
-- The chart toggles Bars (AI-led vs other; one bar per day when each would be ≥6px wide, else per week) and Grid (daily heatmap). The grid shows one value at a time,
+- The chart toggles Bars (AI-led vs other; day, week or month based on available width) and Grid (daily heatmap). The grid shows one value at a time,
   picked in a dropdown (count, avg significance, AI-led share), on a single ramp: ink, or the accent for AI.
   Mixing values into one colour (HSL) was tried and was unreadable.
 - 2026-12-10: site design is "Q · Graphite" (the owner's mockup): light, Inter + JetBrains Mono + VT323, one accent
@@ -203,3 +203,7 @@ When the owner sends a link:
   Keep search.js in sync with the model revision and document format. See README for installation.
   Story tree suggestions and candidate matches are exploratory only. Never turn similarity alone
   into a ledger link, duplicate decision, score or counted feed overlap.
+
+- 2026-12-13: rolling site filters include today UTC and N−1 previous dates. Domain changes
+  compare equal day counts, omitting an odd middle date. The daily scout still spans both
+  endpoints seven days apart. Audit ranks must be consecutive from 1, with at most ten per scout.

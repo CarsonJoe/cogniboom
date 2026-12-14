@@ -3,7 +3,7 @@
 ## Feed panel v1
 
 The user timer polls two NASA feeds, Nature, Nature Communications and OpenAI every 15 minutes.
-Five endpoints represent four publishers. No model, publication, notification or scout input.
+Five endpoints represent four publishers. The ranking uses no model. A separate post-merge similarity check uses MiniLM. Neither sends notifications or supplies scout input.
 Run `python3 experiments/feeds.py report` for the latest 30 comparisons.
 The local database and prospective daily results live in ignored .experiments/. Back these up with the machine.
 Inspect errors in the polls table. A missing feed can lower overlap even when the ranking works.
@@ -16,7 +16,7 @@ To install on a fresh clone at ~/cogniboom, from the repository root run
 Stop with `systemctl --user disable --now cogniboom-feeds.timer`. The collector requires curl and Python 3.10+.
 
 For each run, use distinct feed URLs with publisher dates in the same inclusive date range.
-Rank by distinct matches to the fixed title vocabulary in feeds.py, then publication timestamp and identity.
+Rank by distinct matches to the fixed title vocabulary in feeds.py, then the stored publisher date string and identity, all descending. Date strings may have different precision and time zones.
 Use the first ten. Do not tune this rule on test results. Publisher dates can differ from first disclosure.
 Match any candidate citation by normalized URL or Nature DOI. Separate coverage from selection.
 
