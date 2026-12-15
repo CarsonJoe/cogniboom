@@ -936,22 +936,34 @@
    {
     "kind": "primary",
     "label": "arXiv:2612.15100, Constant-Time Dynamic Dictionaries Need Randomness",
-    "url": "https://arxiv.org/abs/2612.15100"
+    "url": "https://arxiv.org/abs/2612.15100",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/01-arxiv-2612-15100-constant-time-dynamic-d.txt"
    },
    {
     "kind": "paper",
     "label": "arXiv:2612.15100 full text (HTML)",
-    "url": "https://arxiv.org/html/2612.15100v1"
+    "url": "https://arxiv.org/html/2612.15100v1",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/02-arxiv-2612-15100-full-text-html.txt"
    },
    {
     "kind": "code",
     "label": "Lean 4 formalization README (arXiv ancillary files)",
-    "url": "https://arxiv.org/src/2612.15100v1/anc/README.md"
+    "url": "https://arxiv.org/src/2612.15100v1/anc/README.md",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/03-lean-4-formalization-readme-arxiv-ancill.txt"
    },
    {
     "kind": "post",
     "label": "Google Research on X (the owner's lead)",
-    "url": "https://x.com/GoogleResearch/status/2132923152879759738"
+    "url": "https://x.com/GoogleResearch/status/2132923152879759738",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/04-google-research-on-x-the-owner-s-lead.txt"
    }
   ],
   "logged": "2026-12-15",
