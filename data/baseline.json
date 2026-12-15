@@ -724,5 +724,20 @@
   ],
   "lag_days": 0,
   "legacy": false
+ },
+ "2026-12-09-dynamic-dictionaries-need-randomness": {
+  "date": "2026-12-09",
+  "logged": "2026-12-15",
+  "domain": "Computing",
+  "kind": "discovery",
+  "significance": 7,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "owner"
+  ],
+  "lag_days": 6,
+  "legacy": false
  }
 }

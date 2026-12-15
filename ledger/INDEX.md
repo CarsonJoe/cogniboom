@@ -22,6 +22,7 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/chemistry/2026-12-09-iceberg-ms-structure-elucidation | 2026-12-09 | capability | S4 | reviewed | prototype | MIT's ICEBERG model simulates mass-spec fragmentation to identify unknown molecules
 - ledger/climate/2026-12-09-amoc-weakening-europe-still-warms | 2026-12-09 | discovery | S4 | reviewed | research | AMOC weakening is unlikely to cool most of Europe below pre-industrial temperatures as warming continues
 - ledger/climate/2026-12-09-copernicus-november-2026-above-2c | 2026-12-09 | discovery | S4 | documented | research | Copernicus: November 2026 is the first month on record above 2°C over pre-industrial
+- ledger/computing/2026-12-09-dynamic-dictionaries-need-randomness | 2026-12-09 | discovery | S7 | documented | research | Proof that constant-time hash tables need randomness: no deterministic linear-space dictionary has O(1) inserts and lookups
 - ledger/materials/2026-12-09-ion-cloud-nanofibers-boost-neurons | 2026-12-09 | discovery | S4 | reviewed | research | Supramolecular nanofibers wrapped in dense ion clouds boost neuron growth and signaling without growth factors
 - ledger/space/2026-12-09-bepicolombo-mio-mpo-separation | 2026-12-09 | milestone | S4 | corroborated | - | BepiColombo's two orbiters separate at Mercury
 - ledger/ai/2026-12-08-anthropic-cryptanalysis-usage-policy | 2026-12-08 | signal | S5 | documented | - | Anthropic bars Claude from developing new attacks on widely used cryptography
