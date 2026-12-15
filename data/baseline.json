@@ -664,5 +664,20 @@
   ],
   "lag_days": 5,
   "legacy": false
+ },
+ "2026-12-14-openai-skydive-realtime-computer-use": {
+  "date": "2026-12-14",
+  "logged": "2026-12-14",
+  "domain": "AI",
+  "kind": "release",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "owner"
+  ],
+  "lag_days": 0,
+  "legacy": false
  }
 }

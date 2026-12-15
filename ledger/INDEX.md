@@ -4,6 +4,7 @@ One line per story: path | date | kind | significance | verification | readiness
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
 - ledger/ai/2026-12-14-openai-no-full-recursive-self-improvement | 2026-12-14 | signal | S4 | documented | - | OpenAI says it is not pursuing full recursive self-improvement and will keep humans approving AI-proposed research
+- ledger/ai/2026-12-14-openai-skydive-realtime-computer-use | 2026-12-14 | release | S4 | documented | available | OpenAI releases Skydive, real-time voice-driven computer use in ChatGPT for Mac
 - ledger/math/2026-12-12-openai-schanuel-conjecture-transcendence | 2026-12-12 | discovery | S8 | documented | research | OpenAI model claims proofs of Schanuel's conjecture, Mumford–Tate for abelian varieties and the independence of odd zeta values
 - ledger/ai/2026-12-11-california-eo-n-16-26-ai-safety | 2026-12-11 | signal | S6 | documented | - | California executive order prepares caps on AI recursive self-improvement, emergency model shutdowns and a fast exit from weak encryption
   → builds on 2026-12-02-ai-classical-cryptography-weaknesses-pqc

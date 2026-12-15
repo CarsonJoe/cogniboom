@@ -36,6 +36,64 @@
   "path": "ledger/ai/2026-12-14-openai-no-full-recursive-self-improvement"
  },
  {
+  "id": "2026-12-14-openai-skydive-realtime-computer-use",
+  "kind": "release",
+  "title": "OpenAI releases Skydive, real-time voice-driven computer use in ChatGPT for Mac",
+  "date": "2026-12-14",
+  "domain": "AI",
+  "summary": "OpenAI released Skydive in the ChatGPT desktop app for macOS: the user speaks or types and the model operates the computer, watching a live video stream of the desktop and taking voice as audio tokens instead of a screenshot loop. Its system card says it runs on GPT-6.1 Terra; OpenAI reports it sees and clicks 17x faster (26x on the Fastest tier) than the same model in ChatGPT's existing computer use, and finishes OSWorld 2.1 tasks in about 2 minutes instead of 11 at similar accuracy. It is rolling out to Pro users outside the EEA, UK and Switzerland and to Business Premium users globally, within existing ChatGPT and Codex usage limits.",
+  "significance": 4,
+  "significance_note": "a notable product update: computer use moved from a screenshot loop to live video and voice at ~5-17x speed; agentic computer use already existed, so below a major tool for a field (S6)",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "owner"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI: Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "kind": "data",
+    "label": "OpenAI Deployment Safety: GPT-6.1 Terra system card, Skydive appendix",
+    "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+   },
+   {
+    "kind": "data",
+    "label": "OpenAI Help Center: Using Skydive on your Mac",
+    "url": "https://help.openai.com/articles/20001745"
+   },
+   {
+    "kind": "post",
+    "label": "@OpenAI on X: Skydive announcement",
+    "url": "https://x.com/OpenAI/status/2132557293476823050"
+   },
+   {
+    "kind": "news",
+    "label": "TechCrunch: OpenAI's Skydive offers high-speed voice-controlled computer use",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   },
+   {
+    "kind": "news",
+    "label": "The Decoder: OpenAI launches Skydive to let ChatGPT control computers via live video",
+    "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+   }
+  ],
+  "logged": "2026-12-14",
+  "updated": "2026-12-14",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "change": "logged",
+    "note": "sent by the owner (OpenAI X post); OpenAI announcement, GPT-6.1 Terra system card appendix, help center article, TechCrunch and The Decoder checked"
+   }
+  ],
+  "path": "ledger/ai/2026-12-14-openai-skydive-realtime-computer-use"
+ },
+ {
   "id": "2026-12-12-openai-schanuel-conjecture-transcendence",
   "kind": "discovery",
   "title": "OpenAI model claims proofs of Schanuel's conjecture, Mumford–Tate for abelian varieties and the independence of odd zeta values",
