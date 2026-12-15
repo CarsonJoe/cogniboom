@@ -54,32 +54,50 @@
    {
     "kind": "primary",
     "label": "OpenAI: Meet Skydive",
-    "url": "https://openai.com/index/meet-skydive/"
+    "url": "https://openai.com/index/meet-skydive/",
+    "status": 200,
+    "checked": "2026-12-14",
+    "archived": "sources/01-openai-meet-skydive.txt"
    },
    {
     "kind": "data",
     "label": "OpenAI Deployment Safety: GPT-6.1 Terra system card, Skydive appendix",
-    "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive",
+    "status": 200,
+    "checked": "2026-12-14",
+    "archived": "sources/02-openai-deployment-safety-gpt-6-1-terra-s.txt"
    },
    {
     "kind": "data",
     "label": "OpenAI Help Center: Using Skydive on your Mac",
-    "url": "https://help.openai.com/articles/20001745"
+    "url": "https://help.openai.com/articles/20001745",
+    "status": 200,
+    "checked": "2026-12-14",
+    "archived": "sources/03-openai-help-center-using-skydive-on-your.txt"
    },
    {
     "kind": "post",
     "label": "@OpenAI on X: Skydive announcement",
-    "url": "https://x.com/OpenAI/status/2132557293476823050"
+    "url": "https://x.com/OpenAI/status/2132557293476823050",
+    "status": 200,
+    "checked": "2026-12-14",
+    "archived": "sources/04-openai-on-x-skydive-announcement.txt"
    },
    {
     "kind": "news",
     "label": "TechCrunch: OpenAI's Skydive offers high-speed voice-controlled computer use",
-    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "status": 200,
+    "checked": "2026-12-14",
+    "archived": "sources/05-techcrunch-openai-s-skydive-offers-high-.txt"
    },
    {
     "kind": "news",
     "label": "The Decoder: OpenAI launches Skydive to let ChatGPT control computers via live video",
-    "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+    "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+    "status": 200,
+    "checked": "2026-12-14",
+    "archived": "sources/06-the-decoder-openai-launches-skydive-to-l.txt"
    }
   ],
   "logged": "2026-12-14",
