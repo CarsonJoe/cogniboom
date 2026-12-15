@@ -1,11 +1,47 @@
 [
  {
+  "id": "2026-12-14-openai-no-full-recursive-self-improvement",
+  "kind": "signal",
+  "title": "OpenAI says it is not pursuing full recursive self-improvement and will keep humans approving AI-proposed research",
+  "date": "2026-12-14",
+  "domain": "AI",
+  "summary": "On 2026-12-14 OpenAI's Head of Alignment Kai Chen published \"Preserving human understanding in the age of superintelligence\". It states \"We are not pursuing full recursive self-improvement\", meaning a closed loop in which AI systems design, train and use successor models without humans assessing the research and deciding what to adopt or scale. Before an AI-proposed method enters large-scale training, a human research owner must present the experimental evidence, and training and deployment decisions need human-reviewed safety cases. OpenAI says it is building quantitative metrics of researchers' understanding and control and will work toward shared pacing rules, but it sets no numeric limits.",
+  "significance": 4,
+  "significance_note": "a notable statement from a frontier lab (S4 anchor); it sets a voluntary boundary with no numeric thresholds and changes no formal risk rating, so it is below a lab formally changing its risk assessment (S6)",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI: Preserving human understanding in the age of superintelligence (Kai Chen, 2026-12-14)",
+    "url": "https://openai.com/index/preserving-human-understanding/",
+    "status": 200,
+    "checked": "2026-12-14",
+    "archived": "sources/01-openai-preserving-human-understanding-in.txt"
+   }
+  ],
+  "logged": "2026-12-14",
+  "updated": "2026-12-14",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "change": "logged",
+    "note": "found by agy in the daily scout; OpenAI post read"
+   }
+  ],
+  "path": "ledger/ai/2026-12-14-openai-no-full-recursive-self-improvement"
+ },
+ {
   "id": "2026-12-12-openai-schanuel-conjecture-transcendence",
   "kind": "discovery",
   "title": "OpenAI model claims proofs of Schanuel's conjecture, Mumford–Tate for abelian varieties and the independence of odd zeta values",
   "date": "2026-12-12",
   "domain": "Math",
-  "summary": "On 2026-12-12 OpenAI posted eight manuscripts, attributed to an internal model, built on a new \"arithmetic tensor geometry\" that grew out of its tensor and matrix-multiplication work. They claim Schanuel's conjecture (so e, π, log π, e^π, π^e are algebraically independent), the p-adic Schanuel conjecture, algebraic independence of π, ζ(3), ζ(5), …, the Mumford–Tate conjecture for abelian varieties, and the Leopoldt and Gross–Kuz'min conjectures. Lean proofs cover the complex and p-adic Schanuel statements, the zeta-value results and the Leopoldt rank formulas, but not Mumford–Tate or the tensor bounds; no independent check has been reported.",
+  "summary": "On 2026-12-12 OpenAI posted eight manuscripts, attributed to an internal model, built on a new \"arithmetic tensor geometry\" that grew out of its tensor and matrix-multiplication work. They claim Schanuel's conjecture (so e, π, log π, e^π, π^e are algebraically independent), the p-adic Schanuel conjecture, algebraic independence of π, ζ(3), ζ(5), …, the Mumford–Tate conjecture for abelian varieties, and the Leopoldt and Gross–Kuz'min conjectures. Lean proofs cover the complex and p-adic Schanuel statements, the zeta-value results and the Leopoldt rank formulas, but not Mumford–Tate or the tensor bounds. The repo README says about 42% of its top-line results are formalized and warns that unformalized ones \"could have issues\"; Quanta (2026-12-14) says mathematicians have only begun to work through the arguments, and no independent check has been reported.",
   "significance": 8,
   "significance_note": "Schanuel's conjecture is the central open problem of transcendence theory, like the smooth 4D Poincaré conjecture; Mumford–Tate and odd zeta values push toward S10, but when two levels fit the lower one is taken",
   "verification": "documented",
@@ -13,7 +49,9 @@
   "ai_role": "autonomous",
   "found_by": [
    "owner",
-   "agy"
+   "agy",
+   "claude",
+   "codex"
   ],
   "sources": [
    {
@@ -94,10 +132,26 @@
     "status": 200,
     "checked": "2026-12-12",
     "archived": "sources/10-kimmonismus-on-x-the-owner-s-lead.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "openai/math README (Lean coverage, compute, caveats)",
+    "url": "https://github.com/openai/math",
+    "status": 200,
+    "checked": "2026-12-14",
+    "archived": "sources/11-openai-math-readme-lean-coverage-compute.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Quanta: The AI Avalanche Continues to Sweep Over Math (editor's note 2026-12-14)",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+    "status": 200,
+    "checked": "2026-12-14",
+    "archived": "sources/12-quanta-the-ai-avalanche-continues-to-swe.txt"
    }
   ],
   "logged": "2026-12-12",
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "history": [
    {
     "date": "2026-12-12",
@@ -108,6 +162,11 @@
     "date": "2026-12-12",
     "change": "context",
     "note": "found by agy in the daily scout; nothing new (Rubinstein's independent check covers only the ERH family 384, not 382)"
+   },
+   {
+    "date": "2026-12-14",
+    "change": "facts",
+    "note": "daily scout (claude, codex; codex's separate Schanuel, odd-zeta, Mumford–Tate and p-adic Schanuel candidates are all this batch): the openai/math README says ~42% of top-line results are Lean-formalized, each result used about three hours of ChatGPT Pro thinking compute with an unreleased internal model, and unformalized results 'could have issues'; Quanta's 2026-12-14 editor's note says the community 'has just begun' checking. Verification unchanged (documented)"
    }
   ],
   "path": "ledger/math/2026-12-12-openai-schanuel-conjecture-transcendence"
@@ -132,7 +191,8 @@
    }
   ],
   "found_by": [
-   "agy"
+   "agy",
+   "claude"
   ],
   "sources": [
    {
@@ -142,6 +202,14 @@
     "status": 200,
     "checked": "2026-12-12",
     "archived": "sources/01-california-executive-order-n-16-26-signe.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "Office of the Governor: press release on the executive order (2026-12-11)",
+    "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+    "status": 200,
+    "checked": "2026-12-14",
+    "archived": "sources/02-office-of-the-governor-press-release-on-.txt"
    }
   ],
   "logged": "2026-12-12",
@@ -151,6 +219,11 @@
     "date": "2026-12-12",
     "change": "logged",
     "note": "found by agy in the daily scout; signed order read in full"
+   },
+   {
+    "date": "2026-12-14",
+    "change": "context",
+    "note": "found by claude in the daily scout; added the governor's press release, which ties the order to a November 2026 expert report ('AI Safety in 2026 and Beyond') and directs agencies to fast-track SB 813 and AB 1405; nothing changes the facts or verification"
    }
   ],
   "path": "ledger/ai/2026-12-11-california-eo-n-16-26-ai-safety"
@@ -388,7 +461,8 @@
   "ai_role": "major",
   "found_by": [
    "agy",
-   "claude"
+   "claude",
+   "codex"
   ],
   "sources": [
    {
@@ -430,6 +504,11 @@
     "date": "2026-12-11",
     "change": "facts",
     "note": "found again by claude; added DeepMind's announcement: a known kinase typically ranks in the top 12 of 372 human Ser/Thr kinases (top 33 for peptide screens); median rank 4 zero-shot across 109 fission yeast kinases; live-cell validation of Ark1 with Paul Nurse's lab"
+   },
+   {
+    "date": "2026-12-14",
+    "change": "context",
+    "note": "found again by codex and agy in the daily scout; nothing new"
    }
   ],
   "path": "ledger/biology/2026-12-10-alphafold-kinome-cell-signaling"
@@ -638,6 +717,50 @@
   "path": "ledger/climate/2026-12-09-copernicus-november-2026-above-2c"
  },
  {
+  "id": "2026-12-09-ion-cloud-nanofibers-boost-neurons",
+  "kind": "discovery",
+  "title": "Supramolecular nanofibers wrapped in dense ion clouds boost neuron growth and signaling without growth factors",
+  "date": "2026-12-09",
+  "domain": "Materials",
+  "summary": "In Nature Materials (published 2026-12-09), Samuel Stupp's Northwestern group reports embedding small organic cations in negatively charged peptide amphiphile nanofibers. The monomers become fully ionized without the fibers falling apart, and a dense, stable cloud of sodium or potassium ions gathers on their surfaces. Mouse and human neurons cultured on the fibers branched and matured faster, rat hippocampal slices showed more and longer-sustained action-potential firing, and in mice with severe spinal cord injury the material improved neuron survival and hind-limb function. All of this came without the added biological signals the lab normally uses.",
+  "significance": 4,
+  "significance_note": "a strong result leading its subfield (bioactive scaffolds for neural regeneration): a purely physicochemical design principle replacing growth-factor signals; below a field-leading S6 because evidence is preclinical and the spinal cord benefit is smaller than the lab's earlier peptide therapy",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "Syrgiannis et al., Nature Materials (2026): Dense ion clouds in supramolecular biomaterials boost neuronal development and neurotransmission",
+    "url": "https://www.nature.com/articles/s41563-026-02812-2",
+    "status": 200,
+    "checked": "2026-12-14",
+    "archived": "sources/01-syrgiannis-et-al-nature-materials-2026-d.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Northwestern University: Ion clouds give neurons a powerful boost (2026-12-09)",
+    "url": "https://news.northwestern.edu/stories/2026/12/ion-clouds-give-neurons-a-powerful-boost",
+    "status": 200,
+    "checked": "2026-12-14",
+    "archived": "sources/02-northwestern-university-ion-clouds-give-.txt"
+   }
+  ],
+  "logged": "2026-12-14",
+  "updated": "2026-12-14",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "change": "logged",
+    "note": "found by agy in the daily scout; Nature Materials preview page and Northwestern release read; no preprint found"
+   }
+  ],
+  "path": "ledger/materials/2026-12-09-ion-cloud-nanofibers-boost-neurons"
+ },
+ {
   "id": "2026-12-09-bepicolombo-mio-mpo-separation",
   "kind": "milestone",
   "title": "BepiColombo's two orbiters separate at Mercury",
@@ -651,7 +774,8 @@
   "ai_role": "unknown",
   "found_by": [
    "claude",
-   "codex"
+   "codex",
+   "agy"
   ],
   "sources": [
    {
@@ -688,6 +812,11 @@
     "date": "2026-12-13",
     "change": "context",
     "note": "found again by claude and codex; added ESA's 10 Dec arrival article (separation 8,847 km above Mercury; MPO science orbit 480 x 1,500 km expected March 2027); verification unchanged"
+   },
+   {
+    "date": "2026-12-14",
+    "change": "context",
+    "note": "found again by codex and agy in the daily scout; nothing new"
    }
   ],
   "path": "ledger/space/2026-12-09-bepicolombo-mio-mpo-separation"
@@ -792,7 +921,8 @@
   "readiness": "research",
   "ai_role": "unknown",
   "found_by": [
-   "claude"
+   "claude",
+   "agy"
   ],
   "sources": [
    {
@@ -819,6 +949,11 @@
     "date": "2026-12-11",
     "change": "logged",
     "note": "found by claude in the daily scout; report site and Eos checked"
+   },
+   {
+    "date": "2026-12-14",
+    "change": "context",
+    "note": "found by agy in the daily scout; nothing new"
    }
   ],
   "path": "ledger/climate/2026-12-08-arctic-report-card-2026"
@@ -946,7 +1081,8 @@
   "readiness": "research",
   "ai_role": "unknown",
   "found_by": [
-   "codex"
+   "codex",
+   "agy"
   ],
   "sources": [
    {
@@ -965,6 +1101,11 @@
     "date": "2026-12-11",
     "change": "logged",
     "note": "found by codex in the daily scout; NASA release checked; conference results without a paper, so claim"
+   },
+   {
+    "date": "2026-12-14",
+    "change": "context",
+    "note": "found by agy in the daily scout; still no paper, nothing new"
    }
   ],
   "path": "ledger/space/2026-12-08-imap-heliosphere-first-maps"
@@ -975,14 +1116,15 @@
   "title": "JWST finds three candidate exomoons transiting the young free-floating super-Jupiter STORM 58 in Orion",
   "date": "2026-12-08",
   "domain": "Space",
-  "summary": "Using JWST monitoring of the Orion Nebula Cluster, a 24-author team led by Andrew Vanderburg and Mary Anne Limbach reported transit-like dips on STORM 58, a roughly 8.5-Jupiter-mass object 0.1-3 million years old, best explained by three candidate moons of about 4.6-8.9 Earth radii with most probable periods of 0.82, ~1.5 and ~3 days, plus an inner disk or ring. The authors call it tentative: dust clumps could still explain the dips, and two candidates have a single transit each.",
+  "summary": "Using JWST monitoring of the Orion Nebula Cluster, a 24-author team led by Andrew Vanderburg and Mary Anne Limbach reported transit-like dips on STORM 58, a roughly 8.5-Jupiter-mass object 0.1-3 million years old, best explained by three candidate moons of about 4.6-8.9 Earth radii with most probable periods of 0.82, ~1.5 and ~3 days, plus an inner disk or ring. The authors call it tentative: dust clumps could still explain the dips, and two candidates have a single transit each. The paper was published in ApJ Letters (1013, L14) on 2026-12-09 as part of a JWST Orion monitoring focus issue.",
   "significance": 6,
   "significance_note": "if confirmed, the first exomoons ever detected, a result leading exoplanet science for years (top Nature/Science level)",
-  "verification": "documented",
+  "verification": "reviewed",
   "readiness": "research",
   "ai_role": "unknown",
   "found_by": [
-   "agy"
+   "agy",
+   "claude"
   ],
   "sources": [
    {
@@ -1000,15 +1142,28 @@
     "status": 200,
     "checked": "2026-12-11",
     "archived": "sources/02-university-of-cambridge-signs-of-newborn.txt"
+   },
+   {
+    "kind": "news",
+    "label": "AAS Nova: Three exomoons possibly detected in the Orion Nebula (cites ApJL 1013 L14)",
+    "url": "https://aasnova.org/2026/12/09/three-exomoons-possibly-detected-in-the-orion-nebula/",
+    "status": 200,
+    "checked": "2026-12-14",
+    "archived": "sources/03-aas-nova-three-exomoons-possibly-detecte.txt"
    }
   ],
   "logged": "2026-12-11",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "history": [
    {
     "date": "2026-12-11",
     "change": "logged",
     "note": "found by agy in the daily scout; arXiv paper (ApJL focus issue) and Cambridge release checked; candidates, not confirmed"
+   },
+   {
+    "date": "2026-12-14",
+    "change": "verification",
+    "note": "documented → reviewed: AAS Nova (2026-12-09) reports the paper published that day as Vanderburg et al. 2026, ApJL 1013 L14 (doi:10.3847/2041-8213/aec1da). Found by claude in the daily scout"
    }
   ],
   "path": "ledger/space/2026-12-08-jwst-storm-58-exomoon-candidates"
@@ -1064,7 +1219,8 @@
   "found_by": [
    "owner",
    "claude",
-   "agy"
+   "agy",
+   "codex"
   ],
   "sources": [
    {
@@ -1230,6 +1386,11 @@
     "date": "2026-12-12",
     "change": "facts",
     "note": "daily scout (claude, agy): Michael Rubinstein's page (2026-12-12) reports OpenAI's ERH proof compiles (1083 modules), passes Comparator and five independent kernels plus lean4lean, standard axioms only; it covers family 384 only. PR #8 says Lean and Comparator were not run when it was prepared. Verification stays documented: the story's headline abc/Vojta/Zilber–Pink proofs have no independent check"
+   },
+   {
+    "date": "2026-12-14",
+    "change": "context",
+    "note": "found again by claude and codex in the daily scout; Quanta's 2026-12-14 editor's note confirms OpenAI's batch overlaps Alpöge's claims and that checking has just begun; verification unchanged"
    }
   ],
   "path": "ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements"

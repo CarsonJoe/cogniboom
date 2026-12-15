@@ -4,7 +4,7 @@
   "title": "OpenAI model claims proofs of Schanuel's conjecture, Mumford–Tate for abelian varieties and the independence of odd zeta values",
   "date": "2026-12-12",
   "domain": "Math",
-  "summary": "On 2026-12-12 OpenAI posted eight manuscripts, attributed to an internal model, built on a new \"arithmetic tensor geometry\" that grew out of its tensor and matrix-multiplication work. They claim Schanuel's conjecture (so e, π, log π, e^π, π^e are algebraically independent), the p-adic Schanuel conjecture, algebraic independence of π, ζ(3), ζ(5), …, the Mumford–Tate conjecture for abelian varieties, and the Leopoldt and Gross–Kuz'min conjectures. Lean proofs cover the complex and p-adic Schanuel statements, the zeta-value results and the Leopoldt rank formulas, but not Mumford–Tate or the tensor bounds; no independent check has been reported.",
+  "summary": "On 2026-12-12 OpenAI posted eight manuscripts, attributed to an internal model, built on a new \"arithmetic tensor geometry\" that grew out of its tensor and matrix-multiplication work. They claim Schanuel's conjecture (so e, π, log π, e^π, π^e are algebraically independent), the p-adic Schanuel conjecture, algebraic independence of π, ζ(3), ζ(5), …, the Mumford–Tate conjecture for abelian varieties, and the Leopoldt and Gross–Kuz'min conjectures. Lean proofs cover the complex and p-adic Schanuel statements, the zeta-value results and the Leopoldt rank formulas, but not Mumford–Tate or the tensor bounds. The repo README says about 42% of its top-line results are formalized and warns that unformalized ones \"could have issues\"; Quanta (2026-12-14) says mathematicians have only begun to work through the arguments, and no independent check has been reported.",
   "significance": 8,
   "significance_note": "Schanuel's conjecture is the central open problem of transcendence theory, like the smooth 4D Poincaré conjecture; Mumford–Tate and odd zeta values push toward S10, but when two levels fit the lower one is taken",
   "verification": "documented",
@@ -12,7 +12,9 @@
   "ai_role": "autonomous",
   "found_by": [
     "owner",
-    "agy"
+    "agy",
+    "claude",
+    "codex"
   ],
   "sources": [
     {
@@ -93,10 +95,26 @@
       "status": 200,
       "checked": "2026-12-12",
       "archived": "sources/10-kimmonismus-on-x-the-owner-s-lead.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "openai/math README (Lean coverage, compute, caveats)",
+      "url": "https://github.com/openai/math",
+      "status": 200,
+      "checked": "2026-12-14",
+      "archived": "sources/11-openai-math-readme-lean-coverage-compute.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Quanta: The AI Avalanche Continues to Sweep Over Math (editor's note 2026-12-14)",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "status": 200,
+      "checked": "2026-12-14",
+      "archived": "sources/12-quanta-the-ai-avalanche-continues-to-swe.txt"
     }
   ],
   "logged": "2026-12-12",
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "history": [
     {
       "date": "2026-12-12",
@@ -107,6 +125,11 @@
       "date": "2026-12-12",
       "change": "context",
       "note": "found by agy in the daily scout; nothing new (Rubinstein's independent check covers only the ERH family 384, not 382)"
+    },
+    {
+      "date": "2026-12-14",
+      "change": "facts",
+      "note": "daily scout (claude, codex; codex's separate Schanuel, odd-zeta, Mumford–Tate and p-adic Schanuel candidates are all this batch): the openai/math README says ~42% of top-line results are Lean-formalized, each result used about three hours of ChatGPT Pro thinking compute with an unreleased internal model, and unformalized results 'could have issues'; Quanta's 2026-12-14 editor's note says the community 'has just begun' checking. Verification unchanged (documented)"
     }
   ]
 }

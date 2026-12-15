@@ -11,7 +11,8 @@
   "readiness": "research",
   "ai_role": "unknown",
   "found_by": [
-    "codex"
+    "codex",
+    "agy"
   ],
   "sources": [
     {
@@ -30,6 +31,11 @@
       "date": "2026-12-11",
       "change": "logged",
       "note": "found by codex in the daily scout; NASA release checked; conference results without a paper, so claim"
+    },
+    {
+      "date": "2026-12-14",
+      "change": "context",
+      "note": "found by agy in the daily scout; still no paper, nothing new"
     }
   ]
 }

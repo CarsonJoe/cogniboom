@@ -57,6 +57,14 @@ tensor complexity to number theory.
 - MLQ.ai and Chip Dispatch (2026-12-12): no independent mathematician had publicly reviewed the results. Chip
   Dispatch notes that a Lean proof still needs experts to confirm the formal statement matches the conjecture.
 - The paper PDFs load on GitHub but their text was not extracted here.
+- `openai/math` README (opened 2026-12-14): the manuscripts come from "an unnamed internal OpenAI model". On average
+  each result used three hours of ChatGPT Pro thinking compute. About 42% of top-line results are formalized in Lean.
+  It warns that "some of the unformalized results could have issues" and calls the manuscripts "raw research data"
+  rather than polished papers. For this family the unformalized parts are Mumford–Tate, the monodromy theorem and
+  the tensor bounds.
+- Quanta editor's note (2026-12-14, on its 2026-12-11 article): OpenAI posted 12 results on 2026-12-12, with full Lean
+  code for some, and "the mathematical community has just begun to work through the new arguments". No mathematician
+  is quoted on the OpenAI claims.
 
 ## Open questions
 
@@ -71,3 +79,7 @@ tensor complexity to number theory.
   CONTENTS.md, the 382 scope page, the Schanuel comparator config and solution files, MLQ.ai and Chip Dispatch. Split
   the batch: the abc/Vojta/Zilber–Pink/ERH papers went to the existing Alpöge story as the same claims; this story is
   the transcendence family. No link: no source says one builds on the other.
+- 2026-12-14: daily scout. Claude submitted the whole batch, and codex submitted Schanuel, odd zeta values,
+  Mumford–Tate and p-adic Schanuel as four candidates. All are this story's family 382. Added the README's
+  formalization share, compute and caveats, plus Quanta's editor's note. Still no independent check of
+  family 382, so verification stays documented.

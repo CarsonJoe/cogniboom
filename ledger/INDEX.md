@@ -3,6 +3,7 @@
 One line per story: path | date | kind | significance | verification | readiness | title.
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
+- ledger/ai/2026-12-14-openai-no-full-recursive-self-improvement | 2026-12-14 | signal | S4 | documented | - | OpenAI says it is not pursuing full recursive self-improvement and will keep humans approving AI-proposed research
 - ledger/math/2026-12-12-openai-schanuel-conjecture-transcendence | 2026-12-12 | discovery | S8 | documented | research | OpenAI model claims proofs of Schanuel's conjecture, Mumford–Tate for abelian varieties and the independence of odd zeta values
 - ledger/ai/2026-12-11-california-eo-n-16-26-ai-safety | 2026-12-11 | signal | S6 | documented | - | California executive order prepares caps on AI recursive self-improvement, emergency model shutdowns and a fast exit from weak encryption
   → builds on 2026-12-02-ai-classical-cryptography-weaknesses-pqc
@@ -16,6 +17,7 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/chemistry/2026-12-09-iceberg-ms-structure-elucidation | 2026-12-09 | capability | S4 | reviewed | prototype | MIT's ICEBERG model simulates mass-spec fragmentation to identify unknown molecules
 - ledger/climate/2026-12-09-amoc-weakening-europe-still-warms | 2026-12-09 | discovery | S4 | reviewed | research | AMOC weakening is unlikely to cool most of Europe below pre-industrial temperatures as warming continues
 - ledger/climate/2026-12-09-copernicus-november-2026-above-2c | 2026-12-09 | discovery | S4 | documented | research | Copernicus: November 2026 is the first month on record above 2°C over pre-industrial
+- ledger/materials/2026-12-09-ion-cloud-nanofibers-boost-neurons | 2026-12-09 | discovery | S4 | reviewed | research | Supramolecular nanofibers wrapped in dense ion clouds boost neuron growth and signaling without growth factors
 - ledger/space/2026-12-09-bepicolombo-mio-mpo-separation | 2026-12-09 | milestone | S4 | corroborated | - | BepiColombo's two orbiters separate at Mercury
 - ledger/ai/2026-12-08-anthropic-cryptanalysis-usage-policy | 2026-12-08 | signal | S5 | documented | - | Anthropic bars Claude from developing new attacks on widely used cryptography
   → builds on 2026-12-02-ai-classical-cryptography-weaknesses-pqc
@@ -24,7 +26,7 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/energy/2026-12-08-energy-singularity-hh70-11339-second-plasma | 2026-12-08 | capability | S4 | claim | prototype | Energy Singularity's HH70 tokamak holds steady-state plasma for hours, reaching a 19,835-second tokamak record
 - ledger/space/2026-12-08-claude-dwarf-planet-candidate-tess-tno-2 | 2026-12-08 | capability | S4 | corroborated | research | Claude, prompted by a PhD student, runs its own TESS archive search and finds dwarf planet candidate TESS TNO-2
 - ledger/space/2026-12-08-imap-heliosphere-first-maps | 2026-12-08 | discovery | S4 | claim | research | IMAP's first six months reveal a scalloped, changing edge to the heliosphere
-- ledger/space/2026-12-08-jwst-storm-58-exomoon-candidates | 2026-12-08 | discovery | S6 | documented | research | JWST finds three candidate exomoons transiting the young free-floating super-Jupiter STORM 58 in Orion
+- ledger/space/2026-12-08-jwst-storm-58-exomoon-candidates | 2026-12-08 | discovery | S6 | reviewed | research | JWST finds three candidate exomoons transiting the young free-floating super-Jupiter STORM 58 in Orion
 - ledger/materials/2026-12-07-copper-ion-lithium-salt-cathodes | 2026-12-07 | discovery | S4 | reviewed | research | Copper-ion implantation turns lithium carbonate and lithium sulfate into battery cathodes
 - ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements | 2026-12-07 | discovery | S8 | documented | research | abc, Vojta and effective Zilber–Pink claimed proved by AI: Alpöge's Claude statements, then OpenAI's Lean proofs
 - ledger/math/2026-12-07-gemini-symmetric-q-stability-lean | 2026-12-07 | discovery | S4 | documented | research | Google researchers prove Yu's symmetric q-stability conjecture for Boolean functions on [1/2, 9] with Gemini, in Lean

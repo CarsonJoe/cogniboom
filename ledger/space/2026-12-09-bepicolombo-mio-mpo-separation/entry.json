@@ -12,7 +12,8 @@
   "ai_role": "unknown",
   "found_by": [
     "claude",
-    "codex"
+    "codex",
+    "agy"
   ],
   "sources": [
     {
@@ -49,6 +50,11 @@
       "date": "2026-12-13",
       "change": "context",
       "note": "found again by claude and codex; added ESA's 10 Dec arrival article (separation 8,847 km above Mercury; MPO science orbit 480 x 1,500 km expected March 2027); verification unchanged"
+    },
+    {
+      "date": "2026-12-14",
+      "change": "context",
+      "note": "found again by codex and agy in the daily scout; nothing new"
     }
   ]
 }

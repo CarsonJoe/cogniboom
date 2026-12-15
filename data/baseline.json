@@ -634,5 +634,35 @@
   ],
   "lag_days": 5,
   "legacy": false
+ },
+ "2026-12-14-openai-no-full-recursive-self-improvement": {
+  "date": "2026-12-14",
+  "logged": "2026-12-14",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": false
+ },
+ "2026-12-09-ion-cloud-nanofibers-boost-neurons": {
+  "date": "2026-12-09",
+  "logged": "2026-12-14",
+  "domain": "Materials",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 5,
+  "legacy": false
  }
 }

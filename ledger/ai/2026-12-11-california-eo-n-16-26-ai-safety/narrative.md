@@ -29,3 +29,7 @@ The government of the state where most frontier labs sit is preparing to measure
 ## Log
 
 - 2026-12-12: logged from the daily scout (agy). Read the signed order. Agy's candidate matched it.
+- 2026-12-14: daily scout (claude). Read the governor's press release. It says the order prepares agencies for
+  legislation recommended by an expert report the governor commissioned in November 2026 ("AI Safety in 2026 and
+  Beyond"; the report itself was not read). It directs agencies to fast-track SB 813 (independent verification
+  organizations) and AB 1405 (a registry of AI auditors), both already signed. Facts and verification are unchanged.

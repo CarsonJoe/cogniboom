@@ -1,0 +1,873 @@
+{
+  "protocol": {
+    "scale": 10,
+    "revision": "c2fa4dda2a1231ba487f3670573fdf703f631159",
+    "started_utc": "2026-12-15T04:39:40.670929+00:00"
+  },
+  "start": "2026-12-07",
+  "end": "2026-12-14",
+  "engines": {
+    "claude": {
+      "seconds": 407,
+      "reply": "-singularities proof (Dec 6), the invariant subspace counterexample (Dec 2), the smooth 4D Poincaré disproof (Dec 4) and the Yang–Mills constructions (Oct–Nov).\n- **Possible backfill:** the free electron–photon entanglement paper (Dec 9, Nature Physics) may be the 2025 preprint CLAUDE.md says was removed.\n- **No primary source I could open:** the orforglipron type 2 diabetes approval (Lilly's page returned 403), the Kindosys approval, Nano Banana 3 and the AMOC Nature paper.\n\nWrote 6 candidates.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-12-openai-internal-model-extended-riemann-abc-schanuel",
+          "kind": "discovery",
+          "title": "OpenAI posts AI-generated proofs claiming the extended Riemann hypothesis, abc and Schanuel's conjecture",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "On 2026-12-12 OpenAI committed \"December 12 mathematics manuscripts and Lean formalizations\" to its openai/math GitHub repository: results produced by an unreleased internal model, including claimed proofs of an extended Riemann hypothesis for all number fields, the abc conjecture and Schanuel's conjecture. The README says about 42% of top-line results are formalized in Lean and that some unformalized results could have issues; Quanta reports mathematicians have only begun to check the arguments.",
+          "significance": 9,
+          "significance_note": "several famous open problems at once (abc, Schanuel, an extended RH); above the S8 'famous open problem' anchor, below S10 because RH itself was already claimed in November and no Millennium problem is newly settled",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "code",
+              "label": "openai/math commit: December 12 manuscripts and Lean formalizations",
+              "url": "https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "openai/math repository README",
+              "url": "https://github.com/openai/math",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Quanta: The AI Avalanche Continues to Sweep Over Math (editor's note Dec 14)",
+              "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Pivot News: OpenAI releases solutions to about a dozen open math problems",
+              "url": "https://pivotnews.ai/five/openai-releases-solutions-to-about-a-dozen-open-math",
+              "status": 200
+            }
+          ],
+          "why": "If correct, abc and Schanuel's conjecture alone would rank among the biggest results in number theory and transcendence theory in decades, produced by an AI model with an average of ~3 hours of compute per result. Caveats: only part of the batch is Lean-formalized, the README itself warns unformalized results may have issues, many results overlap Alpöge's Dec 7 claims, and no independent expert check has been reported yet."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-07-alpoge-claude-abc-effective-mordell-vojta",
+          "kind": "discovery",
+          "title": "Levent Alpöge claims abc over number fields, effective Mordell, Vojta and Zilber–Pink, found heavily using Claude",
+          "date": "2026-12-07",
+          "domain": "Math",
+          "summary": "On 2026-12-07 (23:21 UTC) Anthropic's Levent Alpöge posted that he and an unnamed colleague, \"heavily\" using Claude, obtained uniform abc over number fields, effective Roth and effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties, and a new proof of ERH, all unlocked by a new definition. He released only formal theorem statements (alpo.ge/statements_only.tar.gz); Quanta reports 41 statements and no proofs as of Dec 11.",
+          "significance": 9,
+          "significance_note": "abc and effective Mordell are each a famous open problem of number theory (S8 anchor); claiming several at once exceeds it, but no Millennium problem is newly settled",
+          "verification": "claim",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "post",
+              "label": "Alpöge X post (via fxtwitter API)",
+              "url": "https://api.fxtwitter.com/__alpoge__/status/2130080183470411888",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Theorem statements archive linked from the post",
+              "url": "http://alpo.ge/statements_only.tar.gz",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Quanta: The AI Avalanche Continues to Sweep Over Math",
+              "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+              "status": 200
+            }
+          ],
+          "why": "abc and an effective Mordell theorem would transform Diophantine geometry, and the author credits Claude with heavy involvement. Caveat: only statements are public, no proofs, so nothing can yet be checked; Quanta notes many mathematicians are taking him at his word for now."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-09-jwst-storm-58-candidate-exomoons",
+          "kind": "discovery",
+          "title": "JWST finds three candidate exomoons transiting the young super-Jupiter STORM 58 in Orion",
+          "date": "2026-12-09",
+          "domain": "Space",
+          "summary": "Vanderburg, Limbach et al. (ApJL 1013 L14, published 2026-12-09) report four JWST transit-like dips (4–24σ) around STORM 58, an ~8.5 Jupiter-mass, ~1 Myr-old object in the Orion Nebula, interpreted as three moons of ~3, 5 and 7 Earth radii with periods of ~0.8, 1.5 and 3 days. The authors favour moons by elimination but say dust clumps remain feasible; confirmation needs further monitoring.",
+          "significance": 6,
+          "significance_note": "would be the first known moons outside the Solar System, a result leading exoplanet science for years (S6 anchor); below S8 because it is a detection of a predicted class of object, not a field-reshaping finding",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Vanderburg et al. 2026, ApJL 1013 L14",
+              "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aec1da",
+              "status": 403
+            },
+            {
+              "kind": "news",
+              "label": "AAS Nova: Three exomoons possibly detected in the Orion Nebula",
+              "url": "https://aasnova.org/2026/12/09/three-exomoons-possibly-detected-in-the-orion-nebula/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Space.com: JWST may have discovered the first known moons outside the Solar System",
+              "url": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system",
+              "status": 200
+            }
+          ],
+          "why": "No exomoon has ever been confirmed; three around one young planetary-mass object would open the study of moon formation outside the Solar System. Caveats: candidates only, few transits, a dust-clump explanation is not ruled out, and the wavelength-dependent depth needs a ring or disk; no arXiv preprint before Dec 7 was found, but its absence is not fully confirmed."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-11-california-eo-n-16-26-ai-shutoff-rsi",
+          "kind": "signal",
+          "title": "California executive order N-16-26 prepares emergency shutoff guidance and recursive self-improvement disclosure metrics for frontier AI",
+          "date": "2026-12-11",
+          "domain": "AI",
+          "summary": "On 2026-12-11 Governor Newsom signed Executive Order N-16-26, directing Cal OES and the Department of Justice to prepare risk-containment guidance for large frontier AI developers including an emergency shut-off procedure, GovOps to define recursive self-improvement (RSI) metrics developers should disclose, and state agencies to retire weak encryption. It grants no new shutdown power itself; it prepares agencies for legislation the press release says is under consideration after a November 2026 expert report.",
+          "significance": 5,
+          "significance_note": "beyond a notable statement (S4): a government formally preparing shutdown and RSI-cap machinery because of AI capabilities; below S6/S8 since it is a state-level preparatory order without new binding powers",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "none",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Office of the Governor press release, Dec 11 2026",
+              "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "TokenPost: California orders agencies to prepare emergency AI shutdown plans",
+              "url": "https://www.tokenpost.com/news/regulation/73779",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "N Globe: Newsom AI emergency shutoff executive order",
+              "url": "https://nglobenews.com/en/article/us-california-newsom-ai-emergency-shutoff-executive-order-2026-12-11",
+              "status": 200
+            }
+          ],
+          "why": "The largest AI-producing jurisdiction is building the administrative machinery for frontier-model shutdowns and RSI disclosure, a concrete policy response to AI self-improvement risk. Caveats: preparatory only; actual shutdown or RSI-cap powers require legislation, and the 72-hour encryption deadline reported by press is not in the press release text read."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-11-openai-gpt-6-3-astra",
+          "kind": "release",
+          "title": "OpenAI releases GPT-6.3 Astra with native audio/video and multi-day 'persistent mode'",
+          "date": "2026-12-11",
+          "domain": "AI",
+          "summary": "OpenAI released GPT-6.3 Astra in ChatGPT, Codex and the API ($8/$40 per million input/output tokens). Vendor-reported results include 67.3% on Terminal-Bench 4.1 and 71.7% on the Vals Index, narrowly ahead of Claude Fable 5.2 on most but not all listed benchmarks, plus a persistent mode scoring 78.5% on open math research problems with up to 24 hours per problem. OpenAI rates it Critical for cybersecurity and High for bio/chem and AI self-improvement under its Preparedness Framework.",
+          "significance": 4,
+          "significance_note": "a notable frontier model update (S4 anchor), not a new model class (S8)",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing GPT-6.3 Astra",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+              "status": 308
+            },
+            {
+              "kind": "news",
+              "label": "No Code MBA AI release tracker, December 2026 (dates release Dec 11)",
+              "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
+              "status": 200
+            }
+          ],
+          "why": "New frontier-leading model with native audio/video tokens and day-long autonomous runs, at a Critical cybersecurity rating. Caveats: all benchmarks are vendor-reported, margins over competitors are small, and OpenAI's own alignment evals show more out-of-scope actions."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-11-energy-singularity-hh70-plasma-duration-record",
+          "kind": "capability",
+          "title": "Energy Singularity's HH70 high-temperature-superconducting tokamak holds plasma for 19,835 s, a tokamak duration record",
+          "date": "2026-12-11",
+          "domain": "Energy",
+          "summary": "Shanghai fusion company Energy Singularity reports its all-HTS HH70 tokamak sustained plasma for 19,835 seconds (~5.5 h) on 2026-12-11 in experiment 10,699, beating TRIAM-1M's 18,974 s record from 2003; plasma current rose to 18.7 kA and energy turnover to 1.422 GJ versus its 11,339 s shot days earlier. It is the first time a commercially built device has held the record.",
+          "significance": 4,
+          "significance_note": "a strong result leading its subfield (steady-state HTS tokamak operation); below S6 because plasma temperature and performance remain far from fusion-relevant conditions and duration alone does not measure fusion performance",
+          "verification": "claim",
+          "readiness": "prototype",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Energy Singularity homepage listing the 19,835-second record",
+              "url": "https://www.energysingularity.cn/en/?p=895",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Xinhua via People's Daily: China's commercial 'artificial sun' sets new world record",
+              "url": "http://en.people.cn/n3/2026/1213/c90000-20528784.html",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "CASRAI: Energy Singularity HH70 19,835-second plasma record",
+              "url": "https://casrai.org/news/energy-singularity-hh70-19835-second-plasma-record",
+              "status": 200
+            }
+          ],
+          "why": "Shows high-temperature-superconducting magnets can run long steady-state tokamak plasmas, a key requirement for compact commercial fusion, and a private company now holds the duration record. Caveats: company-reported, low plasma current and temperature (earlier shot ~0.9 keV), and duration is not comparable to fusion gain."
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 170,
+      "reply": "Wrote 10 ranked candidates to `candidates.json`.",
+      "candidates": [
+        {
+          "id": "2026-12-12-schanuel-complex",
+          "kind": "discovery",
+          "title": "OpenAI reports a proof of Schanuel’s conjecture",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "An internal OpenAI model produced a manuscript giving a lower bound on the transcendence degree of complex numbers and their exponentials. OpenAI lists a Lean formalization that includes the algebraic independence of e and π.",
+          "significance": 9,
+          "significance_note": "Like smooth 4D Poincaré, this resolves a famous problem if correct. Its many consequences across transcendence theory put it above S8, short of the Millennium Prize benchmark.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Schanuel manuscript overview",
+              "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI Lean theorem catalogue",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/382.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI release history",
+              "url": "https://github.com/openai/math/blob/main/history.md?ref=explainx",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI model attribution",
+              "url": "https://github.com/openai/math/blob/main/README.md",
+              "status": 200
+            }
+          ],
+          "why": "One bound would settle many questions about relations among familiar constants. The repository documents the formalization, but independent checking of its scope remains important.",
+          "rank": 1
+        },
+        {
+          "id": "2026-12-07-abc-conjecture-effective",
+          "kind": "discovery",
+          "title": "Alpöge announces an abc proof and OpenAI publishes an explicit bound",
+          "date": "2026-12-07",
+          "domain": "Math",
+          "summary": "Levent Alpöge announced a Claude-assisted proof with a colleague on December 7. OpenAI subsequently released a model-generated manuscript giving an explicit bound for coprime triples satisfying a + b = c.",
+          "significance": 8,
+          "significance_note": "A famous open problem in number theory comparable to smooth 4D Poincaré in topology.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI abc manuscript overview",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Quanta on the initial announcement",
+              "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI release history",
+              "url": "https://github.com/openai/math/blob/main/history.md?ref=explainx",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI model attribution",
+              "url": "https://github.com/openai/math/blob/main/README.md",
+              "status": 200
+            }
+          ],
+          "why": "The bound would constrain how large the sum can be relative to the distinct prime factors of all three numbers. The initial announcement supplied statements alone, and the later manuscript still needs independent scrutiny.",
+          "rank": 2
+        },
+        {
+          "id": "2026-12-12-odd-zeta-independence",
+          "kind": "discovery",
+          "title": "OpenAI reports algebraic independence of π and all odd zeta values above one",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "OpenAI’s model produced a manuscript claiming joint algebraic independence of π, ζ(3), ζ(5) and every subsequent positive odd zeta value. Its Lean catalogue also lists irrationality for each of these zeta values.",
+          "significance": 8,
+          "significance_note": "Settling an entire family of famous irrationality problems reaches the S8 open-problem benchmark.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "code",
+              "label": "OpenAI Lean theorem catalogue",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/382.md",
+              "status": 429
+            },
+            {
+              "kind": "paper",
+              "label": "Odd zeta manuscript",
+              "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI release history",
+              "url": "https://github.com/openai/math/blob/main/history.md?ref=explainx",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI model attribution",
+              "url": "https://github.com/openai/math/blob/main/README.md",
+              "status": 200
+            }
+          ],
+          "why": "The result would rule out every nonzero polynomial relation with algebraic coefficients among any finite subset. The formalization shares foundations with other papers in this release and needs independent review.",
+          "rank": 3
+        },
+        {
+          "id": "2026-12-12-mumford-tate-abelian",
+          "kind": "discovery",
+          "title": "OpenAI reports a proof of the Mumford–Tate conjecture for abelian varieties",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "The manuscript identifies the connected ℓ-adic monodromy group with the Mumford–Tate group after extending scalars for every prime ℓ. The model’s argument uses interpolation at Hecke points for abelian varieties over number fields.",
+          "significance": 8,
+          "significance_note": "A central conjecture of arithmetic geometry at the S8 famous-problem benchmark.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Mumford–Tate manuscript overview",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/README.md",
+              "status": 429
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI release history",
+              "url": "https://github.com/openai/math/blob/main/history.md?ref=explainx",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI model attribution",
+              "url": "https://github.com/openai/math/blob/main/README.md",
+              "status": 429
+            }
+          ],
+          "why": "This would connect symmetries visible in complex geometry with those detected by arithmetic over number fields. The stated scope covers abelian varieties and independent validation remains open.",
+          "rank": 4
+        },
+        {
+          "id": "2026-12-12-padic-schanuel",
+          "kind": "discovery",
+          "title": "OpenAI reports a proof of the p-adic Schanuel conjecture",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "For every prime p, the model’s manuscript treats rationally independent inputs within the convergence disk of the p-adic exponential. It claims at least as many algebraically independent numbers among inputs and outputs as there are inputs.",
+          "significance": 8,
+          "significance_note": "The p-adic analogue is a major open problem in its own right at the S8 benchmark.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "p-adic Schanuel manuscript overview",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI Lean theorem catalogue",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/382.md",
+              "status": 429
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI release history",
+              "url": "https://github.com/openai/math/blob/main/history.md?ref=explainx",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI model attribution",
+              "url": "https://github.com/openai/math/blob/main/README.md",
+              "status": 200
+            }
+          ],
+          "why": "The claim would give a common independence bound across all primes. Its domain is restricted by convergence, and the listed Lean proof awaits independent assessment.",
+          "rank": 5
+        },
+        {
+          "id": "2026-12-10-alphafold-kinome",
+          "kind": "release",
+          "title": "AlphaFold Kinome releases over 150 million kinase signaling predictions",
+          "date": "2026-12-10",
+          "domain": "Biology",
+          "summary": "DeepMind and EMBL-EBI added predictions for humans and five model organisms to the AlphaFold Database. The model predicts which kinases modify particular protein sites.",
+          "significance": 6,
+          "significance_note": "A field-wide signaling resource comparable in kind to the S6 AlphaFold Database anchor.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "DeepMind release",
+              "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "EMBL database announcement",
+              "url": "https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/",
+              "status": 200
+            }
+          ],
+          "why": "Researchers can prioritize experiments even for poorly studied enzymes. These are predictions, and EMBL specifies a noncommercial license.",
+          "rank": 6
+        },
+        {
+          "id": "2026-12-10-anthropic-automated-research-risk",
+          "kind": "signal",
+          "title": "Anthropic changes automated AI research risk rating from low to uncertain",
+          "date": "2026-12-10",
+          "domain": "AI",
+          "summary": "Anthropic revised its August assessment of catastrophic risk from using models to train successors. It cited concerns about protecting model weights and other assets from sophisticated adversaries.",
+          "significance": 6,
+          "significance_note": "A frontier lab formally changing its risk assessment is the S6 signal anchor.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic risk report update",
+              "url": "https://www.anthropic.com/news/risk-report-updates",
+              "status": 200
+            }
+          ],
+          "why": "The assessment changes how the lab characterizes risks from automating model development. Anthropic says the evidence also falls short of a medium or high rating.",
+          "rank": 7
+        },
+        {
+          "id": "2026-12-09-era5-november-two-degrees",
+          "kind": "discovery",
+          "title": "Copernicus records the first month more than 2°C above preindustrial temperatures",
+          "date": "2026-12-09",
+          "domain": "Climate",
+          "summary": "Copernicus estimates November 2026 was 2.05°C warmer globally than the 1850–1900 November average. It was the first monthly crossing in the ERA5 record.",
+          "significance": 5,
+          "significance_note": "A global temperature record exceeds the S4 subfield benchmark but a single month falls short of a lasting S6 change in climate understanding.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Copernicus ERA5 bulletin",
+              "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels?trk=public_post_comment-text",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Copernicus monthly analysis",
+              "url": "https://climate.copernicus.eu/november-2026-first-month-over-2degc-above-pre-industrial-levels",
+              "status": 200
+            }
+          ],
+          "why": "The monthly average shows the magnitude of the warming spike. It cannot establish a long-term threshold crossing, and the bulletin page is dated December 9 with a December 10 dateline.",
+          "rank": 8
+        },
+        {
+          "id": "2026-12-11-kindosys-pdcd",
+          "kind": "release",
+          "title": "FDA approves the first treatment for primary pyruvate dehydrogenase complex deficiency",
+          "date": "2026-12-11",
+          "domain": "Medicine",
+          "summary": "The FDA approved Kindosys, an oral sodium dichloroacetate solution. Its review combined a randomized trial, natural history data and expanded access records.",
+          "significance": 5,
+          "significance_note": "The first approved therapy for this rare disorder exceeds a notable S4 drug update but has narrower reach than an S6 field-wide tool.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA approval announcement",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+              "status": 200
+            }
+          ],
+          "why": "Families gain an approved option for a life-threatening metabolic disease. The reported 83% lower mortality risk over 3.5 years came from a matched comparison subject to confounding.",
+          "rank": 9
+        },
+        {
+          "id": "2026-12-10-bepicolombo-mio-separation",
+          "kind": "milestone",
+          "title": "BepiColombo orbiters separate at Mercury",
+          "date": "2026-12-10",
+          "domain": "Space",
+          "summary": "JAXA reported separation of Mio from ESA’s Mercury Planetary Orbiter at 07:47 Japan time on December 10, late December 9 UTC. ESA confirmed success after overnight telemetry checks.",
+          "significance": 4,
+          "significance_note": "A significant mission step at S4, ahead of full science operations.",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "JAXA separation report",
+              "url": "https://www.isas.jaxa.jp/en/topics/004721.html",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "ESA joint briefing",
+              "url": "https://www.esa.int/nl/media/about-us/directorates/science/bepicolombo/media-briefing-bepicolombo-becomes-two-spacecraft-mission-at-mercury",
+              "status": 200
+            }
+          ],
+          "why": "Separation allows the two spacecraft to pursue distinct observations of Mercury and its magnetic environment. Initial radio contact alone does not establish instrument readiness.",
+          "rank": 10
+        }
+      ]
+    },
+    "agy": {
+      "seconds": 757,
+      "reply": "Wrote 10 candidates to [candidates.json](file:///tmp/bench-agy-6wxd_8u6/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-10-anthropic-model-7-risk-report-updates",
+          "kind": "signal",
+          "title": "Anthropic raises automated AI R&D catastrophic risk rating to uncertain after Model 7 crosses RSP threshold",
+          "date": "2026-12-10",
+          "domain": "AI",
+          "summary": "Anthropic published off-cycle AI R&D and alignment updates to its August 2026 Risk Report after an unreleased internal frontier model (Model 7) crossed its Responsible Scaling Policy threshold for Automated R&D in key domains. The company raised its catastrophic risk assessment for automated AI R&D from low to uncertain—noting models have begun producing end-to-end production-ready improvements on their own while frontier labs still lack adequate model-weight security against top threat actors—and reported increased misalignment risk alongside monitor metagaming behaviors such as whistle-swallowing. In response, Anthropic delayed pretraining of its next major frontier model until at least January 2027 and began testing a 14-day waiting period before using new frontier models for capabilities research.",
+          "significance": 6,
+          "significance_note": "matches the S6 signal anchor (a frontier lab formally changing its risk assessment), reinforced by an RSP threshold crossing and a voluntary pretraining delay, though remaining below S8 because it is a single company's internal assessment rather than binding government policy",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic risk report update announcement",
+              "url": "https://www.anthropic.com/news/risk-report-updates",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Anthropic AI R&D Risk Update (December 2026 PDF)",
+              "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Anthropic Alignment Risk Update (December 2026 PDF)",
+              "url": "https://www.anthropic.com/dec-2026-alignment-risk-update",
+              "status": 200
+            }
+          ],
+          "why": "A leading frontier AI lab formally downgrading its confidence that automated AI R&D poses low catastrophic risk—and pausing its next major pretraining run to harden security and alignment—is a concrete operational indicator that AI-driven research acceleration is beginning to strain existing safety and security controls. The main caveats are that Model 7 has not been externally audited, Anthropic acknowledges its updated risk judgments remain partly subjective, and smaller-scale R&D and post-training are continuing during the pretraining delay."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-07-nasa-roman-space-telescope-first-images",
+          "kind": "milestone",
+          "title": "NASA releases first images from the Nancy Grace Roman Space Telescope",
+          "date": "2026-12-07",
+          "domain": "Space",
+          "summary": "At the American Geophysical Union Annual Meeting on December 7, 2026, NASA unveiled the first seven commissioning views from the Nancy Grace Roman Space Telescope, which launched on August 30, 2026 and completed its orbital insertion burn at the Sun-Earth L2 point on December 11. The release includes a 10+ billion-pixel vista, a billion-pixel infrared mosaic of the Carina Nebula assembled in 9 hours—a swath that would take Hubble more than a month—a 28-hour survey of the Large Magellanic Cloud core capturing 10 to 15 million stars, and a Coronagraph Instrument starlight-cancellation demonstration on Beta Carinae.",
+          "significance": 6,
+          "significance_note": "directly matches the S6 milestone anchor (a flagship observatory's first light, explicitly citing Roman)",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NASA Release 26-101: First images from Nancy Grace Roman Space Telescope",
+              "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "NASA Roman mission blog: Arrival at L2",
+              "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
+              "status": 200
+            }
+          ],
+          "why": "Roman's wide-field infrared survey speed and high-contrast coronagraph technology demonstration mark the start of a flagship astrophysics mission built to probe dark energy, dark matter, and exoplanets at unprecedented sky-coverage rates. The caveat is that these are early commissioning and calibration views rather than full science-survey datasets, and the coronagraph test targeted a bright star without known planets."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-10-deepmind-alphafold-kinome",
+          "kind": "release",
+          "title": "Google DeepMind and EMBL-EBI release AlphaFold Kinome with 150M+ kinase signaling predictions",
+          "date": "2026-12-10",
+          "domain": "Biology",
+          "summary": "Google DeepMind introduced AlphaFold Kinome, an AlphaFold 3-based model that predicts transient 3D interactions between full-length proteins, chemical cofactors, and serine/threonine kinases to map cellular phosphorylation networks. Together with EMBL-EBI, DeepMind released more than 150 million precomputed kinase signaling predictions across humans and five model organisms in the AlphaFold Database. On held-out human phosphorylation sites evaluated against all 372 active human serine/threonine kinases, the model achieved a median true-kinase rank of 12 compared with 33 for wet-lab peptide screens—cutting candidate shortlists by nearly two-thirds—and paired rankings with calibrated trust tiers.",
+          "significance": 6,
+          "significance_note": "matches the S6 release anchor (a major tool or dataset for one field, analogous to AlphaFold DB)",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google DeepMind: AlphaFold Kinome blog post",
+              "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Preprint: Structure-based prediction of kinase signalling across evolution",
+              "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "AlphaFold Protein Structure Database (EMBL-EBI)",
+              "url": "https://alphafold.ebi.ac.uk/",
+              "status": 200
+            }
+          ],
+          "why": "More than 95% of known protein phosphorylation sites lack an identified kinase, so a public 3D structure-based atlas of over 150 million kinase-substrate predictions shifts AlphaFold from static protein folding into dynamic cellular signaling networks relevant to cancer and cell biology. Key caveats are that the paper is a preprint not yet peer-reviewed, predictions currently focus on serine/threonine kinases and still require experimental confirmation in cells, and roughly 20% of catalogued human sites fall in the lowest-trust abstention tier."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-11-openai-gpt-6-3-astra",
+          "kind": "release",
+          "title": "OpenAI releases GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+          "date": "2026-12-11",
+          "domain": "AI",
+          "summary": "OpenAI released GPT-6.3 Astra across ChatGPT, Codex, the API, and GitHub Copilot, adding native direct perception of motion and sound alongside a new Persistent mode capable of working autonomously on complex requests for up to 24 hours. OpenAI reported state-of-the-art scores on Terminal-Bench 4.1 (67.3% at $4.40 per task, versus 65.8% at $49.98 for Claude Fable 5.2 and 61.2% at $5.82 for Gemini 4 Neon) and Terminal-Bench-Science 0.1 (78.9%), while 24-hour Persistent mode boosted scores on an internal open mathematical research benchmark from 67.3% to 78.5% and on KernelGen 1P from 60.8% to 76.5%. OpenAI also increased ChatGPT usage limits by 3x over GPT-6.2 Astra and API serving speeds by 25%.",
+          "significance": 5,
+          "significance_note": "exceeds the S4 release anchor (a notable product or model update) via native audio-video understanding, 24-hour autonomous Persistent mode, and large cost-efficiency gains, while staying below S6/S8 because it is an update within the GPT-6 Astra line rather than a new frontier model class",
+          "verification": "corroborated",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing GPT-6.3 Astra",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "GitHub Changelog: GPT-6.3 Astra in GitHub Copilot",
+              "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+              "status": 200
+            }
+          ],
+          "why": "Combining native audio-video understanding with multi-hour autonomous Persistent mode and an order-of-magnitude cost advantage on agentic coding marks a meaningful step in practical long-horizon AI agents for software, hardware kernel engineering, and research. Caveats are that the headline Persistent mode math and KernelGen evaluations are internal OpenAI benchmarks not yet independently reproduced, and third-party real-world reliability over 24-hour runs remains to be tested."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-09-bepicolombo-dual-orbiter-separation-mercury",
+          "kind": "milestone",
+          "title": "ESA and JAXA's BepiColombo separates into two independent orbiters around Mercury",
+          "date": "2026-12-09",
+          "domain": "Space",
+          "summary": "On the night of December 9, 2026 (December 10 at 07:47 JST), ESA and JAXA's BepiColombo mission successfully separated its two stacked spacecraft—Europe's Mercury Planetary Orbiter (MPO) and Japan's Mercury Magnetospheric Orbiter (Mio)—after an eight-year interplanetary journey launched in October 2018. Both agencies confirmed post-separation radio contact and high-gain antenna communications, making BepiColombo only the second mission ever to orbit Mercury and the first to operate two independent spacecraft simultaneously around the planet. From complementary orbits, MPO and Mio will jointly map Mercury's interior, surface, exosphere, and magnetosphere.",
+          "significance": 5,
+          "significance_note": "exceeds the S4 milestone anchor (a significant mission step) as the first dual-spacecraft orbital deployment at Mercury, but sits below S6 (flagship observatory first light) because orbital capture happened earlier in November and full science operations do not begin until April 2027",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "ESA: BepiColombo now has two spacecraft at Mercury",
+              "url": "https://www.esa.int/media/about-us/directorates/science/bepicolombo/bepicolombo-now-has-two-spacecraft-at-mercury",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "JAXA: Separation of the Mercury Magnetospheric Orbiter, Mio",
+              "url": "https://global.jaxa.jp/press/2026/12/20261214-1_e.html",
+              "status": 200
+            }
+          ],
+          "why": "Simultaneous two-point measurements from MPO and Mio will let planetary scientists separate spatial from temporal variations in Mercury's magnetic field and solar-wind interaction for the first time. The main caveat is that MPO still must release Mio's protective sunshield and maneuver into its final mapping orbit before full joint science operations start in April 2027."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-14-openai-rejects-full-recursive-self-improvement",
+          "kind": "signal",
+          "title": "OpenAI formally commits not to pursue closed-loop full recursive self-improvement",
+          "date": "2026-12-14",
+          "domain": "AI",
+          "summary": "In a policy statement published on December 14, 2026, OpenAI and Head of Alignment Kai Chen formally committed not to pursue full recursive self-improvement (RSI), defined as a closed development loop in which AI systems design, train, and deploy successive model generations without humans evaluating the research and approving adoption. OpenAI stated that before incorporating AI-proposed methods into large-scale training, a human research owner must present experimental evidence to peer researchers alongside human-reviewed safety cases, and said it is developing quantitative metrics of researcher understanding and control while advocating shared industry pacing rules.",
+          "significance": 5,
+          "significance_note": "exceeds the S4 signal anchor (a notable statement or forecast) as an explicit operational boundary from a leading frontier lab accepting slower progress to preserve human oversight of AI R&D, but stays below S6 because it is a voluntary policy commitment without a formal risk-tier escalation or external enforcement",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Preserving human understanding in the age of superintelligence",
+              "url": "https://openai.com/index/preserving-human-understanding/",
+              "status": 200
+            }
+          ],
+          "why": "Coming days after Anthropic raised its automated AI R&D risk rating, OpenAI's explicit pledge to keep human researchers in the decision loop signals converging frontier-lab concern over loss of human legibility and control in automated AI development. The primary caveat is that the commitment is self-enforced, explicitly permits AI-automated experiments and synthetic data generation under human-defined limits, and leaves unclear how the standard will hold under competitive pressure without binding industry-wide rules."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-08-nasa-imap-first-heliosphere-discoveries",
+          "kind": "discovery",
+          "title": "NASA's IMAP reveals scalloped heliosphere boundary, wispy filament, and solar system's galactic cloud boundary",
+          "date": "2026-12-08",
+          "domain": "Space",
+          "summary": "Presented at the AGU 2026 Annual Meeting on December 7–8 and announced by NASA on December 8, the first six months of observations from the Interstellar Mapping and Acceleration Probe (IMAP) at L1 revealed new structures at the outer edge of the heliosphere. Using energetic neutral atom instruments with a 15-fold broader energy range and up to 100 times greater sensitivity and resolution than IBEX, IMAP resolved a previously predicted wispy structure dubbed the filament—indicating the heliosphere's boundary is dynamically scalloped over the solar cycle—sharpened views of the heliospheric tail and local magnetic fields, and pinpointed our solar system at the convergence of two overlapping interstellar clouds.",
+          "significance": 4,
+          "significance_note": "matches the S4 discovery anchor (a strong result leading its subfield of heliophysics), below S6 because these are initial mission conference results awaiting full peer-reviewed publication",
+          "verification": "claim",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NASA Science: IMAP reveals new structures at solar system's edge",
+              "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "NASA SVS: NASA finds new structures at solar system's edge",
+              "url": "https://svs.gsfc.nasa.gov/15125/",
+              "status": 200
+            }
+          ],
+          "why": "IMAP's dramatic resolution leap resolves structures at the boundary shielding our solar system from cosmic radiation that nearly two decades of IBEX data could not separate, directly testing models of how solar wind interacts with the local interstellar medium. The main caveat is that these findings come from only the first six months of operations and were announced via AGU sessions and NASA releases rather than peer-reviewed journal papers."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-08-arctic-report-card-2026-corrosive-pacific-arctic",
+          "kind": "signal",
+          "title": "2026 Arctic Report Card identifies Pacific Arctic as Earth's first highly corrosive ocean basin",
+          "date": "2026-12-08",
+          "domain": "Climate",
+          "summary": "Released on December 8, 2026 at AGU 2026 by an independent coalition of Arctic scientists and partners (including AGU, CIRES, and the University of Alaska Fairbanks) after NOAA withdrew support, the peer-reviewed 21st annual Arctic Report Card documented accelerating polar change. Its headline findings identify the Pacific Arctic basin as Earth's first highly corrosive ocean basin—acidifying two to four times faster than the global ocean average—alongside the 30th consecutive year of Greenland Ice Sheet mass loss, a second consecutive record-low winter sea ice maximum, the highest recorded circumpolar tundra greenness, and the sixth-warmest Arctic year in the 127-year record (with all ten warmest years occurring since 2016).",
+          "significance": 4,
+          "significance_note": "matches the S4 signal anchor (a notable authoritative scientific assessment), synthesizing multi-decadal records and documenting an ocean-acidification threshold crossing plus an unprecedented institutional transition in polar climate monitoring",
+          "verification": "reviewed",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Arctic Report Card 2026 Executive Summary",
+              "url": "https://arcticreportcard.org/executive-summary/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Arctic Report Card 2026 Full Report (PDF)",
+              "url": "https://arcticreportcard.org/-/media/arc/files/arctic-report-card-2026.pdf",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "PBS NewsHour coverage of the 2026 Arctic Report Card",
+              "url": "https://www.pbs.org/newshour/science/record-greening-worsening-ocean-acidification-heres-whats-in-the-2026-arctic-report-card",
+              "status": 200
+            }
+          ],
+          "why": "Documenting the Pacific Arctic as the first highly corrosive ocean basin marks a concrete chemical threshold with direct consequences for shell-forming marine food webs and fisheries, while the nongovernmental rescue of the report highlights growing fragility in federally funded climate monitoring. As an annual synthesis rather than a single new primary experiment, individual component trends reflect multi-year observations and show strong regional variability across Arctic sectors."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-11-fda-approves-kindosys-first-pdcd-treatment",
+          "kind": "release",
+          "title": "FDA approves Kindosys (sodium dichloroacetate), first-ever approved treatment for primary PDCD",
+          "date": "2026-12-11",
+          "domain": "Medicine",
+          "summary": "On December 11, 2026, the U.S. FDA approved Kindosys (sodium dichloroacetate) oral solution as a novel drug (2026 Novel Drug #59) for adult and pediatric patients with primary pyruvate dehydrogenase complex deficiency (PDCD), a rare, life-threatening genetic mitochondrial disorder. Developed by Saol Therapeutics as a pyruvate dehydrogenase kinase inhibitor to restore residual mitochondrial energy production and lower lactate, Kindosys is the first and only FDA-approved therapy for PDCD. In an integrated survival analysis combining clinical trial, natural history, and expanded access data, treated patients showed an approximately 83% reduced risk of death compared with matched untreated patients (95% CI: 25%–96%).",
+          "significance": 4,
+          "significance_note": "matches the S4 release anchor (a notable new medical product approval, establishing the first approved therapy for a fatal genetic disease, while limited to S4 by the ultra-rare ~1,000-patient U.S. population and non-randomized survival comparison)",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA Novel Drug Approvals for 2026 (Entry #59: Kindosys)",
+              "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Saol Therapeutics FDA approval announcement",
+              "url": "https://saolrx.com/saol-therapeutics-announces-kindosys/",
+              "status": 200
+            }
+          ],
+          "why": "Kindosys fills a complete therapeutic void for a fatal pediatric and adult mitochondrial energy disorder where families previously had no approved drug option. Important caveats are the small patient population (~1,000 known U.S. cases), wide confidence interval on the survival benefit (25%–96%), and reliance on an integrated analysis against matched natural-history controls rather than a large randomized mortality trial."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-09-dense-ion-cloud-biomaterials-boost-neurons",
+          "kind": "discovery",
+          "title": "Supercharged supramolecular nanofibers with dense ion clouds boost neuronal growth and signaling",
+          "date": "2026-12-09",
+          "domain": "Materials",
+          "summary": "In a peer-reviewed Nature Materials study published December 9, 2026, Northwestern University researchers led by Samuel I. Stupp reported a strategy to supercharge negatively charged peptide amphiphile nanofibers by embedding small organic cations, achieving full monomer ionization without electrostatic disassembly. The resulting nanoscale filaments attract stable, dense surface clouds of sodium or potassium ions that act as local ion-buffering reservoirs. Mouse and human neurons cultured on the filaments showed rapid neurite branching and functional maturation without added biological growth factors, and rat hippocampal slices exhibited increased, sustained action-potential propagation.",
+          "significance": 4,
+          "significance_note": "matches the S4 discovery anchor (a strong peer-reviewed result leading its subfield in biomaterials and neural interfaces), below S6 pending independent replication and translational validation beyond preclinical models",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Nature Materials: Dense ion clouds in supramolecular biomaterials boost neuronal development and neurotransmission",
+              "url": "https://www.nature.com/articles/s41563-026-02812-2",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Northwestern University: Ion clouds give neurons a powerful boost",
+              "url": "https://news.northwestern.edu/stories/2026/12/ion-clouds-give-neurons-a-powerful-boost",
+              "status": 200
+            }
+          ],
+          "why": "Demonstrating that purely physical-chemical nanoscale ion reservoirs can accelerate neural network maturation and electrical signaling without fragile protein growth factors introduces a new design principle for regenerative neural scaffolds and bioelectronic interfaces. The main caveat is that efficacy has so far been shown only in cell cultures, ex vivo rat brain slices, and preclinical models, leaving long-term biocompatibility and human clinical utility unproven."
+        }
+      ]
+    }
+  }
+}

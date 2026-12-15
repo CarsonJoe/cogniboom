@@ -4,14 +4,15 @@
   "title": "JWST finds three candidate exomoons transiting the young free-floating super-Jupiter STORM 58 in Orion",
   "date": "2026-12-08",
   "domain": "Space",
-  "summary": "Using JWST monitoring of the Orion Nebula Cluster, a 24-author team led by Andrew Vanderburg and Mary Anne Limbach reported transit-like dips on STORM 58, a roughly 8.5-Jupiter-mass object 0.1-3 million years old, best explained by three candidate moons of about 4.6-8.9 Earth radii with most probable periods of 0.82, ~1.5 and ~3 days, plus an inner disk or ring. The authors call it tentative: dust clumps could still explain the dips, and two candidates have a single transit each.",
+  "summary": "Using JWST monitoring of the Orion Nebula Cluster, a 24-author team led by Andrew Vanderburg and Mary Anne Limbach reported transit-like dips on STORM 58, a roughly 8.5-Jupiter-mass object 0.1-3 million years old, best explained by three candidate moons of about 4.6-8.9 Earth radii with most probable periods of 0.82, ~1.5 and ~3 days, plus an inner disk or ring. The authors call it tentative: dust clumps could still explain the dips, and two candidates have a single transit each. The paper was published in ApJ Letters (1013, L14) on 2026-12-09 as part of a JWST Orion monitoring focus issue.",
   "significance": 6,
   "significance_note": "if confirmed, the first exomoons ever detected, a result leading exoplanet science for years (top Nature/Science level)",
-  "verification": "documented",
+  "verification": "reviewed",
   "readiness": "research",
   "ai_role": "unknown",
   "found_by": [
-    "agy"
+    "agy",
+    "claude"
   ],
   "sources": [
     {
@@ -29,15 +30,28 @@
       "status": 200,
       "checked": "2026-12-11",
       "archived": "sources/02-university-of-cambridge-signs-of-newborn.txt"
+    },
+    {
+      "kind": "news",
+      "label": "AAS Nova: Three exomoons possibly detected in the Orion Nebula (cites ApJL 1013 L14)",
+      "url": "https://aasnova.org/2026/12/09/three-exomoons-possibly-detected-in-the-orion-nebula/",
+      "status": 200,
+      "checked": "2026-12-14",
+      "archived": "sources/03-aas-nova-three-exomoons-possibly-detecte.txt"
     }
   ],
   "logged": "2026-12-11",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "history": [
     {
       "date": "2026-12-11",
       "change": "logged",
       "note": "found by agy in the daily scout; arXiv paper (ApJL focus issue) and Cambridge release checked; candidates, not confirmed"
+    },
+    {
+      "date": "2026-12-14",
+      "change": "verification",
+      "note": "documented → reviewed: AAS Nova (2026-12-09) reports the paper published that day as Vanderburg et al. 2026, ApJL 1013 L14 (doi:10.3847/2041-8213/aec1da). Found by claude in the daily scout"
     }
   ]
 }

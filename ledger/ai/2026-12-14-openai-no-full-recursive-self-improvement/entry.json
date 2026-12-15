@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-14-openai-no-full-recursive-self-improvement",
+  "kind": "signal",
+  "title": "OpenAI says it is not pursuing full recursive self-improvement and will keep humans approving AI-proposed research",
+  "date": "2026-12-14",
+  "domain": "AI",
+  "summary": "On 2026-12-14 OpenAI's Head of Alignment Kai Chen published \"Preserving human understanding in the age of superintelligence\". It states \"We are not pursuing full recursive self-improvement\", meaning a closed loop in which AI systems design, train and use successor models without humans assessing the research and deciding what to adopt or scale. Before an AI-proposed method enters large-scale training, a human research owner must present the experimental evidence, and training and deployment decisions need human-reviewed safety cases. OpenAI says it is building quantitative metrics of researchers' understanding and control and will work toward shared pacing rules, but it sets no numeric limits.",
+  "significance": 4,
+  "significance_note": "a notable statement from a frontier lab (S4 anchor); it sets a voluntary boundary with no numeric thresholds and changes no formal risk rating, so it is below a lab formally changing its risk assessment (S6)",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OpenAI: Preserving human understanding in the age of superintelligence (Kai Chen, 2026-12-14)",
+      "url": "https://openai.com/index/preserving-human-understanding/",
+      "status": 200,
+      "checked": "2026-12-14",
+      "archived": "sources/01-openai-preserving-human-understanding-in.txt"
+    }
+  ],
+  "logged": "2026-12-14",
+  "updated": "2026-12-14",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "change": "logged",
+      "note": "found by agy in the daily scout; OpenAI post read"
+    }
+  ]
+}

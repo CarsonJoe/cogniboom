@@ -119,3 +119,8 @@ paper was conditional on the Hodge, Tate and Fontaine–Mazur conjectures (i10x)
   is not, so verification stays `documented`. A Daily AI Brief piece citing Scientific American says outside
   mathematicians found bugs "that may be easily fixable" in some proofs; its update is dated 13 December and names no
   one, so it is not used.
+- 2026-12-14: daily scout. Found by claude (Alpöge's claim, plus the OpenAI batch, which is logged in the Schanuel
+  story) and codex (abc). Quanta's editor's note of 2026-12-14 says OpenAI's 12 results "overlap with the results
+  announced by Levent Alpöge on December 7". It also says OpenAI claims abc and an extended Riemann hypothesis for all
+  number fields, and that the community "has just begun" checking. There is no new independent check of abc, Vojta
+  or Zilber–Pink, so verification is unchanged.

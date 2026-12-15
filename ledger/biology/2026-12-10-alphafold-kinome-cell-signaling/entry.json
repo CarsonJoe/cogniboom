@@ -12,7 +12,8 @@
   "ai_role": "major",
   "found_by": [
     "agy",
-    "claude"
+    "claude",
+    "codex"
   ],
   "sources": [
     {
@@ -54,6 +55,11 @@
       "date": "2026-12-11",
       "change": "facts",
       "note": "found again by claude; added DeepMind's announcement: a known kinase typically ranks in the top 12 of 372 human Ser/Thr kinases (top 33 for peptide screens); median rank 4 zero-shot across 109 fission yeast kinases; live-cell validation of Ark1 with Paul Nurse's lab"
+    },
+    {
+      "date": "2026-12-14",
+      "change": "context",
+      "note": "found again by codex and agy in the daily scout; nothing new"
     }
   ]
 }

@@ -13,7 +13,8 @@
   "found_by": [
     "owner",
     "claude",
-    "agy"
+    "agy",
+    "codex"
   ],
   "sources": [
     {
@@ -179,6 +180,11 @@
       "date": "2026-12-12",
       "change": "facts",
       "note": "daily scout (claude, agy): Michael Rubinstein's page (2026-12-12) reports OpenAI's ERH proof compiles (1083 modules), passes Comparator and five independent kernels plus lean4lean, standard axioms only; it covers family 384 only. PR #8 says Lean and Comparator were not run when it was prepared. Verification stays documented: the story's headline abc/Vojta/Zilber–Pink proofs have no independent check"
+    },
+    {
+      "date": "2026-12-14",
+      "change": "context",
+      "note": "found again by claude and codex in the daily scout; Quanta's 2026-12-14 editor's note confirms OpenAI's batch overlaps Alpöge's claims and that checking has just begun; verification unchanged"
     }
   ]
 }

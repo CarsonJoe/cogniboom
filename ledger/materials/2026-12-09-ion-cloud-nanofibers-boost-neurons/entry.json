@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-09-ion-cloud-nanofibers-boost-neurons",
+  "kind": "discovery",
+  "title": "Supramolecular nanofibers wrapped in dense ion clouds boost neuron growth and signaling without growth factors",
+  "date": "2026-12-09",
+  "domain": "Materials",
+  "summary": "In Nature Materials (published 2026-12-09), Samuel Stupp's Northwestern group reports embedding small organic cations in negatively charged peptide amphiphile nanofibers. The monomers become fully ionized without the fibers falling apart, and a dense, stable cloud of sodium or potassium ions gathers on their surfaces. Mouse and human neurons cultured on the fibers branched and matured faster, rat hippocampal slices showed more and longer-sustained action-potential firing, and in mice with severe spinal cord injury the material improved neuron survival and hind-limb function. All of this came without the added biological signals the lab normally uses.",
+  "significance": 4,
+  "significance_note": "a strong result leading its subfield (bioactive scaffolds for neural regeneration): a purely physicochemical design principle replacing growth-factor signals; below a field-leading S6 because evidence is preclinical and the spinal cord benefit is smaller than the lab's earlier peptide therapy",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "label": "Syrgiannis et al., Nature Materials (2026): Dense ion clouds in supramolecular biomaterials boost neuronal development and neurotransmission",
+      "url": "https://www.nature.com/articles/s41563-026-02812-2",
+      "status": 200,
+      "checked": "2026-12-14",
+      "archived": "sources/01-syrgiannis-et-al-nature-materials-2026-d.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Northwestern University: Ion clouds give neurons a powerful boost (2026-12-09)",
+      "url": "https://news.northwestern.edu/stories/2026/12/ion-clouds-give-neurons-a-powerful-boost",
+      "status": 200,
+      "checked": "2026-12-14",
+      "archived": "sources/02-northwestern-university-ion-clouds-give-.txt"
+    }
+  ],
+  "logged": "2026-12-14",
+  "updated": "2026-12-14",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "change": "logged",
+      "note": "found by agy in the daily scout; Nature Materials preview page and Northwestern release read; no preprint found"
+    }
+  ]
+}
