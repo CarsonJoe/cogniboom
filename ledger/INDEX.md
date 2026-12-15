@@ -3,6 +3,7 @@
 One line per story: path | date | kind | significance | verification | readiness | title.
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
+- ledger/ai/2026-12-15-anthropic-scaling-agents-internal-workforce | 2026-12-15 | adoption | S5 | documented | adopted-niche | Anthropic reports ~43,000 internal Claude agents running at once and Claude leading 26% of its AI R&D
 - ledger/math/2026-12-15-openai-beal-conjecture-proof | 2026-12-15 | discovery | S8 | documented | research | OpenAI model claims a Lean-checked proof of Beal's conjecture, plus the Erdős–Mollin–Walsh conjecture
   → builds on 2026-12-12-openai-schanuel-conjecture-transcendence
 - ledger/ai/2026-12-14-openai-no-full-recursive-self-improvement | 2026-12-14 | signal | S4 | documented | - | OpenAI says it is not pursuing full recursive self-improvement and will keep humans approving AI-proposed research

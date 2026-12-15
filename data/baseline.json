@@ -709,5 +709,20 @@
   ],
   "lag_days": 0,
   "legacy": false
+ },
+ "2026-12-15-anthropic-scaling-agents-internal-workforce": {
+  "date": "2026-12-15",
+  "logged": "2026-12-15",
+  "domain": "AI",
+  "kind": "adoption",
+  "significance": 5,
+  "verification": "documented",
+  "readiness": "adopted-niche",
+  "ai_role": "major",
+  "found_by": [
+   "owner"
+  ],
+  "lag_days": 0,
+  "legacy": false
  }
 }
