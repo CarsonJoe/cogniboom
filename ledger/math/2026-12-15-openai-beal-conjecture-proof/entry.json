@@ -17,18 +17,64 @@
       "source": "https://github.com/openai/math/blob/main/history.md#december-14-2026"
     }
   ],
-  "found_by": ["owner"],
+  "found_by": [
+    "owner"
+  ],
   "sources": [
-    {"kind": "primary", "label": "OpenAI math repo: history (December 14, 2026 batch)", "url": "https://github.com/openai/math/blob/main/history.md#december-14-2026"},
-    {"kind": "paper", "label": "OpenAI: Beal's conjecture and primes of order three (preprint)", "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"},
-    {"kind": "paper", "label": "OpenAI: The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions (preprint)", "url": "https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf"},
-    {"kind": "code", "label": "OpenAI Lean scope, family 385", "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/docs/385.md"},
-    {"kind": "data", "label": "OpenAI math repo: CONTENTS (abstracts)", "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/CONTENTS.md"},
-    {"kind": "post", "label": "Dan Roberts (OpenAI) on X (the owner's lead)", "url": "https://x.com/danintheory/status/2132744117432033454"}
+    {
+      "kind": "primary",
+      "label": "OpenAI math repo: history (December 14, 2026 batch)",
+      "url": "https://github.com/openai/math/blob/main/history.md#december-14-2026",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/01-openai-math-repo-history-december-14-202.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "OpenAI: Beal's conjecture and primes of order three (preprint)",
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "status": 429,
+      "checked": "2026-12-15"
+    },
+    {
+      "kind": "paper",
+      "label": "OpenAI: The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions (preprint)",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf",
+      "status": 429,
+      "checked": "2026-12-15"
+    },
+    {
+      "kind": "code",
+      "label": "OpenAI Lean scope, family 385",
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/docs/385.md",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/04-openai-lean-scope-family-385.txt"
+    },
+    {
+      "kind": "data",
+      "label": "OpenAI math repo: CONTENTS (abstracts)",
+      "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/CONTENTS.md",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/05-openai-math-repo-contents-abstracts.txt"
+    },
+    {
+      "kind": "post",
+      "label": "Dan Roberts (OpenAI) on X (the owner's lead)",
+      "url": "https://x.com/danintheory/status/2132744117432033454",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/06-dan-roberts-openai-on-x-the-owner-s-lead.txt"
+    }
   ],
   "logged": "2026-12-15",
   "updated": "2026-12-15",
   "history": [
-    {"date": "2026-12-15", "change": "logged", "note": "sent by the owner (Dan Roberts post); primary source is openai/math history.md, CONTENTS.md and lean/docs/385.md (commit b114a055, merged 2026-12-15 07:46 UTC); Lean proof of Beal/FLT public, no independent check, so documented"}
+    {
+      "date": "2026-12-15",
+      "change": "logged",
+      "note": "sent by the owner (Dan Roberts post); primary source is openai/math history.md, CONTENTS.md and lean/docs/385.md (commit b114a055, merged 2026-12-15 07:46 UTC); Lean proof of Beal/FLT public, no independent check, so documented"
+    }
   ]
 }
