@@ -2428,27 +2428,42 @@
    {
     "kind": "primary",
     "label": "arXiv 2611.41809: FormalGen: Agentic formalization and verification of physical mechanisms for compositional design (Marom, Buehler)",
-    "url": "https://arxiv.org/abs/2611.41809"
+    "url": "https://arxiv.org/abs/2611.41809",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/01-arxiv-2611-41809-formalgen-agentic-forma.txt"
    },
    {
     "kind": "paper",
     "label": "arXiv HTML full text (v1)",
-    "url": "https://arxiv.org/html/2611.41809v1"
+    "url": "https://arxiv.org/html/2611.41809v1",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/02-arxiv-html-full-text-v1.txt"
    },
    {
     "kind": "code",
     "label": "lamm-mit/FormalGen on GitHub (Apache-2.0)",
-    "url": "https://github.com/lamm-mit/FormalGen"
+    "url": "https://github.com/lamm-mit/FormalGen",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/03-lamm-mit-formalgen-on-github-apache-2-0.txt"
    },
    {
     "kind": "post",
     "label": "Markus Buehler on X: FormalGen video explainer (2026-12-15)",
-    "url": "https://x.com/ProfBuehlerMIT/status/2132792549081260460"
+    "url": "https://x.com/ProfBuehlerMIT/status/2132792549081260460",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/04-markus-buehler-on-x-formalgen-video-expl.txt"
    },
    {
     "kind": "post",
     "label": "Markus Buehler on X: FormalGen announcement (2026-12-08)",
-    "url": "https://x.com/ProfBuehlerMIT/status/2130251572093276311"
+    "url": "https://x.com/ProfBuehlerMIT/status/2130251572093276311",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/05-markus-buehler-on-x-formalgen-announceme.txt"
    }
   ],
   "logged": "2026-12-15",
