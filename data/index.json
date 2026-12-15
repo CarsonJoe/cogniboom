@@ -18,12 +18,18 @@
    {
     "kind": "primary",
     "label": "Anthropic Institute: Evidence from scaling agents at Anthropic (2026-12-15)",
-    "url": "https://www.anthropic.com/institute/scaling-agents"
+    "url": "https://www.anthropic.com/institute/scaling-agents",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/01-anthropic-institute-evidence-from-scalin.txt"
    },
    {
     "kind": "post",
     "label": "X post by @choblin29 (owner lead)",
-    "url": "https://x.com/choblin29/status/2132763250618175793"
+    "url": "https://x.com/choblin29/status/2132763250618175793",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/02-x-post-by-choblin29-owner-lead.txt"
    }
   ],
   "logged": "2026-12-15",
