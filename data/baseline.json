@@ -694,5 +694,20 @@
   ],
   "lag_days": 15,
   "legacy": false
+ },
+ "2026-12-15-openai-beal-conjecture-proof": {
+  "date": "2026-12-15",
+  "logged": "2026-12-15",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 8,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "owner"
+  ],
+  "lag_days": 0,
+  "legacy": false
  }
 }

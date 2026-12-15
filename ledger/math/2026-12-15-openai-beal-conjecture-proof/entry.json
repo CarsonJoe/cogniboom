@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-15-openai-beal-conjecture-proof",
+  "kind": "discovery",
+  "title": "OpenAI model claims a Lean-checked proof of Beal's conjecture, plus the Erdős–Mollin–Walsh conjecture",
+  "date": "2026-12-15",
+  "domain": "Math",
+  "summary": "On 2026-12-15 (UTC; labelled December 14) OpenAI's openai/math repo added four manuscripts, attributed to an internal model, that extend its \"arithmetic tensor geometry\" to sums of perfect powers. They claim Beal's conjecture (with Fermat's Last Theorem as the equal-exponent case), the positive Nagell–Ljunggren and signed rational Catalan equations, and the Erdős–Mollin–Walsh conjecture that no three consecutive integers are powerful. A Lean proof covers Beal and FLT (by a different route from the paper) but not the other three papers' main results; no independent check has been reported.",
+  "significance": 8,
+  "significance_note": "Beal's conjecture is a famous open problem of number theory (a $1M AMS prize, generalising Fermat's Last Theorem), like the smooth 4D Poincaré conjecture; it is one Diophantine conjecture, not a Millennium-level problem, so not S10",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "links": [
+    {
+      "rel": "builds_on",
+      "id": "2026-12-12-openai-schanuel-conjecture-transcendence",
+      "source": "https://github.com/openai/math/blob/main/history.md#december-14-2026"
+    }
+  ],
+  "found_by": ["owner"],
+  "sources": [
+    {"kind": "primary", "label": "OpenAI math repo: history (December 14, 2026 batch)", "url": "https://github.com/openai/math/blob/main/history.md#december-14-2026"},
+    {"kind": "paper", "label": "OpenAI: Beal's conjecture and primes of order three (preprint)", "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"},
+    {"kind": "paper", "label": "OpenAI: The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions (preprint)", "url": "https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf"},
+    {"kind": "code", "label": "OpenAI Lean scope, family 385", "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/lean/docs/385.md"},
+    {"kind": "data", "label": "OpenAI math repo: CONTENTS (abstracts)", "url": "https://raw.githubusercontent.com/openai/math/refs/heads/main/CONTENTS.md"},
+    {"kind": "post", "label": "Dan Roberts (OpenAI) on X (the owner's lead)", "url": "https://x.com/danintheory/status/2132744117432033454"}
+  ],
+  "logged": "2026-12-15",
+  "updated": "2026-12-15",
+  "history": [
+    {"date": "2026-12-15", "change": "logged", "note": "sent by the owner (Dan Roberts post); primary source is openai/math history.md, CONTENTS.md and lean/docs/385.md (commit b114a055, merged 2026-12-15 07:46 UTC); Lean proof of Beal/FLT public, no independent check, so documented"}
+  ]
+}
