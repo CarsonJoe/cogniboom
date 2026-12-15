@@ -2410,6 +2410,59 @@
   "path": "ledger/computing/2026-11-30-anthropic-claude-quantum-lattice-algorithms"
  },
  {
+  "id": "2026-11-30-mit-formalgen-lean-verified-mechanisms",
+  "kind": "capability",
+  "title": "MIT's FormalGen agents formalize 32 published physical mechanisms and certify 59,653 composed law chains in Lean",
+  "date": "2026-11-30",
+  "domain": "Materials",
+  "summary": "Lee Marom and Markus Buehler (MIT) describe FormalGen, a multi-agent system that turns mechanisms from published bioinspired and stimulus-responsive materials papers into category-theoretic models, checks their behavioral claims in Lean 4, composes them into new designs, and tests the designs with finite-element simulation. From 32 mechanisms it certifies 59,653 chains of two to four mechanisms. A worked example coupling sunflower phototropism with bamboo wall mechanics predicts a 2.46-fold rise in flexural rigidity, and simulation gives 2.447. The preprint and Apache-2.0 code are public; there is no peer review or physical test yet.",
+  "significance": 4,
+  "significance_note": "a strong subfield result (machine-checked composition of physical mechanisms for design), validated only in silico; well below a top Nature/Science result that leads a field for years",
+  "verification": "documented",
+  "readiness": "prototype",
+  "ai_role": "major",
+  "found_by": [
+   "owner"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "arXiv 2611.41809: FormalGen: Agentic formalization and verification of physical mechanisms for compositional design (Marom, Buehler)",
+    "url": "https://arxiv.org/abs/2611.41809"
+   },
+   {
+    "kind": "paper",
+    "label": "arXiv HTML full text (v1)",
+    "url": "https://arxiv.org/html/2611.41809v1"
+   },
+   {
+    "kind": "code",
+    "label": "lamm-mit/FormalGen on GitHub (Apache-2.0)",
+    "url": "https://github.com/lamm-mit/FormalGen"
+   },
+   {
+    "kind": "post",
+    "label": "Markus Buehler on X: FormalGen video explainer (2026-12-15)",
+    "url": "https://x.com/ProfBuehlerMIT/status/2132792549081260460"
+   },
+   {
+    "kind": "post",
+    "label": "Markus Buehler on X: FormalGen announcement (2026-12-08)",
+    "url": "https://x.com/ProfBuehlerMIT/status/2130251572093276311"
+   }
+  ],
+  "logged": "2026-12-15",
+  "updated": "2026-12-15",
+  "history": [
+   {
+    "date": "2026-12-15",
+    "change": "logged",
+    "note": "owner link to Buehler's X video post; primary source arXiv 2611.41809 (v1, 30 Nov 2026) and the public lamm-mit/FormalGen repo"
+   }
+  ],
+  "path": "ledger/materials/2026-11-30-mit-formalgen-lean-verified-mechanisms"
+ },
+ {
   "id": "2026-11-27-lateral-quantum-dot-infrared-detectors",
   "kind": "discovery",
   "title": "Lateral colloidal quantum dot design hits 70% mid-wave infrared efficiency without a light-blocking top electrode",

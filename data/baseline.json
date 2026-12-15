@@ -679,5 +679,20 @@
   ],
   "lag_days": 0,
   "legacy": false
+ },
+ "2026-11-30-mit-formalgen-lean-verified-mechanisms": {
+  "date": "2026-11-30",
+  "logged": "2026-12-15",
+  "domain": "Materials",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "prototype",
+  "ai_role": "major",
+  "found_by": [
+   "owner"
+  ],
+  "lag_days": 15,
+  "legacy": false
  }
 }
