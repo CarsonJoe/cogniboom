@@ -739,5 +739,67 @@
   ],
   "lag_days": 6,
   "legacy": false
+ },
+ "2026-12-15-fda-galleri-multi-cancer-detection": {
+  "date": "2026-12-15",
+  "logged": "2026-12-15",
+  "domain": "Medicine",
+  "kind": "release",
+  "significance": 6,
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": false
+ },
+ "2026-12-15-fda-ianalumab-sjogrens": {
+  "date": "2026-12-15",
+  "logged": "2026-12-15",
+  "domain": "Medicine",
+  "kind": "release",
+  "significance": 5,
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": false
+ },
+ "2026-12-11-white-house-nspm-19-cybersecurity-superintelligence": {
+  "date": "2026-12-11",
+  "logged": "2026-12-15",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 6,
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 4,
+  "legacy": false
+ },
+ "2026-12-11-bennu-polyphosphates": {
+  "date": "2026-12-11",
+  "logged": "2026-12-15",
+  "domain": "Space",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 4,
+  "legacy": false
  }
 }

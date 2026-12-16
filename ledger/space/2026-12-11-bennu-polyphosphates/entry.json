@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-11-bennu-polyphosphates",
+  "kind": "discovery",
+  "title": "Bennu samples hold polyphosphates, including triphosphate, the first found in extraterrestrial material",
+  "date": "2026-12-11",
+  "domain": "Space",
+  "summary": "A Nature Astronomy paper published 2026-12-11 by Hiroshi Naraoka (JAXA ISAS, formerly Kyushu University) and colleagues at JAMSTEC, NASA, TU Munich and the University of Arizona reports water-soluble inorganic polyphosphates in OSIRIS-REx samples of asteroid Bennu: diphosphate, triphosphate and tetraphosphate by ion chromatography, confirmed by Orbitrap mass spectrometry, and chains up to heptaphosphate by FT-ICR mass spectrometry. JAXA and NASA say it is the first detection of polyphosphates in extraterrestrial material. They were found in mottled samples rich in sodium and magnesium phosphate, likely formed as phosphate brines evaporated. No ATP was found, and the result is not evidence of life.",
+  "significance": 4,
+  "significance_note": "a strong astrobiology result leading its subfield (S4): the first P–O–P chains, the bonds that carry ATP's energy, found in a returned asteroid sample, after the companion first detection of phosphoesters (S4). Below a field-leading result (S6): it adds a plausible prebiotic source of reactive phosphate but does not settle how life obtained it",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "JAXA ISAS: Polyphosphates discovered in asteroid Bennu samples",
+      "url": "https://www.isas.jaxa.jp/en/topics/004710.html",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/01-jaxa-isas-polyphosphates-discovered-in-a.txt"
+    },
+    {
+      "kind": "news",
+      "label": "NASA Science: Bennu samples hold phosphorus compounds critical for life",
+      "url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/02-nasa-science-bennu-samples-hold-phosphor.txt"
+    }
+  ],
+  "logged": "2026-12-15",
+  "updated": "2026-12-15",
+  "history": [
+    {
+      "date": "2026-12-15",
+      "change": "logged",
+      "note": "found by agy in the daily scout; JAXA and NASA releases checked (Nature Astronomy, DOI 10.1038/s41550-026-03037-8, not opened)"
+    }
+  ]
+}

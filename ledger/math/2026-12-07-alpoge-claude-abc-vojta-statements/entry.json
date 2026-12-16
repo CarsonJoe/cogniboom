@@ -4,10 +4,10 @@
   "title": "abc, Vojta and effective Zilber–Pink claimed proved by AI: Alpöge's Claude statements, then OpenAI's Lean proofs",
   "date": "2026-12-07",
   "domain": "Math",
-  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties and a new proof of ERH, releasing only Lean statements (41 files, all `sorry`). On 2026-12-12 OpenAI posted its own manuscripts on the same problems (abc over every number field with a computable constant, effective Vojta and strong Bombieri–Lang, effective Zilber–Pink, ERH for Dedekind zeta functions), attributed to an internal model, with public Lean proofs of the headline statements set up for the comparator checker. The same day Michael Rubinstein (Waterloo) independently compiled OpenAI's ERH Lean proof and passed it through Comparator and five independent kernels with only standard axioms; the abc, Vojta and Zilber–Pink proofs have not been independently checked, and no mathematician has reviewed the manuscripts.",
+  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties and a new proof of ERH, releasing only Lean statements (41 files, all `sorry`). On 2026-12-12 OpenAI posted its own manuscripts on the same problems (abc over every number field with a computable constant, effective Vojta and strong Bombieri–Lang, effective Zilber–Pink, ERH for Dedekind zeta functions), attributed to an internal model, with public Lean proofs of the headline statements set up for the comparator checker. Michael Rubinstein (Waterloo) and Andrew Sutherland (MIT) independently passed OpenAI's ERH Lean proof through Comparator and several independent kernels, and by 2026-12-15 Sutherland had done the same for all four abc challenges (standard axioms only). Whether the formal statements match the papers is still open, Vojta and Zilber–Pink have no independent check, and no mathematician has reviewed the manuscripts.",
   "significance": 8,
   "significance_note": "the abc conjecture is a famous open problem of number theory, like the smooth 4D Poincaré conjecture; the list goes further, but when two levels fit the lower one is taken",
-  "verification": "documented",
+  "verification": "replicated",
   "readiness": "research",
   "ai_role": "major",
   "found_by": [
@@ -151,10 +151,34 @@
       "status": 200,
       "checked": "2026-12-12",
       "archived": "sources/17-openai-math-pr-8-december-12-manuscripts.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Andrew Sutherland (MIT): independent Lean check of OpenAI's abc proofs (family 383)",
+      "url": "https://math.mit.edu/~drew/abc/",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/18-andrew-sutherland-mit-independent-lean-c.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Andrew Sutherland (MIT): independent Lean check of OpenAI's ERH proof (family 384)",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/19-andrew-sutherland-mit-independent-lean-c.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Michael Rubinstein (Waterloo): ERH check summary and reading guide",
+      "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/20-michael-rubinstein-waterloo-erh-check-su.txt"
     }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "history": [
     {
       "date": "2026-12-10",
@@ -185,6 +209,11 @@
       "date": "2026-12-14",
       "change": "context",
       "note": "found again by claude and codex in the daily scout; Quanta's 2026-12-14 editor's note confirms OpenAI's batch overlaps Alpöge's claims and that checking has just begun; verification unchanged"
+    },
+    {
+      "date": "2026-12-15",
+      "change": "verification",
+      "note": "documented → replicated: Andrew Sutherland's MIT check (2026-12-15, commit d8a83e9) passes all four family 383 abc challenges (build, standard axioms, leanchecker, lean4lean, independent kernels, Comparator), and his ERH page confirms Rubinstein's ERH result. Statement fidelity and the unformalized Vojta and Zilber–Pink results remain open. Found by claude and agy in the daily scout"
     }
   ]
 }

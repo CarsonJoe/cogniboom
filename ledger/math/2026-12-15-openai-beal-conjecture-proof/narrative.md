@@ -46,11 +46,24 @@ a second, independent proof of FLT, again from the tensor-geometry framework the
 - The repo README (as quoted in the Schanuel story) says about 42% of top-line results are formalized and that
   unformalized results "could have issues".
 - No independent reaction found: the batch was a few hours old when logged.
+- Andrew Sutherland (MIT), check page for family 385 (opened 2026-12-15; last updated 2026-12-15 15:21 UTC, run "with
+  Claude Code", openai/math commit `d8a83e9`): challenges `Beal` (`beal_conjecture`, gcd form) and
+  `FermatLastTheorem`. Results:
+  - Sandboxed build of 925 modules (176,218 lines) with 0 errors.
+  - Standard axioms only for both theorems.
+  - `leanchecker` and lean4lean accept 925/925.
+  - Exports pass con-leche, con-ron, nanoda, the default and paranoid Lean kernels.
+  - Both `lake comparator` and standalone Comparator v4.34.0 with OpenAI's configuration: "Your solution is okay!".
+  - The first export run ran out of memory and was rerun one checker at a time.
+  - Statements: FLT is Mathlib's `FermatLastTheorem` unchanged. The Beal statement matches Formal Conjectures by
+    source text, not by compilation.
+  - "The proof relies on large finite computations carried out by the kernel".
+  - Like OpenAI, he notes the Lean proof differs from the paper's.
 
 ## Open questions
 
-- An independent compile and comparator run of the Beal/FLT Lean proof, and expert reading of the formal statement
-  (does it state Beal exactly, with x, y, z ≥ 3 and positive integers?), would move verification to `replicated`.
+- The Beal/FLT Lean proof is now independently checked (`replicated`). Still open: an expert reading of the formal
+  statement, and whether the paper's different argument holds.
 - The paper proof and the Lean proof differ; does the paper's own argument hold?
 - Erdős–Mollin–Walsh and the d ≤ 2 computer search have no formal check.
 - Which model did the work and what humans did.
@@ -61,3 +74,5 @@ a second, independent proof of FLT, again from the tensor-geometry framework the
   history.md, CONTENTS.md family 385, lean/docs/385.md and the commit list. The PDFs returned only GitHub's page shell.
   One story for the batch: the Beal and Erdős–Mollin–Walsh claims share a family, framework and release. Linked
   `builds_on` the Schanuel story because history.md says the papers develop its arithmetic tensor geometry.
+- 2026-12-15: daily scout. Found by agy (rank 3). Read Sutherland's MIT Beal check page: every check passes for Beal
+  and FLT, so verification moves `documented` → `replicated`. Erdős–Mollin–Walsh is still unformalized.

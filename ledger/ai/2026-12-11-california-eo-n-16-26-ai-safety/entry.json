@@ -51,6 +51,11 @@
       "date": "2026-12-14",
       "change": "context",
       "note": "found by claude in the daily scout; added the governor's press release, which ties the order to a November 2026 expert report ('AI Safety in 2026 and Beyond') and directs agencies to fast-track SB 813 and AB 1405; nothing changes the facts or verification"
+    },
+    {
+      "date": "2026-12-15",
+      "change": "context",
+      "note": "found again by claude in the daily scout; same signed order, nothing new"
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-15-fda-ianalumab-sjogrens",
+  "kind": "release",
+  "title": "FDA approves ianalumab (Khondaya), the first targeted treatment for severe Sjögren's disease",
+  "date": "2026-12-15",
+  "domain": "Medicine",
+  "summary": "On 2026-12-15 the FDA approved Novartis's Khondaya (ianalumab-bdux) for adults with severe Sjögren's disease. It is a fully human antibody that depletes B cells and blocks BAFF-receptor signalling, injected every 4 weeks. The FDA calls it the first treatment of its kind in the US for the disease; earlier options only treated symptoms. Approval rests on two placebo-controlled phase 3 trials (NEPTUNUS-1 and -2) with 48-week outcomes. The benefit was driven by patients with high baseline disease activity: ESSDAI −2.8 points versus placebo in the pooled subgroup with ESSDAI above 13.",
+  "significance": 5,
+  "significance_note": "above a notable product (S4): the first US-approved therapy aimed at the disease itself for a common systemic autoimmune disease (the FDA estimates 1–4 million Americans), where previously only symptomatic treatment existed. Below a major tool for a field (S6): B-cell depletion is a known mechanism, the effect is modest and confined to severe disease",
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+    "claude",
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "FDA: FDA approves first treatment for severe Sjögren's disease",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/01-fda-fda-approves-first-treatment-for-sev.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Novartis: FDA approval of Khondaya (ianalumab)",
+      "url": "https://www.novartis.com/us-en/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/02-novartis-fda-approval-of-khondaya-ianalu.txt"
+    }
+  ],
+  "logged": "2026-12-15",
+  "updated": "2026-12-15",
+  "history": [
+    {
+      "date": "2026-12-15",
+      "change": "logged",
+      "note": "found by claude and agy in the daily scout; FDA and Novartis releases checked"
+    }
+  ]
+}

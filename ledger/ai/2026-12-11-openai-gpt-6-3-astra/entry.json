@@ -62,6 +62,11 @@
       "date": "2026-12-13",
       "change": "context",
       "note": "found again by claude and codex in the daily scout; nothing beyond the existing sources"
+    },
+    {
+      "date": "2026-12-15",
+      "change": "context",
+      "note": "found again by claude in the daily scout (adds a Fortune launch report); nothing new"
     }
   ]
 }

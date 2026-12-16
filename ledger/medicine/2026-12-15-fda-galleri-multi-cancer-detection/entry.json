@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-15-fda-galleri-multi-cancer-detection",
+  "kind": "release",
+  "title": "FDA approves GRAIL's Galleri, the first multi-cancer detection blood test, for adults 50 and older",
+  "date": "2026-12-15",
+  "domain": "Medicine",
+  "summary": "On 2026-12-15 the FDA granted premarket approval (P260005) to GRAIL's Galleri, a blood test that reads cell-free DNA methylation to detect a signal shared by many cancers and predict its organ of origin. It is approved for adults 50 and older who are not already being evaluated for cancer, and the FDA calls it the first multi-cancer detection test it has approved. In PATHFINDER 2 (about 35,000 adults) it found 35% of cancers diagnosed within 12 months, with 99.85% specificity, and about 77% of positives were cancer. In NHS-Galleri (more than 140,000 adults) sensitivity was 31.6%. The FDA says a negative result does not rule out cancer and the test does not replace recommended screening.",
+  "significance": 6,
+  "significance_note": "a major new tool for one field (S6 anchor, like AlphaFold DB): the first approved test in a new screening category, where previously only single-cancer screens were approved and Galleri itself was an unapproved lab test. About one-third sensitivity and no shown mortality benefit keep it well below the first approved gene therapy (S8)",
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+    "claude",
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "FDA: First FDA approval for multi-cancer detection blood test for adults aged 50 and older",
+      "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/01-fda-first-fda-approval-for-multi-cancer-.txt"
+    },
+    {
+      "kind": "data",
+      "label": "FDA Recently-Approved Devices: Galleri (P260005)",
+      "url": "https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/02-fda-recently-approved-devices-galleri-p2.txt"
+    },
+    {
+      "kind": "data",
+      "label": "FDA PMA P260005 approval order",
+      "url": "https://www.fda.gov/media/194909/download",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/03-fda-pma-p260005-approval-order.txt"
+    }
+  ],
+  "logged": "2026-12-15",
+  "updated": "2026-12-15",
+  "history": [
+    {
+      "date": "2026-12-15",
+      "change": "logged",
+      "note": "found by claude and agy in the daily scout; FDA press release and device page checked (the approval order PDF was opened by agy, not here)"
+    }
+  ]
+}

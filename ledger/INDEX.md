@@ -4,18 +4,22 @@ One line per story: path | date | kind | significance | verification | readiness
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
 - ledger/ai/2026-12-15-anthropic-scaling-agents-internal-workforce | 2026-12-15 | adoption | S5 | documented | adopted-niche | Anthropic reports ~43,000 internal Claude agents running at once and Claude leading 26% of its AI R&D
-- ledger/math/2026-12-15-openai-beal-conjecture-proof | 2026-12-15 | discovery | S8 | documented | research | OpenAI model claims a Lean-checked proof of Beal's conjecture, plus the Erdős–Mollin–Walsh conjecture
+- ledger/math/2026-12-15-openai-beal-conjecture-proof | 2026-12-15 | discovery | S8 | replicated | research | OpenAI model claims a Lean-checked proof of Beal's conjecture, plus the Erdős–Mollin–Walsh conjecture
   → builds on 2026-12-12-openai-schanuel-conjecture-transcendence
+- ledger/medicine/2026-12-15-fda-galleri-multi-cancer-detection | 2026-12-15 | release | S6 | reviewed | available | FDA approves GRAIL's Galleri, the first multi-cancer detection blood test, for adults 50 and older
+- ledger/medicine/2026-12-15-fda-ianalumab-sjogrens | 2026-12-15 | release | S5 | reviewed | available | FDA approves ianalumab (Khondaya), the first targeted treatment for severe Sjögren's disease
 - ledger/ai/2026-12-14-openai-no-full-recursive-self-improvement | 2026-12-14 | signal | S4 | documented | - | OpenAI says it is not pursuing full recursive self-improvement and will keep humans approving AI-proposed research
 - ledger/ai/2026-12-14-openai-skydive-realtime-computer-use | 2026-12-14 | release | S4 | documented | available | OpenAI releases Skydive, real-time voice-driven computer use in ChatGPT for Mac
-- ledger/math/2026-12-12-openai-schanuel-conjecture-transcendence | 2026-12-12 | discovery | S8 | documented | research | OpenAI model claims proofs of Schanuel's conjecture, Mumford–Tate for abelian varieties and the independence of odd zeta values
+- ledger/math/2026-12-12-openai-schanuel-conjecture-transcendence | 2026-12-12 | discovery | S8 | replicated | research | OpenAI model claims proofs of Schanuel's conjecture, Mumford–Tate for abelian varieties and the independence of odd zeta values
   ← led to 2026-12-15-openai-beal-conjecture-proof
 - ledger/ai/2026-12-11-california-eo-n-16-26-ai-safety | 2026-12-11 | signal | S6 | documented | - | California executive order prepares caps on AI recursive self-improvement, emergency model shutdowns and a fast exit from weak encryption
   → builds on 2026-12-02-ai-classical-cryptography-weaknesses-pqc
 - ledger/ai/2026-12-11-openai-gpt-6-3-astra | 2026-12-11 | release | S4 | documented | available | OpenAI releases GPT-6.3 Astra, with a day-long "persistent mode" and native audio and video input
+- ledger/ai/2026-12-11-white-house-nspm-19-cybersecurity-superintelligence | 2026-12-11 | signal | S6 | documented | - | White House NSPM-19 orders a fast federal cybersecurity overhaul for "the era of Super Intelligence"
 - ledger/climate/2026-12-11-antarctic-ice-shelf-tipping-thresholds | 2026-12-11 | discovery | S4 | reviewed | research | Earth system model puts melt tipping points for the Ross and Filchner–Ronne ice shelves at about 4.1°C and 5.5°C of warming
 - ledger/medicine/2026-12-11-fda-kindosys-pdc-deficiency | 2026-12-11 | release | S4 | reviewed | available | FDA approves Kindosys (sodium dichloroacetate), the first treatment for pyruvate dehydrogenase complex deficiency
-- ledger/ai/2026-12-10-anthropic-risk-report-update-ai-rnd | 2026-12-10 | signal | S6 | claim | - | Anthropic: internal "Model 7" pushes automated AI R&D risk from "low" to "uncertain"
+- ledger/space/2026-12-11-bennu-polyphosphates | 2026-12-11 | discovery | S4 | reviewed | research | Bennu samples hold polyphosphates, including triphosphate, the first found in extraterrestrial material
+- ledger/ai/2026-12-10-anthropic-risk-report-update-ai-rnd | 2026-12-10 | signal | S6 | documented | - | Anthropic: internal "Model 7" pushes automated AI R&D risk from "low" to "uncertain"
 - ledger/biology/2026-12-10-alphafold-kinome-cell-signaling | 2026-12-10 | release | S6 | documented | available | Google DeepMind and EMBL-EBI release AlphaFold Kinome, mapping over 150 million kinase signaling links
 - ledger/medicine/2026-12-10-fda-teclistamab-earlier-line-myeloma | 2026-12-10 | release | S4 | reviewed | available | FDA approves teclistamab monotherapy for earlier-line multiple myeloma after MajesTEC-9
 - ledger/robotics/2026-12-10-swiss-re-waymo-220m-mile-safety-study | 2026-12-10 | capability | S4 | corroborated | adopted-niche | Swiss Re finds 95% fewer injury claims across 220.7 million Waymo driverless miles
@@ -34,7 +38,7 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/space/2026-12-08-imap-heliosphere-first-maps | 2026-12-08 | discovery | S4 | claim | research | IMAP's first six months reveal a scalloped, changing edge to the heliosphere
 - ledger/space/2026-12-08-jwst-storm-58-exomoon-candidates | 2026-12-08 | discovery | S6 | reviewed | research | JWST finds three candidate exomoons transiting the young free-floating super-Jupiter STORM 58 in Orion
 - ledger/materials/2026-12-07-copper-ion-lithium-salt-cathodes | 2026-12-07 | discovery | S4 | reviewed | research | Copper-ion implantation turns lithium carbonate and lithium sulfate into battery cathodes
-- ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements | 2026-12-07 | discovery | S8 | documented | research | abc, Vojta and effective Zilber–Pink claimed proved by AI: Alpöge's Claude statements, then OpenAI's Lean proofs
+- ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements | 2026-12-07 | discovery | S8 | replicated | research | abc, Vojta and effective Zilber–Pink claimed proved by AI: Alpöge's Claude statements, then OpenAI's Lean proofs
 - ledger/math/2026-12-07-gemini-symmetric-q-stability-lean | 2026-12-07 | discovery | S4 | documented | research | Google researchers prove Yu's symmetric q-stability conjecture for Boolean functions on [1/2, 9] with Gemini, in Lean
 - ledger/neuroscience/2026-12-07-engineered-t-cells-populate-healthy-brain | 2026-12-07 | discovery | S4 | reviewed | research | Engineered T cells populate the healthy mouse brain and clear Alzheimer's plaques
 - ledger/physics/2026-12-07-atlas-higgs-dimuon-evidence | 2026-12-07 | discovery | S4 | documented | research | ATLAS reaches 4.3σ evidence for the Higgs boson decaying to two muons with full Run 2 and Run 3 data

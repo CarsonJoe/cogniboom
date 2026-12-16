@@ -49,10 +49,10 @@
   "title": "OpenAI model claims a Lean-checked proof of Beal's conjecture, plus the Erdős–Mollin–Walsh conjecture",
   "date": "2026-12-15",
   "domain": "Math",
-  "summary": "On 2026-12-15 (UTC; labelled December 14) OpenAI's openai/math repo added four manuscripts, attributed to an internal model, that extend its \"arithmetic tensor geometry\" to sums of perfect powers. They claim Beal's conjecture (with Fermat's Last Theorem as the equal-exponent case), the positive Nagell–Ljunggren and signed rational Catalan equations, and the Erdős–Mollin–Walsh conjecture that no three consecutive integers are powerful. A Lean proof covers Beal and FLT (by a different route from the paper) but not the other three papers' main results; no independent check has been reported.",
+  "summary": "On 2026-12-15 (UTC; labelled December 14) OpenAI's openai/math repo added four manuscripts, attributed to an internal model, that extend its \"arithmetic tensor geometry\" to sums of perfect powers. They claim Beal's conjecture (with Fermat's Last Theorem as the equal-exponent case), the positive Nagell–Ljunggren and signed rational Catalan equations, and the Erdős–Mollin–Walsh conjecture that no three consecutive integers are powerful. A Lean proof covers Beal and FLT (by a different route from the paper) but not the other three papers' main results. Later that day Andrew Sutherland (MIT) reported that the Beal and FLT Lean proofs pass an independent sandboxed build, standard-axiom check, several independent kernels and Comparator. The Beal statement matches the Formal Conjectures version by source text, and no expert has reviewed the manuscripts.",
   "significance": 8,
   "significance_note": "Beal's conjecture is a famous open problem of number theory (a $1M AMS prize, generalising Fermat's Last Theorem), like the smooth 4D Poincaré conjecture; it is one Diophantine conjecture, not a Millennium-level problem, so not S10",
-  "verification": "documented",
+  "verification": "replicated",
   "readiness": "research",
   "ai_role": "autonomous",
   "links": [
@@ -63,7 +63,8 @@
    }
   ],
   "found_by": [
-   "owner"
+   "owner",
+   "agy"
   ],
   "sources": [
    {
@@ -111,6 +112,14 @@
     "status": 200,
     "checked": "2026-12-15",
     "archived": "sources/06-dan-roberts-openai-on-x-the-owner-s-lead.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Andrew Sutherland (MIT): independent Lean check of OpenAI's Beal/FLT proof (family 385)",
+    "url": "https://math.mit.edu/~drew/beal/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/07-andrew-sutherland-mit-independent-lean-c.txt"
    }
   ],
   "logged": "2026-12-15",
@@ -120,9 +129,112 @@
     "date": "2026-12-15",
     "change": "logged",
     "note": "sent by the owner (Dan Roberts post); primary source is openai/math history.md, CONTENTS.md and lean/docs/385.md (commit b114a055, merged 2026-12-15 07:46 UTC); Lean proof of Beal/FLT public, no independent check, so documented"
+   },
+   {
+    "date": "2026-12-15",
+    "change": "verification",
+    "note": "documented → replicated: Andrew Sutherland's MIT check page (2026-12-15 15:21 UTC, commit d8a83e9) reports the Beal and FermatLastTheorem challenges pass a sandboxed build, standard-axiom check, leanchecker, lean4lean, four independent kernels and Comparator. Found by agy in the daily scout"
    }
   ],
   "path": "ledger/math/2026-12-15-openai-beal-conjecture-proof"
+ },
+ {
+  "id": "2026-12-15-fda-galleri-multi-cancer-detection",
+  "kind": "release",
+  "title": "FDA approves GRAIL's Galleri, the first multi-cancer detection blood test, for adults 50 and older",
+  "date": "2026-12-15",
+  "domain": "Medicine",
+  "summary": "On 2026-12-15 the FDA granted premarket approval (P260005) to GRAIL's Galleri, a blood test that reads cell-free DNA methylation to detect a signal shared by many cancers and predict its organ of origin. It is approved for adults 50 and older who are not already being evaluated for cancer, and the FDA calls it the first multi-cancer detection test it has approved. In PATHFINDER 2 (about 35,000 adults) it found 35% of cancers diagnosed within 12 months, with 99.85% specificity, and about 77% of positives were cancer. In NHS-Galleri (more than 140,000 adults) sensitivity was 31.6%. The FDA says a negative result does not rule out cancer and the test does not replace recommended screening.",
+  "significance": 6,
+  "significance_note": "a major new tool for one field (S6 anchor, like AlphaFold DB): the first approved test in a new screening category, where previously only single-cancer screens were approved and Galleri itself was an unapproved lab test. About one-third sensitivity and no shown mortality benefit keep it well below the first approved gene therapy (S8)",
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "FDA: First FDA approval for multi-cancer detection blood test for adults aged 50 and older",
+    "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/01-fda-first-fda-approval-for-multi-cancer-.txt"
+   },
+   {
+    "kind": "data",
+    "label": "FDA Recently-Approved Devices: Galleri (P260005)",
+    "url": "https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/02-fda-recently-approved-devices-galleri-p2.txt"
+   },
+   {
+    "kind": "data",
+    "label": "FDA PMA P260005 approval order",
+    "url": "https://www.fda.gov/media/194909/download",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/03-fda-pma-p260005-approval-order.txt"
+   }
+  ],
+  "logged": "2026-12-15",
+  "updated": "2026-12-15",
+  "history": [
+   {
+    "date": "2026-12-15",
+    "change": "logged",
+    "note": "found by claude and agy in the daily scout; FDA press release and device page checked (the approval order PDF was opened by agy, not here)"
+   }
+  ],
+  "path": "ledger/medicine/2026-12-15-fda-galleri-multi-cancer-detection"
+ },
+ {
+  "id": "2026-12-15-fda-ianalumab-sjogrens",
+  "kind": "release",
+  "title": "FDA approves ianalumab (Khondaya), the first targeted treatment for severe Sjögren's disease",
+  "date": "2026-12-15",
+  "domain": "Medicine",
+  "summary": "On 2026-12-15 the FDA approved Novartis's Khondaya (ianalumab-bdux) for adults with severe Sjögren's disease. It is a fully human antibody that depletes B cells and blocks BAFF-receptor signalling, injected every 4 weeks. The FDA calls it the first treatment of its kind in the US for the disease; earlier options only treated symptoms. Approval rests on two placebo-controlled phase 3 trials (NEPTUNUS-1 and -2) with 48-week outcomes. The benefit was driven by patients with high baseline disease activity: ESSDAI −2.8 points versus placebo in the pooled subgroup with ESSDAI above 13.",
+  "significance": 5,
+  "significance_note": "above a notable product (S4): the first US-approved therapy aimed at the disease itself for a common systemic autoimmune disease (the FDA estimates 1–4 million Americans), where previously only symptomatic treatment existed. Below a major tool for a field (S6): B-cell depletion is a known mechanism, the effect is modest and confined to severe disease",
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "FDA: FDA approves first treatment for severe Sjögren's disease",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/01-fda-fda-approves-first-treatment-for-sev.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Novartis: FDA approval of Khondaya (ianalumab)",
+    "url": "https://www.novartis.com/us-en/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/02-novartis-fda-approval-of-khondaya-ianalu.txt"
+   }
+  ],
+  "logged": "2026-12-15",
+  "updated": "2026-12-15",
+  "history": [
+   {
+    "date": "2026-12-15",
+    "change": "logged",
+    "note": "found by claude and agy in the daily scout; FDA and Novartis releases checked"
+   }
+  ],
+  "path": "ledger/medicine/2026-12-15-fda-ianalumab-sjogrens"
  },
  {
   "id": "2026-12-14-openai-no-full-recursive-self-improvement",
@@ -242,10 +354,10 @@
   "title": "OpenAI model claims proofs of Schanuel's conjecture, Mumford–Tate for abelian varieties and the independence of odd zeta values",
   "date": "2026-12-12",
   "domain": "Math",
-  "summary": "On 2026-12-12 OpenAI posted eight manuscripts, attributed to an internal model, built on a new \"arithmetic tensor geometry\" that grew out of its tensor and matrix-multiplication work. They claim Schanuel's conjecture (so e, π, log π, e^π, π^e are algebraically independent), the p-adic Schanuel conjecture, algebraic independence of π, ζ(3), ζ(5), …, the Mumford–Tate conjecture for abelian varieties, and the Leopoldt and Gross–Kuz'min conjectures. Lean proofs cover the complex and p-adic Schanuel statements, the zeta-value results and the Leopoldt rank formulas, but not Mumford–Tate or the tensor bounds. The repo README says about 42% of its top-line results are formalized and warns that unformalized ones \"could have issues\"; Quanta (2026-12-14) says mathematicians have only begun to work through the arguments, and no independent check has been reported.",
+  "summary": "On 2026-12-12 OpenAI posted eight manuscripts, attributed to an internal model, built on a new \"arithmetic tensor geometry\" that grew out of its tensor and matrix-multiplication work. They claim Schanuel's conjecture (so e, π, log π, e^π, π^e are algebraically independent), the p-adic Schanuel conjecture, algebraic independence of π, ζ(3), ζ(5), …, the Mumford–Tate conjecture for abelian varieties, and the Leopoldt and Gross–Kuz'min conjectures. Lean proofs cover the complex and p-adic Schanuel statements, the zeta-value results and the Leopoldt rank formulas, but not Mumford–Tate or the tensor bounds. The repo README says about 42% of its top-line results are formalized and warns that unformalized ones \"could have issues\"; Quanta (2026-12-14) says mathematicians have only begun to work through the arguments. Andrew Sutherland (MIT) independently built and checked the nine family 382 Lean challenges, including Schanuel, with standard axioms only; all completed checks pass, one redundant whole-closure replay was still running, and whether the formal statements match the papers is a separate question.",
   "significance": 8,
   "significance_note": "Schanuel's conjecture is the central open problem of transcendence theory, like the smooth 4D Poincaré conjecture; Mumford–Tate and odd zeta values push toward S10, but when two levels fit the lower one is taken",
-  "verification": "documented",
+  "verification": "replicated",
   "readiness": "research",
   "ai_role": "autonomous",
   "found_by": [
@@ -349,10 +461,18 @@
     "status": 200,
     "checked": "2026-12-14",
     "archived": "sources/12-quanta-the-ai-avalanche-continues-to-swe.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Andrew Sutherland (MIT): independent Lean check of OpenAI's Schanuel family (382)",
+    "url": "https://math.mit.edu/~drew/schanuel/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/13-andrew-sutherland-mit-independent-lean-c.txt"
    }
   ],
   "logged": "2026-12-12",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "history": [
    {
     "date": "2026-12-12",
@@ -368,6 +488,11 @@
     "date": "2026-12-14",
     "change": "facts",
     "note": "daily scout (claude, codex; codex's separate Schanuel, odd-zeta, Mumford–Tate and p-adic Schanuel candidates are all this batch): the openai/math README says ~42% of top-line results are Lean-formalized, each result used about three hours of ChatGPT Pro thinking compute with an unreleased internal model, and unformalized results 'could have issues'; Quanta's 2026-12-14 editor's note says the community 'has just begun' checking. Verification unchanged (documented)"
+   },
+   {
+    "date": "2026-12-15",
+    "change": "verification",
+    "note": "documented → replicated: Andrew Sutherland's MIT check page (2026-12-12, commit 0a7d702) reports a clean sandboxed build, standard axioms only, whole-closure lean4lean replay and all nine Comparator challenges (including schanuel) passing on independent kernels; a whole-closure leanchecker run was still pending. Found by agy and claude in the daily scout"
    }
   ],
   "path": "ledger/math/2026-12-12-openai-schanuel-conjecture-transcendence"
@@ -425,6 +550,11 @@
     "date": "2026-12-14",
     "change": "context",
     "note": "found by claude in the daily scout; added the governor's press release, which ties the order to a November 2026 expert report ('AI Safety in 2026 and Beyond') and directs agencies to fast-track SB 813 and AB 1405; nothing changes the facts or verification"
+   },
+   {
+    "date": "2026-12-15",
+    "change": "context",
+    "note": "found again by claude in the daily scout; same signed order, nothing new"
    }
   ],
   "path": "ledger/ai/2026-12-11-california-eo-n-16-26-ai-safety"
@@ -493,9 +623,50 @@
     "date": "2026-12-13",
     "change": "context",
     "note": "found again by claude and codex in the daily scout; nothing beyond the existing sources"
+   },
+   {
+    "date": "2026-12-15",
+    "change": "context",
+    "note": "found again by claude in the daily scout (adds a Fortune launch report); nothing new"
    }
   ],
   "path": "ledger/ai/2026-12-11-openai-gpt-6-3-astra"
+ },
+ {
+  "id": "2026-12-11-white-house-nspm-19-cybersecurity-superintelligence",
+  "kind": "signal",
+  "title": "White House NSPM-19 orders a fast federal cybersecurity overhaul for \"the era of Super Intelligence\"",
+  "date": "2026-12-11",
+  "domain": "AI",
+  "summary": "On 2026-12-11 the White House issued National Security Presidential Memorandum 19, \"Strengthening American Cybersecurity in the Era of Super Intelligence\". It sets deadlines for federal civilian agencies: inventory internet-facing IT and operational systems within 30 days, risk-assess and remediate them within 90 days, and replace end-of-life systems within 12 months, subject to funding. It also directs critical-infrastructure outreach on testing with SI tools, updates to incident-response playbooks for SI-enabled threats, and safe-harbor enforcement discretion for good-faith vulnerability reporting. It builds on Executive Order 14409 (June 2026) and names no specific model or vulnerability.",
+  "significance": 6,
+  "significance_note": "above a frontier lab changing its risk assessment (S6): a binding presidential directive reorganizing federal cyber defence around AI capability. Below a government reshaping policy because of a capability (S8): it extends the June 2026 EO 14409 rather than starting a new policy, and it is limited to cybersecurity operations",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "The White House: National Security Presidential Memorandum/NSPM-19",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/01-the-white-house-national-security-presid.txt"
+   }
+  ],
+  "logged": "2026-12-15",
+  "updated": "2026-12-15",
+  "history": [
+   {
+    "date": "2026-12-15",
+    "change": "logged",
+    "note": "found by agy in the daily scout; memorandum text checked on whitehouse.gov"
+   }
+  ],
+  "path": "ledger/ai/2026-12-11-white-house-nspm-19-cybersecurity-superintelligence"
  },
  {
   "id": "2026-12-11-antarctic-ice-shelf-tipping-thresholds",
@@ -587,9 +758,58 @@
     "date": "2026-12-12",
     "change": "context",
     "note": "found again by codex and agy in the daily scout; nothing new"
+   },
+   {
+    "date": "2026-12-15",
+    "change": "context",
+    "note": "found again by claude in the daily scout; nothing new"
    }
   ],
   "path": "ledger/medicine/2026-12-11-fda-kindosys-pdc-deficiency"
+ },
+ {
+  "id": "2026-12-11-bennu-polyphosphates",
+  "kind": "discovery",
+  "title": "Bennu samples hold polyphosphates, including triphosphate, the first found in extraterrestrial material",
+  "date": "2026-12-11",
+  "domain": "Space",
+  "summary": "A Nature Astronomy paper published 2026-12-11 by Hiroshi Naraoka (JAXA ISAS, formerly Kyushu University) and colleagues at JAMSTEC, NASA, TU Munich and the University of Arizona reports water-soluble inorganic polyphosphates in OSIRIS-REx samples of asteroid Bennu: diphosphate, triphosphate and tetraphosphate by ion chromatography, confirmed by Orbitrap mass spectrometry, and chains up to heptaphosphate by FT-ICR mass spectrometry. JAXA and NASA say it is the first detection of polyphosphates in extraterrestrial material. They were found in mottled samples rich in sodium and magnesium phosphate, likely formed as phosphate brines evaporated. No ATP was found, and the result is not evidence of life.",
+  "significance": 4,
+  "significance_note": "a strong astrobiology result leading its subfield (S4): the first P–O–P chains, the bonds that carry ATP's energy, found in a returned asteroid sample, after the companion first detection of phosphoesters (S4). Below a field-leading result (S6): it adds a plausible prebiotic source of reactive phosphate but does not settle how life obtained it",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "JAXA ISAS: Polyphosphates discovered in asteroid Bennu samples",
+    "url": "https://www.isas.jaxa.jp/en/topics/004710.html",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/01-jaxa-isas-polyphosphates-discovered-in-a.txt"
+   },
+   {
+    "kind": "news",
+    "label": "NASA Science: Bennu samples hold phosphorus compounds critical for life",
+    "url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/02-nasa-science-bennu-samples-hold-phosphor.txt"
+   }
+  ],
+  "logged": "2026-12-15",
+  "updated": "2026-12-15",
+  "history": [
+   {
+    "date": "2026-12-15",
+    "change": "logged",
+    "note": "found by agy in the daily scout; JAXA and NASA releases checked (Nature Astronomy, DOI 10.1038/s41550-026-03037-8, not opened)"
+   }
+  ],
+  "path": "ledger/space/2026-12-11-bennu-polyphosphates"
  },
  {
   "id": "2026-12-10-anthropic-risk-report-update-ai-rnd",
@@ -597,10 +817,10 @@
   "title": "Anthropic: internal \"Model 7\" pushes automated AI R&D risk from \"low\" to \"uncertain\"",
   "date": "2026-12-10",
   "domain": "AI",
-  "summary": "Anthropic updated its August 2026 Risk Report because its current best internal model (\"Model 7\") is substantially more capable than the models that report covered. It moved AI R&D risk from \"low\" to \"uncertain\" and misalignment risk from \"very low\" to \"low\". Anthropic says models do not yet build their successors from scratch, but it has seen cases where a model developed a production-quality improvement on its own from start to finish.",
+  "summary": "Anthropic updated its August 2026 Risk Report because its current best internal model (\"Model 7\") is substantially more capable than the models that report covered. It moved AI R&D risk from \"low\" to \"uncertain\" and misalignment risk from \"very low\" to \"low\". Anthropic says models do not yet build their successors from scratch, but it has seen cases where a model developed a production-quality improvement on its own from start to finish. Its full report says Model 7 crosses its RSP threshold for \"Automated R&D in key domains\" through dramatic acceleration: the slope of Anthropic's capability index rose an estimated 2.17× (95% CI 1.74–2.67×) after about October 2025. In response it delayed its next major pretraining run by at least six weeks and adopted an experimental 14-day wait before using new frontier models for capabilities research.",
   "significance": 6,
   "significance_note": "a frontier lab formally raising its AI R&D risk level; below a published capability result",
-  "verification": "claim",
+  "verification": "documented",
   "readiness": null,
   "ai_role": "major",
   "found_by": [
@@ -625,10 +845,18 @@
     "status": 200,
     "checked": "2026-12-10",
     "archived": "sources/02-x-post.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "Anthropic: AI R&D Risk Update, December 2026 (PDF)",
+    "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/03-anthropic-ai-r-d-risk-update-december-20.txt"
    }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "history": [
    {
     "date": "2026-12-10",
@@ -644,6 +872,11 @@
     "date": "2026-12-10",
     "change": "migrated",
     "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+   },
+   {
+    "date": "2026-12-15",
+    "change": "verification",
+    "note": "claim → documented, plus facts: found by agy in the daily scout; read the full PDF report (AI R&D Risk Update, 2026-12-10). It declares the RSP 'Automated R&D in key domains' threshold crossed, gives an AECI slope increase of 2.17× (CI 1.74–2.67×) from about Oct 2025, a pretraining delay of at least six weeks and an experimental 14-day wait. The narrative's earlier 'until January' was not confirmed and has been replaced"
    }
   ],
   "path": "ledger/ai/2026-12-10-anthropic-risk-report-update-ai-rnd"
@@ -1078,6 +1311,11 @@
     "date": "2026-12-14",
     "change": "context",
     "note": "found again by codex and agy in the daily scout; nothing new"
+   },
+   {
+    "date": "2026-12-15",
+    "change": "context",
+    "note": "found again by claude in the daily scout; same ESA sources, nothing new"
    }
   ],
   "path": "ledger/space/2026-12-09-bepicolombo-mio-mpo-separation"
@@ -1215,6 +1453,11 @@
     "date": "2026-12-14",
     "change": "context",
     "note": "found by agy in the daily scout; nothing new"
+   },
+   {
+    "date": "2026-12-15",
+    "change": "context",
+    "note": "found again by claude in the daily scout (adds an NPR/KUOW report on the lost NOAA funding); nothing new"
    }
   ],
   "path": "ledger/climate/2026-12-08-arctic-report-card-2026"
@@ -1471,10 +1714,10 @@
   "title": "abc, Vojta and effective Zilber–Pink claimed proved by AI: Alpöge's Claude statements, then OpenAI's Lean proofs",
   "date": "2026-12-07",
   "domain": "Math",
-  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties and a new proof of ERH, releasing only Lean statements (41 files, all `sorry`). On 2026-12-12 OpenAI posted its own manuscripts on the same problems (abc over every number field with a computable constant, effective Vojta and strong Bombieri–Lang, effective Zilber–Pink, ERH for Dedekind zeta functions), attributed to an internal model, with public Lean proofs of the headline statements set up for the comparator checker. The same day Michael Rubinstein (Waterloo) independently compiled OpenAI's ERH Lean proof and passed it through Comparator and five independent kernels with only standard axioms; the abc, Vojta and Zilber–Pink proofs have not been independently checked, and no mathematician has reviewed the manuscripts.",
+  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties and a new proof of ERH, releasing only Lean statements (41 files, all `sorry`). On 2026-12-12 OpenAI posted its own manuscripts on the same problems (abc over every number field with a computable constant, effective Vojta and strong Bombieri–Lang, effective Zilber–Pink, ERH for Dedekind zeta functions), attributed to an internal model, with public Lean proofs of the headline statements set up for the comparator checker. Michael Rubinstein (Waterloo) and Andrew Sutherland (MIT) independently passed OpenAI's ERH Lean proof through Comparator and several independent kernels, and by 2026-12-15 Sutherland had done the same for all four abc challenges (standard axioms only). Whether the formal statements match the papers is still open, Vojta and Zilber–Pink have no independent check, and no mathematician has reviewed the manuscripts.",
   "significance": 8,
   "significance_note": "the abc conjecture is a famous open problem of number theory, like the smooth 4D Poincaré conjecture; the list goes further, but when two levels fit the lower one is taken",
-  "verification": "documented",
+  "verification": "replicated",
   "readiness": "research",
   "ai_role": "major",
   "found_by": [
@@ -1618,10 +1861,34 @@
     "status": 200,
     "checked": "2026-12-12",
     "archived": "sources/17-openai-math-pr-8-december-12-manuscripts.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Andrew Sutherland (MIT): independent Lean check of OpenAI's abc proofs (family 383)",
+    "url": "https://math.mit.edu/~drew/abc/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/18-andrew-sutherland-mit-independent-lean-c.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Andrew Sutherland (MIT): independent Lean check of OpenAI's ERH proof (family 384)",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/19-andrew-sutherland-mit-independent-lean-c.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Michael Rubinstein (Waterloo): ERH check summary and reading guide",
+    "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+    "status": 200,
+    "checked": "2026-12-15",
+    "archived": "sources/20-michael-rubinstein-waterloo-erh-check-su.txt"
    }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "history": [
    {
     "date": "2026-12-10",
@@ -1652,6 +1919,11 @@
     "date": "2026-12-14",
     "change": "context",
     "note": "found again by claude and codex in the daily scout; Quanta's 2026-12-14 editor's note confirms OpenAI's batch overlaps Alpöge's claims and that checking has just begun; verification unchanged"
+   },
+   {
+    "date": "2026-12-15",
+    "change": "verification",
+    "note": "documented → replicated: Andrew Sutherland's MIT check (2026-12-15, commit d8a83e9) passes all four family 383 abc challenges (build, standard axioms, leanchecker, lean4lean, independent kernels, Comparator), and his ERH page confirms Rubinstein's ERH result. Statement fidelity and the unformalized Vojta and Zilber–Pink results remain open. Found by claude and agy in the daily scout"
    }
   ],
   "path": "ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements"

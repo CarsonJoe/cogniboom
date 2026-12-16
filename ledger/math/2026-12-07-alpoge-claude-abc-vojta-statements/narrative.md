@@ -95,11 +95,32 @@ paper was conditional on the Hodge, Tate and Fontaine–Mazur conjectures (i10x)
   project; Mathlib's `dedekindZeta` is only the series, so the statement quantifies over any holomorphic continuation;
   it says nothing about the manuscript or other results. So ERH is machine-checked by an outside party; abc, Vojta and
   Zilber–Pink are not.
+- Rubinstein's Waterloo summary page (opened 2026-12-15) restates the ERH result: "Status (12 December 2026): complete;
+  every check passed", and adds a reading guide (v1.1, 2026-12-14, "work in progress") to the 145-page manuscript.
+- Andrew Sutherland (MIT) ran his own checks "with Claude Code" (opened 2026-12-15):
+  - ERH page (last updated 2026-12-12 21:00 UTC, commit `0a7d702`): family 384, challenges `ExtendedRiemannHypothesis`
+    and `HeckeArtin`. Sandboxed build of 1,081 modules (199,784 lines) with 0 errors. Standard axioms only for all 5
+    theorems. `leanchecker` and lean4lean per-module replays accept 2008/2008. Exports pass con-leche, con-ron,
+    nanoda, the default and paranoid Lean kernels. `lake comparator`: "Your solution is okay!". His note: the
+    statement quantifies over continuations (`IsDedekindZeta`) because Mathlib's `dedekindZeta` "takes the junk value
+    0" outside Re s > 1.
+  - abc page (last updated 2026-12-15 14:23 UTC, commit `d8a83e9`): family 383, all four challenges (`ClassicalABC`,
+    `EffectiveABC`, `SharpHigherABC`, `MinimalFourTermException`). Sandboxed build of 1,189 modules (248,201 lines)
+    with 0 errors. Standard axioms only for all 11 theorems. `leanchecker` and lean4lean accept 1189/1189. The
+    independent kernels and both `lake comparator` and standalone Comparator v4.34.0 pass. The proofs are
+    byte-identical to the 12 December commit. OpenAI only edited the `MinimalFourTermException` challenge file after
+    Comparator first rejected it over a mismatched auxiliary instance, and the checks were rerun. `ClassicalABC`
+    matches the Formal Conjectures statement "by source text, not by compilation". The checked statements are OpenAI's
+    challenge files: "whether they say what the papers claim is a separate question, not settled by these checks."
+  - So the headline abc statements and ERH are now formally machine-checked by outside parties. The Vojta and
+    Zilber–Pink results have no comparator challenge among those checked, and no mathematician has reviewed any of the
+    manuscripts.
 
 ## Open questions
 
-- An independent comparator / multi-kernel check of OpenAI's proofs (as Sutherland and Lean FRO did for RH and the
-  exotic four-sphere) would move verification to `replicated`. Do the formal statements say what the conjectures say?
+- The abc and ERH Lean proofs are now independently checked (`replicated`). Still open: do the formal statements say
+  what the conjectures say (expert statement review), and do the manuscripts, including the unformalized Vojta and
+  Zilber–Pink results, hold up? A credible error in a statement would make this `disputed`.
 - Alpöge's own proofs, still unreleased, and whether OpenAI's statements match his.
 - Who the co-author is, and what the "right definition" is.
 - Overlap with Scholze et al. on "absolute shtuki" and with Mochizuki's IUT, if any.
@@ -124,3 +145,8 @@ paper was conditional on the Hodge, Tate and Fontaine–Mazur conjectures (i10x)
   announced by Levent Alpöge on December 7". It also says OpenAI claims abc and an extended Riemann hypothesis for all
   number fields, and that the community "has just begun" checking. There is no new independent check of abc, Vojta
   or Zilber–Pink, so verification is unchanged.
+- 2026-12-15: daily scout. Found by claude (the whole OpenAI batch, rank 1) and by agy (ERH, rank 1; abc, rank 4).
+  Read Sutherland's MIT ERH and abc check pages and Rubinstein's Waterloo summary. All four abc challenges and both ERH
+  challenges pass every independent check, so verification moves `documented` → `replicated` for the headline Lean
+  statements. Statement fidelity and the unformalized results remain open. Claude's news sources (CellCog,
+  madrobot.blog) were not added: they are secondary blogs, and the check pages are the primary evidence.

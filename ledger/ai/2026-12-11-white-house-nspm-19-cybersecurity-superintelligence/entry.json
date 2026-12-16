@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-11-white-house-nspm-19-cybersecurity-superintelligence",
+  "kind": "signal",
+  "title": "White House NSPM-19 orders a fast federal cybersecurity overhaul for \"the era of Super Intelligence\"",
+  "date": "2026-12-11",
+  "domain": "AI",
+  "summary": "On 2026-12-11 the White House issued National Security Presidential Memorandum 19, \"Strengthening American Cybersecurity in the Era of Super Intelligence\". It sets deadlines for federal civilian agencies: inventory internet-facing IT and operational systems within 30 days, risk-assess and remediate them within 90 days, and replace end-of-life systems within 12 months, subject to funding. It also directs critical-infrastructure outreach on testing with SI tools, updates to incident-response playbooks for SI-enabled threats, and safe-harbor enforcement discretion for good-faith vulnerability reporting. It builds on Executive Order 14409 (June 2026) and names no specific model or vulnerability.",
+  "significance": 6,
+  "significance_note": "above a frontier lab changing its risk assessment (S6): a binding presidential directive reorganizing federal cyber defence around AI capability. Below a government reshaping policy because of a capability (S8): it extends the June 2026 EO 14409 rather than starting a new policy, and it is limited to cybersecurity operations",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "The White House: National Security Presidential Memorandum/NSPM-19",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/01-the-white-house-national-security-presid.txt"
+    }
+  ],
+  "logged": "2026-12-15",
+  "updated": "2026-12-15",
+  "history": [
+    {
+      "date": "2026-12-15",
+      "change": "logged",
+      "note": "found by agy in the daily scout; memorandum text checked on whitehouse.gov"
+    }
+  ]
+}

@@ -4,10 +4,10 @@
   "title": "Anthropic: internal \"Model 7\" pushes automated AI R&D risk from \"low\" to \"uncertain\"",
   "date": "2026-12-10",
   "domain": "AI",
-  "summary": "Anthropic updated its August 2026 Risk Report because its current best internal model (\"Model 7\") is substantially more capable than the models that report covered. It moved AI R&D risk from \"low\" to \"uncertain\" and misalignment risk from \"very low\" to \"low\". Anthropic says models do not yet build their successors from scratch, but it has seen cases where a model developed a production-quality improvement on its own from start to finish.",
+  "summary": "Anthropic updated its August 2026 Risk Report because its current best internal model (\"Model 7\") is substantially more capable than the models that report covered. It moved AI R&D risk from \"low\" to \"uncertain\" and misalignment risk from \"very low\" to \"low\". Anthropic says models do not yet build their successors from scratch, but it has seen cases where a model developed a production-quality improvement on its own from start to finish. Its full report says Model 7 crosses its RSP threshold for \"Automated R&D in key domains\" through dramatic acceleration: the slope of Anthropic's capability index rose an estimated 2.17× (95% CI 1.74–2.67×) after about October 2025. In response it delayed its next major pretraining run by at least six weeks and adopted an experimental 14-day wait before using new frontier models for capabilities research.",
   "significance": 6,
   "significance_note": "a frontier lab formally raising its AI R&D risk level; below a published capability result",
-  "verification": "claim",
+  "verification": "documented",
   "readiness": null,
   "ai_role": "major",
   "found_by": [
@@ -32,10 +32,18 @@
       "status": 200,
       "checked": "2026-12-10",
       "archived": "sources/02-x-post.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "Anthropic: AI R&D Risk Update, December 2026 (PDF)",
+      "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/03-anthropic-ai-r-d-risk-update-december-20.txt"
     }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "history": [
     {
       "date": "2026-12-10",
@@ -51,6 +59,11 @@
       "date": "2026-12-10",
       "change": "migrated",
       "note": "moved to story folders; magnitude replaced by significance + verification + readiness"
+    },
+    {
+      "date": "2026-12-15",
+      "change": "verification",
+      "note": "claim → documented, plus facts: found by agy in the daily scout; read the full PDF report (AI R&D Risk Update, 2026-12-10). It declares the RSP 'Automated R&D in key domains' threshold crossed, gives an AECI slope increase of 2.17× (CI 1.74–2.67×) from about Oct 2025, a pretraining delay of at least six weeks and an experimental 14-day wait. The narrative's earlier 'until January' was not confirmed and has been replaced"
     }
   ]
 }

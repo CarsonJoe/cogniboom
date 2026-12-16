@@ -4,10 +4,10 @@
   "title": "OpenAI model claims proofs of Schanuel's conjecture, Mumford–Tate for abelian varieties and the independence of odd zeta values",
   "date": "2026-12-12",
   "domain": "Math",
-  "summary": "On 2026-12-12 OpenAI posted eight manuscripts, attributed to an internal model, built on a new \"arithmetic tensor geometry\" that grew out of its tensor and matrix-multiplication work. They claim Schanuel's conjecture (so e, π, log π, e^π, π^e are algebraically independent), the p-adic Schanuel conjecture, algebraic independence of π, ζ(3), ζ(5), …, the Mumford–Tate conjecture for abelian varieties, and the Leopoldt and Gross–Kuz'min conjectures. Lean proofs cover the complex and p-adic Schanuel statements, the zeta-value results and the Leopoldt rank formulas, but not Mumford–Tate or the tensor bounds. The repo README says about 42% of its top-line results are formalized and warns that unformalized ones \"could have issues\"; Quanta (2026-12-14) says mathematicians have only begun to work through the arguments, and no independent check has been reported.",
+  "summary": "On 2026-12-12 OpenAI posted eight manuscripts, attributed to an internal model, built on a new \"arithmetic tensor geometry\" that grew out of its tensor and matrix-multiplication work. They claim Schanuel's conjecture (so e, π, log π, e^π, π^e are algebraically independent), the p-adic Schanuel conjecture, algebraic independence of π, ζ(3), ζ(5), …, the Mumford–Tate conjecture for abelian varieties, and the Leopoldt and Gross–Kuz'min conjectures. Lean proofs cover the complex and p-adic Schanuel statements, the zeta-value results and the Leopoldt rank formulas, but not Mumford–Tate or the tensor bounds. The repo README says about 42% of its top-line results are formalized and warns that unformalized ones \"could have issues\"; Quanta (2026-12-14) says mathematicians have only begun to work through the arguments. Andrew Sutherland (MIT) independently built and checked the nine family 382 Lean challenges, including Schanuel, with standard axioms only; all completed checks pass, one redundant whole-closure replay was still running, and whether the formal statements match the papers is a separate question.",
   "significance": 8,
   "significance_note": "Schanuel's conjecture is the central open problem of transcendence theory, like the smooth 4D Poincaré conjecture; Mumford–Tate and odd zeta values push toward S10, but when two levels fit the lower one is taken",
-  "verification": "documented",
+  "verification": "replicated",
   "readiness": "research",
   "ai_role": "autonomous",
   "found_by": [
@@ -111,10 +111,18 @@
       "status": 200,
       "checked": "2026-12-14",
       "archived": "sources/12-quanta-the-ai-avalanche-continues-to-swe.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Andrew Sutherland (MIT): independent Lean check of OpenAI's Schanuel family (382)",
+      "url": "https://math.mit.edu/~drew/schanuel/",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/13-andrew-sutherland-mit-independent-lean-c.txt"
     }
   ],
   "logged": "2026-12-12",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "history": [
     {
       "date": "2026-12-12",
@@ -130,6 +138,11 @@
       "date": "2026-12-14",
       "change": "facts",
       "note": "daily scout (claude, codex; codex's separate Schanuel, odd-zeta, Mumford–Tate and p-adic Schanuel candidates are all this batch): the openai/math README says ~42% of top-line results are Lean-formalized, each result used about three hours of ChatGPT Pro thinking compute with an unreleased internal model, and unformalized results 'could have issues'; Quanta's 2026-12-14 editor's note says the community 'has just begun' checking. Verification unchanged (documented)"
+    },
+    {
+      "date": "2026-12-15",
+      "change": "verification",
+      "note": "documented → replicated: Andrew Sutherland's MIT check page (2026-12-12, commit 0a7d702) reports a clean sandboxed build, standard axioms only, whole-closure lean4lean replay and all nine Comparator challenges (including schanuel) passing on independent kernels; a whole-closure leanchecker run was still pending. Found by agy and claude in the daily scout"
     }
   ]
 }

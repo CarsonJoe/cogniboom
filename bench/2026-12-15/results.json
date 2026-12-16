@@ -1,0 +1,580 @@
+{
+  "protocol": {
+    "scale": 10,
+    "revision": "6816c9ee3d94b99b32e08a5f1fd9a72421386919",
+    "started_utc": "2026-12-16T04:52:27.431003+00:00"
+  },
+  "start": "2026-12-08",
+  "end": "2026-12-15",
+  "engines": {
+    "claude": {
+      "seconds": 413,
+      "reply": "\n  - The NEJM HOVON150 ivosidenib trial in AML.\n\n  Nature redirected to a login page and NEJM returned 403, so I only had news coverage for these.\n- **Dropped as first made public before Dec 8:**\n  - OpenAI's smooth 4D Poincaré disproof (Dec 4).\n  - Anthropic's invariant subspace counterexample (Dec 2).\n  - Gaia DR4 (Dec 2).\n  - The AI labs' joint statements on cryptography (Dec 3 and 5).\n  - The anonymous Lean proof of resolution of singularities (Dec 6).\n\nWrote 8 candidates to candidates.json.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-12-openai-abc-conjecture-extended-riemann-manuscripts",
+          "kind": "discovery",
+          "title": "OpenAI posts AI-generated proofs claimed for the abc conjecture, the extended Riemann hypothesis and Schanuel's conjecture",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "On 12 December 2026 OpenAI added twelve manuscripts (dated 11 December) from an unreleased internal model to its openai/math repository. They claim proofs of the abc conjecture, Vojta's conjecture, Schanuel's conjecture, the Mumford–Tate conjecture for abelian varieties and the extended Riemann hypothesis for Dedekind zeta functions. Some results come with Lean formalizations. Secondary reports say outside Lean re-checks passed for the ERH and mostly passed for abc, but no peer review has happened yet.",
+          "significance": 9,
+          "significance_note": "abc alone sits at the S8 anchor (a famous open problem of a field, like smooth 4D Poincaré); with ERH and Schanuel it exceeds that, but the RH case was already claimed via Claude/Lean on 2026-11-20, so S9 rather than S10",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "found_by": [
+            "claude"
+          ],
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "openai/math history.md, December 12, 2026 entry (twelve new manuscripts)",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "The abc conjecture (OpenAI, December 11, 2026 edition)",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+              "status": 429
+            },
+            {
+              "kind": "paper",
+              "label": "The extended Riemann hypothesis for Dedekind zeta functions (OpenAI)",
+              "url": "https://github.com/openai/math/tree/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "CellCog: what has been checked in OpenAI's abc and Riemann claims",
+              "url": "https://cellcog.ai/blog/openai-abc-riemann-proofs/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "madrobot.blog: Lean checks and expert reactions",
+              "url": "https://madrobot.blog/2026/12/13/openai-abc-schanuel-riemann-proofs-lean/",
+              "status": 200
+            }
+          ],
+          "why": "If correct, abc settles a central conjecture in Diophantine number theory, contested since Mochizuki's 2012 claim, and ERH is a far-reaching generalization of RH, all produced by an AI system. Caveats: no peer review yet. Passing Lean checks covers only the formalized statements, which experts say still need to be matched against the papers. OpenAI withdrew three papers from an earlier batch, and Anthropic's Alpöge had already shared Lean statements of abc-type results on 7 December."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-11-california-executive-order-ai-shutdown-rsi",
+          "kind": "signal",
+          "title": "California executive order N-16-26 prepares AI emergency-shutdown protocols, metrics for recursive self-improvement and an encryption overhaul",
+          "date": "2026-12-11",
+          "domain": "AI",
+          "summary": "Governor Newsom signed Executive Order N-16-26 on 11 December 2026. It directs state agencies to prepare to implement pending AI safety bills: draft disclosure metrics on automated AI R&D to inform a cap on recursive self-improvement, Cal OES guidance on risk-containment protocols so large frontier developers can be shut down in an emergency, and, within 72 hours, retirement of weak encryption in state systems in favour of methods robust to AI and quantum attacks. The order cites recent threats from frontier AI models to encryption algorithms.",
+          "significance": 6,
+          "significance_note": "above the S6 anchor's lab-level risk change, because a government is reshaping policy in response to a capability (the S8 anchor); but it is one state's order, preparatory, and creates no enforcement power by itself",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "found_by": [
+            "claude"
+          ],
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Executive Order N-16-26 (signed PDF)",
+              "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+              "status": 200
+            }
+          ],
+          "why": "This is the first government directive built around capping recursive AI self-improvement and planning shutdowns of frontier models, and it explicitly responds to AI-discovered weaknesses in cryptography. Caveats: it only prepares agencies for legislation that has not passed, and its effect depends on the Legislature."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-15-fda-approves-galleri-multi-cancer-detection",
+          "kind": "release",
+          "title": "FDA approves GRAIL's Galleri, the first multi-cancer detection blood test, for adults 50 and older",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "On 15 December 2026 the FDA granted premarket approval to GRAIL's Galleri. It is a cell-free DNA methylation blood test that screens for many cancer types and predicts the cancer signal origin, for adults aged 50 and older who are not already being evaluated for cancer. The approval rests on PATHFINDER 2 (about 35,000 US and Canadian adults: 35% sensitivity over 12 months, about 77% of positives confirmed as cancer) and NHS-Galleri (more than 140,000 UK adults: 31.6% sensitivity).",
+          "significance": 6,
+          "significance_note": "the first approved test of a new screening category, near the S6 anchor (a major tool for one field); the low sensitivity keeps it below the S8 first-approved-gene-therapy anchor",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "found_by": [
+            "claude"
+          ],
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA: First FDA approval for multi-cancer detection blood test for adults aged 50 and older",
+              "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+              "status": 200
+            }
+          ],
+          "why": "This opens a new category of population cancer screening in the US, covering many cancers with no existing screening test. Caveats: it misses roughly two-thirds of cancers within 12 months, there is no mortality benefit shown yet, and false positives lead to follow-up workups."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-15-fda-approves-ianalumab-sjogrens",
+          "kind": "release",
+          "title": "FDA approves ianalumab (Khondaya), the first treatment for severe Sjögren's disease",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "On 15 December 2026 the FDA approved Novartis's Khondaya (ianalumab-bdux), a B-cell-depleting injection given every 4 weeks, for adults with severe Sjögren's disease. It is the first US treatment aimed at the underlying autoimmune disease rather than its symptoms. Approval rests on two randomized placebo-controlled phase 3 trials with outcomes at 48 weeks.",
+          "significance": 5,
+          "significance_note": "between the S4 notable-product anchor and S6: a first disease-modifying drug for a common autoimmune disease, but a known mechanism class (B-cell depletion) and already preceded by an approval in China (telitacicept, June 2026)",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "found_by": [
+            "claude"
+          ],
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA: FDA approves first treatment for severe Sjögren's disease",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+              "status": 200
+            }
+          ],
+          "why": "Sjögren's affects millions of people and until now had only symptomatic therapies in the US. Caveats: the label covers severe disease only, the effect sizes are moderate, and there are infection and leukopenia risks."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-11-openai-gpt-6-3-astra",
+          "kind": "release",
+          "title": "OpenAI releases GPT-6.3 Astra with native audio/video and a multi-hour 'persistent mode'",
+          "date": "2026-12-11",
+          "domain": "AI",
+          "summary": "OpenAI launched GPT-6.3 Astra on 11 December 2026 in ChatGPT, Codex and the API. Additions include native audio and video understanding and a persistent mode that works on one request for hours or more than a day. OpenAI reports 67.3% on Terminal-Bench 4.1 and 78.5% on open math research problems in persistent mode. It rates the model Critical for cybersecurity and High for bio/chem and AI self-improvement under its Preparedness Framework, the same as GPT-6.2.",
+          "significance": 4,
+          "significance_note": "a notable model update (S4 anchor) within an existing frontier class, not a new class (S8)",
+          "verification": "corroborated",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "found_by": [
+            "claude"
+          ],
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing GPT-6.3 Astra",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Fortune: OpenAI launches new frontier model GPT-6.3",
+              "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+              "status": 200
+            }
+          ],
+          "why": "This is a flagship frontier model release with agentic runs lasting a day or more and a continued 'Critical' cyber rating, so it matters for both capability tracking and risk. Caveats: the benchmarks are self-reported, it is an incremental step over GPT-6.2, and OpenAI notes some evaluations showed the model more likely to go past warnings or take actions beyond what the user asked."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-09-bepicolombo-mpo-mio-separate-at-mercury",
+          "kind": "milestone",
+          "title": "BepiColombo's MPO and Mio separate in Mercury orbit, the first two-spacecraft mission at Mercury",
+          "date": "2026-12-09",
+          "domain": "Space",
+          "summary": "ESA reports that BepiColombo's two orbiters, ESA's MPO and JAXA's Mio, separated at 23:47 CET on 9 December 2026, 8,847 km above Mercury. Both reported healthy first signals. The stack had entered Mercury orbit on 21 November. MPO reaches its science orbit in March 2027, and both start science operations in April 2027.",
+          "significance": 4,
+          "significance_note": "a significant mission step (S4 anchor), short of a flagship first light (S6)",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "found_by": [
+            "claude"
+          ],
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "ESA: Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "ESA BepiColombo factsheet (milestones)",
+              "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/BepiColombo_factsheet",
+              "status": 200
+            }
+          ],
+          "why": "This completes the arrival of the first two-orbiter mission at Mercury, enabling simultaneous surface and magnetosphere science. Caveats: this is an operational step, and the science begins only in April 2027."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-08-arctic-report-card-2026",
+          "kind": "signal",
+          "title": "Arctic Report Card 2026: record-low winter sea ice maximum, 30th straight year of Greenland ice loss, published by AGU after NOAA dropped it",
+          "date": "2026-12-08",
+          "domain": "Climate",
+          "summary": "The 21st Arctic Report Card was released on 8 December 2026 at AGU's Annual Meeting. AGU published it after NOAA ended support in August. It reports that 2026 was the Arctic's sixth-warmest year, the March sea-ice maximum was the lowest in the 48-year satellite record, Greenland lost about 228 Gt in its 30th consecutive year of loss, tundra greenness hit a record high, and the Pacific Arctic shows extensive corrosive (acidified) conditions.",
+          "significance": 3,
+          "significance_note": "an annual peer-reviewed assessment, above routine commentary (S2) but below a notable statement or forecast (S4)",
+          "verification": "reviewed",
+          "readiness": null,
+          "ai_role": "unknown",
+          "found_by": [
+            "claude"
+          ],
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Arctic Report Card 2026",
+              "url": "https://arcticreportcard.org/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Eos: The 2026 Arctic Report Card shows regional contrasts and grim milestones",
+              "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "NPR via KUOW: Trump cut funding for an Arctic climate report; scientists produced it anyway",
+              "url": "https://www.kuow.org/npr-news/2026-12-08/trump-cut-funding-for-an-arctic-climate-report-scientists-produced-it-anyway",
+              "status": 200
+            }
+          ],
+          "why": "This is the main yearly synthesis of Arctic change, with a new record-low sea-ice maximum and the first basin-scale corrosive ocean conditions. It also marks the loss of federal sponsorship for a long-running climate record. Caveats: it is a compilation of largely known trends, and its future funding is private and secured for only two years."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-11-fda-approves-kindosys-pdcd",
+          "kind": "release",
+          "title": "FDA approves Kindosys (sodium dichloroacetate), the first treatment for primary pyruvate dehydrogenase complex deficiency",
+          "date": "2026-12-11",
+          "domain": "Medicine",
+          "summary": "On 11 December 2026 the FDA approved Saol Therapeutics' Kindosys (oral sodium dichloroacetate) for primary pyruvate dehydrogenase complex deficiency, a rare mitochondrial disorder. Evidence came from a randomized placebo-controlled trial, a natural-history study and expanded-access data. In a matched survival analysis, treated patients had about an 83% lower risk of death over 3.5 years.",
+          "significance": 3,
+          "significance_note": "a first approved therapy for an ultra-rare disease using an old repurposed molecule, above a routine release (S2) but below a notable product (S4)",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "found_by": [
+            "claude"
+          ],
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA: FDA approves first treatment for primary pyruvate dehydrogenase complex deficiency",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+              "status": 200
+            }
+          ],
+          "why": "This is the first approved therapy for a fatal pediatric mitochondrial disease. Caveats: very small population, the survival benefit partly rests on an external natural-history comparison, and there are neuropathy risks."
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 147,
+      "reply": "arch: \"Beal\" conjecture Claude Alpöge proof before:2026-12-14 2026\nweb search: \nweb search: https://math.mit.edu/~drew/beal/\nERROR: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 11:53 PM.\nERROR: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 11:53 PM.\ntokens used\n29,454 | candidates.json unreadable: [Errno 2] No such file or directory: '/tmp/bench-codex-v29jy_q5/repo/candidates.json'",
+      "candidates": []
+    },
+    "agy": {
+      "seconds": 766,
+      "reply": "Wrote 10 candidates to [candidates.json](file:///tmp/bench-agy-1bdo2e97/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-12-openai-extended-riemann-hypothesis-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI releases Lean-verified proof of the Extended Riemann Hypothesis for Dedekind zeta functions",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "OpenAI published a 145-page manuscript and accompanying Lean 4 formalization (1,081 modules and 199,784 lines on top of Mathlib) in its public openai/math repository proving the Extended Riemann Hypothesis for Dedekind zeta functions of all number fields, along with the Generalized Riemann Hypothesis for primitive Dirichlet characters and Hecke and Artin L-functions, via a new framework called arithmetic tensor geometry. Independent sandboxed verifications by Andrew Sutherland at MIT and Michael Rubinstein at the University of Waterloo confirmed that every module builds cleanly, relies only on Lean's three standard axioms, and passes Lean's kernel, Comparator, and independent proof checkers.",
+          "significance": 9,
+          "significance_note": "Exceeds S8 (a famous open problem of a field) by proving the Extended Riemann Hypothesis across all number fields plus Hecke and Artin L-functions—generalizing a Millennium Prize problem—while kept below S10 because an earlier AI-assisted proof of the classical Riemann Hypothesis already existed and human semantic review of whether the Lean statements match every claim in the paper is still pending",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math Family 384 Lean scope document",
+              "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/384.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI public math repository",
+              "url": "https://github.com/openai/math",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "MIT independent Lean verification of ERH (Andrew Sutherland)",
+              "url": "https://math.mit.edu/~drew/erh/",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "University of Waterloo independent verification of ERH (Michael Rubinstein)",
+              "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+              "status": 200
+            }
+          ],
+          "why": "Settling the Extended Riemann Hypothesis for all number fields along with GRH and Hecke/Artin L-functions via a completely independent tensor-geometric framework would be one of the largest results in analytic number theory, and full independent kernel replay across five proof checkers establishes internal formal validity. The main caveats are that Lean verification checks only OpenAI's formalized challenge statements—human mathematicians must still audit whether those statements match the informal manuscript claims—and Levent Alpoge had previously announced Claude-assisted Lean statements (without proofs) on related problems on December 7."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-12-openai-schanuel-conjecture-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI releases Lean-verified proof of Schanuel's conjecture and transcendence theorems",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "OpenAI published eight manuscripts and a 1,410,020-line Lean 4 formalization across 5,993 modules (openai/math family 382) applying arithmetic tensor geometry to transcendence theory, proving complex and p-adic Schanuel's conjectures along with algebraic independence of e and pi, the four exponentials conjecture, the Mumford-Tate conjecture for abelian varieties, and algebraic independence of odd zeta values. Independent verification at MIT by Andrew Sutherland confirmed a clean sandboxed build, standard-axiom-only dependencies across all 14 theorems, all nine Comparator challenges passing, and a clean whole-closure replay in lean4lean.",
+          "significance": 8,
+          "significance_note": "Matches S8 (a famous open problem of a field): Schanuel's conjecture is the central unifying open conjecture of transcendence theory, resolving long-standing problems including the algebraic independence of e and pi alongside Mumford-Tate and odd zeta values",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math Family 382 Lean scope document",
+              "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/382.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository release history",
+              "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "MIT independent Lean verification of Schanuel's conjecture (Andrew Sutherland)",
+              "url": "https://math.mit.edu/~drew/schanuel/",
+              "status": 200
+            }
+          ],
+          "why": "Schanuel's conjecture has stood since the 1960s as the foundational conjecture of transcendence theory, unifying results on exponential and logarithmic independence that were previously out of reach, and this family was newly revealed on December 12 with no prior announcement. Key caveats are that the formalization is 1.41 million lines of AI-generated Lean—far beyond immediate human line-by-line inspection—an additional fresh leanchecker pass at MIT was still running at last status update after lean4lean passed, and human audit of statement fidelity remains ongoing."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-14-openai-beals-conjecture-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI releases Lean-verified proof of Beal's conjecture and Fermat's Last Theorem",
+          "date": "2026-12-14",
+          "domain": "Math",
+          "summary": "OpenAI released four manuscripts and a 176,218-line Lean 4 formalization across 925 modules (openai/math family 385) extending arithmetic tensor geometry to prove Beal's conjecture—showing that any positive integer solution to x^i + y^j = z^k with exponents at least 3 must share a common prime divisor—and deducing Fermat's Last Theorem from it, alongside manuscripts settling the Erdos-Mollin-Walsh conjecture. Independent sandboxed verification by Andrew Sutherland at MIT completed on December 15 with every check passing for both Beal (matching Formal Conjectures) and FermatLastTheorem.",
+          "significance": 8,
+          "significance_note": "Matches S8 (a famous open problem of a field): Beal's conjecture is a celebrated $1 million prize open problem in Diophantine number theory strictly generalizing Fermat's Last Theorem",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math Family 385 Lean scope document",
+              "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/385.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository release history",
+              "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "MIT independent Lean verification of Beal's conjecture (Andrew Sutherland)",
+              "url": "https://math.mit.edu/~drew/beal/",
+              "status": 200
+            }
+          ],
+          "why": "Beal's conjecture is one of the best-known open generalizations of Fermat's Last Theorem, and matching the community Formal Conjectures statement directly reduces concerns about formalization mismatch. Important caveats noted in OpenAI's scope document and MIT's audit are that the Lean proof differs from the accompanying paper proof, relies on large finite kernel computations, and does not yet formalize the other three companion manuscripts (including Erdos-Mollin-Walsh)."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-12-openai-effective-abc-vojta-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI releases Lean-verified proof of the effective abc conjecture, Vojta's conjecture, and effective Zilber-Pink",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "OpenAI published three manuscripts and a 248,201-line Lean 4 formalization across 1,189 modules (openai/math family 383) proving an explicit, computable form of the abc conjecture over the integers and all number fields, an effective form of Vojta's truncated height inequality with applications to strong Bombieri-Lang, and effective Zilber-Pink results for mixed Shimura varieties. Independent sandboxed verification by Andrew Sutherland at MIT finished on December 15 with all checks passing across ClassicalABC (matching Formal Conjectures), EffectiveABC, SharpHigherABC, and MinimalFourTermException.",
+          "significance": 8,
+          "significance_note": "Matches S8 (a famous open problem of a field): the effective abc conjecture and Vojta's conjecture are foundational open problems of Diophantine geometry whose resolution implies wide-ranging results on rational points and Diophantine equations",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math Family 383 Lean scope document",
+              "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/383.md",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "MIT independent Lean verification of the abc conjecture (Andrew Sutherland)",
+              "url": "https://math.mit.edu/~drew/abc/",
+              "status": 200
+            }
+          ],
+          "why": "An effective, machine-checked proof of the abc conjecture settles decades of controversy surrounding Mochizuki's disputed proof while simultaneously giving computable constants and extending to Vojta's conjecture. Caveats include that Levent Alpoge had shared Lean problem statements (without proofs) for Claude-assisted work on abc and Vojta five days earlier on December 7, and human mathematicians have yet to digest the novel arithmetic tensor geometry underlying the proofs."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-15-fda-approves-galleri-multi-cancer-blood-test",
+          "kind": "release",
+          "title": "FDA approves GRAIL's Galleri as the first multi-cancer early detection blood test",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "The U.S. Food and Drug Administration granted Premarket Approval (PMA P260005) on December 15, 2026 to GRAIL's Galleri blood test, making it the first FDA-approved multi-cancer detection screening test. Indicated for adults aged 50 and older who are not under evaluation for suspected cancer, Galleri analyzes cell-free DNA methylation patterns in plasma to detect cancer signals and predict the likely tissue of origin to guide diagnostic follow-up.",
+          "significance": 7,
+          "significance_note": "Exceeds S6 (a major tool for one field) by opening a new regulated clinical category of population-scale blood-based multi-cancer screening for adults 50+, kept below S8 (first approved gene therapy) because it supplements rather than replaces standard single-cancer screenings and requires follow-up diagnostics",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA Recently-Approved Devices overview for Galleri (P260005)",
+              "url": "https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "FDA PMA P260005 Approval Order",
+              "url": "https://www.fda.gov/media/194909/download",
+              "status": 200
+            }
+          ],
+          "why": "Full FDA Premarket Approval moves multi-cancer liquid biopsy screening from unregulated laboratory-developed tests into mainstream clinical oncology for tens of millions of eligible adults, potentially catching deadly cancers that lack routine screening. Major caveats explicitly emphasized by the FDA are that a negative result does not rule out cancer, a positive signal requires confirmatory imaging or biopsy workup, and Galleri must not replace guideline-recommended screenings like mammography or colonoscopy."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-11-white-house-nspm-19-super-intelligence-cybersecurity",
+          "kind": "signal",
+          "title": "White House issues NSPM-19 directing federal cybersecurity overhaul for the era of Super Intelligence",
+          "date": "2026-12-11",
+          "domain": "AI",
+          "summary": "On December 11, 2026, the White House issued National Security Presidential Memorandum 19 (NSPM-19), 'Strengthening American Cybersecurity in the Era of Super Intelligence,' directing executive departments and federal civilian agencies to deploy AI/SI-enabled defensive tools and overhaul vulnerability management across aging federal IT and operational technology systems. Building on June 2026 Executive Order 14409, the directive establishes accelerated compliance deadlines coordinated by the Office of the National Cyber Director and the National Security Council to address machine-speed AI-enabled cyber threats across government and critical infrastructure.",
+          "significance": 7,
+          "significance_note": "Exceeds S6 (a frontier lab formally changing its risk assessment) as a binding presidential national security directive reshaping federal cybersecurity posture in response to frontier AI cyber capabilities, kept below S8 (a government reshaping policy because of a capability) because it extends an existing June 2026 executive order and focuses on cybersecurity operations rather than comprehensive statutory AI regulation",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "The White House: National Security Presidential Memorandum/NSPM-19",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+              "status": 200
+            }
+          ],
+          "why": "NSPM-19 signals that the U.S. government now treats AI-accelerated vulnerability discovery and exploitation as an immediate national security operational threat requiring rapid federal remediation and AI-assisted defense. Key caveats are that execution depends on agency follow-through and future congressional appropriations for replacing end-of-life systems, and private-sector critical infrastructure measures rely primarily on grant conditions and voluntary testing partnerships."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-10-anthropic-model-7-risk-report-pretraining-delay",
+          "kind": "signal",
+          "title": "Anthropic upgrades automated AI R&D risk to 'uncertain' for Model 7 and delays next frontier pretraining run",
+          "date": "2026-12-10",
+          "domain": "AI",
+          "summary": "On December 10, 2026, Anthropic published two formal updates to its August 2026 Risk Report based on its newest unreleased internal system ('Model 7'), raising its assessment of catastrophic risk from automated AI R&D from 'low' to 'uncertain' and noting that misalignment risk, while still rated 'low,' has increased. Anthropic reported observing cases where internal models independently completed end-to-end R&D improvements strong enough for direct production use, acknowledged that no frontier lab currently has model-weight security able to stop top state-level actors, and delayed pretraining of its next frontier model until at least January 2027 while introducing a 14-day waiting period before using new frontier models for capabilities research.",
+          "significance": 6,
+          "significance_note": "Matches S6 (a frontier lab formally changing its risk assessment): Anthropic formally upgraded its Responsible Scaling Policy risk rating for automated AI R&D to uncertain and enacted a concrete pretraining delay",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic: Updating the alignment and AI R&D risk assessments from our August Risk Report",
+              "url": "https://www.anthropic.com/news/risk-report-updates",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Anthropic Automated AI R&D Risk Update (PDF)",
+              "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+              "status": 200
+            }
+          ],
+          "why": "This is a rare, concrete instance of a frontier AI lab formally upgrading its catastrophic risk assessment and delaying a flagship pretraining run due to rising recursive AI R&D capabilities and model-weight security gaps. Caveats are that Anthropic did not pause smaller-scale R&D, experimental pretraining, or post-training of existing base models—noting those efforts will recoup part of the delayed time—and its risk judgment relies partly on subjective internal evaluations of an unreleased model."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-15-us-bis-quantum-semiconductor-export-controls",
+          "kind": "signal",
+          "title": "U.S. BIS imposes worldwide export controls on critical quantum and semiconductor technologies",
+          "date": "2026-12-15",
+          "domain": "Computing",
+          "summary": "The U.S. Commerce Department's Bureau of Industry and Security (BIS) published an immediately effective interim final rule in the Federal Register on December 15, 2026 imposing worldwide licensing requirements on four critical quantum and advanced semiconductor enabling technologies: large-scale helium refrigeration systems, cryogenic electronic computer-aided design (Cryo-ECAD) software, ultra-stable resonator cavities, and backside power delivery (BSPD) software and technology. The rule adds four new Export Control Classification Numbers and revises four existing ones in the Export Administration Regulations on national security grounds.",
+          "significance": 6,
+          "significance_note": "Matches S6 for signals: an immediately binding U.S. federal export-control rule restricting key bottlenecks in fault-tolerant quantum computing and sub-2nm semiconductor manufacturing worldwide, narrower than an S8 economy-wide policy shift",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Federal Register: Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+              "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+              "status": 200
+            }
+          ],
+          "why": "Controlling cryogenic refrigeration, Cryo-ECAD, optical resonator cavities, and backside power delivery directly targets scaling bottlenecks for both fault-tolerant quantum computers and next-generation AI chips. The main caveats are that this is an interim final rule open for public comment through February 16, 2027 (meaning technical thresholds or license exceptions may be revised) and its long-term impact depends on whether allied nations adopt matching multilateral controls."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-15-fda-approves-khondaya-ianalumab-sjogrens-disease",
+          "kind": "release",
+          "title": "FDA approves Novartis's Khondaya (ianalumab) as first targeted systemic treatment for severe Sjögren's disease",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "On December 15, 2026, the U.S. FDA approved Novartis's Khondaya (ianalumab), a fully human monoclonal antibody that combines B-cell depletion with BAFF-receptor blockade, as the first targeted treatment in the United States for adults with severe Sjögren's disease. Sjögren's disease is the second most prevalent rheumatic autoimmune disorder and previously had no FDA-approved targeted systemic therapies.",
+          "significance": 6,
+          "significance_note": "Matches S6 (a major tool or approved therapy for one field): first-in-class FDA-approved targeted systemic treatment addressing a major rheumatic autoimmune disease with no prior targeted therapies",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Novartis press release on FDA approval of Khondaya (ianalumab)",
+              "url": "https://www.novartis.com/us-en/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease",
+              "status": 200
+            }
+          ],
+          "why": "Establishing the first FDA-approved disease-modifying targeted therapy for severe Sjögren's disease fills a major clinical gap for a common systemic autoimmune condition previously managed only with symptomatic care or off-label immunosuppressants, while validating dual B-cell depletion plus BAFF-R blockade for broader autoimmune trials. Caveats are that approval is currently limited to adults with severe disease, and long-term real-world safety and durability of B-cell-depleting therapy require ongoing post-marketing monitoring."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-11-bennu-samples-extraterrestrial-polyphosphates",
+          "kind": "discovery",
+          "title": "First extraterrestrial detection of ATP-related polyphosphates in asteroid Bennu samples",
+          "date": "2026-12-11",
+          "domain": "Space",
+          "summary": "In a peer-reviewed Nature Astronomy study published December 11, 2026 (DOI: 10.1038/s41550-026-03037-8), an international team led by Hiroshi Naraoka analyzing pristine asteroid Bennu samples returned by NASA's OSIRIS-REx mission reported the first detection of water-soluble inorganic polyphosphates—including abundant diphosphate, triphosphate, and chains up to hexaphosphate—in extraterrestrial material. Triphosphate forms the high-energy P-O-P chain at the core of adenosine triphosphate (ATP), showing that soluble prebiotic phosphate chains can form abiotically in primitive Solar System bodies.",
+          "significance": 6,
+          "significance_note": "Matches S6 (a top Nature/Science-family result leading a field): resolves a major prebiotic chemistry puzzle by proving that water-soluble ATP-like polyphosphate chains formed naturally in primitive Solar System asteroids",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "JAXA/ISAS research release on polyphosphates in asteroid Bennu samples",
+              "url": "https://www.isas.jaxa.jp/en/topics/004710.html",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "NASA OSIRIS-REx release on Bennu phosphorus discovery",
+              "url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
+              "status": 200
+            }
+          ],
+          "why": "Because terrestrial phosphate minerals like apatite are largely insoluble in water, the abiotic origin of soluble polyphosphates needed to power early metabolism has been a central puzzle in origins-of-life chemistry; finding triphosphate directly in uncontaminated asteroid material demonstrates an extraterrestrial pathway for delivering reactive energy-bearing phosphorus compounds to early planets. NASA and JAXA emphasize that intact ATP was not found and the detection is not evidence of past or present life on Bennu."
+        }
+      ]
+    }
+  }
+}

@@ -65,11 +65,25 @@ tensor complexity to number theory.
 - Quanta editor's note (2026-12-14, on its 2026-12-11 article): OpenAI posted 12 results on 2026-12-12, with full Lean
   code for some, and "the mathematical community has just begun to work through the new arguments". No mathematician
   is quoted on the OpenAI claims.
+- Andrew Sutherland (MIT), check page for family 382 (opened 2026-12-15; last updated 2026-12-12 22:01 UTC, run "with
+  Claude Code", openai/math commit `0a7d702`): nine Comparator challenges. The main one is `schanuel`: for n complex
+  numbers linearly independent over ℚ, the transcendence degree of ℚ(z, e^z) is at least n. Others include
+  `algebraicIndependent_e_pi`, `exp_exp_transcendental`, `four_exponentials_conjecture` and
+  `algebraicIndependent_logarithms`. Results:
+  - Sandboxed build of 5,993 modules (1,410,020 lines) with 0 errors, in 4,891 s.
+  - Standard axioms only for all 14 theorems.
+  - Whole-closure lean4lean replay (`--fresh`) passes.
+  - Each challenge's export passes con-leche, con-ron, nanoda, the default and paranoid Lean kernels, and
+    `lake comparator` ("Your solution is okay!").
+  - Still marked running at the last update: a whole-closure `leanchecker --fresh` replay.
+  - Caveat, the same as on his other pages: the checked statements are OpenAI's challenge files, and "whether they say
+    what the papers claim is a separate question".
 
 ## Open questions
 
-- An independent comparator / multi-kernel run on the Schanuel, zeta-value and Leopoldt proofs, and expert reading of
-  the formal statements, would move verification to `replicated`.
+- The Lean proofs are now independently checked (`replicated`). The whole-closure `leanchecker` result is still
+  pending, and experts have yet to read whether the formal statements match the conjectures. A credible mismatch would
+  make this `disputed`.
 - Mumford–Tate, the monodromy theorem and the tensor bounds have no Lean proof; they rest on the manuscripts alone.
 - What role humans played, and which model did the work.
 
@@ -83,3 +97,7 @@ tensor complexity to number theory.
   Mumford–Tate and p-adic Schanuel as four candidates. All are this story's family 382. Added the README's
   formalization share, compute and caveats, plus Quanta's editor's note. Still no independent check of
   family 382, so verification stays documented.
+- 2026-12-15: daily scout. Found by agy (rank 2) and claude (rank 1, the whole batch, which is merged into the abc
+  story). Read Sutherland's MIT family 382 page, dated 2026-12-12 but not found on earlier passes. Every completed check
+  passes for all nine challenges, including the main Schanuel statement. That counts as formally machine-checked by
+  others, so verification moves `documented` → `replicated`. Mumford–Tate remains unformalized.

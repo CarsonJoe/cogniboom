@@ -4,10 +4,10 @@
   "title": "OpenAI model claims a Lean-checked proof of Beal's conjecture, plus the Erdős–Mollin–Walsh conjecture",
   "date": "2026-12-15",
   "domain": "Math",
-  "summary": "On 2026-12-15 (UTC; labelled December 14) OpenAI's openai/math repo added four manuscripts, attributed to an internal model, that extend its \"arithmetic tensor geometry\" to sums of perfect powers. They claim Beal's conjecture (with Fermat's Last Theorem as the equal-exponent case), the positive Nagell–Ljunggren and signed rational Catalan equations, and the Erdős–Mollin–Walsh conjecture that no three consecutive integers are powerful. A Lean proof covers Beal and FLT (by a different route from the paper) but not the other three papers' main results; no independent check has been reported.",
+  "summary": "On 2026-12-15 (UTC; labelled December 14) OpenAI's openai/math repo added four manuscripts, attributed to an internal model, that extend its \"arithmetic tensor geometry\" to sums of perfect powers. They claim Beal's conjecture (with Fermat's Last Theorem as the equal-exponent case), the positive Nagell–Ljunggren and signed rational Catalan equations, and the Erdős–Mollin–Walsh conjecture that no three consecutive integers are powerful. A Lean proof covers Beal and FLT (by a different route from the paper) but not the other three papers' main results. Later that day Andrew Sutherland (MIT) reported that the Beal and FLT Lean proofs pass an independent sandboxed build, standard-axiom check, several independent kernels and Comparator. The Beal statement matches the Formal Conjectures version by source text, and no expert has reviewed the manuscripts.",
   "significance": 8,
   "significance_note": "Beal's conjecture is a famous open problem of number theory (a $1M AMS prize, generalising Fermat's Last Theorem), like the smooth 4D Poincaré conjecture; it is one Diophantine conjecture, not a Millennium-level problem, so not S10",
-  "verification": "documented",
+  "verification": "replicated",
   "readiness": "research",
   "ai_role": "autonomous",
   "links": [
@@ -18,7 +18,8 @@
     }
   ],
   "found_by": [
-    "owner"
+    "owner",
+    "agy"
   ],
   "sources": [
     {
@@ -66,6 +67,14 @@
       "status": 200,
       "checked": "2026-12-15",
       "archived": "sources/06-dan-roberts-openai-on-x-the-owner-s-lead.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Andrew Sutherland (MIT): independent Lean check of OpenAI's Beal/FLT proof (family 385)",
+      "url": "https://math.mit.edu/~drew/beal/",
+      "status": 200,
+      "checked": "2026-12-15",
+      "archived": "sources/07-andrew-sutherland-mit-independent-lean-c.txt"
     }
   ],
   "logged": "2026-12-15",
@@ -75,6 +84,11 @@
       "date": "2026-12-15",
       "change": "logged",
       "note": "sent by the owner (Dan Roberts post); primary source is openai/math history.md, CONTENTS.md and lean/docs/385.md (commit b114a055, merged 2026-12-15 07:46 UTC); Lean proof of Beal/FLT public, no independent check, so documented"
+    },
+    {
+      "date": "2026-12-15",
+      "change": "verification",
+      "note": "documented → replicated: Andrew Sutherland's MIT check page (2026-12-15 15:21 UTC, commit d8a83e9) reports the Beal and FermatLastTheorem challenges pass a sandboxed build, standard-axiom check, leanchecker, lean4lean, four independent kernels and Comparator. Found by agy in the daily scout"
     }
   ]
 }
