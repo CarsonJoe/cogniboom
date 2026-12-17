@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-17-intismeran-keytruda-bladder-cancer-interim-dfs",
+  "kind": "capability",
+  "title": "Moderna/Merck individualized mRNA cancer vaccine plus Keytruda meets interim disease-free survival threshold in bladder cancer",
+  "date": "2026-12-17",
+  "domain": "Medicine",
+  "summary": "On 2026-12-17 Merck and Moderna said the randomized adjuvant cohort of the phase 1/2 INTerpath-005 trial (210 patients with high-risk muscle-invasive urothelial cancer after radical resection, 1:1 intismeran autogene plus Keytruda vs placebo plus Keytruda) met a pre-specified interim efficacy threshold for disease-free survival. The interim was administrative, without formal statistical testing, and no hazard ratio or other figures were disclosed; safety showed no new signals. Merck says it is the first tumor type besides melanoma with randomized data for the vaccine; DFS will be formally tested at the final analysis.",
+  "significance": 4,
+  "significance_note": "first randomized signal for an individualized neoantigen mRNA vaccine outside melanoma, a strong subfield result; unquantified interim in a mid-stage cohort keeps it below S6",
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": ["owner"],
+  "sources": [
+    {"kind": "primary", "label": "Merck/Moderna press release: Phase 2 INTerpath-005 interim analysis", "url": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/"},
+    {"kind": "news", "label": "CNBC: Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial", "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"},
+    {"kind": "news", "label": "BioPharm International: Intismeran, Pembrolizumab Clear Bladder Cancer Bar for Merck, Moderna", "url": "https://www.biopharminternational.com/view/intismeran-pembrolizumab-bladder-cancer-merck-moderna"},
+    {"kind": "post", "label": "The Kobeissi Letter on X", "url": "https://x.com/KobeissiLetter/status/2133532734501060609"}
+  ],
+  "logged": "2026-12-17",
+  "updated": "2026-12-17",
+  "history": [
+    {"date": "2026-12-17", "change": "logged", "note": "owner lead (Kobeissi Letter X post); Merck/Moderna release, CNBC and BioPharm International read; no effect sizes disclosed, so verification is claim"}
+  ]
+}

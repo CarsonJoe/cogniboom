@@ -861,5 +861,20 @@
   ],
   "lag_days": 0,
   "legacy": false
+ },
+ "2026-12-17-intismeran-keytruda-bladder-cancer-interim-dfs": {
+  "date": "2026-12-17",
+  "logged": "2026-12-17",
+  "domain": "Medicine",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+   "owner"
+  ],
+  "lag_days": 0,
+  "legacy": false
  }
 }

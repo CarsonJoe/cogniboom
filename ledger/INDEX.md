@@ -4,6 +4,7 @@ One line per story: path | date | kind | significance | verification | readiness
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
 - ledger/biology/2026-12-17-claude-conjectures-agentic-biology-discovery | 2026-12-17 | capability | S7 | documented | research | Swarms of Claude agents mine public biology data for 2.3 million leads; Anthropic lab-verifies four, including a new RNA-guided nuclease family, and publishes 270 conjectures
+- ledger/medicine/2026-12-17-intismeran-keytruda-bladder-cancer-interim-dfs | 2026-12-17 | capability | S4 | claim | prototype | Moderna/Merck individualized mRNA cancer vaccine plus Keytruda meets interim disease-free survival threshold in bladder cancer
 - ledger/physics/2026-12-16-la-sc-h-superconductivity-near-270k | 2026-12-16 | discovery | S5 | reviewed | research | Max Planck team reports superconductivity onset near 270 K in La–Sc–H at about 250 GPa
 - ledger/ai/2026-12-15-anthropic-scaling-agents-internal-workforce | 2026-12-15 | adoption | S5 | documented | adopted-niche | Anthropic reports ~43,000 internal Claude agents running at once and Claude leading 26% of its AI R&D
 - ledger/math/2026-12-15-openai-beal-conjecture-proof | 2026-12-15 | discovery | S8 | replicated | research | OpenAI model claims a Lean-checked proof of Beal's conjecture, plus the Erdős–Mollin–Walsh conjecture
