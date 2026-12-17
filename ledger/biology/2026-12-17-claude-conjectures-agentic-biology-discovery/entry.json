@@ -17,27 +17,42 @@
     {
       "kind": "primary",
       "label": "Anthropic: Introducing Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures"
+      "url": "https://www.anthropic.com/conjectures",
+      "status": 200,
+      "checked": "2026-12-17",
+      "archived": "sources/01-anthropic-introducing-claude-conjectures.txt"
     },
     {
       "kind": "paper",
       "label": "Yoon, Kallenbach, Peng, Molina et al. (Anthropic), Scaling agentic discovery reveals anomalous biological phenomena",
-      "url": "https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena"
+      "url": "https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena",
+      "status": 200,
+      "checked": "2026-12-17",
+      "archived": "sources/02-yoon-kallenbach-peng-molina-et-al-anthro.txt"
     },
     {
       "kind": "data",
       "label": "Claude Conjectures catalog",
-      "url": "https://conjectures.claude.com/"
+      "url": "https://conjectures.claude.com/",
+      "status": 200,
+      "checked": "2026-12-17",
+      "archived": "sources/03-claude-conjectures-catalog.txt"
     },
     {
       "kind": "news",
       "label": "Unite.AI: Anthropic Launches Claude Conjectures with Grants for Lab Testing",
-      "url": "https://www.unite.ai/anthropic-launches-claude-conjectures-with-grants-for-lab-testing/"
+      "url": "https://www.unite.ai/anthropic-launches-claude-conjectures-with-grants-for-lab-testing/",
+      "status": 200,
+      "checked": "2026-12-17",
+      "archived": "sources/04-unite-ai-anthropic-launches-claude-conje.txt"
     },
     {
       "kind": "post",
       "label": "Anthropic on X",
-      "url": "https://x.com/AnthropicAI/status/2133613460378243115"
+      "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+      "status": 200,
+      "checked": "2026-12-17",
+      "archived": "sources/05-anthropic-on-x.txt"
     }
   ],
   "logged": "2026-12-17",

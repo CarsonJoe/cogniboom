@@ -43,8 +43,9 @@
       "kind": "news",
       "label": "DataCamp explainer",
       "url": "https://www.datacamp.com/blog/4d-poincare-ai",
-      "status": 403,
-      "checked": "2026-12-10"
+      "status": 200,
+      "checked": "2026-12-17",
+      "archived": "sources/04-datacamp-explainer.txt"
     },
     {
       "kind": "primary",
