@@ -3,11 +3,13 @@
 One line per story: path | date | kind | significance | verification | readiness | title.
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
+- ledger/physics/2026-12-16-la-sc-h-superconductivity-near-270k | 2026-12-16 | discovery | S5 | reviewed | research | Max Planck team reports superconductivity onset near 270 K in La–Sc–H at about 250 GPa
 - ledger/ai/2026-12-15-anthropic-scaling-agents-internal-workforce | 2026-12-15 | adoption | S5 | documented | adopted-niche | Anthropic reports ~43,000 internal Claude agents running at once and Claude leading 26% of its AI R&D
 - ledger/math/2026-12-15-openai-beal-conjecture-proof | 2026-12-15 | discovery | S8 | replicated | research | OpenAI model claims a Lean-checked proof of Beal's conjecture, plus the Erdős–Mollin–Walsh conjecture
   → builds on 2026-12-12-openai-schanuel-conjecture-transcendence
 - ledger/medicine/2026-12-15-fda-galleri-multi-cancer-detection | 2026-12-15 | release | S6 | reviewed | available | FDA approves GRAIL's Galleri, the first multi-cancer detection blood test, for adults 50 and older
 - ledger/medicine/2026-12-15-fda-ianalumab-sjogrens | 2026-12-15 | release | S5 | reviewed | available | FDA approves ianalumab (Khondaya), the first targeted treatment for severe Sjögren's disease
+- ledger/space/2026-12-15-esa-european-crew-transport-preparation | 2026-12-15 | signal | S4 | documented | - | ESA member states fund preparation of an independent European crew transport to low Earth orbit
 - ledger/ai/2026-12-14-openai-no-full-recursive-self-improvement | 2026-12-14 | signal | S4 | documented | - | OpenAI says it is not pursuing full recursive self-improvement and will keep humans approving AI-proposed research
 - ledger/ai/2026-12-14-openai-skydive-realtime-computer-use | 2026-12-14 | release | S4 | documented | available | OpenAI releases Skydive, real-time voice-driven computer use in ChatGPT for Mac
 - ledger/math/2026-12-12-openai-schanuel-conjecture-transcendence | 2026-12-12 | discovery | S8 | replicated | research | OpenAI model claims proofs of Schanuel's conjecture, Mumford–Tate for abelian varieties and the independence of odd zeta values
@@ -21,6 +23,7 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/space/2026-12-11-bennu-polyphosphates | 2026-12-11 | discovery | S4 | reviewed | research | Bennu samples hold polyphosphates, including triphosphate, the first found in extraterrestrial material
 - ledger/ai/2026-12-10-anthropic-risk-report-update-ai-rnd | 2026-12-10 | signal | S6 | documented | - | Anthropic: internal "Model 7" pushes automated AI R&D risk from "low" to "uncertain"
 - ledger/biology/2026-12-10-alphafold-kinome-cell-signaling | 2026-12-10 | release | S6 | documented | available | Google DeepMind and EMBL-EBI release AlphaFold Kinome, mapping over 150 million kinase signaling links
+- ledger/biology/2026-12-10-blacklight-rng-output-as-data | 2026-12-10 | discovery | S4 | documented | research | Blacklight scan of over a million papers finds about 500 presenting random-number-generator output as measured data
 - ledger/medicine/2026-12-10-fda-teclistamab-earlier-line-myeloma | 2026-12-10 | release | S4 | reviewed | available | FDA approves teclistamab monotherapy for earlier-line multiple myeloma after MajesTEC-9
 - ledger/robotics/2026-12-10-swiss-re-waymo-220m-mile-safety-study | 2026-12-10 | capability | S4 | corroborated | adopted-niche | Swiss Re finds 95% fewer injury claims across 220.7 million Waymo driverless miles
 - ledger/chemistry/2026-12-09-iceberg-ms-structure-elucidation | 2026-12-09 | capability | S4 | reviewed | prototype | MIT's ICEBERG model simulates mass-spec fragmentation to identify unknown molecules

@@ -1,5 +1,41 @@
 [
  {
+  "id": "2026-12-16-la-sc-h-superconductivity-near-270k",
+  "kind": "discovery",
+  "title": "Max Planck team reports superconductivity onset near 270 K in La–Sc–H at about 250 GPa",
+  "date": "2026-12-16",
+  "domain": "Physics",
+  "summary": "A Nature paper published 2026-12-16 by researchers at the MPI for Chemistry and the MPI for the Structure and Dynamics of Matter (Du, Guo, Minkov, ... Drozdov, Moll) reports four ternary La–Sc–H samples, made from a LaSc2 precursor at about 250 GPa, that became superconducting between 258 and 267 K, with onset close to 270 K. Reference samples without scandium transitioned below 250 K. Magnetoresistance hysteresis and oscillations near 260 K are presented as signs of phase-coherent superconductivity. The samples contain several crystalline phases and the superconducting one is not identified.",
+  "significance": 5,
+  "significance_note": "a strong subfield result (S4) that goes further: the best reproduced hydride Tc had been about 250 K (LaH10, 2019), and this pushes onset to about 258–267 K in four samples. A Jilin preprint claiming 298 K in La–Sc–H (2025) has not been reproduced. It stays below a field-leading result (S6) because it still needs megabar pressure, the phase is unidentified, and the gain is about 15 K",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "MPI for Chemistry: Superconductivity in high-pressure hydrides confirmed near the ice point",
+    "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+    "status": 200,
+    "checked": "2026-12-16",
+    "archived": "sources/01-mpi-for-chemistry-superconductivity-in-h.txt"
+   }
+  ],
+  "logged": "2026-12-16",
+  "updated": "2026-12-16",
+  "history": [
+   {
+    "date": "2026-12-16",
+    "change": "logged",
+    "note": "found by claude in the daily scout; MPIC press release opened (Nature, 2026-12-16, doi 10.1038/s41586-026-11367-w); the Nature page redirected to a login and was not read; no earlier preprint of this work found"
+   }
+  ],
+  "path": "ledger/physics/2026-12-16-la-sc-h-superconductivity-near-270k"
+ },
+ {
   "id": "2026-12-15-anthropic-scaling-agents-internal-workforce",
   "kind": "adoption",
   "title": "Anthropic reports ~43,000 internal Claude agents running at once and Claude leading 26% of its AI R&D",
@@ -152,7 +188,8 @@
   "ai_role": "unknown",
   "found_by": [
    "claude",
-   "agy"
+   "agy",
+   "codex"
   ],
   "sources": [
    {
@@ -178,15 +215,28 @@
     "status": 200,
     "checked": "2026-12-15",
     "archived": "sources/03-fda-pma-p260005-approval-order.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "GRAIL: FDA approves Galleri as the first and only approved multi-cancer detection test",
+    "url": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/",
+    "status": 200,
+    "checked": "2026-12-16",
+    "archived": "sources/04-grail-fda-approves-galleri-as-the-first-.txt"
    }
   ],
   "logged": "2026-12-15",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "history": [
    {
     "date": "2026-12-15",
     "change": "logged",
     "note": "found by claude and agy in the daily scout; FDA press release and device page checked (the approval order PDF was opened by agy, not here)"
+   },
+   {
+    "date": "2026-12-16",
+    "change": "facts",
+    "note": "daily scout: codex found it too. GRAIL's release (opened 2026-12-16) adds 94.3% accuracy for the predicted cancer signal origin, about 100 cancer types across 20+ sites, 49% of detected cancers at stage I-II, a required post-approval study and a $799 self-pay price. ai_role stays unknown: GRAIL mentions machine learning only in its company boilerplate"
    }
   ],
   "path": "ledger/medicine/2026-12-15-fda-galleri-multi-cancer-detection"
@@ -237,6 +287,42 @@
   "path": "ledger/medicine/2026-12-15-fda-ianalumab-sjogrens"
  },
  {
+  "id": "2026-12-15-esa-european-crew-transport-preparation",
+  "kind": "signal",
+  "title": "ESA member states fund preparation of an independent European crew transport to low Earth orbit",
+  "date": "2026-12-15",
+  "domain": "Space",
+  "summary": "At the Intermediate Ministerial Meeting in Rome on 2026-12-15, ESA member states adopted the resolution \"Boosting European Space Exploration\". It directs ESA to start preparing an autonomous European capability to carry astronauts to and from low Earth orbit, with Ariane 6 as the reference launcher. They reallocated €260 million within existing contributions: €100 million for crew-transport studies and technology, €100 million for robotic lunar work and €60 million for European Service Modules 7 and 8 for Artemis. The resolution is not approval of a full development programme. Those decisions are expected at the 2028 Ministerial Council.",
+  "significance": 4,
+  "significance_note": "a notable policy statement (S4): Europe has never had its own crew vehicle and has relied on Soyuz and US spacecraft. This turns September's Paris political call into a funded preparatory step. It stays below a government reshaping policy (S8) because it commits only €100 million of studies and leaves development to 2028",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "ESA: Member States make historic decision for Europe's future in space exploration",
+    "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+    "status": 200,
+    "checked": "2026-12-16",
+    "archived": "sources/01-esa-member-states-make-historic-decision.txt"
+   }
+  ],
+  "logged": "2026-12-16",
+  "updated": "2026-12-16",
+  "history": [
+   {
+    "date": "2026-12-16",
+    "change": "logged",
+    "note": "found by codex in the daily scout; ESA announcement opened"
+   }
+  ],
+  "path": "ledger/space/2026-12-15-esa-european-crew-transport-preparation"
+ },
+ {
   "id": "2026-12-14-openai-no-full-recursive-self-improvement",
   "kind": "signal",
   "title": "OpenAI says it is not pursuing full recursive self-improvement and will keep humans approving AI-proposed research",
@@ -285,7 +371,8 @@
   "readiness": "available",
   "ai_role": "unknown",
   "found_by": [
-   "owner"
+   "owner",
+   "codex"
   ],
   "sources": [
    {
@@ -344,6 +431,11 @@
     "date": "2026-12-14",
     "change": "logged",
     "note": "sent by the owner (OpenAI X post); OpenAI announcement, GPT-6.1 Terra system card appendix, help center article, TechCrunch and The Decoder checked"
+   },
+   {
+    "date": "2026-12-16",
+    "change": "context",
+    "note": "found by codex in the daily scout; nothing new (same OpenAI launch page; the ChatGPT release notes repeat the rollout scope)"
    }
   ],
   "path": "ledger/ai/2026-12-14-openai-skydive-realtime-computer-use"
@@ -946,6 +1038,50 @@
    }
   ],
   "path": "ledger/biology/2026-12-10-alphafold-kinome-cell-signaling"
+ },
+ {
+  "id": "2026-12-10-blacklight-rng-output-as-data",
+  "kind": "discovery",
+  "title": "Blacklight scan of over a million papers finds about 500 presenting random-number-generator output as measured data",
+  "date": "2026-12-10",
+  "domain": "Biology",
+  "summary": "On 2026-12-10 the research-integrity group Blacklight reported scanning the source data of over a million papers for number sequences that common random number generators produce from common seeds (for example NumPy with seed 42, or MATLAB's default randn). After it set aside legitimate uses, about 500 papers in 136 journals presented such values as measurements, including 168 in Nature Communications, 47 in PLOS One and 20 in Nature. Blacklight estimates over 1% of empirical papers may contain such data, says the share doubled in the past year, and makes no claim about intent. One flagged Nature paper from David Baker's lab prompted an apology and a remeasurement. An independent scan by Dan Elton listed 380 papers, 147 of them also on Blacklight's list.",
+  "significance": 4,
+  "significance_note": "a strong metascience result: earlier literature-wide integrity audits, like the 2016 image-duplication screen of about 20,000 papers, relied on manual or visual checks. This is an automated test whose matches are near-impossible by chance, run on over a million papers. It stays below S6 because it detects one narrow kind of fabrication, its prevalence estimate depends on which data is machine-readable, and intent is unknown",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Blacklight: Hundreds of papers report randomly generated numbers as data",
+    "url": "https://blacklight.science/posts/papers-report-rng-data/",
+    "status": 200,
+    "checked": "2026-12-16",
+    "archived": "sources/01-blacklight-hundreds-of-papers-report-ran.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Fathom: per-journal counts, Baker lab response and Dan Elton's independent scan",
+    "url": "https://www.fathom.news/scientific-papers-random-data/",
+    "status": 200,
+    "checked": "2026-12-16",
+    "archived": "sources/02-fathom-per-journal-counts-baker-lab-resp.txt"
+   }
+  ],
+  "logged": "2026-12-16",
+  "updated": "2026-12-16",
+  "history": [
+   {
+    "date": "2026-12-16",
+    "change": "logged",
+    "note": "found by claude in the daily scout; Blacklight post (2026-12-10) and Fathom article (2026-12-15) opened"
+   }
+  ],
+  "path": "ledger/biology/2026-12-10-blacklight-rng-output-as-data"
  },
  {
   "id": "2026-12-10-fda-teclistamab-earlier-line-myeloma",

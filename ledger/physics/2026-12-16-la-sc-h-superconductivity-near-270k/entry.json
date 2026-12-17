@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-16-la-sc-h-superconductivity-near-270k",
+  "kind": "discovery",
+  "title": "Max Planck team reports superconductivity onset near 270 K in La–Sc–H at about 250 GPa",
+  "date": "2026-12-16",
+  "domain": "Physics",
+  "summary": "A Nature paper published 2026-12-16 by researchers at the MPI for Chemistry and the MPI for the Structure and Dynamics of Matter (Du, Guo, Minkov, ... Drozdov, Moll) reports four ternary La–Sc–H samples, made from a LaSc2 precursor at about 250 GPa, that became superconducting between 258 and 267 K, with onset close to 270 K. Reference samples without scandium transitioned below 250 K. Magnetoresistance hysteresis and oscillations near 260 K are presented as signs of phase-coherent superconductivity. The samples contain several crystalline phases and the superconducting one is not identified.",
+  "significance": 5,
+  "significance_note": "a strong subfield result (S4) that goes further: the best reproduced hydride Tc had been about 250 K (LaH10, 2019), and this pushes onset to about 258–267 K in four samples. A Jilin preprint claiming 298 K in La–Sc–H (2025) has not been reproduced. It stays below a field-leading result (S6) because it still needs megabar pressure, the phase is unidentified, and the gain is about 15 K",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "MPI for Chemistry: Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "status": 200,
+      "checked": "2026-12-16",
+      "archived": "sources/01-mpi-for-chemistry-superconductivity-in-h.txt"
+    }
+  ],
+  "logged": "2026-12-16",
+  "updated": "2026-12-16",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "change": "logged",
+      "note": "found by claude in the daily scout; MPIC press release opened (Nature, 2026-12-16, doi 10.1038/s41586-026-11367-w); the Nature page redirected to a login and was not read; no earlier preprint of this work found"
+    }
+  ]
+}

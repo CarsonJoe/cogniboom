@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-15-esa-european-crew-transport-preparation",
+  "kind": "signal",
+  "title": "ESA member states fund preparation of an independent European crew transport to low Earth orbit",
+  "date": "2026-12-15",
+  "domain": "Space",
+  "summary": "At the Intermediate Ministerial Meeting in Rome on 2026-12-15, ESA member states adopted the resolution \"Boosting European Space Exploration\". It directs ESA to start preparing an autonomous European capability to carry astronauts to and from low Earth orbit, with Ariane 6 as the reference launcher. They reallocated €260 million within existing contributions: €100 million for crew-transport studies and technology, €100 million for robotic lunar work and €60 million for European Service Modules 7 and 8 for Artemis. The resolution is not approval of a full development programme. Those decisions are expected at the 2028 Ministerial Council.",
+  "significance": 4,
+  "significance_note": "a notable policy statement (S4): Europe has never had its own crew vehicle and has relied on Soyuz and US spacecraft. This turns September's Paris political call into a funded preparatory step. It stays below a government reshaping policy (S8) because it commits only €100 million of studies and leaves development to 2028",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "ESA: Member States make historic decision for Europe's future in space exploration",
+      "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+      "status": 200,
+      "checked": "2026-12-16",
+      "archived": "sources/01-esa-member-states-make-historic-decision.txt"
+    }
+  ],
+  "logged": "2026-12-16",
+  "updated": "2026-12-16",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "change": "logged",
+      "note": "found by codex in the daily scout; ESA announcement opened"
+    }
+  ]
+}

@@ -12,7 +12,8 @@
   "ai_role": "unknown",
   "found_by": [
     "claude",
-    "agy"
+    "agy",
+    "codex"
   ],
   "sources": [
     {
@@ -38,15 +39,28 @@
       "status": 200,
       "checked": "2026-12-15",
       "archived": "sources/03-fda-pma-p260005-approval-order.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "GRAIL: FDA approves Galleri as the first and only approved multi-cancer detection test",
+      "url": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/",
+      "status": 200,
+      "checked": "2026-12-16",
+      "archived": "sources/04-grail-fda-approves-galleri-as-the-first-.txt"
     }
   ],
   "logged": "2026-12-15",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "history": [
     {
       "date": "2026-12-15",
       "change": "logged",
       "note": "found by claude and agy in the daily scout; FDA press release and device page checked (the approval order PDF was opened by agy, not here)"
+    },
+    {
+      "date": "2026-12-16",
+      "change": "facts",
+      "note": "daily scout: codex found it too. GRAIL's release (opened 2026-12-16) adds 94.3% accuracy for the predicted cancer signal origin, about 100 cancer types across 20+ sites, 49% of detected cancers at stage I-II, a required post-approval study and a $799 self-pay price. ai_role stays unknown: GRAIL mentions machine learning only in its company boilerplate"
     }
   ]
 }

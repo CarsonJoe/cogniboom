@@ -19,6 +19,13 @@ Evidence the FDA cites:
   about 993 who test negative, about 9 are diagnosed with cancer within a year.
 - Sensitivity was higher for cancers that have no guideline screening than for those that do, and it rose with stage.
 
+GRAIL's release (2026-12-15) adds the following. The predicted cancer signal origin was correct 94.3% of the time.
+The test covers "approximately 100 distinct cancer types and subtypes, spanning more than 20 primary cancer sites".
+In PATHFINDER 2, 49% of detected cancers were stage I–II and 69% were stage I–III. For 12 pre-specified cancers, it
+found about 50% of stage I and 80% of stage II cases. False positives were about 10 per 1,000 at 80 and older,
+against about 1 per 1,000 at ages 50–79. Detection is limited for thyroid, brain and spinal cord, myeloid and skin
+cancers. GRAIL mentions a "required post-approval study" and cut the self-pay price from $949 to $799.
+
 ## Why it matters
 
 Until now the only approved cancer screening tests targeted one cancer at a time (mammography, colonoscopy and
@@ -44,3 +51,6 @@ test to receive FDA approval", which opens a regulated category of population bl
 ## Log
 
 - 2026-12-15: logged from the daily scout (claude rank 3, agy rank 5). Opened the FDA press release and device page.
+- 2026-12-16: daily scout (claude 1, codex 1, agy 5). Added codex and GRAIL's release (origin accuracy, stage data,
+  price). Codex also cited the FDA summary PDF (P260005b), but its text could not be extracted, so it is not cited.
+  Codex suggested `ai_role: major`. GRAIL mentions "machine learning" only in its boilerplate, so it stays `unknown`.

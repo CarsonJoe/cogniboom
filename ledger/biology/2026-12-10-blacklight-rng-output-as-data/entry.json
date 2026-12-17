@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-10-blacklight-rng-output-as-data",
+  "kind": "discovery",
+  "title": "Blacklight scan of over a million papers finds about 500 presenting random-number-generator output as measured data",
+  "date": "2026-12-10",
+  "domain": "Biology",
+  "summary": "On 2026-12-10 the research-integrity group Blacklight reported scanning the source data of over a million papers for number sequences that common random number generators produce from common seeds (for example NumPy with seed 42, or MATLAB's default randn). After it set aside legitimate uses, about 500 papers in 136 journals presented such values as measurements, including 168 in Nature Communications, 47 in PLOS One and 20 in Nature. Blacklight estimates over 1% of empirical papers may contain such data, says the share doubled in the past year, and makes no claim about intent. One flagged Nature paper from David Baker's lab prompted an apology and a remeasurement. An independent scan by Dan Elton listed 380 papers, 147 of them also on Blacklight's list.",
+  "significance": 4,
+  "significance_note": "a strong metascience result: earlier literature-wide integrity audits, like the 2016 image-duplication screen of about 20,000 papers, relied on manual or visual checks. This is an automated test whose matches are near-impossible by chance, run on over a million papers. It stays below S6 because it detects one narrow kind of fabrication, its prevalence estimate depends on which data is machine-readable, and intent is unknown",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Blacklight: Hundreds of papers report randomly generated numbers as data",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "status": 200,
+      "checked": "2026-12-16",
+      "archived": "sources/01-blacklight-hundreds-of-papers-report-ran.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Fathom: per-journal counts, Baker lab response and Dan Elton's independent scan",
+      "url": "https://www.fathom.news/scientific-papers-random-data/",
+      "status": 200,
+      "checked": "2026-12-16",
+      "archived": "sources/02-fathom-per-journal-counts-baker-lab-resp.txt"
+    }
+  ],
+  "logged": "2026-12-16",
+  "updated": "2026-12-16",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "change": "logged",
+      "note": "found by claude in the daily scout; Blacklight post (2026-12-10) and Fathom article (2026-12-15) opened"
+    }
+  ]
+}

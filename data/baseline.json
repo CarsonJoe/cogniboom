@@ -801,5 +801,50 @@
   ],
   "lag_days": 4,
   "legacy": false
+ },
+ "2026-12-16-la-sc-h-superconductivity-near-270k": {
+  "date": "2026-12-16",
+  "logged": "2026-12-16",
+  "domain": "Physics",
+  "kind": "discovery",
+  "significance": 5,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 0,
+  "legacy": false
+ },
+ "2026-12-15-esa-european-crew-transport-preparation": {
+  "date": "2026-12-15",
+  "logged": "2026-12-16",
+  "domain": "Space",
+  "kind": "signal",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-10-blacklight-rng-output-as-data": {
+  "date": "2026-12-10",
+  "logged": "2026-12-16",
+  "domain": "Biology",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 6,
+  "legacy": false
  }
 }
