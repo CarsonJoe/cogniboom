@@ -846,5 +846,20 @@
   ],
   "lag_days": 6,
   "legacy": false
+ },
+ "2026-12-17-claude-conjectures-agentic-biology-discovery": {
+  "date": "2026-12-17",
+  "logged": "2026-12-17",
+  "domain": "Biology",
+  "kind": "capability",
+  "significance": 7,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "owner"
+  ],
+  "lag_days": 0,
+  "legacy": false
  }
 }

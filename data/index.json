@@ -1,5 +1,58 @@
 [
  {
+  "id": "2026-12-17-claude-conjectures-agentic-biology-discovery",
+  "kind": "capability",
+  "title": "Swarms of Claude agents mine public biology data for 2.3 million leads; Anthropic lab-verifies four, including a new RNA-guided nuclease family, and publishes 270 conjectures",
+  "date": "2026-12-17",
+  "domain": "Biology",
+  "summary": "Anthropic's preprint reports that Claude agent swarms (mainly internal Models 4 and 7, over about 11 weeks) explored ~600 billion bases of genomes, a repeat-protein database and 2.27 million protein structures. They recorded ~2.3 million leads, and Anthropic scientists curated 270 of them into public 'Claude Conjectures'. Anthropic's lab gave preliminary support to four: FRIDGE, a new family of RNA-guided nucleases (4 of 24 orthologs cut their predicted targets); the 50-year-unknown substrate of E. coli's ebg enzyme; a domesticated restriction enzyme in corals; and the first inteins found in animals. Untested conjectures include a candidate 23rd genetically encoded amino acid. Anthropic offers up to $100M in grants for outside labs to test the conjectures.",
+  "significance": 7,
+  "significance_note": "a new scale of AI-driven discovery in biology, with several experimentally supported findings that each lead their subfield (a new RNA-guided nuclease family, animal inteins). Above the S6 'top Nature/Science paper' anchor, but below S8: no single verified finding settles a famous open problem, and the biggest claim (a 23rd amino acid) is untested",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "owner"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Anthropic: Introducing Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures"
+   },
+   {
+    "kind": "paper",
+    "label": "Yoon, Kallenbach, Peng, Molina et al. (Anthropic), Scaling agentic discovery reveals anomalous biological phenomena",
+    "url": "https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena"
+   },
+   {
+    "kind": "data",
+    "label": "Claude Conjectures catalog",
+    "url": "https://conjectures.claude.com/"
+   },
+   {
+    "kind": "news",
+    "label": "Unite.AI: Anthropic Launches Claude Conjectures with Grants for Lab Testing",
+    "url": "https://www.unite.ai/anthropic-launches-claude-conjectures-with-grants-for-lab-testing/"
+   },
+   {
+    "kind": "post",
+    "label": "Anthropic on X",
+    "url": "https://x.com/AnthropicAI/status/2133613460378243115"
+   }
+  ],
+  "logged": "2026-12-17",
+  "updated": "2026-12-17",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "change": "logged",
+    "note": "sent by owner (Anthropic X post); Anthropic announcement, technical paper PDF, catalog and Unite.AI coverage checked"
+   }
+  ],
+  "path": "ledger/biology/2026-12-17-claude-conjectures-agentic-biology-discovery"
+ },
+ {
   "id": "2026-12-16-la-sc-h-superconductivity-near-270k",
   "kind": "discovery",
   "title": "Max Planck team reports superconductivity onset near 270 K in La–Sc–H at about 250 GPa",
