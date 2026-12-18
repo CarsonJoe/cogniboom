@@ -178,7 +178,9 @@ When the owner sends a link:
   go day → week → month with zoom. All-time view initially shows up to 20 weeks on phones or 52 weeks on larger screens. Clicking a bar or day selects that period
   (`at` in the hash, shift-click extends) and narrows the list only, never the charts. Chart details are one
   floating card over the chart (never moves the page): hover shows it, tap/click pins it to the selection.
-- The chart toggles Bars (AI-led vs other; day, week or month based on available width) and Grid (daily heatmap). The grid shows one value at a time,
+- The chart toggles Bars (day, week or month based on available width) and Grid (daily heatmap). Bars colour by AI-led
+  (accent stacked on grey, legend names only AI-led) or by significance (stacked by S, darker = higher, ramp stretched
+  over the S range the filter shows), picked in a toggle at the chart's bottom right (`bm` in the hash). The grid shows one value at a time,
   picked in a dropdown (count, avg significance, AI-led share), on a single ramp: ink, or the accent for AI.
   Mixing values into one colour (HSL) was tried and was unreadable.
 - 2026-12-10: site design is "Q · Graphite" (the owner's mockup): light, Inter + JetBrains Mono + VT323, one accent
