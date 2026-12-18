@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-16-car-dc1-dendritic-cells-solid-tumors",
+  "kind": "capability",
+  "title": "CAR-engineered type 1 dendritic cells trigger broad T-cell attacks that clear solid tumors in mice",
+  "date": "2026-12-16",
+  "domain": "Medicine",
+  "summary": "A WashU Medicine team (senior author Carl DeSelm) reported in Nature on 2026-12-16 that type 1 conventional dendritic cells can be made to carry a chimeric antigen receptor (CAR-DC1s), which WashU calls a first. Instead of killing tumor cells directly like CAR-T, the cells break down tumors and present many tumor fragments, recruiting a polyclonal T-cell response that also kills cells lacking the targeted antigen. In mice the treatment eliminated sarcoma in 95% of animals, cleared tumor cells reinjected after 100 days, and helped against colon cancer and melanoma, with no cytokine storm observed. An IND for human CAR-DC1s has been started.",
+  "significance": 4,
+  "significance_note": "a strong result leading its subfield (S4): a new cell-therapy route around CAR-T's antigen-escape problem in solid tumors. Mouse-only evidence keeps it below a field-leading result (S6)",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "WashU Medicine: Cancer therapy triggers broad immune response against solid tumors",
+      "url": "https://medicine.washu.edu/news/cancer-therapy-triggers-broad-immune-response-against-solid-tumors/",
+      "status": 200,
+      "checked": "2026-12-17",
+      "archived": "sources/01-washu-medicine-cancer-therapy-triggers-b.txt"
+    }
+  ],
+  "logged": "2026-12-17",
+  "updated": "2026-12-17",
+  "history": [
+    {
+      "date": "2026-12-17",
+      "change": "logged",
+      "note": "found by agy in the daily scout; WashU release checked (it cites Namen et al., Nature, 2026-12-16; the Nature page requires a login)"
+    }
+  ]
+}

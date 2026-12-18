@@ -128,6 +128,167 @@
   "path": "ledger/medicine/2026-12-17-intismeran-keytruda-bladder-cancer-interim-dfs"
  },
  {
+  "id": "2026-12-16-google-gemini-titanium-cyber-defense",
+  "kind": "release",
+  "title": "Google releases Gemini Titanium, a frontier cybersecurity model, only to vetted partners",
+  "date": "2026-12-16",
+  "domain": "AI",
+  "summary": "On 2026-12-16 Google introduced Gemini Titanium, which it calls its frontier cybersecurity model, available only to approved partners (critical-infrastructure operators, allied governments, authorized red teams) through a new, more tightly vetted \"Fairwind Beacon\" tier at $6/$30 per million input/output tokens. Google reports that in a Chromium test it found 5x more verified vulnerabilities than comparable models, including 140 previously unknown, and that five early testers with 48 hours of access reported more than 100 zero-days. It also reports 92.2% on SEC-bench Pro and 100% on ExploitBench V8. Cyber-misuse safeguards are configurable for authorized testing in Beacon. All figures are Google's or hand-picked partners'.",
+  "significance": 4,
+  "significance_note": "a notable model update (S4): a specialised model with vendor-reported jumps in vulnerability finding, shipped under a new gated tier for dual-use capability. It is not a new frontier model class (S8), and no figure is independently checked",
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Google blog: Introducing Gemini Titanium for frontier cyber defense",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "status": 200,
+    "checked": "2026-12-17",
+    "archived": "sources/01-google-blog-introducing-gemini-titanium-.txt"
+   }
+  ],
+  "logged": "2026-12-17",
+  "updated": "2026-12-17",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "change": "logged",
+    "note": "found by claude in the daily scout; Google blog checked"
+   }
+  ],
+  "path": "ledger/ai/2026-12-16-google-gemini-titanium-cyber-defense"
+ },
+ {
+  "id": "2026-12-16-radiant-kaleidos-dome-criticality",
+  "kind": "milestone",
+  "title": "Radiant's Kaleidos microreactor reaches criticality, the first reactor in DOE's DOME test bed",
+  "date": "2026-12-16",
+  "domain": "Energy",
+  "summary": "On 2026-12-16 the DOE Office of Nuclear Energy announced that Radiant's Kaleidos transportable microreactor had reached criticality at the DOME facility at Idaho National Laboratory, which DOE calls the world's first microreactor test bed. Kaleidos sustained a chain reaction using its commercial reactor core and full fuel load. It is the first reactor design to go critical in DOME, and the sixth DOE-authorized advanced reactor to reach criticality (after Antares, Valar Atomics, Deployable Energy, Aalo Atomics and Oklo). Full-power testing comes next, aiming at 150 hours of continuous full-power operation without operator intervention.",
+  "significance": 4,
+  "significance_note": "a significant mission step (S4): the first criticality in the new national microreactor test bed, with a commercial core. It is zero-power criticality and the sixth such DOE-authorized advanced-reactor milestone, short of a flagship first (S6)",
+  "verification": "corroborated",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "DOE Office of Nuclear Energy: Radiant microreactor achieves criticality at DOME",
+    "url": "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving",
+    "status": 200,
+    "checked": "2026-12-17",
+    "archived": "sources/01-doe-office-of-nuclear-energy-radiant-mic.txt"
+   }
+  ],
+  "logged": "2026-12-17",
+  "updated": "2026-12-17",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "change": "logged",
+    "note": "found by agy in the daily scout; DOE release checked. The facility operator reports it, so corroborated"
+   }
+  ],
+  "path": "ledger/energy/2026-12-16-radiant-kaleidos-dome-criticality"
+ },
+ {
+  "id": "2026-12-16-car-dc1-dendritic-cells-solid-tumors",
+  "kind": "capability",
+  "title": "CAR-engineered type 1 dendritic cells trigger broad T-cell attacks that clear solid tumors in mice",
+  "date": "2026-12-16",
+  "domain": "Medicine",
+  "summary": "A WashU Medicine team (senior author Carl DeSelm) reported in Nature on 2026-12-16 that type 1 conventional dendritic cells can be made to carry a chimeric antigen receptor (CAR-DC1s), which WashU calls a first. Instead of killing tumor cells directly like CAR-T, the cells break down tumors and present many tumor fragments, recruiting a polyclonal T-cell response that also kills cells lacking the targeted antigen. In mice the treatment eliminated sarcoma in 95% of animals, cleared tumor cells reinjected after 100 days, and helped against colon cancer and melanoma, with no cytokine storm observed. An IND for human CAR-DC1s has been started.",
+  "significance": 4,
+  "significance_note": "a strong result leading its subfield (S4): a new cell-therapy route around CAR-T's antigen-escape problem in solid tumors. Mouse-only evidence keeps it below a field-leading result (S6)",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "WashU Medicine: Cancer therapy triggers broad immune response against solid tumors",
+    "url": "https://medicine.washu.edu/news/cancer-therapy-triggers-broad-immune-response-against-solid-tumors/",
+    "status": 200,
+    "checked": "2026-12-17",
+    "archived": "sources/01-washu-medicine-cancer-therapy-triggers-b.txt"
+   }
+  ],
+  "logged": "2026-12-17",
+  "updated": "2026-12-17",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "change": "logged",
+    "note": "found by agy in the daily scout; WashU release checked (it cites Namen et al., Nature, 2026-12-16; the Nature page requires a login)"
+   }
+  ],
+  "path": "ledger/medicine/2026-12-16-car-dc1-dendritic-cells-solid-tumors"
+ },
+ {
+  "id": "2026-12-16-biccn-whole-mouse-brain-circuit-atlas",
+  "kind": "release",
+  "title": "BRAIN Initiative consortium releases a whole-mouse-brain circuit atlas with about 25,000 single-neuron reconstructions",
+  "date": "2026-12-16",
+  "domain": "Neuroscience",
+  "summary": "On 2026-12-16 the NIH BRAIN Initiative Cell Census Network (BICCN) published \"The neuronal circuit architecture of mouse brains\" in Nature (Mitra, Tecuatl … Ascoli), the flagship paper of 26 publications across Nature journals. Covering the whole mouse brain, it combines cell-type-specific projection mapping, soma distributions and reconstructions of about 25,000 individual neurons' axons and dendrites, with multimodal reference atlases. All of it is released openly. CSHL calls the circuit resolution an order of magnitude beyond anything previously available at whole-brain scale, and the Allen Institute says the public data could support about 100,000 more reconstructions. Findings include a newly characterized visceromotor cortex.",
+  "significance": 5,
+  "significance_note": "above a notable release (S4): an open whole-brain resource that breaks regional connectivity down into single-neuron morphologies at about 25,000 cells, which CSHL says is an order of magnitude beyond earlier whole-brain maps. Below a major field dataset like AlphaFold DB (S6): it covers one model organism's mesoscale wiring, not a synaptic connectome, and its reach beyond neuroanatomy is still to be shown",
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex",
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "Janelia: The neuronal circuit architecture of mouse brains (Nature 660:785-799, record)",
+    "url": "https://www.janelia.org/publication/the-neuronal-circuit-architecture-of-mouse-brains",
+    "status": 200,
+    "checked": "2026-12-17",
+    "archived": "sources/01-janelia-the-neuronal-circuit-architectur.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "Cold Spring Harbor Laboratory: Scientists unveil comprehensive brain circuit architecture",
+    "url": "https://www.cshl.edu/scientists-unveil-comprehensive-brain-circuit-architecture/",
+    "status": 200,
+    "checked": "2026-12-17",
+    "archived": "sources/02-cold-spring-harbor-laboratory-scientists.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "Allen Institute: largest, most detailed 3D wiring diagram of the mouse brain reconstructs about 25,000 neurons",
+    "url": "https://alleninstitute.org/news/the-largest-most-detailed-3d-wiring-diagram-of-the-mouse-brain-to-date-reconstructs-around-25-000-neurons",
+    "status": 200,
+    "checked": "2026-12-17",
+    "archived": "sources/03-allen-institute-largest-most-detailed-3d.txt"
+   }
+  ],
+  "logged": "2026-12-17",
+  "updated": "2026-12-17",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "change": "logged",
+    "note": "found by codex and agy in the daily scout; Janelia publication record, CSHL and Allen Institute releases checked (the Nature page requires a login)"
+   }
+  ],
+  "path": "ledger/neuroscience/2026-12-16-biccn-whole-mouse-brain-circuit-atlas"
+ },
+ {
   "id": "2026-12-16-la-sc-h-superconductivity-near-270k",
   "kind": "discovery",
   "title": "Max Planck team reports superconductivity onset near 270 K in La–Sc–H at about 250 GPa",
@@ -228,7 +389,9 @@
   ],
   "found_by": [
    "owner",
-   "agy"
+   "agy",
+   "claude",
+   "codex"
   ],
   "sources": [
    {
@@ -298,6 +461,11 @@
     "date": "2026-12-15",
     "change": "verification",
     "note": "documented → replicated: Andrew Sutherland's MIT check page (2026-12-15 15:21 UTC, commit d8a83e9) reports the Beal and FermatLastTheorem challenges pass a sandboxed build, standard-axiom check, leanchecker, lean4lean, four independent kernels and Comparator. Found by agy in the daily scout"
+   },
+   {
+    "date": "2026-12-17",
+    "change": "context",
+    "note": "found again by claude, codex and agy in the daily scout; Sutherland's Beal page unchanged since 2026-12-15 15:21 UTC ('all pass'); nothing new"
    }
   ],
   "path": "ledger/math/2026-12-15-openai-beal-conjecture-proof"
@@ -383,7 +551,8 @@
   "ai_role": "unknown",
   "found_by": [
    "claude",
-   "agy"
+   "agy",
+   "codex"
   ],
   "sources": [
    {
@@ -410,6 +579,11 @@
     "date": "2026-12-15",
     "change": "logged",
     "note": "found by claude and agy in the daily scout; FDA and Novartis releases checked"
+   },
+   {
+    "date": "2026-12-17",
+    "change": "context",
+    "note": "found again by codex and agy in the daily scout, citing the same FDA release; nothing new"
    }
   ],
   "path": "ledger/medicine/2026-12-15-fda-ianalumab-sjogrens"
@@ -574,7 +748,7 @@
   "title": "OpenAI model claims proofs of Schanuel's conjecture, Mumford–Tate for abelian varieties and the independence of odd zeta values",
   "date": "2026-12-12",
   "domain": "Math",
-  "summary": "On 2026-12-12 OpenAI posted eight manuscripts, attributed to an internal model, built on a new \"arithmetic tensor geometry\" that grew out of its tensor and matrix-multiplication work. They claim Schanuel's conjecture (so e, π, log π, e^π, π^e are algebraically independent), the p-adic Schanuel conjecture, algebraic independence of π, ζ(3), ζ(5), …, the Mumford–Tate conjecture for abelian varieties, and the Leopoldt and Gross–Kuz'min conjectures. Lean proofs cover the complex and p-adic Schanuel statements, the zeta-value results and the Leopoldt rank formulas, but not Mumford–Tate or the tensor bounds. The repo README says about 42% of its top-line results are formalized and warns that unformalized ones \"could have issues\"; Quanta (2026-12-14) says mathematicians have only begun to work through the arguments. Andrew Sutherland (MIT) independently built and checked the nine family 382 Lean challenges, including Schanuel, with standard axioms only; all completed checks pass, one redundant whole-closure replay was still running, and whether the formal statements match the papers is a separate question.",
+  "summary": "On 2026-12-12 OpenAI posted eight manuscripts, attributed to an internal model, built on a new \"arithmetic tensor geometry\" that grew out of its tensor and matrix-multiplication work. They claim Schanuel's conjecture (so e, π, log π, e^π, π^e are algebraically independent), the p-adic Schanuel conjecture, algebraic independence of π, ζ(3), ζ(5), …, the Mumford–Tate conjecture for abelian varieties, and the Leopoldt and Gross–Kuz'min conjectures. Lean proofs cover the complex and p-adic Schanuel statements, the zeta-value results and the Leopoldt rank formulas, but not Mumford–Tate or the tensor bounds. The repo README says about 42% of its top-line results are formalized and warns that unformalized ones \"could have issues\"; Quanta (2026-12-14) says mathematicians have only begun to work through the arguments. Andrew Sutherland (MIT) independently built and checked the nine family 382 Lean challenges, including Schanuel, with standard axioms only, and all completed checks pass (a whole-closure leanchecker replay ran out of memory with no verdict). A second Sutherland page passes all eight further challenges, among them p-adic Schanuel, Leopoldt and the odd zeta values. Whether the formal statements match the papers is a separate question.",
   "significance": 8,
   "significance_note": "Schanuel's conjecture is the central open problem of transcendence theory, like the smooth 4D Poincaré conjecture; Mumford–Tate and odd zeta values push toward S10, but when two levels fit the lower one is taken",
   "verification": "replicated",
@@ -689,10 +863,18 @@
     "status": 200,
     "checked": "2026-12-15",
     "archived": "sources/13-andrew-sutherland-mit-independent-lean-c.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Andrew Sutherland (MIT): independent Lean check of p-adic Schanuel, Leopoldt, zeta values and periods (family 382)",
+    "url": "https://math.mit.edu/~drew/leopoldt/",
+    "status": 200,
+    "checked": "2026-12-17",
+    "archived": "sources/14-andrew-sutherland-mit-independent-lean-c.txt"
    }
   ],
   "logged": "2026-12-12",
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "history": [
    {
     "date": "2026-12-12",
@@ -713,6 +895,11 @@
     "date": "2026-12-15",
     "change": "verification",
     "note": "documented → replicated: Andrew Sutherland's MIT check page (2026-12-12, commit 0a7d702) reports a clean sandboxed build, standard axioms only, whole-closure lean4lean replay and all nine Comparator challenges (including schanuel) passing on independent kernels; a whole-closure leanchecker run was still pending. Found by agy and claude in the daily scout"
+   },
+   {
+    "date": "2026-12-17",
+    "change": "facts",
+    "note": "daily scout (codex: Schanuel, odd zeta and p-adic Schanuel candidates; agy): Sutherland's second family 382 page (updated 2026-12-14, commit 0a7d702) passes all eight further challenges, including PadicSchanuel, Leopoldt (PadicLogarithms) and odd zeta values (HoffmanBasis). His Schanuel page now says the whole-closure leanchecker replay ran out of memory after 24 h 35 min with no verdict. Verification unchanged (replicated)"
    }
   ],
   "path": "ledger/math/2026-12-12-openai-schanuel-conjecture-transcendence"
@@ -1210,6 +1397,42 @@
    }
   ],
   "path": "ledger/biology/2026-12-10-blacklight-rng-output-as-data"
+ },
+ {
+  "id": "2026-12-10-openai-astra-cryo-em-agent",
+  "kind": "capability",
+  "title": "GPT-6.2 Astra processes cryo-EM data into atomic models with its own code, OpenAI and Ligo Biosciences report",
+  "date": "2026-12-10",
+  "domain": "Biology",
+  "summary": "On 2026-12-10 OpenAI and Ligo Biosciences introduced CryoAnalysisBench, 100 cryo-EM tasks (50 map reconstruction, 30 atomic model building, 10 raw-movie-to-model, 10 local resolution). Running in a standard Codex harness with no internet and without RELION or Coot, GPT-6.2 Astra wrote its own GPU motion correction, classification and refinement code. OpenAI reports a Cα lDDT of at least 0.85 for over 80% of complexes in model building, and resolutions within 0.1 Å of deposited values on three standard specimens. OpenAI says the agent has mainly shown expert-level performance on easier complexes, and that early bad decisions sometimes hurt later steps.",
+  "significance": 4,
+  "significance_note": "a strong result leading its subfield (S4): a general agent covering the cryo-EM pipeline from raw movies to models without specialist software. Automated model building already existed, so the advance is generality, not accuracy. Self-reported results on mainly easier complexes keep it below S6",
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "autonomous",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI: Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+    "status": 200,
+    "checked": "2026-12-17",
+    "archived": "sources/01-openai-reconstructing-molecular-structur.txt"
+   }
+  ],
+  "logged": "2026-12-17",
+  "updated": "2026-12-17",
+  "history": [
+   {
+    "date": "2026-12-17",
+    "change": "logged",
+    "note": "found by codex in the daily scout; OpenAI post checked (it links a CryoAnalysisBench preprint, which was not opened, so verification is claim)"
+   }
+  ],
+  "path": "ledger/biology/2026-12-10-openai-astra-cryo-em-agent"
  },
  {
   "id": "2026-12-10-fda-teclistamab-earlier-line-myeloma",
@@ -1978,7 +2201,7 @@
   "title": "abc, Vojta and effective Zilber–Pink claimed proved by AI: Alpöge's Claude statements, then OpenAI's Lean proofs",
   "date": "2026-12-07",
   "domain": "Math",
-  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties and a new proof of ERH, releasing only Lean statements (41 files, all `sorry`). On 2026-12-12 OpenAI posted its own manuscripts on the same problems (abc over every number field with a computable constant, effective Vojta and strong Bombieri–Lang, effective Zilber–Pink, ERH for Dedekind zeta functions), attributed to an internal model, with public Lean proofs of the headline statements set up for the comparator checker. Michael Rubinstein (Waterloo) and Andrew Sutherland (MIT) independently passed OpenAI's ERH Lean proof through Comparator and several independent kernels, and by 2026-12-15 Sutherland had done the same for all four abc challenges (standard axioms only). Whether the formal statements match the papers is still open, Vojta and Zilber–Pink have no independent check, and no mathematician has reviewed the manuscripts.",
+  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties and a new proof of ERH, releasing only Lean statements (41 files, all `sorry`). On 2026-12-12 OpenAI posted its own manuscripts on the same problems (abc over every number field with a computable constant, effective Vojta and strong Bombieri–Lang, effective Zilber–Pink, ERH for Dedekind zeta functions), attributed to an internal model, with public Lean proofs of the headline statements set up for the comparator checker. Michael Rubinstein (Waterloo) and Andrew Sutherland (MIT) independently passed OpenAI's ERH Lean proof through Comparator and several independent kernels, and by 2026-12-15 Sutherland had done the same for all four abc challenges (standard axioms only). Whether the formal statements match the papers is still open, Vojta and Zilber–Pink have no independent check, and no mathematician has reviewed the manuscripts; Abhishek Saha's first reaction (The Decoder, 2026-12-13) called the ERH proof \"very, very weird\".",
   "significance": 8,
   "significance_note": "the abc conjecture is a famous open problem of number theory, like the smooth 4D Poincaré conjecture; the list goes further, but when two levels fit the lower one is taken",
   "verification": "replicated",
@@ -2149,10 +2372,18 @@
     "status": 200,
     "checked": "2026-12-15",
     "archived": "sources/20-michael-rubinstein-waterloo-erh-check-su.txt"
+   },
+   {
+    "kind": "news",
+    "label": "The Decoder: math professor calls OpenAI's ERH proof a 'psychedelic dream' (2026-12-13)",
+    "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+    "status": 200,
+    "checked": "2026-12-17",
+    "archived": "sources/21-the-decoder-math-professor-calls-openai-.txt"
    }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "history": [
    {
     "date": "2026-12-10",
@@ -2188,6 +2419,11 @@
     "date": "2026-12-15",
     "change": "verification",
     "note": "documented → replicated: Andrew Sutherland's MIT check (2026-12-15, commit d8a83e9) passes all four family 383 abc challenges (build, standard axioms, leanchecker, lean4lean, independent kernels, Comparator), and his ERH page confirms Rubinstein's ERH result. Statement fidelity and the unformalized Vojta and Zilber–Pink results remain open. Found by claude and agy in the daily scout"
+   },
+   {
+    "date": "2026-12-17",
+    "change": "context",
+    "note": "daily scout (claude, agy): added The Decoder (2026-12-13), the first named expert reaction to the ERH manuscript. Abhishek Saha calls it 'a psychedelic dream conjured up by a superhuman AI', 'very, very weird', and says it leans on other AI-generated papers. This is not a review or a dispute; verification unchanged"
    }
   ],
   "path": "ledger/math/2026-12-07-alpoge-claude-abc-vojta-statements"

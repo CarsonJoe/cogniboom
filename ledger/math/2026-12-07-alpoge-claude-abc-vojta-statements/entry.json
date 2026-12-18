@@ -4,7 +4,7 @@
   "title": "abc, Vojta and effective Zilber–Pink claimed proved by AI: Alpöge's Claude statements, then OpenAI's Lean proofs",
   "date": "2026-12-07",
   "domain": "Math",
-  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties and a new proof of ERH, releasing only Lean statements (41 files, all `sorry`). On 2026-12-12 OpenAI posted its own manuscripts on the same problems (abc over every number field with a computable constant, effective Vojta and strong Bombieri–Lang, effective Zilber–Pink, ERH for Dedekind zeta functions), attributed to an internal model, with public Lean proofs of the headline statements set up for the comparator checker. Michael Rubinstein (Waterloo) and Andrew Sutherland (MIT) independently passed OpenAI's ERH Lean proof through Comparator and several independent kernels, and by 2026-12-15 Sutherland had done the same for all four abc challenges (standard axioms only). Whether the formal statements match the papers is still open, Vojta and Zilber–Pink have no independent check, and no mathematician has reviewed the manuscripts.",
+  "summary": "On 2026-12-07 Levent Alpöge said that he and an unnamed colleague, \"heavily using Claude\", obtained the abc conjecture over number fields, effective Mordell, Vojta's conjecture, effective Zilber–Pink for mixed Shimura varieties and a new proof of ERH, releasing only Lean statements (41 files, all `sorry`). On 2026-12-12 OpenAI posted its own manuscripts on the same problems (abc over every number field with a computable constant, effective Vojta and strong Bombieri–Lang, effective Zilber–Pink, ERH for Dedekind zeta functions), attributed to an internal model, with public Lean proofs of the headline statements set up for the comparator checker. Michael Rubinstein (Waterloo) and Andrew Sutherland (MIT) independently passed OpenAI's ERH Lean proof through Comparator and several independent kernels, and by 2026-12-15 Sutherland had done the same for all four abc challenges (standard axioms only). Whether the formal statements match the papers is still open, Vojta and Zilber–Pink have no independent check, and no mathematician has reviewed the manuscripts; Abhishek Saha's first reaction (The Decoder, 2026-12-13) called the ERH proof \"very, very weird\".",
   "significance": 8,
   "significance_note": "the abc conjecture is a famous open problem of number theory, like the smooth 4D Poincaré conjecture; the list goes further, but when two levels fit the lower one is taken",
   "verification": "replicated",
@@ -175,10 +175,18 @@
       "status": 200,
       "checked": "2026-12-15",
       "archived": "sources/20-michael-rubinstein-waterloo-erh-check-su.txt"
+    },
+    {
+      "kind": "news",
+      "label": "The Decoder: math professor calls OpenAI's ERH proof a 'psychedelic dream' (2026-12-13)",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "status": 200,
+      "checked": "2026-12-17",
+      "archived": "sources/21-the-decoder-math-professor-calls-openai-.txt"
     }
   ],
   "logged": "2026-12-10",
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "history": [
     {
       "date": "2026-12-10",
@@ -214,6 +222,11 @@
       "date": "2026-12-15",
       "change": "verification",
       "note": "documented → replicated: Andrew Sutherland's MIT check (2026-12-15, commit d8a83e9) passes all four family 383 abc challenges (build, standard axioms, leanchecker, lean4lean, independent kernels, Comparator), and his ERH page confirms Rubinstein's ERH result. Statement fidelity and the unformalized Vojta and Zilber–Pink results remain open. Found by claude and agy in the daily scout"
+    },
+    {
+      "date": "2026-12-17",
+      "change": "context",
+      "note": "daily scout (claude, agy): added The Decoder (2026-12-13), the first named expert reaction to the ERH manuscript. Abhishek Saha calls it 'a psychedelic dream conjured up by a superhuman AI', 'very, very weird', and says it leans on other AI-generated papers. This is not a review or a dispute; verification unchanged"
     }
   ]
 }

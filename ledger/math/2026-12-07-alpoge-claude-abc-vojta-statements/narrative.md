@@ -115,6 +115,13 @@ paper was conditional on the Hodge, Tate and Fontaine–Mazur conjectures (i10x)
   - So the headline abc statements and ERH are now formally machine-checked by outside parties. The Vojta and
     Zilber–Pink results have no comparator challenge among those checked, and no mathematician has reviewed any of the
     manuscripts.
+- The Decoder (Matthias Bastian, 2026-12-13; opened 2026-12-17) gives the first named expert reaction to the ERH
+  manuscript. Abhishek Saha, a math professor, wrote on X that the proof "reads like a psychedelic dream conjured up by a
+  superhuman AI" and that "it is very, very weird". The article paraphrases him as saying the paper leans heavily on two
+  other AI-generated papers and on a new theory developed for other papers in the batch. It summarises Sutherland's checks:
+  ERH passes, several abc versions pass, and one statement first failed Comparator over a supporting lemma (the
+  `MinimalFourTermException` file fixed on 2026-12-15). It notes these checks cover only the Lean statements. This is
+  an impression, not a review or a dispute, and the article reports no peer review of the manuscript.
 
 ## Open questions
 
@@ -150,3 +157,6 @@ paper was conditional on the Hodge, Tate and Fontaine–Mazur conjectures (i10x)
   challenges pass every independent check, so verification moves `documented` → `replicated` for the headline Lean
   statements. Statement fidelity and the unformalized results remain open. Claude's news sources (CellCog,
   madrobot.blog) were not added: they are secondary blogs, and the check pages are the primary evidence.
+- 2026-12-17: daily scout. Found by claude (the whole OpenAI batch, rank 1) and agy (ERH rank 1, abc rank 2). Reread
+  Sutherland's abc page (updated 2026-12-15 14:23 UTC, all four pass after the challenge-file fix). Added The Decoder's
+  2026-12-13 article with Abhishek Saha's reaction to the ERH manuscript. Verification unchanged.

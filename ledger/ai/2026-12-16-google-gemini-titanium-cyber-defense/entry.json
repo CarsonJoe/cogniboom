@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-16-google-gemini-titanium-cyber-defense",
+  "kind": "release",
+  "title": "Google releases Gemini Titanium, a frontier cybersecurity model, only to vetted partners",
+  "date": "2026-12-16",
+  "domain": "AI",
+  "summary": "On 2026-12-16 Google introduced Gemini Titanium, which it calls its frontier cybersecurity model, available only to approved partners (critical-infrastructure operators, allied governments, authorized red teams) through a new, more tightly vetted \"Fairwind Beacon\" tier at $6/$30 per million input/output tokens. Google reports that in a Chromium test it found 5x more verified vulnerabilities than comparable models, including 140 previously unknown, and that five early testers with 48 hours of access reported more than 100 zero-days. It also reports 92.2% on SEC-bench Pro and 100% on ExploitBench V8. Cyber-misuse safeguards are configurable for authorized testing in Beacon. All figures are Google's or hand-picked partners'.",
+  "significance": 4,
+  "significance_note": "a notable model update (S4): a specialised model with vendor-reported jumps in vulnerability finding, shipped under a new gated tier for dual-use capability. It is not a new frontier model class (S8), and no figure is independently checked",
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Google blog: Introducing Gemini Titanium for frontier cyber defense",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "status": 200,
+      "checked": "2026-12-17",
+      "archived": "sources/01-google-blog-introducing-gemini-titanium-.txt"
+    }
+  ],
+  "logged": "2026-12-17",
+  "updated": "2026-12-17",
+  "history": [
+    {
+      "date": "2026-12-17",
+      "change": "logged",
+      "note": "found by claude in the daily scout; Google blog checked"
+    }
+  ]
+}

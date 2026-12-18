@@ -76,3 +76,5 @@ a second, independent proof of FLT, again from the tensor-geometry framework the
   `builds_on` the Schanuel story because history.md says the papers develop its arithmetic tensor geometry.
 - 2026-12-15: daily scout. Found by agy (rank 3). Read Sutherland's MIT Beal check page: every check passes for Beal
   and FLT, so verification moves `documented` → `replicated`. Erdős–Mollin–Walsh is still unformalized.
+- 2026-12-17: daily scout. Found by claude (rank 2), codex (rank 3) and agy (rank 4). Sutherland's Beal page is
+  unchanged since 2026-12-15 15:21 UTC ("all pass"). No expert review yet; nothing new.

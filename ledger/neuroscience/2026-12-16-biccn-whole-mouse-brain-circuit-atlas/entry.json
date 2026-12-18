@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-16-biccn-whole-mouse-brain-circuit-atlas",
+  "kind": "release",
+  "title": "BRAIN Initiative consortium releases a whole-mouse-brain circuit atlas with about 25,000 single-neuron reconstructions",
+  "date": "2026-12-16",
+  "domain": "Neuroscience",
+  "summary": "On 2026-12-16 the NIH BRAIN Initiative Cell Census Network (BICCN) published \"The neuronal circuit architecture of mouse brains\" in Nature (Mitra, Tecuatl … Ascoli), the flagship paper of 26 publications across Nature journals. Covering the whole mouse brain, it combines cell-type-specific projection mapping, soma distributions and reconstructions of about 25,000 individual neurons' axons and dendrites, with multimodal reference atlases. All of it is released openly. CSHL calls the circuit resolution an order of magnitude beyond anything previously available at whole-brain scale, and the Allen Institute says the public data could support about 100,000 more reconstructions. Findings include a newly characterized visceromotor cortex.",
+  "significance": 5,
+  "significance_note": "above a notable release (S4): an open whole-brain resource that breaks regional connectivity down into single-neuron morphologies at about 25,000 cells, which CSHL says is an order of magnitude beyond earlier whole-brain maps. Below a major field dataset like AlphaFold DB (S6): it covers one model organism's mesoscale wiring, not a synaptic connectome, and its reach beyond neuroanatomy is still to be shown",
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+    "codex",
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "label": "Janelia: The neuronal circuit architecture of mouse brains (Nature 660:785-799, record)",
+      "url": "https://www.janelia.org/publication/the-neuronal-circuit-architecture-of-mouse-brains",
+      "status": 200,
+      "checked": "2026-12-17",
+      "archived": "sources/01-janelia-the-neuronal-circuit-architectur.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "Cold Spring Harbor Laboratory: Scientists unveil comprehensive brain circuit architecture",
+      "url": "https://www.cshl.edu/scientists-unveil-comprehensive-brain-circuit-architecture/",
+      "status": 200,
+      "checked": "2026-12-17",
+      "archived": "sources/02-cold-spring-harbor-laboratory-scientists.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "Allen Institute: largest, most detailed 3D wiring diagram of the mouse brain reconstructs about 25,000 neurons",
+      "url": "https://alleninstitute.org/news/the-largest-most-detailed-3d-wiring-diagram-of-the-mouse-brain-to-date-reconstructs-around-25-000-neurons",
+      "status": 200,
+      "checked": "2026-12-17",
+      "archived": "sources/03-allen-institute-largest-most-detailed-3d.txt"
+    }
+  ],
+  "logged": "2026-12-17",
+  "updated": "2026-12-17",
+  "history": [
+    {
+      "date": "2026-12-17",
+      "change": "logged",
+      "note": "found by codex and agy in the daily scout; Janelia publication record, CSHL and Allen Institute releases checked (the Nature page requires a login)"
+    }
+  ]
+}

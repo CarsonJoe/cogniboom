@@ -5,6 +5,10 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 
 - ledger/biology/2026-12-17-claude-conjectures-agentic-biology-discovery | 2026-12-17 | capability | S7 | documented | research | Swarms of Claude agents mine public biology data for 2.3 million leads; Anthropic lab-verifies four, including a new RNA-guided nuclease family, and publishes 270 conjectures
 - ledger/medicine/2026-12-17-intismeran-keytruda-bladder-cancer-interim-dfs | 2026-12-17 | capability | S4 | claim | prototype | Moderna/Merck individualized mRNA cancer vaccine plus Keytruda meets interim disease-free survival threshold in bladder cancer
+- ledger/ai/2026-12-16-google-gemini-titanium-cyber-defense | 2026-12-16 | release | S4 | claim | available | Google releases Gemini Titanium, a frontier cybersecurity model, only to vetted partners
+- ledger/energy/2026-12-16-radiant-kaleidos-dome-criticality | 2026-12-16 | milestone | S4 | corroborated | - | Radiant's Kaleidos microreactor reaches criticality, the first reactor in DOE's DOME test bed
+- ledger/medicine/2026-12-16-car-dc1-dendritic-cells-solid-tumors | 2026-12-16 | capability | S4 | reviewed | research | CAR-engineered type 1 dendritic cells trigger broad T-cell attacks that clear solid tumors in mice
+- ledger/neuroscience/2026-12-16-biccn-whole-mouse-brain-circuit-atlas | 2026-12-16 | release | S5 | reviewed | available | BRAIN Initiative consortium releases a whole-mouse-brain circuit atlas with about 25,000 single-neuron reconstructions
 - ledger/physics/2026-12-16-la-sc-h-superconductivity-near-270k | 2026-12-16 | discovery | S5 | reviewed | research | Max Planck team reports superconductivity onset near 270 K in La–Sc–H at about 250 GPa
 - ledger/ai/2026-12-15-anthropic-scaling-agents-internal-workforce | 2026-12-15 | adoption | S5 | documented | adopted-niche | Anthropic reports ~43,000 internal Claude agents running at once and Claude leading 26% of its AI R&D
 - ledger/math/2026-12-15-openai-beal-conjecture-proof | 2026-12-15 | discovery | S8 | replicated | research | OpenAI model claims a Lean-checked proof of Beal's conjecture, plus the Erdős–Mollin–Walsh conjecture
@@ -26,6 +30,7 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/ai/2026-12-10-anthropic-risk-report-update-ai-rnd | 2026-12-10 | signal | S6 | documented | - | Anthropic: internal "Model 7" pushes automated AI R&D risk from "low" to "uncertain"
 - ledger/biology/2026-12-10-alphafold-kinome-cell-signaling | 2026-12-10 | release | S6 | documented | available | Google DeepMind and EMBL-EBI release AlphaFold Kinome, mapping over 150 million kinase signaling links
 - ledger/biology/2026-12-10-blacklight-rng-output-as-data | 2026-12-10 | discovery | S4 | documented | research | Blacklight scan of over a million papers finds about 500 presenting random-number-generator output as measured data
+- ledger/biology/2026-12-10-openai-astra-cryo-em-agent | 2026-12-10 | capability | S4 | claim | prototype | GPT-6.2 Astra processes cryo-EM data into atomic models with its own code, OpenAI and Ligo Biosciences report
 - ledger/medicine/2026-12-10-fda-teclistamab-earlier-line-myeloma | 2026-12-10 | release | S4 | reviewed | available | FDA approves teclistamab monotherapy for earlier-line multiple myeloma after MajesTEC-9
 - ledger/robotics/2026-12-10-swiss-re-waymo-220m-mile-safety-study | 2026-12-10 | capability | S4 | corroborated | adopted-niche | Swiss Re finds 95% fewer injury claims across 220.7 million Waymo driverless miles
 - ledger/chemistry/2026-12-09-iceberg-ms-structure-elucidation | 2026-12-09 | capability | S4 | reviewed | prototype | MIT's ICEBERG model simulates mass-spec fragmentation to identify unknown molecules

@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-10-openai-astra-cryo-em-agent",
+  "kind": "capability",
+  "title": "GPT-6.2 Astra processes cryo-EM data into atomic models with its own code, OpenAI and Ligo Biosciences report",
+  "date": "2026-12-10",
+  "domain": "Biology",
+  "summary": "On 2026-12-10 OpenAI and Ligo Biosciences introduced CryoAnalysisBench, 100 cryo-EM tasks (50 map reconstruction, 30 atomic model building, 10 raw-movie-to-model, 10 local resolution). Running in a standard Codex harness with no internet and without RELION or Coot, GPT-6.2 Astra wrote its own GPU motion correction, classification and refinement code. OpenAI reports a Cα lDDT of at least 0.85 for over 80% of complexes in model building, and resolutions within 0.1 Å of deposited values on three standard specimens. OpenAI says the agent has mainly shown expert-level performance on easier complexes, and that early bad decisions sometimes hurt later steps.",
+  "significance": 4,
+  "significance_note": "a strong result leading its subfield (S4): a general agent covering the cryo-EM pipeline from raw movies to models without specialist software. Automated model building already existed, so the advance is generality, not accuracy. Self-reported results on mainly easier complexes keep it below S6",
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "autonomous",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OpenAI: Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "status": 200,
+      "checked": "2026-12-17",
+      "archived": "sources/01-openai-reconstructing-molecular-structur.txt"
+    }
+  ],
+  "logged": "2026-12-17",
+  "updated": "2026-12-17",
+  "history": [
+    {
+      "date": "2026-12-17",
+      "change": "logged",
+      "note": "found by codex in the daily scout; OpenAI post checked (it links a CryoAnalysisBench preprint, which was not opened, so verification is claim)"
+    }
+  ]
+}

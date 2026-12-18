@@ -12,7 +12,8 @@
   "ai_role": "unknown",
   "found_by": [
     "claude",
-    "agy"
+    "agy",
+    "codex"
   ],
   "sources": [
     {
@@ -39,6 +40,11 @@
       "date": "2026-12-15",
       "change": "logged",
       "note": "found by claude and agy in the daily scout; FDA and Novartis releases checked"
+    },
+    {
+      "date": "2026-12-17",
+      "change": "context",
+      "note": "found again by codex and agy in the daily scout, citing the same FDA release; nothing new"
     }
   ]
 }

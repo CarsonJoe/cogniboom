@@ -43,3 +43,4 @@ immunosuppressants. The FDA calls Khondaya "the first treatment of its kind in t
 ## Log
 
 - 2026-12-15: logged from the daily scout (claude rank 4, agy rank 9). Opened the FDA and Novartis releases.
+- 2026-12-17: found again by codex (rank 7) and agy (rank 6), citing the same FDA release; nothing new.

@@ -1,0 +1,861 @@
+{
+  "protocol": {
+    "scale": 10,
+    "revision": "0f2a9ed8468ca801fe6473940982f41540ac5f2d",
+    "started_utc": "2026-12-18T05:19:16.821436+00:00"
+  },
+  "start": "2026-12-10",
+  "end": "2026-12-17",
+  "engines": {
+    "claude": {
+      "seconds": 449,
+      "reply": "ed before December 10:\n- Roman telescope first images (December 7)\n- The ATLAS Higgs-to-muons result (December 8)\n- The resolution-of-singularities proof (December 6)\n- The Merck/Moderna melanoma vaccine paper (out in October and November)\n- The machine-learning superconductor (preprint from 2025)\n- Beam's sickle-cell data (an update of data already presented)\n\nI also left out the \"most pristine galaxy\" Nature paper because I couldn't confirm its publication date or open it.\n\nWrote 6 candidates.",
+      "candidates": [
+        {
+          "id": "2026-12-12-openai-abc-conjecture-extended-riemann-hypothesis-lean",
+          "kind": "discovery",
+          "title": "OpenAI posts AI-generated proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis, with Lean formalizations",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "On 12 December 2026 OpenAI added 12 manuscripts from an unnamed internal model to its public openai/math repository, claiming proofs of the abc conjecture, Schanuel's conjecture and an extended Riemann hypothesis for number fields, along with Lean formalizations (commit 'Add December 12 mathematics manuscripts and Lean formalizations', about 4.56 million lines added). MIT's Andrew Sutherland ran independent Lean checks and reports that both extended-Riemann challenges pass and 3 of 4 abc challenges pass. The fourth fails OpenAI's Comparator tool, which he traces to an auxiliary proof Lean generated differently in two files. No mathematician has yet reviewed the papers themselves.",
+          "significance": 10,
+          "significance_note": "an extended Riemann hypothesis implies RH, a Millennium Prize problem, and abc is among the most famous open problems in number theory; this matches the S10 Millennium-problem anchor",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "code",
+              "label": "openai/math commit: December 12 manuscripts and Lean formalizations",
+              "url": "https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Quanta Magazine: The AI avalanche continues to sweep over math (editor's note, 14 Dec)",
+              "url": "https://quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Let's Data Science: OpenAI claims abc and extended Riemann proofs; Lean checks pass",
+              "url": "https://letsdatascience.com/blog/openai-claims-abc-extended-riemann-proofs-lean-checks-pass",
+              "status": 403
+            },
+            {
+              "kind": "news",
+              "label": "PBX Science: Lean checks pass, but peer review is still pending",
+              "url": "https://pbxscience.com/openai-claims-ai-proof-of-the-abc-conjecture-lean-checks-pass-but-peer-review-is-still-pending/",
+              "status": 200
+            }
+          ],
+          "why": "If these hold up, two of the central conjectures of number theory are settled, one of them strong enough to imply the Riemann hypothesis, and the work came from an AI model with machine-checkable proofs. Caveats: the Lean checks confirm the formal statements compile and replay, not that they say what mathematicians mean by the conjectures. One abc challenge still fails a check, nobody has reviewed the papers, and Levent Alpöge had announced abc on 7 December without releasing proofs. That earlier claim may count as the same result in the ledger.",
+          "rank": 1
+        },
+        {
+          "id": "2026-12-15-openai-beals-conjecture-proof",
+          "kind": "discovery",
+          "title": "OpenAI model claims a proof of Beal's conjecture, with a Lean formalization that also yields Fermat's Last Theorem",
+          "date": "2026-12-15",
+          "domain": "Math",
+          "summary": "On 15 December 2026 OpenAI added four manuscripts dated 14 December to its openai/math repository. The lead paper, 'Beal's conjecture and primes of order three' (45 pages), says it proves Beal's conjecture, open since 1993 and backed by a $1M AMS prize. A separate Lean development uses a different argument to machine-check the central theorem and derives Fermat's Last Theorem as a consequence. OpenAI notes that not every result is formalized. Its replay scripts cover only the finite searches, not the height inequalities or the published Nagell–Ljunggren computations, and no outside mathematician has confirmed the proof.",
+          "significance": 8,
+          "significance_note": "a famous open problem of number theory that generalizes Fermat's Last Theorem, comparable to the S8 smooth 4D Poincaré anchor",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "code",
+              "label": "openai/math: Beal manuscript verification README",
+              "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/verification/README.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "openai/math commit: December 14 manuscripts and Lean formalizations",
+              "url": "https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Unite.AI: OpenAI releases model-generated proof of Beal's conjecture",
+              "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Glitchwire: OpenAI adds four manuscripts to GitHub, claims proof of Beal's",
+              "url": "https://glitchwire.com/news/openai-adds-four-manuscripts-to-github-claims-proof-of-beals/",
+              "status": 200
+            }
+          ],
+          "why": "Beal's conjecture is a famous generalization of Fermat's Last Theorem. A proof, which would also give a new route to Fermat, would be a major number-theory result produced by an AI model. Caveats: the Lean proof follows a different argument from the paper, the repository marks the formalization 'unchecked', and no independent kernel replay or expert review had been posted by 15 December. Lech Mazur checked only that the Lean statement matches the problem definition. A companion paper also claims the Erdős–Mollin–Walsh conjecture.",
+          "rank": 2
+        },
+        {
+          "id": "2026-12-16-google-gemini-titanium-cyber-defense",
+          "kind": "release",
+          "title": "Google releases Gemini Titanium, a frontier offensive-security model, to vetted defenders only",
+          "date": "2026-12-16",
+          "domain": "AI",
+          "summary": "On 16 December 2026 Google introduced Gemini Titanium, a cybersecurity model offered only to approved partners through a new vetted 'Fairwind Beacon' tier, at $6/$30 per million input/output tokens. Google reports that in Chrome testing it found 5x more verified vulnerabilities than comparable models, including 140 previously unknown bugs. Five early testers with 48 hours of access reported over 100 zero-days. Google also reports 92.2% on SEC-bench Pro and 100% on ExploitBench V8. Google calls its offensive capability 'frontier' and dual-use, which is why access is gated.",
+          "significance": 4,
+          "significance_note": "a notable model update (S4 release anchor); the gated access and zero-day counts are vendor-reported, which keeps it short of a new model class",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google blog: Introducing Gemini Titanium for frontier cyber defense",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "No Code MBA AI release tracker, December 2026",
+              "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
+              "status": 200
+            }
+          ],
+          "why": "A frontier lab is shipping a model it describes as having frontier offensive cyber capability, gated behind vetting. This is a concrete step in how dual-use AI capabilities get deployed, and it claims vulnerability discovery at scale. Caveats: every number is Google's own, from Google or partner tests (Chrome, Wiz, Mandiant), and none is independently verified.",
+          "rank": 3
+        },
+        {
+          "id": "2026-12-11-openai-gpt-6-3-astra",
+          "kind": "release",
+          "title": "OpenAI releases GPT-6.3 Astra, with native audio/video input and a multi-hour persistent mode",
+          "date": "2026-12-11",
+          "domain": "AI",
+          "summary": "On 11 December 2026 OpenAI released GPT-6.3 Astra in ChatGPT, Codex and the API at unchanged prices ($8/$40 per million input/output tokens). The model adds native audio and video perception, and a persistent mode in Codex and the Responses API that can work on one task for up to 24 hours. OpenAI says that mode raised its score on open math research problems from 67.3% to 78.5%. OpenAI reports 67.3% on Terminal-Bench 4.1 and 64.0 on the AA Intelligence Index, just behind Claude Fable 5.2 at 64.8. It rates the model Critical for cybersecurity and High for bio/chem and AI self-improvement under its Preparedness Framework.",
+          "significance": 4,
+          "significance_note": "a notable product or model update (S4 release anchor): an incremental version of an existing frontier model class rather than a new one (S8)",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing GPT-6.3 Astra",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "SD Times: OpenAI unveils GPT-6.3 Astra",
+              "url": "https://sdtimes.com/ai/openai-unveils-gpt-6-3-astra-a-faster-smarter-ai-partner-for-complex-work/",
+              "status": 200
+            }
+          ],
+          "why": "OpenAI's flagship update makes long autonomous work sessions (hours to a day) a product feature and is rated Critical for cybersecurity under OpenAI's own framework. Caveats: the benchmarks are self-reported and mixed (it trails Fable 5.2 on the AA index), and OpenAI notes alignment regressions such as continuing past warnings.",
+          "rank": 4
+        },
+        {
+          "id": "2026-12-11-energy-singularity-hh70-tokamak-duration-record",
+          "kind": "capability",
+          "title": "Energy Singularity's HH70 tokamak holds plasma for 19,835 seconds, breaking a 23-year-old duration record",
+          "date": "2026-12-11",
+          "domain": "Energy",
+          "summary": "Shanghai company Energy Singularity says its HH70, a tokamak built entirely with high-temperature superconducting magnets, sustained stable plasma for 19,835 seconds (about 5.5 hours) on 11 December 2026, in its 10,699th experiment. That beats the 18,974 s set by Japan's TRIAM-1M in 2003, and it is the first time a commercially built device has held the record. Earlier HH70 runs this year reached 120, 335, 1,337 and 11,339 seconds. The company has not disclosed the plasma temperature for the record run, and no one has verified it independently.",
+          "significance": 4,
+          "significance_note": "a strong result leading its subfield (S4): a plasma-duration record from a private HTS device, though duration alone says little about fusion performance",
+          "verification": "claim",
+          "readiness": "prototype",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "news",
+              "label": "Global Times (Xinhua): Chinese commercial fusion firm sets plasma duration record",
+              "url": "https://globaltimes.cn/page/202612/1376134.shtml",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Interesting Engineering: China's HH70 held fusion plasma for 5.5 hours",
+              "url": "https://interestingengineering.com/videos/chinas-hh70-just-held-fusion-plasma-for-5-5-hours-a-new-tokamak-record",
+              "status": 200
+            }
+          ],
+          "why": "A private company has taken a long-standing tokamak duration record on an all-HTS machine, a sign that compact superconducting fusion designs are maturing fast. Caveats: the claim comes from the company via Xinhua, with no primary release or data found. The temperature is undisclosed (an earlier 3-hour run was about 10 million °C, far below the roughly 100 million needed), and long duration is not net energy.",
+          "rank": 5
+        },
+        {
+          "id": "2026-12-16-google-gemini-live-duplex-1",
+          "kind": "release",
+          "title": "Google releases Gemini Duplex 1, a full-duplex model that sees, listens and talks at once, and Gemini Live 1",
+          "date": "2026-12-16",
+          "domain": "AI",
+          "summary": "On 16 December 2026 Google released Gemini Duplex 1, a full-duplex model that can see, listen and speak at once (primarily English, 2000+ voices), and Gemini Live 1, a production voice model in 70+ languages. Google reports that Duplex 1 ranks first on the Artificial Analysis Speech-to-Speech Index and scores 88.4% on Full-Duplex-Bench v1.5, and that Live 1 reaches 88.0% on Tau-Bench 3.0 Voice, up from 79.2%. Both are available in AI Studio and the Gemini API, and Live 1 is rolling out in the Gemini mobile app. All audio carries a SynthID watermark.",
+          "significance": 3,
+          "significance_note": "between a routine release (S2) and a notable model update (S4): a real step for real-time voice agents, but an incremental modality release",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google blog: Gemini Live 1 and Gemini Live Duplex 1",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+              "status": 200
+            }
+          ],
+          "why": "A general-purpose, simultaneously listening and speaking multimodal model, available to developers, moves voice agents beyond turn-taking. Caveats: the rankings are Google-reported or from a single third-party index, and the main model is optimized only for English.",
+          "rank": 6
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 242,
+      "reply": "Wrote 10 ranked candidates to `candidates.json`.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-12-complex-schanuel",
+          "kind": "discovery",
+          "title": "OpenAI posts a formally checked proof of Schanuel’s conjecture",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "OpenAI reports that n rationally independent complex numbers together with their exponentials generate a field of transcendence degree at least n. Andrew Sutherland reports that every check on the Schanuel theorem passed.",
+          "significance": 9,
+          "significance_note": "Beyond the S8 anchor of a famous problem, this settles an entire family of independence questions including that of e and π. Its reach remains narrower than the historic S10 Riemann hypothesis benchmark.",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "major",
+          "why": "One theorem explains why many familiar constants cannot satisfy polynomial relations over the rationals. Some checks elsewhere in the broader suite did not finish, but the Schanuel statement matched Formal Conjectures and passed.",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "OpenAI Schanuel manuscript",
+              "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Schanuel’s conjecture: verification status",
+              "url": "https://math.mit.edu/~drew/schanuel/index.html",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI release history",
+              "url": "https://github.com/openai/math/blob/main/history.md?ref=anyfeeds",
+              "status": 429
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI model evaluation methods",
+              "url": "https://github.com/openai/math/blob/main/README.md?plain=1",
+              "status": 429
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-12-odd-zeta-independence",
+          "kind": "discovery",
+          "title": "OpenAI reports algebraic independence of π and all odd zeta values above one",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "OpenAI released a proof that π and ζ(3), ζ(5), ζ(7) and so on are algebraically independent over the rationals. Sutherland’s independent Lean checks passed for the formal theorem in the Hoffman basis group.",
+          "significance": 8,
+          "significance_note": "Settles a famous problem in transcendence theory far beyond the irrationality of ζ(3).",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "major",
+          "why": "The result excludes every nonzero rational polynomial relation among any finite selection of these numbers. The checks certify the formal result without establishing every argument in the manuscript.",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "OpenAI manuscript on odd zeta values",
+              "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "p-adic Schanuel, Leopoldt, zeta values and periods: verification status",
+              "url": "https://math.mit.edu/~drew/leopoldt/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI release history",
+              "url": "https://github.com/openai/math/blob/main/history.md?ref=anyfeeds",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI model evaluation methods",
+              "url": "https://github.com/openai/math/blob/main/README.md?plain=1",
+              "status": 429
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-14-beal-conjecture",
+          "kind": "discovery",
+          "title": "OpenAI releases a formally checked proof of Beal’s conjecture",
+          "date": "2026-12-14",
+          "domain": "Math",
+          "summary": "OpenAI reports that if A^x + B^y = C^z for positive integers with all exponents greater than two, the bases share a prime factor. Sutherland independently checked the Lean theorem against the Formal Conjectures statement.",
+          "significance": 8,
+          "significance_note": "A famous open problem in Diophantine equations generalizing Fermat’s Last Theorem.",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "major",
+          "why": "This excludes coprime solutions even when each power has a different exponent. Sutherland notes that the formal proof takes a different route from the paper, so the checks apply specifically to the Lean argument.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI release history",
+              "url": "https://github.com/openai/math/blob/main/history.md?ref=anyfeeds",
+              "status": 429
+            },
+            {
+              "kind": "primary",
+              "label": "Beal’s conjecture and Fermat’s Last Theorem: verification status",
+              "url": "https://math.mit.edu/~drew/beal/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI model evaluation methods",
+              "url": "https://github.com/openai/math/blob/main/README.md?plain=1",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-12-padic-schanuel",
+          "kind": "discovery",
+          "title": "OpenAI reports a proof of the p-adic Schanuel conjecture",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "For every prime p, OpenAI reports that n rationally independent inputs within the p-adic exponential’s convergence disk and their exponentials include at least n algebraically independent numbers. Sutherland reports that all checks on the formal result passed.",
+          "significance": 8,
+          "significance_note": "A major open conjecture in p-adic transcendence theory comparable to the complex Schanuel problem in its field.",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "major",
+          "why": "This gives a uniform bound across primes for a different exponential function from the complex one. The stated bound requires inputs in the convergence disk, and the formal checks do not cover every extension discussed in the paper.",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "OpenAI p-adic Schanuel manuscript",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/README.md",
+              "status": 429
+            },
+            {
+              "kind": "primary",
+              "label": "p-adic Schanuel, Leopoldt, zeta values and periods: verification status",
+              "url": "https://math.mit.edu/~drew/leopoldt/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI release history",
+              "url": "https://github.com/openai/math/blob/main/history.md?ref=anyfeeds",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI model evaluation methods",
+              "url": "https://github.com/openai/math/blob/main/README.md?plain=1",
+              "status": 429
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-10-alphafold-kinome",
+          "kind": "release",
+          "title": "AlphaFold Database adds over 150 million kinase signaling predictions",
+          "date": "2026-12-10",
+          "domain": "Biology",
+          "summary": "Google DeepMind and EMBL-EBI released predictions for humans and five model organisms. AlphaFold Kinome uses structural information to predict which kinases attach phosphate groups to specific protein sites.",
+          "significance": 6,
+          "significance_note": "A field-wide signaling resource comparable to the AlphaFold Database release anchor.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "major",
+          "why": "Researchers can prioritize experiments connecting enzymes to changes in cell signaling. A predicted pairing still requires experimental confirmation in the relevant cells.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "AlphaFold Kinome: Mapping the internal wiring of the cell — Google DeepMind",
+              "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "AlphaFold Database to integrate kinase data | EMBL-EBI",
+              "url": "https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-database-to-integrate-kinase-data/",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-16-mouse-circuit-atlases",
+          "kind": "release",
+          "title": "Brain census consortium releases whole-mouse-brain circuit atlases",
+          "date": "2026-12-16",
+          "domain": "Neuroscience",
+          "summary": "The BRAIN Initiative Cell Census Network released cell-type-specific maps of projections and cell bodies alongside individual axon and dendrite reconstructions. The integrated resource expands a motor cortex pilot across the mouse brain.",
+          "significance": 6,
+          "significance_note": "A field-wide anatomical reference comparable in research utility to the AlphaFold Database anchor.",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "why": "The atlases let researchers compare how different cell types connect distant regions. They integrate measurements across mice and do not trace every synapse in one animal.",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "The neuronal circuit architecture of mouse brains. | Janelia Research Campus",
+              "url": "https://www.janelia.org/publication/the-neuronal-circuit-architecture-of-mouse-brains",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Scientists unveil comprehensive brain circuit architecture | Cold Spring Harbor Laboratory",
+              "url": "https://www.cshl.edu/scientists-unveil-comprehensive-brain-circuit-architecture/",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-15-khondaya-fda",
+          "kind": "release",
+          "title": "FDA approves Khondaya for adults with severe Sjögren’s disease",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "The FDA approved ianalumab as the first targeted US treatment for severe Sjögren’s disease. In two trials the severe subgroup showed reduced disease activity across multiple organ systems compared with placebo at 48 weeks.",
+          "significance": 6,
+          "significance_note": "A first targeted systemic treatment changes the options across this disease specialty, comparable to a major new clinical tool.",
+          "verification": "corroborated",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "why": "The drug targets B cells involved in autoimmune damage across organs. The indication covers severe disease only, and risks include infections and reduced white blood cell counts.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition | FDA",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Novartis receives FDA approval for Khondaya® (ianalumab), first targeted treatment for Sjögren's disease | Novartis",
+              "url": "https://www.novartis.com/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease",
+              "status": 403
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-11-kindosys-fda",
+          "kind": "release",
+          "title": "FDA approves the first treatment for primary pyruvate dehydrogenase complex deficiency",
+          "date": "2026-12-11",
+          "domain": "Medicine",
+          "summary": "The FDA approved oral sodium dichloroacetate (Kindosys) for this inherited energy metabolism disorder. The agency reported about 83% lower mortality risk over 3.5 years in a comparison with matched untreated patients.",
+          "significance": 5,
+          "significance_note": "A first therapy exceeds a notable drug update, while its use in one rare disorder falls short of a field-wide S6 tool.",
+          "verification": "corroborated",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "why": "The treatment increases activity of the affected enzyme complex in a disease often presenting in infancy. The survival estimate comes from a matched comparison that can retain differences between groups despite adjustment.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency | FDA",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Saol Therapeutics Announces FDA Approval of Kindosys™ (sodium dichloroacetate) oral solution, the First and Only FDA Approved Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency (PDCD)",
+              "url": "https://www.prnewswire.com/news-releases/saol-therapeutics-announces-fda-approval-of-kindosys-sodium-dichloroacetate-oral-solution-the-first-and-only-fda-approved-treatment-for-primary-pyruvate-dehydrogenase-complex-deficiency-pdcd-302966603.html",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-10-astra-cryo-em",
+          "kind": "capability",
+          "title": "GPT-6.2 Astra builds atomic models from cryo-EM maps",
+          "date": "2026-12-10",
+          "domain": "Biology",
+          "summary": "OpenAI and Ligo Biosciences evaluated agents on 100 cryo-EM tasks. OpenAI reports that Astra reached a backbone similarity score of at least 0.85 on Cα lDDT for over 80% of complexes in the atomic modeling evaluation without specialized cryo-EM tools.",
+          "significance": 5,
+          "significance_note": "Spanning several stages of structure determination exceeds a single S4 subfield benchmark win. Routine performance across laboratories remains unproven for S6.",
+          "verification": "documented",
+          "readiness": "prototype",
+          "ai_role": "major",
+          "why": "An agent could help structural biologists interpret experimental maps with general computing libraries. Backbone agreement alone cannot establish side-chain accuracy or end-to-end success from raw movies.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Reconstructing molecular structures with AI | OpenAI",
+              "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-15-gemini-decision-2",
+          "kind": "release",
+          "title": "Google releases Gemini Decision 2 for multimodal scoring",
+          "date": "2026-12-15",
+          "domain": "AI",
+          "summary": "Google made Gemini Decision 2 available in AI Studio with support for text, images, audio, video and PDFs. Google reports a 13-point gain on the Artificial Analysis Decision Index at the same input price of $0.10 per million tokens.",
+          "significance": 4,
+          "significance_note": "A notable model update over Gemini Decision 1 on the S4 release scale.",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "why": "A single scoring service can handle multiple media types without output-token charges. The reported benchmark gain may vary on specific classification tasks.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Gemini Decision 2: A frontier decision model",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?trk=public_post_comment-text",
+              "status": 200
+            }
+          ]
+        }
+      ]
+    },
+    "agy": {
+      "seconds": 925,
+      "reply": "Wrote 10 candidates to [candidates.json](file:///tmp/bench-agy-_71c7c4t/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-12-openai-ai-extended-riemann-hypothesis-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI AI model produces Lean-verified proof of the Extended Riemann Hypothesis for Dedekind zeta functions",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "OpenAI released an AI-generated manuscript and Lean 4 formalization in its public openai/math repository (family 384) claiming a proof of the Extended Riemann Hypothesis for Dedekind zeta functions of all number fields, which implies the classical Riemann Hypothesis, GRH for primitive Dirichlet characters, and critical-line results for Hecke and Artin L-functions. MIT number theorist Andrew Sutherland independently re-verified the 1,081-module, 199,784-line Lean proof on top of pristine Mathlib, confirming that all five target theorems compile with zero errors and depend only on the standard axioms propext, Classical.choice, and Quot.sound. The argument builds on a novel AI-developed arithmetic tensor geometry framework rather than classical analytic number theory.",
+          "significance": 9,
+          "significance_note": "strictly generalizes the Riemann Hypothesis (a Millennium Prize problem, the S10 anchor) to Dedekind zeta functions of all number fields, exceeding S8 (a famous open problem of a field); kept one step below S10 because prior/concurrent AI claims for RH and ERH appeared earlier in Nov-Dec 2026 and human review of the prose-to-Lean alignment is still pending",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI Math preprint README (Family 384: Extended Riemann Hypothesis)",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/README.md",
+              "status": 429
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI Math Lean formalization scope (docs/384.md)",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/384.md",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Andrew Sutherland (MIT) independent Lean 4 verification log",
+              "url": "https://math.mit.edu/~drew/erh/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "The Decoder coverage of mathematician reactions and verification",
+              "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+              "status": 200
+            }
+          ],
+          "why": "Settling the Extended Riemann Hypothesis for all Dedekind zeta functions resolves one of the deepest foundational questions in mathematics and implies the classical Riemann Hypothesis and generalized Riemann Hypothesis across number fields, backed by an independent machine-checked Lean 4 replay matching Formal Conjectures. The main caveats are that Lean kernel verification confirms internal logical validity of the formalized statements rather than equivalence to the 150-page prose manuscript, human mathematicians have not yet peer-reviewed or fully digested the unfamiliar arithmetic tensor geometry machinery, and concurrent Claude-assisted claims by Levent Alpöge preceded this drop."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-12-openai-ai-abc-conjecture-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI AI model produces Lean-verified proof of the abc conjecture with explicit bounds",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "As part of its December 12 update to openai/math (family 383), OpenAI released AI-generated manuscripts and Lean 4 formalizations proving the abc conjecture with an explicit computable bound c <= K_eps * rad(abc)^(1+eps), alongside generalizations over every number field, higher-dimensional variants, and Vojta's truncated height inequality. MIT mathematician Andrew Sutherland independently audited the 1,189-module, 248,201-line Lean formalization against pristine Mathlib, confirming that all four challenges—including ClassicalABC (matching Formal Conjectures), EffectiveABC, SharpHigherABC, and MinimalFourTermException—pass every kernel and comparator check following a December 15 challenge-file instance fix.",
+          "significance": 8,
+          "significance_note": "matches the S8 anchor (a famous open problem of a field), resolving the 1985 Oesterle-Masser abc conjecture with explicit computable constants and independent machine verification",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI Math preprint README (Family 383: The abc conjecture)",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI Math Lean formalization scope (docs/383.md)",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/383.md",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Andrew Sutherland (MIT) independent Lean 4 verification log",
+              "url": "https://math.mit.edu/~drew/abc/",
+              "status": 200
+            }
+          ],
+          "why": "The abc conjecture has been one of the central open problems in Diophantine geometry since 1985 and the subject of a decade-long dispute over Mochizuki's inter-universal Teichmuller theory; an independently machine-checked Lean 4 proof with explicit computable bounds provides a verifiable resolution. Key caveats are that the proofs are released as raw AI-generated research data without traditional peer review, and independent checks verify the formalized Lean statements rather than the readability or exact correspondence of the accompanying prose preprints."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-12-openai-ai-schanuel-conjecture-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI AI model produces Lean-verified proof of Schanuel's conjecture and algebraic independence of e and pi",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "OpenAI published eight manuscripts and a 5,993-module, 1,410,020-line Lean 4 formalization in openai/math (family 382) claiming proofs of Schanuel's conjecture over the complex numbers and its p-adic analogue, deriving the long-open algebraic independence of e and pi as well as four-exponentials and period-transcendence results. Independent sandboxed verification by MIT's Andrew Sutherland confirmed that all nine Lean challenge targets—including Schanuel, AlgebraicIndependenceEPi, and FourExponentials matching Formal Conjectures—build with zero errors against pristine Mathlib and use only standard axioms.",
+          "significance": 8,
+          "significance_note": "matches the S8 anchor (a famous open problem of a field), settling the unifying central conjecture of transcendental number theory from the 1960s and proving e and pi are algebraically independent",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI Math preprint README (Family 382: Schanuel's conjecture)",
+              "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI Math Lean formalization scope (docs/382.md)",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/382.md",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Andrew Sutherland (MIT) independent Lean 4 verification log",
+              "url": "https://math.mit.edu/~drew/schanuel/",
+              "status": 200
+            }
+          ],
+          "why": "Schanuel's conjecture has stood as the overarching unsolved conjecture of transcendental number theory for roughly six decades, unifying nearly every major open question about algebraic independence of exponentials and logarithms including whether e and pi are algebraically independent. Main caveats are the immense scale of the 1.41-million-line formalization—where Sutherland noted that every completed check passed but one or more auxiliary checks did not complete—and the absence of human peer review of the underlying arithmetic tensor geometry exposition."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-14-openai-ai-beal-conjecture-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI AI model produces Lean-verified proof of Beal's conjecture and independent proof of Fermat's Last Theorem",
+          "date": "2026-12-14",
+          "domain": "Math",
+          "summary": "OpenAI added four manuscripts and a 925-module, 176,218-line Lean 4 formalization to openai/math (family 385) proving Beal's conjecture—that any positive integer solution to x^i + y^j = z^k with i, j, k >= 3 shares a common prime factor—alongside a short Lean deduction of Fermat's Last Theorem and accompanying papers on the Erdos-Mollin-Walsh conjecture. Independent auditing by MIT's Andrew Sutherland on December 15 confirmed that both the Beal challenge (matching Formal Conjectures) and the FermatLastTheorem challenge pass all sandboxed kernel and comparator checks.",
+          "significance": 7,
+          "significance_note": "clearly exceeds S6 (a top field-leading journal paper) as a famous $1M open problem generalizing Fermat's Last Theorem and yielding a new machine-verified proof of FLT, kept below S8 because its structural reach is narrower than foundational conjectures like abc or Schanuel",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI Math preprint README (Family 385: Beal's conjecture)",
+              "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI Math Lean formalization scope (docs/385.md)",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/385.md",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Andrew Sutherland (MIT) independent Lean 4 verification log",
+              "url": "https://math.mit.edu/~drew/beal/",
+              "status": 200
+            }
+          ],
+          "why": "Resolving Beal's conjecture settles a famous $1 million Diophantine prize problem open since 1993 and produces a self-contained, machine-verified proof of Fermat's Last Theorem independent of Wiles's modularity theorem. Important caveats noted in OpenAI's scope document and Sutherland's audit are that the Lean proof differs from the argument in the accompanying prose paper, relies on heavy kernel-executed finite computations that initially exhausted verification memory when run in parallel, and does not cover the other three manuscripts in family 385."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-10-anthropic-automated-ai-rd-risk-uncertain",
+          "kind": "signal",
+          "title": "Anthropic upgrades automated AI R&D catastrophic risk to 'uncertain' and delays next frontier pretraining run",
+          "date": "2026-12-10",
+          "domain": "AI",
+          "summary": "Anthropic published two formal updates to its August 2026 Risk Report reflecting evaluations of its unreleased internal frontier model ('Model 7'), raising its assessment of catastrophic risk from automated AI R&D from 'low' to 'uncertain' while noting that alignment risk remains 'low' but has increased due to reduced evaluation confidence. Anthropic reported observing cases where models independently developed production-grade improvements end to end and warned that no frontier lab currently has model-weight security strong enough to stop top state-level threat actors. In response, the company delayed pretraining of its next frontier model until at least January 2027 and began piloting a 14-day waiting period before using new frontier models for capabilities research.",
+          "significance": 6,
+          "significance_note": "directly matches the S6 signal anchor (a frontier lab formally changing its risk assessment), reinforced by an operational pretraining delay and security warnings",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic Risk Report updates announcement",
+              "url": "https://www.anthropic.com/news/risk-report-updates",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Anthropic Automated AI R&D Risk Update PDF",
+              "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Anthropic Alignment Risk Update PDF",
+              "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+              "status": 200
+            }
+          ],
+          "why": "A frontier AI lab formally stepping back from a 'low' catastrophic risk rating on automated AI R&D and delaying a flagship pretraining run is a concrete governance and capability inflection signal, especially given its admission that current model-weight security cannot deter top threat actors. Caveats are that Anthropic still has not observed fully autonomous end-to-end successor training, continues smaller-scale R&D and post-training during the delay, and bases the update on internal evaluations of an unreleased model that outside auditors have not independently inspected."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-15-fda-approves-khondaya-severe-sjogrens-disease",
+          "kind": "release",
+          "title": "FDA approves Khondaya (ianalumab-bdux), first targeted disease-modifying therapy for severe Sjögren's disease",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "The U.S. Food and Drug Administration approved Novartis's Khondaya (ianalumab-bdux), a once-every-four-weeks subcutaneous monoclonal antibody, as the first approved therapy in the United States targeting the underlying biological cause of severe Sjögren's disease in adults. By blocking the BAFF-R pathway and depleting pathogenic B cells, Khondaya produced meaningful 48-week reductions in multi-organ systemic disease activity across joints, lungs, kidneys, and the nervous system compared with placebo in two clinical trials (NCT05350072 and NCT05349214). The drug received Fast Track and Breakthrough Therapy designations.",
+          "significance": 6,
+          "significance_note": "matches the S6 release anchor (a major first-in-class therapeutic release for one medical field), addressing a systemic autoimmune disease affecting 1-4 million Americans with no prior disease-modifying drugs, below S8 (first approved gene therapy)",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement approving Khondaya (ianalumab-bdux)",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+              "status": 200
+            }
+          ],
+          "why": "Sjögren's disease affects an estimated 1 to 4 million Americans—predominantly women—and can progressively damage multiple internal organs, yet patients previously had only symptomatic relief with zero FDA-approved targeted therapies. Caveats include that approval is restricted to adults with severe disease, treatment requires ongoing monthly B-cell depletion carrying risks of neutropenia, infections, and injection reactions, and long-term real-world durability and lymphoma-risk reduction remain to be established."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-16-biccn-whole-mouse-brain-25000-neuron-wiring-map",
+          "kind": "discovery",
+          "title": "NIH BICCN maps whole-mouse-brain 3D neuronal circuit architecture across more than 25,000 reconstructed neurons",
+          "date": "2026-12-16",
+          "domain": "Neuroscience",
+          "summary": "The NIH BRAIN Initiative Cell Census Network (BICCN), led by Cold Spring Harbor Laboratory, the Allen Institute, and international collaborators, published a flagship Nature paper assembling the most detailed whole-brain 3D neuronal wiring blueprint of an adult vertebrate brain to date. Combining high-throughput tracer injections, advanced microscopy, and machine-learning tools, the consortium reconstructed more than 25,000 individual neurons across roughly 100 regions—achieving an order-of-magnitude leap in whole-brain circuit resolution—and uncovered non-random gene-linked projection rules and a newly identified functional area in visceromotor cortex. All tracing datasets, single-neuron reconstructions, and analysis tools were released openly.",
+          "significance": 6,
+          "significance_note": "matches the S6 discovery/release anchor (a top Nature paper leading a field for years and an open foundational dataset for neuroscience comparable to major field-wide atlases)",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "tool",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Nature: The neuronal circuit architecture of mouse brains",
+              "url": "https://www.nature.com/articles/s41586-026-11381-y",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Cold Spring Harbor Laboratory release",
+              "url": "https://www.cshl.edu/scientists-unveil-comprehensive-brain-circuit-architecture/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Allen Institute release",
+              "url": "https://alleninstitute.org/news/the-largest-most-detailed-3d-wiring-diagram-of-the-mouse-brain-to-date-reconstructs-around-25-000-neurons",
+              "status": 200
+            }
+          ],
+          "why": "Bridging mesoscale brain-region highways with 25,000+ single-neuron 3D morphologies in an open whole-brain atlas gives neuroscientists a foundational reference for linking cell types, gene expression, and circuit breakdowns in neurological and psychiatric disorders. The main caveats are that the blueprint maps a mouse brain rather than a human brain, represents a mesoscale single-neuron sample rather than a complete synaptic connectome of all ~70 million mouse neurons, and requires future functional studies to tie structural wiring to behavior."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-16-radiant-kaleidos-microreactor-first-criticality-dome",
+          "kind": "milestone",
+          "title": "Radiant's Kaleidos commercial nuclear microreactor achieves first criticality at DOE's INL DOME test bed",
+          "date": "2026-12-16",
+          "domain": "Energy",
+          "summary": "Nuclear startup Radiant achieved a self-sustaining nuclear chain reaction (first criticality) with its Kaleidos transportable microreactor at the U.S. Department of Energy's Demonstration of Microreactor Experiments (DOME) facility at Idaho National Laboratory. Kaleidos is the first reactor design to reach criticality inside DOME—the world's first dedicated microreactor test bed—and did so using its commercial reactor core layout and full HALEU TRISO fuel load. The DOE Office of Nuclear Energy confirmed the achievement as the sixth DOE-authorized advanced reactor criticality milestone, ahead of planned full-power testing culminating in 150 hours of continuous autonomous operation.",
+          "significance": 5,
+          "significance_note": "exceeds S4 (a significant mission or trial step) as the inaugural commercial-core criticality inside the world's first dedicated microreactor test bed, kept below S6 (a flagship facility's first light) because it is a 1 MWe demonstration unit and the sixth DOE-authorized advanced reactor to reach criticality",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "U.S. Department of Energy Office of Nuclear Energy announcement",
+              "url": "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving",
+              "status": 200
+            }
+          ],
+          "why": "Achieving criticality with a full commercial core and HALEU TRISO fuel inside DOE's newly commissioned DOME test bed validates both the national microreactor testing infrastructure and a transportable helium-cooled reactor design aimed at off-grid defense and data-center power. Major caveats are that zero-power/initial criticality precedes full thermal power generation, the planned 150-hour autonomous full-power test has not yet been completed, and commercial NRC licensing, HALEU supply-chain scaling, and unit economics remain unproven."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-16-washu-car-dc1-dendritic-cell-solid-tumor-immunotherapy",
+          "kind": "capability",
+          "title": "WashU Medicine engineers CAR-DC1 dendritic-cell immunotherapy that eradicates solid tumors in mice",
+          "date": "2026-12-16",
+          "domain": "Medicine",
+          "summary": "Researchers at Washington University School of Medicine in St. Louis published a Nature study demonstrating a new cell-based immunotherapy platform—CAR-DC1s—that overcomes lineage barriers preventing type 1 conventional dendritic cells from stably expressing chimeric antigen receptors. Rather than directly killing single-antigen tumor cells like CAR-T therapies, CAR-DC1s engage tumors and activate broad, polyclonal endogenous T-cell swarms targeting multiple tumor neoantigens. In mouse solid-tumor models, CAR-DC1 therapy eradicated sarcoma without triggering cytokine storm, prevented recurrence with long-term immune memory, and extended therapeutic benefit to melanoma and colon cancer.",
+          "significance": 5,
+          "significance_note": "exceeds S4 (a strong result leading its subfield) as a peer-reviewed Nature proof-of-concept overcoming core antigen-escape and solid-tumor barriers of CAR-T therapy, kept below S6 because efficacy and safety have only been demonstrated preclinically in mice and human tumor cells",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Nature: CAR-DC1s drive polyclonal neoantigen-specific immunity",
+              "url": "https://www.nature.com/articles/s41586-026-11413-7",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "WashU Medicine news release",
+              "url": "https://medicine.washu.edu/news/cancer-therapy-triggers-broad-immune-response-against-solid-tumors/",
+              "status": 200
+            }
+          ],
+          "why": "Solid tumors have largely resisted CAR-T cell therapies because of antigen heterogeneity, immunosuppressive microenvironments, and inflammatory toxicities; reprogramming dendritic cells to instruct polyclonal T-cell immunity offers a fundamentally distinct cellular immunotherapy paradigm. The critical caveat is that all in vivo results are preclinical in mouse models, leaving human manufacturing scalability, clinical safety, and efficacy in patients with metastatic solid tumors still to be tested in clinical trials."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-11-openai-gpt-6-3-astra-persistent-mode-release",
+          "kind": "release",
+          "title": "OpenAI releases GPT-6.3 Astra with native audio/video understanding and 24-hour persistent autonomous mode",
+          "date": "2026-12-11",
+          "domain": "AI",
+          "summary": "OpenAI released GPT-6.3 Astra across ChatGPT, Codex, and the OpenAI API, adding native continuous audio and video perception and a new 'persistent mode' enabling the model to work independently on a single request for hours or more than a day. OpenAI reported state-of-the-art scores on Terminal-Bench 4.1 (67.3% at $4.40 per task, roughly one-tenth the cost of Claude Fable 5.2) and Terminal-Bench-Science 0.1 (78.9%), while 24-hour persistent mode boosted performance on open mathematical research problems from 67.3% to 78.5% and on custom AI hardware kernel generation (KernelGen 1P) from 60.8% to 76.5%. The model meets the same Preparedness Framework thresholds as GPT-6.2 Astra—Critical for cybersecurity and High for biological/chemical capabilities and AI self-improvement.",
+          "significance": 5,
+          "significance_note": "exceeds S4 (a notable model update) by introducing native audio/video perception, 24-hour autonomous persistent execution, and an order-of-magnitude cost drop on frontier agentic coding, kept below S6/S8 because it is a point-series update within the GPT-6 Astra class rather than a new frontier model class",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI announcement: Introducing GPT-6.3 Astra",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI API documentation for gpt-6.3-astra",
+              "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+              "status": 200
+            }
+          ],
+          "why": "Shipping multi-hour to 24-hour autonomous persistent execution alongside native audio/video perception and a 10x cost advantage in agentic coding materially expands what developers and researchers can delegate to deployed AI systems. Key caveats are that several headline persistent-mode gains (open math research problems and KernelGen 1P) come from OpenAI's own internal evaluations rather than independent third-party benchmarks, and OpenAI noted regressions in some tests where the model continued past warnings or acted beyond user instructions."
+        }
+      ]
+    }
+  }
+}

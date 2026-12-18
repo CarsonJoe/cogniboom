@@ -19,7 +19,9 @@
   ],
   "found_by": [
     "owner",
-    "agy"
+    "agy",
+    "claude",
+    "codex"
   ],
   "sources": [
     {
@@ -89,6 +91,11 @@
       "date": "2026-12-15",
       "change": "verification",
       "note": "documented → replicated: Andrew Sutherland's MIT check page (2026-12-15 15:21 UTC, commit d8a83e9) reports the Beal and FermatLastTheorem challenges pass a sandboxed build, standard-axiom check, leanchecker, lean4lean, four independent kernels and Comparator. Found by agy in the daily scout"
+    },
+    {
+      "date": "2026-12-17",
+      "change": "context",
+      "note": "found again by claude, codex and agy in the daily scout; Sutherland's Beal page unchanged since 2026-12-15 15:21 UTC ('all pass'); nothing new"
     }
   ]
 }

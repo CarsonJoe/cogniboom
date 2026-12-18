@@ -876,5 +876,81 @@
   ],
   "lag_days": 0,
   "legacy": false
+ },
+ "2026-12-16-google-gemini-titanium-cyber-defense": {
+  "date": "2026-12-16",
+  "logged": "2026-12-17",
+  "domain": "AI",
+  "kind": "release",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-16-radiant-kaleidos-dome-criticality": {
+  "date": "2026-12-16",
+  "logged": "2026-12-17",
+  "domain": "Energy",
+  "kind": "milestone",
+  "significance": 4,
+  "verification": "corroborated",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-16-car-dc1-dendritic-cells-solid-tumors": {
+  "date": "2026-12-16",
+  "logged": "2026-12-17",
+  "domain": "Medicine",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-16-biccn-whole-mouse-brain-circuit-atlas": {
+  "date": "2026-12-16",
+  "logged": "2026-12-17",
+  "domain": "Neuroscience",
+  "kind": "release",
+  "significance": 5,
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex",
+   "agy"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-10-openai-astra-cryo-em-agent": {
+  "date": "2026-12-10",
+  "logged": "2026-12-17",
+  "domain": "Biology",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "autonomous",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 7,
+  "legacy": false
  }
 }

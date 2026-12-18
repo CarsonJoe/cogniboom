@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-16-radiant-kaleidos-dome-criticality",
+  "kind": "milestone",
+  "title": "Radiant's Kaleidos microreactor reaches criticality, the first reactor in DOE's DOME test bed",
+  "date": "2026-12-16",
+  "domain": "Energy",
+  "summary": "On 2026-12-16 the DOE Office of Nuclear Energy announced that Radiant's Kaleidos transportable microreactor had reached criticality at the DOME facility at Idaho National Laboratory, which DOE calls the world's first microreactor test bed. Kaleidos sustained a chain reaction using its commercial reactor core and full fuel load. It is the first reactor design to go critical in DOME, and the sixth DOE-authorized advanced reactor to reach criticality (after Antares, Valar Atomics, Deployable Energy, Aalo Atomics and Oklo). Full-power testing comes next, aiming at 150 hours of continuous full-power operation without operator intervention.",
+  "significance": 4,
+  "significance_note": "a significant mission step (S4): the first criticality in the new national microreactor test bed, with a commercial core. It is zero-power criticality and the sixth such DOE-authorized advanced-reactor milestone, short of a flagship first (S6)",
+  "verification": "corroborated",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "DOE Office of Nuclear Energy: Radiant microreactor achieves criticality at DOME",
+      "url": "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving",
+      "status": 200,
+      "checked": "2026-12-17",
+      "archived": "sources/01-doe-office-of-nuclear-energy-radiant-mic.txt"
+    }
+  ],
+  "logged": "2026-12-17",
+  "updated": "2026-12-17",
+  "history": [
+    {
+      "date": "2026-12-17",
+      "change": "logged",
+      "note": "found by agy in the daily scout; DOE release checked. The facility operator reports it, so corroborated"
+    }
+  ]
+}

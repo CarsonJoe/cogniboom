@@ -75,14 +75,25 @@ tensor complexity to number theory.
   - Whole-closure lean4lean replay (`--fresh`) passes.
   - Each challenge's export passes con-leche, con-ron, nanoda, the default and paranoid Lean kernels, and
     `lake comparator` ("Your solution is okay!").
-  - Still marked running at the last update: a whole-closure `leanchecker --fresh` replay.
+  - Still marked running at the 2026-12-12 update: a whole-closure `leanchecker --fresh` replay. The page as reopened on
+    2026-12-17 (last updated 2026-12-14 01:05 UTC) says that replay "did not complete": the 384 GB machine ran out of
+    memory and the run was stopped after 24 h 35 min, with "no declaration rejected. Not a verdict." Overall status:
+    "every check that completed passes; one or more did not complete."
   - Caveat, the same as on his other pages: the checked statements are OpenAI's challenge files, and "whether they say
     what the papers claim is a separate question".
+- Sutherland's second family 382 page, "p-adic Schanuel, Leopoldt, zeta values and periods" (opened 2026-12-17; last
+  updated 2026-12-14 01:05 UTC, same commit `0a7d702`, "All checks have finished"): eight more challenges, each marked
+  "every check passes". They are `PadicSchanuel`, `PadicLogarithms` (includes the `leopoldt` theorem), `HoffmanBasis`
+  (includes `algebraicIndependent_pi_oddZeta`, the odd zeta values result), `ZagierMZV`, `RiemannZetaValues` and three
+  curve-period/π approximation challenges. `lake comparator` reports "Your solution is okay!" for each. lean4lean is
+  listed as "cannot run" per challenge (it can't read Lean 4.34 exports), and a whole-closure `leanchecker --fresh` run is
+  listed as a pass, though its log was not kept. So p-adic Schanuel, Leopoldt and the odd zeta values result are now
+  machine-checked by an outside party too, with the same statement-fidelity caveat.
 
 ## Open questions
 
-- The Lean proofs are now independently checked (`replicated`). The whole-closure `leanchecker` result is still
-  pending, and experts have yet to read whether the formal statements match the conjectures. A credible mismatch would
+- The Lean proofs are now independently checked (`replicated`). On the Schanuel page the whole-closure `leanchecker`
+  replay ran out of memory with no verdict (lean4lean's whole-closure replay passed), and experts have yet to read whether the formal statements match the conjectures. A credible mismatch would
   make this `disputed`.
 - Mumford–Tate, the monodromy theorem and the tensor bounds have no Lean proof; they rest on the manuscripts alone.
 - What role humans played, and which model did the work.
@@ -101,3 +112,7 @@ tensor complexity to number theory.
   story). Read Sutherland's MIT family 382 page, dated 2026-12-12 but not found on earlier passes. Every completed check
   passes for all nine challenges, including the main Schanuel statement. That counts as formally machine-checked by
   others, so verification moves `documented` → `replicated`. Mumford–Tate remains unformalized.
+- 2026-12-17: daily scout. Found by codex (Schanuel rank 1, odd zeta values rank 2, p-adic Schanuel rank 4) and agy
+  (rank 3), plus claude's whole-batch candidate, which was merged into the abc story. Read Sutherland's second family 382 page
+  (p-adic Schanuel, Leopoldt, zeta values, periods), where all eight challenges pass. Reread the Schanuel page: the
+  whole-closure leanchecker replay ran out of memory with no verdict. Verification stays `replicated`.
