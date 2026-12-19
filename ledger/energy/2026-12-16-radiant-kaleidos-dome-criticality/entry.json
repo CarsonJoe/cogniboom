@@ -11,7 +11,8 @@
   "readiness": null,
   "ai_role": "unknown",
   "found_by": [
-    "agy"
+    "agy",
+    "codex"
   ],
   "sources": [
     {
@@ -30,6 +31,11 @@
       "date": "2026-12-17",
       "change": "logged",
       "note": "found by agy in the daily scout; DOE release checked. The facility operator reports it, so corroborated"
+    },
+    {
+      "date": "2026-12-18",
+      "change": "context",
+      "note": "daily scout: codex found it too. Radiant's own announcement returned 403 here, so it is not cited; nothing new"
     }
   ]
 }

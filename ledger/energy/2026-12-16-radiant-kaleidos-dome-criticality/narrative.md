@@ -33,3 +33,4 @@ power operation.
 ## Log
 
 - 2026-12-17: logged from the daily scout (agy rank 8). Opened the DOE release.
+- 2026-12-18: found again by codex (rank 5). Radiant's announcement page returned 403; no new facts.

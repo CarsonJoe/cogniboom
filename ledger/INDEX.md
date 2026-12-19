@@ -3,18 +3,22 @@
 One line per story: path | date | kind | significance | verification | readiness | title.
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
+- ledger/ai/2026-12-17-mistral-5-nano-flash-preview | 2026-12-17 | release | S4 | claim | available | Mistral previews Mistral 5 Nano and Flash, open-weight MoE models built with NVIDIA
 - ledger/biology/2026-12-17-claude-conjectures-agentic-biology-discovery | 2026-12-17 | capability | S7 | documented | research | Swarms of Claude agents mine public biology data for 2.3 million leads; Anthropic lab-verifies four, including a new RNA-guided nuclease family, and publishes 270 conjectures
+- ledger/energy/2026-12-17-inl-marvel-microreactor-criticality | 2026-12-17 | milestone | S4 | claim | - | DOE's MARVEL microreactor reaches zero-power criticality at Idaho National Laboratory
+- ledger/medicine/2026-12-17-fda-glemway-semaglutide-cagrilintide | 2026-12-17 | release | S5 | reviewed | available | FDA approves Glemway (semaglutide + cagrilintide), the first GLP-1 and amylin-analog combination for weight loss
 - ledger/medicine/2026-12-17-intismeran-keytruda-bladder-cancer-interim-dfs | 2026-12-17 | capability | S4 | claim | prototype | Moderna/Merck individualized mRNA cancer vaccine plus Keytruda meets interim disease-free survival threshold in bladder cancer
 - ledger/ai/2026-12-16-google-gemini-titanium-cyber-defense | 2026-12-16 | release | S4 | claim | available | Google releases Gemini Titanium, a frontier cybersecurity model, only to vetted partners
 - ledger/energy/2026-12-16-radiant-kaleidos-dome-criticality | 2026-12-16 | milestone | S4 | corroborated | - | Radiant's Kaleidos microreactor reaches criticality, the first reactor in DOE's DOME test bed
 - ledger/medicine/2026-12-16-car-dc1-dendritic-cells-solid-tumors | 2026-12-16 | capability | S4 | reviewed | research | CAR-engineered type 1 dendritic cells trigger broad T-cell attacks that clear solid tumors in mice
 - ledger/neuroscience/2026-12-16-biccn-whole-mouse-brain-circuit-atlas | 2026-12-16 | release | S5 | reviewed | available | BRAIN Initiative consortium releases a whole-mouse-brain circuit atlas with about 25,000 single-neuron reconstructions
-- ledger/physics/2026-12-16-la-sc-h-superconductivity-near-270k | 2026-12-16 | discovery | S5 | reviewed | research | Max Planck team reports superconductivity onset near 270 K in La–Sc–H at about 250 GPa
+- ledger/physics/2026-12-16-la-sc-h-superconductivity-near-270k | 2026-12-16 | discovery | S5 | replicated | research | Max Planck team reports superconductivity onset near 270 K in La–Sc–H at about 250 GPa
 - ledger/ai/2026-12-15-anthropic-scaling-agents-internal-workforce | 2026-12-15 | adoption | S5 | documented | adopted-niche | Anthropic reports ~43,000 internal Claude agents running at once and Claude leading 26% of its AI R&D
 - ledger/math/2026-12-15-openai-beal-conjecture-proof | 2026-12-15 | discovery | S8 | replicated | research | OpenAI model claims a Lean-checked proof of Beal's conjecture, plus the Erdős–Mollin–Walsh conjecture
   → builds on 2026-12-12-openai-schanuel-conjecture-transcendence
 - ledger/medicine/2026-12-15-fda-galleri-multi-cancer-detection | 2026-12-15 | release | S6 | reviewed | available | FDA approves GRAIL's Galleri, the first multi-cancer detection blood test, for adults 50 and older
 - ledger/medicine/2026-12-15-fda-ianalumab-sjogrens | 2026-12-15 | release | S5 | reviewed | available | FDA approves ianalumab (Khondaya), the first targeted treatment for severe Sjögren's disease
+- ledger/physics/2026-12-15-lvk-gwtc-6-catalog | 2026-12-15 | release | S4 | documented | available | LIGO-Virgo-KAGRA release GWTC-6.0, completing the fourth observing run with 100 new candidates and 490 detections in total
 - ledger/space/2026-12-15-esa-european-crew-transport-preparation | 2026-12-15 | signal | S4 | documented | - | ESA member states fund preparation of an independent European crew transport to low Earth orbit
 - ledger/ai/2026-12-14-openai-no-full-recursive-self-improvement | 2026-12-14 | signal | S4 | documented | - | OpenAI says it is not pursuing full recursive self-improvement and will keep humans approving AI-proposed research
 - ledger/ai/2026-12-14-openai-skydive-realtime-computer-use | 2026-12-14 | release | S4 | documented | available | OpenAI releases Skydive, real-time voice-driven computer use in ChatGPT for Mac

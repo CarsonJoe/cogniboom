@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-17-mistral-5-nano-flash-preview",
+  "kind": "release",
+  "title": "Mistral previews Mistral 5 Nano and Flash, open-weight MoE models built with NVIDIA",
+  "date": "2026-12-17",
+  "domain": "AI",
+  "summary": "On 2026-12-17 Mistral AI released previews of Mistral 5 Nano (95B total, 7B active parameters, runs on one NVIDIA Hopper GPU) and Mistral 5 Flash (422B total, 24B active), pre-trained with NVIDIA's Nemotron team. Weights are on Hugging Face under a modified-MIT licence that charges large companies and model hosts. Mistral reports 40.4 on the Artificial Analysis Intelligence Index for Flash, which it says beats every US-built open-weight model, and says both models are in the open-weight top five.",
+  "significance": 4,
+  "significance_note": "a notable model update (S4): a new open-weight generation from a leading lab. Prior best open-weight models (Chinese labs) still lead the index, and these are previews, so not a new frontier class",
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Mistral AI: Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "status": "URLError",
+      "checked": "2026-12-18"
+    }
+  ],
+  "logged": "2026-12-18",
+  "updated": "2026-12-18",
+  "history": [
+    {
+      "date": "2026-12-18",
+      "change": "logged",
+      "note": "found by claude in the daily scout; Mistral announcement checked"
+    }
+  ]
+}

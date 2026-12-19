@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-15-lvk-gwtc-6-catalog",
+  "kind": "release",
+  "title": "LIGO-Virgo-KAGRA release GWTC-6.0, completing the fourth observing run with 100 new candidates and 490 detections in total",
+  "date": "2026-12-15",
+  "domain": "Physics",
+  "summary": "The LIGO-Virgo-KAGRA collaboration posted GWTC-6.0 on arXiv on 2026-12-15 and released its open data (CC BY 4.0) on 2026-12-16. It covers O4c (2025-01-28 to 2025-11-18): 100 unvetoed candidates, all binary black hole mergers, 67 with full parameter estimates, bringing the catalog to 490 detections since 2015. Highlights include GW250207 (SNR 68.9, second loudest ever), GW250830 (best localized at about 3 square degrees), two events with anti-aligned spins and seven with remnants near 100 solar masses. The AEI says the Hubble constant estimate is more than 8% more precise than in the previous catalog.",
+  "significance": 4,
+  "significance_note": "prior best: GWTC-4.0 (2025) covering O4a. GWTC-6.0 completes O4 with open data and adds population detail; a notable catalog update (S4), below a once-a-decade flagship dataset such as Gaia DR4 (S6) because it extends an existing series and has no new neutron-star events",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "label": "arXiv:2612.23563, GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run",
+      "url": "https://arxiv.org/abs/2612.23563",
+      "status": 200,
+      "checked": "2026-12-18",
+      "archived": "sources/01-arxiv-2612-23563-gwtc-6-0-observations-u.txt"
+    },
+    {
+      "kind": "data",
+      "label": "GWOSC: GWTC-6.0 data release",
+      "url": "https://gwosc.org/GWTC-6.0/",
+      "status": 200,
+      "checked": "2026-12-18",
+      "archived": "sources/02-gwosc-gwtc-6-0-data-release.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "AEI: 490 signals in total, new catalog completes analysis of the fourth observing run",
+      "url": "https://www.aei.mpg.de/1537519/490-signals-in-total-new-ligo-virgo-kagra-gravitational-wave-catalog-completes-analysis-of-fourth-observing-run",
+      "status": 200,
+      "checked": "2026-12-18",
+      "archived": "sources/03-aei-490-signals-in-total-new-catalog-com.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "LIGO science summary: O4c catalog",
+      "url": "https://ligo.org/science-summaries/O4c_catalog_omnibus/",
+      "status": 200,
+      "checked": "2026-12-18",
+      "archived": "sources/04-ligo-science-summary-o4c-catalog.txt"
+    }
+  ],
+  "logged": "2026-12-18",
+  "updated": "2026-12-18",
+  "history": [
+    {
+      "date": "2026-12-18",
+      "change": "logged",
+      "note": "found by agy in the daily scout; arXiv abstract, GWOSC release notes, AEI release and LIGO summary checked"
+    }
+  ]
+}

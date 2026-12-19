@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-17-inl-marvel-microreactor-criticality",
+  "kind": "milestone",
+  "title": "DOE's MARVEL microreactor reaches zero-power criticality at Idaho National Laboratory",
+  "date": "2026-12-17",
+  "domain": "Energy",
+  "summary": "DOE's Office of Nuclear Energy reported on 2026-12-18 that MARVEL, an 85 kW-thermal, sodium-potassium-cooled HALEU microreactor built as a test bed for industry, reached zero-power criticality on 2026-12-17 in INL's TREAT facility. Initial criticality was in a dry configuration, without coolant circulating. Startup testing, commissioning of cooling and power conversion, and experiments with five selected industry projects come next.",
+  "significance": 4,
+  "significance_note": "a significant mission step (S4) like Radiant's Kaleidos criticality in DOME a day earlier: first criticality of a new national microreactor test platform. Zero power and dry, so short of a flagship first (S6)",
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "DOE Office of Nuclear Energy: DOE's MARVEL microreactor achieves criticality at Idaho National Laboratory",
+      "url": "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory",
+      "status": 200,
+      "checked": "2026-12-18",
+      "archived": "sources/01-doe-office-of-nuclear-energy-doe-s-marve.txt"
+    }
+  ],
+  "logged": "2026-12-18",
+  "updated": "2026-12-18",
+  "history": [
+    {
+      "date": "2026-12-18",
+      "change": "logged",
+      "note": "found by codex in the daily scout; DOE article checked (the INL release returned 403)"
+    }
+  ]
+}

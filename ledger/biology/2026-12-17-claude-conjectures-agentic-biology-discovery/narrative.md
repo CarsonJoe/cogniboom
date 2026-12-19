@@ -41,6 +41,9 @@ This is the first large report of AI agents generating biology hypotheses at ind
 - **Anthropic announcement** (opened 2026-12-17): the catalog, the grant terms and the four preliminarily supported conjectures. It states that conjectures "haven't been confirmed by experiment" and that "some will undoubtedly prove false; others may already be known." The page names Johns Hopkins, IBE (CSIC-UPF), Indiana University and University of Chicago scientists as collaborators on some conjectures.
 - **Technical paper** (PDF opened 2026-12-17, pages 1–19 read): all numbers above. It is written and reviewed by Anthropic alone; no external replication or peer review yet. Lead significance was rated by Claude graders on a 5-point rubric, so the scaling results measure AI-rated output, not confirmed discoveries. Three of the four validated conjectures came from the older Model 4.
 - **Unite.AI** (opened 2026-12-17; an AI-written article reviewed by editors): repeats the paper's numbers. It notes that all authors are Anthropic employees and that Anthropic has filed provisional patents on FRIDGE and Ebg. It quotes Keerthi Gottipati (Indiana University, a collaborator) positively. I found no independent expert critique on the day of release.
+- **bioRxiv** (opened 2026-12-18): the same paper, posted 2026-12-18 as doi 10.64898/2026.12.17.774882; 20 authors, all
+  at Anthropic (correspondence Nicholas T. Perry). The competing-interest statement says authors may hold equity and
+  Anthropic has filed provisional patent applications.
 - **Catalog site:** loads, but the entries render dynamically, so I did not read individual conjectures.
 - **AI role:** agents generated, filtered and ranked the leads and built VIA-align. Humans picked about 2,000 of roughly 60,000 forum leads, refined 270 into conjectures and ran all wet-lab experiments. Hence `major` rather than `autonomous`.
 
@@ -55,3 +58,5 @@ This is the first large report of AI agents generating biology hypotheses at ind
 ## Log
 
 - 2026-12-17: logged from the owner's link (Anthropic X post). Read the fxtwitter JSON, anthropic.com/conjectures, the paper PDF (pp. 1–19), the catalog front page, and Unite.AI, StockAnalysis and The Circuitry coverage (the last two only restate the announcement). Ledger has no earlier story on this; the Anthropic internal-agents adoption story (2026-12-15) is related in topic only, so it is not linked.
+- 2026-12-18: daily scout (claude rank 4, codex rank 3, agy rank 4) found it. Added the bioRxiv version of the paper.
+  Codex framed it as a catalog release (S5); kept as one capability story, score unchanged.

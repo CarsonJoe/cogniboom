@@ -30,6 +30,14 @@
       "status": 200,
       "checked": "2026-12-12",
       "archived": "sources/02-energy-singularity-hh70-sets-new-world-r.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Xinhua: Energy Singularity's HH70 sets plasma duration record (2026-12-12)",
+      "url": "https://english.news.cn/20261212/8b14e005328e49399cc929cc788985ec/c.html",
+      "status": 200,
+      "checked": "2026-12-18",
+      "archived": "sources/03-xinhua-energy-singularity-s-hh70-sets-pl.txt"
     }
   ],
   "logged": "2026-12-10",
@@ -44,6 +52,11 @@
       "date": "2026-12-12",
       "change": "facts",
       "note": "found by agy: company post of 2026-12-11 reports 19,835 s in shot 10,699 (18.7 kA, 1.422 GJ), beating TRIAM-1M's 18,974 s (2003). Same machine and long-pulse campaign three days on, so recorded here rather than as a second story; title and summary updated; verification stays claim"
+    },
+    {
+      "date": "2026-12-18",
+      "change": "context",
+      "note": "daily scout (agy) surfaced it again; added Xinhua (2026-12-12), which attributes every figure to the company and cites no independent measurement, so verification stays claim"
     }
   ]
 }

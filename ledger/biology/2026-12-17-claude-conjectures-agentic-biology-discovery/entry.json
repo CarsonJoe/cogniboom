@@ -11,7 +11,10 @@
   "readiness": "research",
   "ai_role": "major",
   "found_by": [
-    "owner"
+    "owner",
+    "claude",
+    "agy",
+    "codex"
   ],
   "sources": [
     {
@@ -29,6 +32,14 @@
       "status": 200,
       "checked": "2026-12-17",
       "archived": "sources/02-yoon-kallenbach-peng-molina-et-al-anthro.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "bioRxiv preprint (posted 2026-12-18): Scaling agentic discovery reveals anomalous biological phenomena",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1",
+      "status": 200,
+      "checked": "2026-12-18",
+      "archived": "sources/03-biorxiv-preprint-posted-2026-12-18-scali.txt"
     },
     {
       "kind": "data",
@@ -56,12 +67,17 @@
     }
   ],
   "logged": "2026-12-17",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "history": [
     {
       "date": "2026-12-17",
       "change": "logged",
       "note": "sent by owner (Anthropic X post); Anthropic announcement, technical paper PDF, catalog and Unite.AI coverage checked"
+    },
+    {
+      "date": "2026-12-18",
+      "change": "context",
+      "note": "daily scout (claude, agy, codex) found it too. The paper is now a bioRxiv preprint (doi 10.64898/2026.12.17.774882, posted 2026-12-18, 20 Anthropic authors, competing-interest statement notes provisional patents). Verification unchanged (documented)"
     }
   ]
 }

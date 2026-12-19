@@ -952,5 +952,65 @@
   ],
   "lag_days": 7,
   "legacy": false
+ },
+ "2026-12-17-mistral-5-nano-flash-preview": {
+  "date": "2026-12-17",
+  "logged": "2026-12-18",
+  "domain": "AI",
+  "kind": "release",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-17-inl-marvel-microreactor-criticality": {
+  "date": "2026-12-17",
+  "logged": "2026-12-18",
+  "domain": "Energy",
+  "kind": "milestone",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-17-fda-glemway-semaglutide-cagrilintide": {
+  "date": "2026-12-17",
+  "logged": "2026-12-18",
+  "domain": "Medicine",
+  "kind": "release",
+  "significance": 5,
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-15-lvk-gwtc-6-catalog": {
+  "date": "2026-12-15",
+  "logged": "2026-12-18",
+  "domain": "Physics",
+  "kind": "release",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 3,
+  "legacy": false
  }
 }

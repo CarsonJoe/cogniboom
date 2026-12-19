@@ -1,5 +1,40 @@
 [
  {
+  "id": "2026-12-17-mistral-5-nano-flash-preview",
+  "kind": "release",
+  "title": "Mistral previews Mistral 5 Nano and Flash, open-weight MoE models built with NVIDIA",
+  "date": "2026-12-17",
+  "domain": "AI",
+  "summary": "On 2026-12-17 Mistral AI released previews of Mistral 5 Nano (95B total, 7B active parameters, runs on one NVIDIA Hopper GPU) and Mistral 5 Flash (422B total, 24B active), pre-trained with NVIDIA's Nemotron team. Weights are on Hugging Face under a modified-MIT licence that charges large companies and model hosts. Mistral reports 40.4 on the Artificial Analysis Intelligence Index for Flash, which it says beats every US-built open-weight model, and says both models are in the open-weight top five.",
+  "significance": 4,
+  "significance_note": "a notable model update (S4): a new open-weight generation from a leading lab. Prior best open-weight models (Chinese labs) still lead the index, and these are previews, so not a new frontier class",
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Mistral AI: Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "status": "URLError",
+    "checked": "2026-12-18"
+   }
+  ],
+  "logged": "2026-12-18",
+  "updated": "2026-12-18",
+  "history": [
+   {
+    "date": "2026-12-18",
+    "change": "logged",
+    "note": "found by claude in the daily scout; Mistral announcement checked"
+   }
+  ],
+  "path": "ledger/ai/2026-12-17-mistral-5-nano-flash-preview"
+ },
+ {
   "id": "2026-12-17-claude-conjectures-agentic-biology-discovery",
   "kind": "capability",
   "title": "Swarms of Claude agents mine public biology data for 2.3 million leads; Anthropic lab-verifies four, including a new RNA-guided nuclease family, and publishes 270 conjectures",
@@ -12,7 +47,10 @@
   "readiness": "research",
   "ai_role": "major",
   "found_by": [
-   "owner"
+   "owner",
+   "claude",
+   "agy",
+   "codex"
   ],
   "sources": [
    {
@@ -30,6 +68,14 @@
     "status": 200,
     "checked": "2026-12-17",
     "archived": "sources/02-yoon-kallenbach-peng-molina-et-al-anthro.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "bioRxiv preprint (posted 2026-12-18): Scaling agentic discovery reveals anomalous biological phenomena",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1",
+    "status": 200,
+    "checked": "2026-12-18",
+    "archived": "sources/03-biorxiv-preprint-posted-2026-12-18-scali.txt"
    },
    {
     "kind": "data",
@@ -57,15 +103,100 @@
    }
   ],
   "logged": "2026-12-17",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "history": [
    {
     "date": "2026-12-17",
     "change": "logged",
     "note": "sent by owner (Anthropic X post); Anthropic announcement, technical paper PDF, catalog and Unite.AI coverage checked"
+   },
+   {
+    "date": "2026-12-18",
+    "change": "context",
+    "note": "daily scout (claude, agy, codex) found it too. The paper is now a bioRxiv preprint (doi 10.64898/2026.12.17.774882, posted 2026-12-18, 20 Anthropic authors, competing-interest statement notes provisional patents). Verification unchanged (documented)"
    }
   ],
   "path": "ledger/biology/2026-12-17-claude-conjectures-agentic-biology-discovery"
+ },
+ {
+  "id": "2026-12-17-inl-marvel-microreactor-criticality",
+  "kind": "milestone",
+  "title": "DOE's MARVEL microreactor reaches zero-power criticality at Idaho National Laboratory",
+  "date": "2026-12-17",
+  "domain": "Energy",
+  "summary": "DOE's Office of Nuclear Energy reported on 2026-12-18 that MARVEL, an 85 kW-thermal, sodium-potassium-cooled HALEU microreactor built as a test bed for industry, reached zero-power criticality on 2026-12-17 in INL's TREAT facility. Initial criticality was in a dry configuration, without coolant circulating. Startup testing, commissioning of cooling and power conversion, and experiments with five selected industry projects come next.",
+  "significance": 4,
+  "significance_note": "a significant mission step (S4) like Radiant's Kaleidos criticality in DOME a day earlier: first criticality of a new national microreactor test platform. Zero power and dry, so short of a flagship first (S6)",
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "DOE Office of Nuclear Energy: DOE's MARVEL microreactor achieves criticality at Idaho National Laboratory",
+    "url": "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory",
+    "status": 200,
+    "checked": "2026-12-18",
+    "archived": "sources/01-doe-office-of-nuclear-energy-doe-s-marve.txt"
+   }
+  ],
+  "logged": "2026-12-18",
+  "updated": "2026-12-18",
+  "history": [
+   {
+    "date": "2026-12-18",
+    "change": "logged",
+    "note": "found by codex in the daily scout; DOE article checked (the INL release returned 403)"
+   }
+  ],
+  "path": "ledger/energy/2026-12-17-inl-marvel-microreactor-criticality"
+ },
+ {
+  "id": "2026-12-17-fda-glemway-semaglutide-cagrilintide",
+  "kind": "release",
+  "title": "FDA approves Glemway (semaglutide + cagrilintide), the first GLP-1 and amylin-analog combination for weight loss",
+  "date": "2026-12-17",
+  "domain": "Medicine",
+  "summary": "On 2026-12-17 the FDA announced approval of Novo Nordisk's Glemway (developed as CagriSema), a once-weekly fixed-dose injection of semaglutide and cagrilintide, a long-acting amylin analog not previously approved, for weight reduction and long-term maintenance. In the 68-week REDEFINE-1 trial (3,417 adults without type 2 diabetes) the FDA reports about 20% weight loss versus 3% on placebo, and in REDEFINE-2 (1,206 adults with type 2 diabetes) 14% versus 3%. The FDA says it is the first weight-reduction drug whose trials adequately studied physical functioning for the label; cardiovascular outcomes have not been prospectively evaluated.",
+  "significance": 5,
+  "significance_note": "prior best: GLP-1 and GLP-1/GIP drugs (semaglutide, tirzepatide) with roughly 15-22% weight loss. The advance is a new mechanism pairing (first approved GLP-1 + amylin-analog combination) with comparable efficacy; clearly above a notable update (S4), but below a major new tool for the field (S6) because its weight loss is similar to tirzepatide's",
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "FDA: FDA approves new fixed-dose combination therapy for weight reduction and long-term maintenance",
+    "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance",
+    "status": 200,
+    "checked": "2026-12-18",
+    "archived": "sources/01-fda-fda-approves-new-fixed-dose-combinat.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "Novo Nordisk: FDA approves Glemway",
+    "url": "https://www.novonordisk-us.com/media/press-releases/fda-approves-glemway-obesity.html",
+    "status": 200,
+    "checked": "2026-12-18",
+    "archived": "sources/02-novo-nordisk-fda-approves-glemway.txt"
+   }
+  ],
+  "logged": "2026-12-18",
+  "updated": "2026-12-18",
+  "history": [
+   {
+    "date": "2026-12-18",
+    "change": "logged",
+    "note": "found by agy in the daily scout; FDA notice and Novo Nordisk release checked"
+   }
+  ],
+  "path": "ledger/medicine/2026-12-17-fda-glemway-semaglutide-cagrilintide"
  },
  {
   "id": "2026-12-17-intismeran-keytruda-bladder-cancer-interim-dfs",
@@ -176,7 +307,8 @@
   "readiness": null,
   "ai_role": "unknown",
   "found_by": [
-   "agy"
+   "agy",
+   "codex"
   ],
   "sources": [
    {
@@ -195,6 +327,11 @@
     "date": "2026-12-17",
     "change": "logged",
     "note": "found by agy in the daily scout; DOE release checked. The facility operator reports it, so corroborated"
+   },
+   {
+    "date": "2026-12-18",
+    "change": "context",
+    "note": "daily scout: codex found it too. Radiant's own announcement returned 403 here, so it is not cited; nothing new"
    }
   ],
   "path": "ledger/energy/2026-12-16-radiant-kaleidos-dome-criticality"
@@ -294,14 +431,15 @@
   "title": "Max Planck team reports superconductivity onset near 270 K in La–Sc–H at about 250 GPa",
   "date": "2026-12-16",
   "domain": "Physics",
-  "summary": "A Nature paper published 2026-12-16 by researchers at the MPI for Chemistry and the MPI for the Structure and Dynamics of Matter (Du, Guo, Minkov, ... Drozdov, Moll) reports four ternary La–Sc–H samples, made from a LaSc2 precursor at about 250 GPa, that became superconducting between 258 and 267 K, with onset close to 270 K. Reference samples without scandium transitioned below 250 K. Magnetoresistance hysteresis and oscillations near 260 K are presented as signs of phase-coherent superconductivity. The samples contain several crystalline phases and the superconducting one is not identified.",
+  "summary": "A Nature paper published 2026-12-16 by researchers at the MPI for Chemistry and the MPI for the Structure and Dynamics of Matter (Du, Guo, Minkov, ... Drozdov, Moll) reports four ternary La–Sc–H samples, made from a LaSc2 precursor at about 250 GPa, that became superconducting between 258 and 267 K, with onset close to 270 K. Reference samples without scandium transitioned below 250 K. Magnetoresistance hysteresis and oscillations near 260 K are presented as signs of phase-coherent superconductivity. The samples contain several crystalline phases and the superconducting one is not identified. The MPSD adds that resistance fell below detection by about 243 K in some samples, flux was trapped, and one sample stayed superconducting for nine months, measured in both Mainz and Hamburg. Two Jilin University teams independently published La–Sc–H Nature papers on 2026-12-17 reporting transitions around and above 270 K (one in more than a dozen samples of hexagonal LaSc2H24), so the near-270 K result is now reproduced by other groups.",
   "significance": 5,
-  "significance_note": "a strong subfield result (S4) that goes further: the best reproduced hydride Tc had been about 250 K (LaH10, 2019), and this pushes onset to about 258–267 K in four samples. A Jilin preprint claiming 298 K in La–Sc–H (2025) has not been reproduced. It stays below a field-leading result (S6) because it still needs megabar pressure, the phase is unidentified, and the gain is about 15 K",
-  "verification": "reviewed",
+  "significance_note": "a strong subfield result (S4) that goes further: the best reproduced hydride Tc had been about 250 K (LaH10, 2019), and this pushes onset to about 258–267 K in four samples. Jilin's 2025 preprint claim of 298 K is not what was reproduced; the groups converge near 270 K. It stays below a field-leading result (S6) because it still needs megabar pressure and the gain is about 15–20 K",
+  "verification": "replicated",
   "readiness": "research",
   "ai_role": "unknown",
   "found_by": [
-   "claude"
+   "claude",
+   "codex"
   ],
   "sources": [
    {
@@ -311,15 +449,36 @@
     "status": 200,
     "checked": "2026-12-16",
     "archived": "sources/01-mpi-for-chemistry-superconductivity-in-h.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "MPSD: Guo, Moll et al. Nature paper on La–Sc–H superconductivity",
+    "url": "https://www.mpsd.mpg.de/1254099/2026-12-guo-moll-nature-superconductor?c=17189",
+    "status": 200,
+    "checked": "2026-12-18",
+    "archived": "sources/02-mpsd-guo-moll-et-al-nature-paper-on-la-s.txt"
+   },
+   {
+    "kind": "news",
+    "label": "CAS / Xinhua: Chinese teams set new record for superconducting transition temperature (two Jilin Nature papers)",
+    "url": "https://english.casad.cas.cn/newsroom/ma/202612/t20261218_1249489.html",
+    "status": 200,
+    "checked": "2026-12-18",
+    "archived": "sources/03-cas-xinhua-chinese-teams-set-new-record-.txt"
    }
   ],
   "logged": "2026-12-16",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "history": [
    {
     "date": "2026-12-16",
     "change": "logged",
     "note": "found by claude in the daily scout; MPIC press release opened (Nature, 2026-12-16, doi 10.1038/s41586-026-11367-w); the Nature page redirected to a login and was not read; no earlier preprint of this work found"
+   },
+   {
+    "date": "2026-12-18",
+    "change": "verification",
+    "note": "reviewed → replicated: CAS/Xinhua (2026-12-18) reports two independent Jilin University Nature papers (2026-12-17): Ma Yanming and Liu Guangtao's team, transitions above 270 K in more than a dozen LaSc2H24 samples; Huang Xiaoli's team, about 270 K in cubic La–Sc–H. MPSD release adds sub-detection resistance by about 243 K, flux trapping and a nine-month-stable sample. Found by codex in the daily scout. The Jilin work itself first appeared as arXiv 2510.01273 (Sep 2025), so it is evidence here, not a new story"
    }
   ],
   "path": "ledger/physics/2026-12-16-la-sc-h-superconductivity-near-270k"
@@ -587,6 +746,66 @@
    }
   ],
   "path": "ledger/medicine/2026-12-15-fda-ianalumab-sjogrens"
+ },
+ {
+  "id": "2026-12-15-lvk-gwtc-6-catalog",
+  "kind": "release",
+  "title": "LIGO-Virgo-KAGRA release GWTC-6.0, completing the fourth observing run with 100 new candidates and 490 detections in total",
+  "date": "2026-12-15",
+  "domain": "Physics",
+  "summary": "The LIGO-Virgo-KAGRA collaboration posted GWTC-6.0 on arXiv on 2026-12-15 and released its open data (CC BY 4.0) on 2026-12-16. It covers O4c (2025-01-28 to 2025-11-18): 100 unvetoed candidates, all binary black hole mergers, 67 with full parameter estimates, bringing the catalog to 490 detections since 2015. Highlights include GW250207 (SNR 68.9, second loudest ever), GW250830 (best localized at about 3 square degrees), two events with anti-aligned spins and seven with remnants near 100 solar masses. The AEI says the Hubble constant estimate is more than 8% more precise than in the previous catalog.",
+  "significance": 4,
+  "significance_note": "prior best: GWTC-4.0 (2025) covering O4a. GWTC-6.0 completes O4 with open data and adds population detail; a notable catalog update (S4), below a once-a-decade flagship dataset such as Gaia DR4 (S6) because it extends an existing series and has no new neutron-star events",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "arXiv:2612.23563, GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run",
+    "url": "https://arxiv.org/abs/2612.23563",
+    "status": 200,
+    "checked": "2026-12-18",
+    "archived": "sources/01-arxiv-2612-23563-gwtc-6-0-observations-u.txt"
+   },
+   {
+    "kind": "data",
+    "label": "GWOSC: GWTC-6.0 data release",
+    "url": "https://gwosc.org/GWTC-6.0/",
+    "status": 200,
+    "checked": "2026-12-18",
+    "archived": "sources/02-gwosc-gwtc-6-0-data-release.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "AEI: 490 signals in total, new catalog completes analysis of the fourth observing run",
+    "url": "https://www.aei.mpg.de/1537519/490-signals-in-total-new-ligo-virgo-kagra-gravitational-wave-catalog-completes-analysis-of-fourth-observing-run",
+    "status": 200,
+    "checked": "2026-12-18",
+    "archived": "sources/03-aei-490-signals-in-total-new-catalog-com.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "LIGO science summary: O4c catalog",
+    "url": "https://ligo.org/science-summaries/O4c_catalog_omnibus/",
+    "status": 200,
+    "checked": "2026-12-18",
+    "archived": "sources/04-ligo-science-summary-o4c-catalog.txt"
+   }
+  ],
+  "logged": "2026-12-18",
+  "updated": "2026-12-18",
+  "history": [
+   {
+    "date": "2026-12-18",
+    "change": "logged",
+    "note": "found by agy in the daily scout; arXiv abstract, GWOSC release notes, AEI release and LIGO summary checked"
+   }
+  ],
+  "path": "ledger/physics/2026-12-15-lvk-gwtc-6-catalog"
  },
  {
   "id": "2026-12-15-esa-european-crew-transport-preparation",
@@ -1981,6 +2200,14 @@
     "status": 200,
     "checked": "2026-12-12",
     "archived": "sources/02-energy-singularity-hh70-sets-new-world-r.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Xinhua: Energy Singularity's HH70 sets plasma duration record (2026-12-12)",
+    "url": "https://english.news.cn/20261212/8b14e005328e49399cc929cc788985ec/c.html",
+    "status": 200,
+    "checked": "2026-12-18",
+    "archived": "sources/03-xinhua-energy-singularity-s-hh70-sets-pl.txt"
    }
   ],
   "logged": "2026-12-10",
@@ -1995,6 +2222,11 @@
     "date": "2026-12-12",
     "change": "facts",
     "note": "found by agy: company post of 2026-12-11 reports 19,835 s in shot 10,699 (18.7 kA, 1.422 GJ), beating TRIAM-1M's 18,974 s (2003). Same machine and long-pulse campaign three days on, so recorded here rather than as a second story; title and summary updated; verification stays claim"
+   },
+   {
+    "date": "2026-12-18",
+    "change": "context",
+    "note": "daily scout (agy) surfaced it again; added Xinhua (2026-12-12), which attributes every figure to the company and cites no independent measurement, so verification stays claim"
    }
   ],
   "path": "ledger/energy/2026-12-08-energy-singularity-hh70-11339-second-plasma"

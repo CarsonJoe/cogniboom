@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-17-fda-glemway-semaglutide-cagrilintide",
+  "kind": "release",
+  "title": "FDA approves Glemway (semaglutide + cagrilintide), the first GLP-1 and amylin-analog combination for weight loss",
+  "date": "2026-12-17",
+  "domain": "Medicine",
+  "summary": "On 2026-12-17 the FDA announced approval of Novo Nordisk's Glemway (developed as CagriSema), a once-weekly fixed-dose injection of semaglutide and cagrilintide, a long-acting amylin analog not previously approved, for weight reduction and long-term maintenance. In the 68-week REDEFINE-1 trial (3,417 adults without type 2 diabetes) the FDA reports about 20% weight loss versus 3% on placebo, and in REDEFINE-2 (1,206 adults with type 2 diabetes) 14% versus 3%. The FDA says it is the first weight-reduction drug whose trials adequately studied physical functioning for the label; cardiovascular outcomes have not been prospectively evaluated.",
+  "significance": 5,
+  "significance_note": "prior best: GLP-1 and GLP-1/GIP drugs (semaglutide, tirzepatide) with roughly 15-22% weight loss. The advance is a new mechanism pairing (first approved GLP-1 + amylin-analog combination) with comparable efficacy; clearly above a notable update (S4), but below a major new tool for the field (S6) because its weight loss is similar to tirzepatide's",
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "FDA: FDA approves new fixed-dose combination therapy for weight reduction and long-term maintenance",
+      "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance",
+      "status": 200,
+      "checked": "2026-12-18",
+      "archived": "sources/01-fda-fda-approves-new-fixed-dose-combinat.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "Novo Nordisk: FDA approves Glemway",
+      "url": "https://www.novonordisk-us.com/media/press-releases/fda-approves-glemway-obesity.html",
+      "status": 200,
+      "checked": "2026-12-18",
+      "archived": "sources/02-novo-nordisk-fda-approves-glemway.txt"
+    }
+  ],
+  "logged": "2026-12-18",
+  "updated": "2026-12-18",
+  "history": [
+    {
+      "date": "2026-12-18",
+      "change": "logged",
+      "note": "found by agy in the daily scout; FDA notice and Novo Nordisk release checked"
+    }
+  ]
+}

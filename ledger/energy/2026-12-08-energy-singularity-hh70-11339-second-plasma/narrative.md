@@ -25,3 +25,4 @@ Compact commercial tokamaks depend on high-temperature superconducting magnets r
 
 - 2026-12-10: logged from the daily scout (claude). Company post checked.
 - 2026-12-12: daily scout (agy) found the 19,835 s record post. Same machine and campaign three days later, so it is new evidence for this story's claim (multi-hour steady-state operation on HH70) rather than a separate story; title and summary updated. The id keeps the original 11,339 s slug.
+- 2026-12-18: daily scout (agy rank 9) again. Added Xinhua (2026-12-12): repeats the 19,835 s record and earlier milestones (120, 335, 1,337, 11,339 s this year), all "according to the company"; only the CEO is quoted. No independent check, so still a claim.

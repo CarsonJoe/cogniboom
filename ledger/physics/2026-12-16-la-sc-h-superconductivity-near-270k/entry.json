@@ -4,14 +4,15 @@
   "title": "Max Planck team reports superconductivity onset near 270 K in La–Sc–H at about 250 GPa",
   "date": "2026-12-16",
   "domain": "Physics",
-  "summary": "A Nature paper published 2026-12-16 by researchers at the MPI for Chemistry and the MPI for the Structure and Dynamics of Matter (Du, Guo, Minkov, ... Drozdov, Moll) reports four ternary La–Sc–H samples, made from a LaSc2 precursor at about 250 GPa, that became superconducting between 258 and 267 K, with onset close to 270 K. Reference samples without scandium transitioned below 250 K. Magnetoresistance hysteresis and oscillations near 260 K are presented as signs of phase-coherent superconductivity. The samples contain several crystalline phases and the superconducting one is not identified.",
+  "summary": "A Nature paper published 2026-12-16 by researchers at the MPI for Chemistry and the MPI for the Structure and Dynamics of Matter (Du, Guo, Minkov, ... Drozdov, Moll) reports four ternary La–Sc–H samples, made from a LaSc2 precursor at about 250 GPa, that became superconducting between 258 and 267 K, with onset close to 270 K. Reference samples without scandium transitioned below 250 K. Magnetoresistance hysteresis and oscillations near 260 K are presented as signs of phase-coherent superconductivity. The samples contain several crystalline phases and the superconducting one is not identified. The MPSD adds that resistance fell below detection by about 243 K in some samples, flux was trapped, and one sample stayed superconducting for nine months, measured in both Mainz and Hamburg. Two Jilin University teams independently published La–Sc–H Nature papers on 2026-12-17 reporting transitions around and above 270 K (one in more than a dozen samples of hexagonal LaSc2H24), so the near-270 K result is now reproduced by other groups.",
   "significance": 5,
-  "significance_note": "a strong subfield result (S4) that goes further: the best reproduced hydride Tc had been about 250 K (LaH10, 2019), and this pushes onset to about 258–267 K in four samples. A Jilin preprint claiming 298 K in La–Sc–H (2025) has not been reproduced. It stays below a field-leading result (S6) because it still needs megabar pressure, the phase is unidentified, and the gain is about 15 K",
-  "verification": "reviewed",
+  "significance_note": "a strong subfield result (S4) that goes further: the best reproduced hydride Tc had been about 250 K (LaH10, 2019), and this pushes onset to about 258–267 K in four samples. Jilin's 2025 preprint claim of 298 K is not what was reproduced; the groups converge near 270 K. It stays below a field-leading result (S6) because it still needs megabar pressure and the gain is about 15–20 K",
+  "verification": "replicated",
   "readiness": "research",
   "ai_role": "unknown",
   "found_by": [
-    "claude"
+    "claude",
+    "codex"
   ],
   "sources": [
     {
@@ -21,15 +22,36 @@
       "status": 200,
       "checked": "2026-12-16",
       "archived": "sources/01-mpi-for-chemistry-superconductivity-in-h.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "MPSD: Guo, Moll et al. Nature paper on La–Sc–H superconductivity",
+      "url": "https://www.mpsd.mpg.de/1254099/2026-12-guo-moll-nature-superconductor?c=17189",
+      "status": 200,
+      "checked": "2026-12-18",
+      "archived": "sources/02-mpsd-guo-moll-et-al-nature-paper-on-la-s.txt"
+    },
+    {
+      "kind": "news",
+      "label": "CAS / Xinhua: Chinese teams set new record for superconducting transition temperature (two Jilin Nature papers)",
+      "url": "https://english.casad.cas.cn/newsroom/ma/202612/t20261218_1249489.html",
+      "status": 200,
+      "checked": "2026-12-18",
+      "archived": "sources/03-cas-xinhua-chinese-teams-set-new-record-.txt"
     }
   ],
   "logged": "2026-12-16",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "history": [
     {
       "date": "2026-12-16",
       "change": "logged",
       "note": "found by claude in the daily scout; MPIC press release opened (Nature, 2026-12-16, doi 10.1038/s41586-026-11367-w); the Nature page redirected to a login and was not read; no earlier preprint of this work found"
+    },
+    {
+      "date": "2026-12-18",
+      "change": "verification",
+      "note": "reviewed → replicated: CAS/Xinhua (2026-12-18) reports two independent Jilin University Nature papers (2026-12-17): Ma Yanming and Liu Guangtao's team, transitions above 270 K in more than a dozen LaSc2H24 samples; Huang Xiaoli's team, about 270 K in cubic La–Sc–H. MPSD release adds sub-detection resistance by about 243 K, flux trapping and a nine-month-stable sample. Found by codex in the daily scout. The Jilin work itself first appeared as arXiv 2510.01273 (Sep 2025), so it is evidence here, not a new story"
     }
   ]
 }

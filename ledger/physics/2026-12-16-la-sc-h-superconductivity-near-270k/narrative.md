@@ -15,6 +15,17 @@ press release:
 - X-ray analysis found several crystalline phases in the samples. The superconducting phase is not identified.
 - Drozdov: the team can "reproducibly confirm superconductivity close to 270 K in La-Sc hydrides".
 
+The MPSD (Hamburg) release on the same paper adds: about 2.5 million atmospheres with laser heating; resistance began
+to drop at about −6 °C and fell below the detection limit at −30 °C in some samples; the transition shifts down in
+magnetic fields and flux stays trapped after the field is removed; one sample stayed superconducting for nine months
+and was measured in both Mainz and Hamburg. It says two Chinese groups published "similarly record-breaking" results in
+Nature at the same time.
+
+On 2026-12-17 two Jilin University teams published separate Nature papers (CAS/Xinhua, 2026-12-18): Ma Yanming and
+Liu Guangtao's team synthesized LaSc2H24 (predicted in 2024 by Liu Hanyu) and report transitions above 270 K in more
+than a dozen independent samples, with X-ray diffraction matching the predicted hexagonal structure; Huang Xiaoli's
+team reports a transition around 270 K in a cubic ternary La–Sc–H.
+
 ## Why it matters
 
 The record transition temperature that has been reproduced in hydrides was about 250 K, in LaH10 (2019). This pushes it
@@ -31,15 +42,23 @@ A second, reproducible lab result near 270 K makes high Tc in La–Sc–H more c
   says the paper is in Nature's latest issue.
 - A web search found no earlier arXiv preprint of this work by the MPI team. Earlier La–Sc–H preprints come from
   other groups: (La,Sc)H12 at 244–248 K (2024) and Jilin's 298 K claim (2025).
-- AI: the release does not mention it.
+- MPSD release (opened 2026-12-18): the details above; no preprint mentioned.
+- CAS/Xinhua (opened 2026-12-18): the two Jilin papers. It gives no pressures, titles or DOIs and does not mention the
+  Max Planck work. Together the three papers put superconductivity near 270 K in La–Sc–H in three labs, so
+  verification is `replicated`. The Ma/Liu team's work first appeared as arXiv 2510.01273 (submitted 2025-09-29: Song,
+  ..., Hanyu Liu, Guangtao Liu, Yanming Ma; onset 271–298 K at 195–266 GPa in 13 runs), which predates the scouting
+  window, so it is evidence here rather than its own story.
+- AI: the releases do not mention it.
 
 ## Open questions
 
 - Which phase superconducts, and what its structure and composition are.
-- Independent reproduction by another group would move verification to `replicated`.
-- Does the same-day Jilin paper report a separate claim? If it was first public in 2025, it falls outside the window.
+- Whether all three groups see the same phase (Jilin: hexagonal LaSc2H24; another: cubic).
+- Magnetic (Meissner) evidence, and whether the higher 298 K onset of Jilin's preprint holds up.
 
 ## Log
 
 - 2026-12-16: logged from the daily scout (claude rank 2). Opened the MPIC press release. The Nature page needs a
   login, and the EurekAlert copy returned 503 for the scout.
+- 2026-12-18: daily scout (codex rank 1, which merged the Max Planck and Jilin results). Opened the MPSD release, the
+  CAS/Xinhua item and arXiv 2510.01273. Verification reviewed → replicated on the two Jilin papers.
