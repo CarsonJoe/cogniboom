@@ -85,8 +85,9 @@
       "kind": "paper",
       "label": "OpenAI: The abc conjecture (preprint)",
       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "status": 429,
-      "checked": "2026-12-12"
+      "status": 200,
+      "checked": "2026-12-19",
+      "archived": "sources/09-openai-the-abc-conjecture-preprint.txt"
     },
     {
       "kind": "paper",

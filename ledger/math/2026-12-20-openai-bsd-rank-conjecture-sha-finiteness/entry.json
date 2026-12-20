@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-20-openai-bsd-rank-conjecture-sha-finiteness",
+  "kind": "discovery",
+  "title": "OpenAI model claims Lean-checked proofs of the Birch and Swinnerton-Dyer rank conjecture over Q and finiteness of Tate–Shafarevich groups",
+  "date": "2026-12-20",
+  "domain": "Math",
+  "summary": "On 2026-12-20 UTC (labelled December 19) OpenAI's openai/math repo added family 386: four manuscripts claiming the Birch and Swinnerton-Dyer rank conjecture (rank equals analytic rank) for every elliptic curve over Q, finiteness of Tate–Shafarevich groups for every abelian variety over a number field, the Riemann hypothesis for elliptic curves over Q and their symmetric powers, and the Tate conjecture for divisors in positive characteristic, with the full BSD formula over global function fields. OpenAI says the leading coefficient over Q stays undetermined in general. A few hours later Andrew Sutherland (MIT) reported that all five Lean challenges (weak BSD, Sha finiteness for elliptic curves and for abelian varieties, function-field BSD, Tate for surfaces) pass Comparator and four independent kernels. No expert has reviewed the manuscripts.",
+  "significance": 9,
+  "significance_note": "prior best: BSD rank known only for analytic rank ≤1 (Gross–Zagier, Kolyvagin) and for a positive proportion of curves (Bhargava–Skinner–Zhang); this claims the rank part of a Millennium Prize problem for all curves over Q plus Sha finiteness, clearly beyond a field's famous open problem (S8), but below the RH anchor (S10) because the full BSD leading-coefficient formula over Q is not claimed",
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+    "claude",
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OpenAI math repo: history (December 19, 2026 batch, family 386)",
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "status": 200,
+      "checked": "2026-12-19",
+      "archived": "sources/01-openai-math-repo-history-december-19-202.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "OpenAI: On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q (README)",
+      "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md",
+      "status": 200,
+      "checked": "2026-12-19",
+      "archived": "sources/02-openai-on-the-birch-and-swinnerton-dyer-.txt"
+    },
+    {
+      "kind": "code",
+      "label": "OpenAI Lean scope, family 386",
+      "url": "https://github.com/openai/math/blob/main/lean/docs/386.md",
+      "status": 429,
+      "checked": "2026-12-19"
+    },
+    {
+      "kind": "code",
+      "label": "openai/math PR #10 (December 19 manuscripts and Lean formalizations)",
+      "url": "https://api.github.com/repos/openai/math/pulls/10",
+      "status": 200,
+      "checked": "2026-12-19",
+      "archived": "sources/04-openai-math-pr-10-december-19-manuscript.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Andrew Sutherland (MIT): Lean exports of OpenAI's proofs of weak BSD and related results",
+      "url": "https://math.mit.edu/~drew/openai-bsd",
+      "status": 200,
+      "checked": "2026-12-19",
+      "archived": "sources/05-andrew-sutherland-mit-lean-exports-of-op.txt"
+    }
+  ],
+  "logged": "2026-12-20",
+  "updated": "2026-12-20",
+  "history": [
+    {
+      "date": "2026-12-20",
+      "change": "logged",
+      "note": "daily scout (claude rank 2, agy rank 2): openai/math commit da599f2 (2026-12-20 00:51 UTC, PR #10 merged 01:19 UTC), history.md, the BSD README and lean/docs/386.md; Sutherland's MIT page (updated 2026-12-20 05:50 UTC) reports all 40 checks pass for the five family 386 challenges, so replicated"
+    }
+  ]
+}

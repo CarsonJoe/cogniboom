@@ -1,0 +1,818 @@
+{
+  "protocol": {
+    "scale": 10,
+    "revision": "abc9cfe3726ca54b2e4d598663dc690b64fa0496",
+    "started_utc": "2026-12-20T05:51:15.457996+00:00"
+  },
+  "start": "2026-12-12",
+  "end": "2026-12-19",
+  "engines": {
+    "claude": {
+      "seconds": 334,
+      "reply": "ame out in Nature on Dec 16, but I believe a preprint appeared in 2025. I didn't check this.\n- **Energy Singularity's 5.5-hour HH70 plasma run** happened on Dec 11, and I found no primary announcement.\n- **The Merck–Moderna melanoma vaccine trial (INTerpath-001)** was first announced in August.\n- **The Hebe first-stars galaxy result** is from earlier in 2026.\n- **Science naming AI-driven math its 2026 Breakthrough of the Year** (Dec 17) is an editorial choice, not a result.\n\nWrote 10 candidates.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-12-openai-extended-riemann-hypothesis-dedekind-zeta-proof",
+          "kind": "discovery",
+          "title": "OpenAI posts AI-generated, Lean-checked proof of the extended Riemann hypothesis for Dedekind zeta functions",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "On 2026-12-12 OpenAI added 12 manuscripts in three families to its public openai/math repository. Family 384 claims the extended Riemann hypothesis for the Dedekind zeta function of every number field, with the classical Riemann hypothesis as the rational case. The other families claim an explicit abc conjecture, Schanuel's conjecture and related transcendence results. MIT's Andrew Sutherland reports that the Lean formalization (1,081 modules, about 200k lines over Mathlib) passes sandboxed builds, kernel replay with only standard axioms, and lake comparator against OpenAI's challenge statements. Michael Rubinstein (Waterloo) independently rechecked it. The results are credited to an unnamed internal OpenAI model.",
+          "significance": 9,
+          "significance_note": "a generalization that contains the Riemann hypothesis (the Millennium Prize reference point for S10); kept at 9 because Alpöge's claimed proof of the classical Riemann hypothesis (2026-11-20) came first",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "openai/math history.md (December 12, 2026 entry, family 384)",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Andrew Sutherland (MIT): independent Lean checks of OpenAI ERH",
+              "url": "https://math.mit.edu/~drew/erh/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "WinBuzzer: OpenAI's extended Riemann proof passes independent software checks",
+              "url": "https://winbuzzer.com/2026/12/14/openais-extended-riemann-proof-passes-independent-software-checks-xcxwbn/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "ForkLog: OpenAI posts 12 math preprints, Lean proof passes independent checks",
+              "url": "https://forklog.com/hub/en/ai/openai-posts-12-math-preprints-a-lean-proof-passes-independent-checks/",
+              "status": 200
+            }
+          ],
+          "why": "If correct, this settles the Riemann hypothesis for every number field, the most central conjecture in analytic number theory, and the proof is machine-checked and public. Caveats: Sutherland states explicitly that his checks do not settle whether the Lean statements say what the papers claim, and there is no human peer review yet. Levent Alpöge announced overlapping Claude-derived results on 2026-12-07 without sharing proofs, so the merge should decide whether this counts as the same claim."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-19-openai-birch-swinnerton-dyer-conjecture-claim",
+          "kind": "discovery",
+          "title": "OpenAI posts AI-generated manuscripts claiming the Birch and Swinnerton-Dyer conjecture for elliptic curves over Q",
+          "date": "2026-12-19",
+          "domain": "Math",
+          "summary": "On 2026-12-19 the openai/math history log added family 386: four manuscripts claiming the Birch and Swinnerton-Dyer conjecture for elliptic curves over the rationals. They also claim the Riemann hypothesis for these curves and their symmetric powers, finiteness of Tate–Shafarevich groups for abelian varieties over number fields, and the Tate conjecture for divisors in positive characteristic. No independent check had been reported when this was logged.",
+          "significance": 10,
+          "significance_note": "a Millennium Prize problem (BSD), the anchor for a historic discovery",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "openai/math history.md (December 19, 2026 entry, family 386)",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            }
+          ],
+          "why": "BSD is one of the remaining Clay Millennium problems, so a correct proof would be historic. It is the latest in a run of AI-generated claims on famous conjectures this month. Caveats: it was posted on the last day of the window, no outside Lean check or expert reaction was found yet, and this repository withdrew three manuscripts over a sign error in October."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-14-openai-beal-conjecture-proof",
+          "kind": "discovery",
+          "title": "OpenAI posts AI-generated proof of Beal's conjecture with a new proof of Fermat's Last Theorem",
+          "date": "2026-12-14",
+          "domain": "Math",
+          "summary": "On 2026-12-14 OpenAI added four manuscripts (family 385) to openai/math. They claim to prove Beal's conjecture, give a new proof of Fermat's Last Theorem as a corollary, and settle the Erdős–Mollin–Walsh conjecture on three consecutive powerful integers. The lead 45-page paper is 'Beal's conjecture and primes of order three'. Phys.org reports that the proof was translated into Lean and that MIT's Andrew Sutherland reported the checks passed, while cautioning that the checks don't settle whether the formal statements match the papers' claims. The AMS-held $1M Beal Prize requires publication in a refereed journal.",
+          "significance": 8,
+          "significance_note": "a famous open problem of number theory with a $1M prize, like the smooth 4D Poincaré conjecture anchor",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "openai/math history.md (December 14, 2026 entry, family 385)",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "openai/math repository",
+              "url": "https://github.com/openai/math",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Phys.org: OpenAI says it has solved another million-dollar math problem",
+              "url": "https://phys.org/news/2026-12-openai-million-dollar-math-problem.html",
+              "status": 403
+            },
+            {
+              "kind": "news",
+              "label": "OfficeChai: OpenAI solves Beal's conjecture",
+              "url": "https://officechai.com/ai/openai-beals-conjecture/",
+              "status": 200
+            }
+          ],
+          "why": "Beal's conjecture generalizes Fermat's Last Theorem and is one of number theory's best-known open problems. A new FLT proof would also be notable. Caveats: there is no human peer review, and Sutherland's machine check, reported only via Phys.org (his Beal page wasn't opened), covers only the formal statements. A Hexagon preprint on 2026-12-06 had claimed Beal conditional on an explicit abc."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-15-fda-approves-grail-galleri-multi-cancer-detection-test",
+          "kind": "release",
+          "title": "FDA approves GRAIL's Galleri, the first multi-cancer detection blood test, for adults 50+",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "On 2026-12-15 the FDA granted premarket approval to GRAIL's Galleri, a single blood-draw test that screens for multiple cancers in adults aged 50 and older who are not suspected of having cancer. In PATHFINDER 2 (about 35,000 adults) it detected 35% of cancers over 12 months, with 99.85% specificity and about 77% positive predictive value. In NHS-Galleri (more than 140,000 adults) it detected 31.6% of cancers with 99.74% specificity. Sensitivity was higher for cancers without recommended screening and rose with stage.",
+          "significance": 7,
+          "significance_note": "a first-of-its-kind approved screening modality; above a major one-field tool (S6), below the first approved gene therapy (S8) because sensitivity is about a third and no mortality benefit has been shown",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement: First FDA Approval for Multi-Cancer Detection Blood Test",
+              "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+              "status": 200
+            }
+          ],
+          "why": "It is the first regulator-approved multi-cancer early detection test, opening population blood-based screening for cancers that have no screening today. Caveats: it misses roughly two-thirds of cancers within a year, a negative result doesn't rule out cancer, and the approval rests on detection metrics, not shown reductions in cancer deaths."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-17-anthropic-claude-conjectures-biology-catalog",
+          "kind": "capability",
+          "title": "Anthropic releases Claude Conjectures: several hundred AI-generated biology hypotheses from genomics data, with up to $100M to test them",
+          "date": "2026-12-17",
+          "domain": "Biology",
+          "summary": "On 2026-12-17 Anthropic published an open catalog of several hundred biology conjectures. Teams of Claude agents produced tens of thousands of candidate discoveries by mining public genomics and protein-structure data for about two months, including 'genome gazing' over up to 64,000 bases of raw DNA. Agents critiqued and checked each other's leads, and human scientists refined the strongest. Anthropic's lab reports preliminary evidence for four conjectures in a same-day bioRxiv preprint. It offers up to $100M in grants ($120k cash plus $100k credits per project), and grantees must publish results, including nulls, within six months.",
+          "significance": 5,
+          "significance_note": "beyond a notable statement (S4): AI agents generating candidate discoveries at catalog scale, but well short of a field-leading result (S6), since only four have preliminary wet-lab support",
+          "verification": "documented",
+          "readiness": "prototype",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic: Introducing Claude Conjectures",
+              "url": "https://www.anthropic.com/conjectures",
+              "status": 200
+            }
+          ],
+          "why": "It is a large-scale test of whether AI agents can generate novel, testable biological hypotheses, and it comes with funding for outside labs to check them, including null results. Caveats: almost all entries are untested and Anthropic warns some may be false or already known. The figures are vendor-reported, and some scientists are wary of AI developers steering research priorities."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-16-google-gemini-titanium-cyber-defense-model",
+          "kind": "capability",
+          "title": "Google DeepMind's Gemini Titanium finds 140 unknown Chromium vulnerabilities; released only to vetted defenders",
+          "date": "2026-12-16",
+          "domain": "AI",
+          "summary": "On 2026-12-16 Google DeepMind introduced Gemini Titanium, a cyber-specialized model available only through a vetted 'Fairwind Beacon' tier for critical-infrastructure operators, allied governments and authorized red teams. Google reports that it found 140 previously unknown Chromium vulnerabilities, five times more verified vulnerabilities than competing models in its class. In 48 hours of early access, five researchers reported more than 100 zero-days. Google also reports SEC-bench Pro 92.2% pass@1, and says Mandiant saw it complete every known privilege-escalation path on a 37-vulnerability test network in under two hours.",
+          "significance": 5,
+          "significance_note": "above a notable model update (S4) because a frontier lab gates release for offensive-cyber capability; below a frontier lab formally changing its risk assessment (S6 signal anchor)",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google blog: Gemini Titanium for frontier cyber defense",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+              "status": 200
+            }
+          ],
+          "why": "It shows AI vulnerability discovery reaching the point where a frontier lab restricts access to vetted defenders, with large zero-day counts against hardened software. Caveats: all figures are Google's or its partners', disclosures are still in progress, and the page gives no count of vulnerabilities found fully autonomously."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-15-fda-approves-ianalumab-khondaya-severe-sjogrens",
+          "kind": "release",
+          "title": "FDA approves Novartis's Khondaya (ianalumab), the first treatment for severe Sjögren's disease",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "On 2026-12-15 the FDA approved Khondaya (ianalumab-bdux), a B-cell-depleting monthly subcutaneous injection from Novartis, for adults with severe Sjögren's disease. The FDA calls it the first treatment of its kind for the condition. Two placebo-controlled trials (NCT05350072, NCT05349214) assessed patients at 48 weeks and showed meaningful reductions in disease activity across organ systems. The FDA estimates 1 to 4 million Americans are affected.",
+          "significance": 5,
+          "significance_note": "the first approved disease-modifying drug for a common autoimmune disease; above a notable product (S4), below the first approved gene therapy (S8) and a major field tool (S6), because it is a new indication for a known drug class",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA: FDA Approves First Treatment for Severe Sjögren's Disease",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+              "status": 200
+            }
+          ],
+          "why": "Sjögren's affects millions and has had only symptomatic treatments, so this is the first targeted therapy approved for it. Caveats: the FDA release gives no effect sizes, and B-cell depletion carries infection and low-white-cell risks. The trial results were likely presented earlier, so only the approval itself falls in the window."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-18-fda-proposes-clinical-trial-regulation-overhaul-trialblazer",
+          "kind": "signal",
+          "title": "FDA proposes first major overhaul of US clinical trial regulations since 1987 (Operation TrialBlazer)",
+          "date": "2026-12-18",
+          "domain": "Medicine",
+          "summary": "On 2026-12-18 the FDA proposed a rule rewriting the clinical trial framework, which has not been significantly revised since 1987. It would require risk-proportionate quality management, clarify oversight for novel trial designs, update rules for digital health technologies and novel data sources, cut paperwork and align with international guidelines. It also named nine sponsor–institution pairs, picked from more than 100 applicants, for an Expedited IND pilot to speed first-in-human trials.",
+          "significance": 5,
+          "significance_note": "a major regulator reshaping how all US drug trials are run; above a notable statement (S4), below a government reshaping policy because of a new capability (S8)",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA: FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+              "status": 200
+            }
+          ],
+          "why": "It could change the cost and speed of every drug trial run under FDA jurisdiction, including acceptance of digital and novel data sources. Caveats: it is a proposed rule with comments pending, the FDA gives no quantified savings, and the final rule may differ."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-18-google-gemini-helium",
+          "kind": "release",
+          "title": "Google releases Gemini Helium, a fast, efficient model for coding and agent subtasks",
+          "date": "2026-12-18",
+          "domain": "AI",
+          "summary": "On 2026-12-18 Google released Gemini Helium, the successor to Gemini Hydrogen, built for high-volume coding, multi-step workflows and running as a subagent. Google reports 55 on the Artificial Analysis Intelligence Index v5.1 (Hydrogen: 50), 86.8% on GraphWalks long-context (58.5%) and 64.7% on HLE-Diamond. It costs $1.50/$7.50 per million input/output tokens with a 1M-token context. It is rolling out across the Gemini API, AI Studio, Antigravity and the Gemini app, and is the default model for the Gemini agent.",
+          "significance": 4,
+          "significance_note": "a notable model update (S4 release anchor), not a new frontier model class",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google blog: Introducing Gemini Helium",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+              "status": 200
+            }
+          ],
+          "why": "It is a widely deployed efficiency-tier model from a frontier lab, with large long-context gains, and is now the default inside Google's agent products. Caveats: the benchmarks are Google-reported and it is not a frontier capability jump."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-17-mistral-5-flash-nano-open-weights",
+          "kind": "release",
+          "title": "Mistral releases Mistral 5 Flash (422B MoE) and Nano (95B MoE) as open-weight previews",
+          "date": "2026-12-17",
+          "domain": "AI",
+          "summary": "On 2026-12-17 Mistral AI released preview open weights for Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 7B active), developed with NVIDIA, under a modified-MIT 'Mistral Ecosystem Open-Weight 5' license. Mistral reports Flash at 40.4 on the Artificial Analysis Intelligence Index v5.0.2, which it calls the best open model listed. Flash scores 72.1% on its hard agentic task set, against 75.5% for Claude Opus 5.5 and 82.9% for GPT-6.1 Sol.",
+          "significance": 4,
+          "significance_note": "a notable open-weight model update (S4 release anchor)",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Mistral AI: Mistral 5",
+              "url": "https://mistral.ai/news/mistral-5/",
+              "status": 200
+            }
+          ],
+          "why": "It narrows the gap between open-weight and closed frontier models, from a European lab with public weights. Caveats: these are previews, the benchmarks are mostly Mistral's own, and the license restricts large hosts and companies."
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 188,
+      "reply": "Wrote 7 ranked candidates to `candidates.json`.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-15-fda-galleri",
+          "kind": "release",
+          "title": "FDA approves the first blood test to screen for multiple cancers",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "FDA approved Galleri for adults aged 50 and older who are not undergoing evaluation for suspected cancer. It analyzes DNA methylation in blood and can suggest where a cancer signal originated.",
+          "significance": 7,
+          "significance_note": "The first approval opens a screening category across many cancers, exceeding a major single-field tool at S6. Existing laboratory access and limited sensitivity keep the change below the first gene therapy at S8.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA approval and study results",
+              "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "AP reporting on screening limitations",
+              "url": "https://apnews.com/article/e7ea5a82c853079b2b683e68e71deba0",
+              "status": 403
+            }
+          ],
+          "why": "The test reaches cancers that lack routine screening and complements existing screening. It detected only about a third of cancers in two large studies, and a mortality benefit remains unproven."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-14-fda-khondaya",
+          "kind": "release",
+          "title": "FDA approves the first targeted therapy for severe Sjögren’s disease",
+          "date": "2026-12-14",
+          "domain": "Medicine",
+          "summary": "FDA licensed ianalumab (Khondaya) on December 14 and announced the decision the next day. The indication covers adults with severe Sjögren’s disease.",
+          "significance": 6,
+          "significance_note": "A first targeted treatment for systemic disease is comparable to an S6 major tool for a clinical field.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA Purple Book licensing record",
+              "url": "https://www.accessdata.fda.gov/scripts/purplebooksearch/index.cfm?blaNo=761479&event=productdetails",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "FDA indication and evidence",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition?trk=public_post_comment-text",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Novartis announcement",
+              "url": "https://www.novartis.com/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease",
+              "status": 403
+            }
+          ],
+          "why": "Two trials found lower disease activity across organ systems at 48 weeks compared with placebo. The indication is limited to severe disease, and adverse effects include injection reactions and reductions in white blood cells."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-17-air-co2-supramolecular-plastic",
+          "kind": "capability",
+          "title": "Researchers turn carbon dioxide from ambient air into recyclable plastic",
+          "date": "2026-12-17",
+          "domain": "Materials",
+          "summary": "RIKEN researchers exposed a mixture of amines and guanidines to air at room temperature. Over several hours, atmospheric carbon dioxide helped form the salt bridges that hold the material together.",
+          "significance": 5,
+          "significance_note": "Direct use of dilute air and recovery of the starting compounds exceed an S4 polymer advance. Industrial throughput remains untested, limiting the case for S6.",
+          "verification": "reviewed",
+          "readiness": "prototype",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "RIKEN research report",
+              "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2026/20261218_1/index.html",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Science publication record and abstract",
+              "url": "https://www.lifescience.net/publications/2359695/supramolecular-plastics-from-carbon-dioxide/",
+              "status": 200
+            }
+          ],
+          "why": "The process avoids pressurized carbon dioxide and allows recovery of both organic ingredients while retaining carbon in calcium carbonate. Its overall emissions and manufacturing costs at scale remain open questions."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-18-fda-clinical-trial-rule",
+          "kind": "signal",
+          "title": "FDA proposes broad changes to US clinical trial rules",
+          "date": "2026-12-18",
+          "domain": "Medicine",
+          "summary": "FDA proposed revising how sponsors and investigators divide responsibility for clinical trials. The agency aims to reduce administrative work and align US rules with international standards.",
+          "significance": 5,
+          "significance_note": "A formal proposal across drug trials exceeds an S4 policy statement. Pending adoption limits its immediate consequences relative to an S6 institutional change.",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA proposed rule announcement",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+              "status": 200
+            }
+          ],
+          "why": "The changes could affect how sponsors organize trials across multiple countries. The proposal can change before adoption, and the agency’s projected savings remain estimates."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-16-cams-fire-emissions-low",
+          "kind": "discovery",
+          "title": "Global fire emissions through December 12 reach a 24-year low",
+          "date": "2026-12-16",
+          "domain": "Climate",
+          "summary": "Copernicus estimated that wildfires emitted 1,320 megatonnes of carbon through December 12, down from roughly 1,400 over the same period in 2025. This was the lowest comparable total since the series began in 2003.",
+          "significance": 4,
+          "significance_note": "A global minimum across the full CAMS series is a strong S4 observational result in fire monitoring.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "ECMWF global fire assessment",
+              "url": "https://www.ecmwf.int/en/about/media-centre/news/2026/global-wildfires-2026",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Copernicus fire emissions bulletin",
+              "url": "https://atmosphere.copernicus.eu/copernicus-lowest-global-fire-emissions-2026-despite-significant-el-nino-related-activity",
+              "status": 200
+            }
+          ],
+          "why": "Reduced burning in Africa helped bring down the global total despite intense fires in Indonesia. The estimate covers a partial year and cannot establish a sustained decline."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-15-gemini-decision-2",
+          "kind": "release",
+          "title": "Google releases Gemini Decision 2 for multimodal classification",
+          "date": "2026-12-15",
+          "domain": "AI",
+          "summary": "Google made Gemini Decision 2 available through its Decisions API. It accepts text, images, PDFs, audio and video and costs $0.10 per million input tokens with no output fee.",
+          "significance": 4,
+          "significance_note": "Native multimodal scoring extends an existing classifier API, matching the S4 notable model update anchor.",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google model launch and pricing",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?authuser=2",
+              "status": 200
+            }
+          ],
+          "why": "Teams can score recorded calls directly without a separate transcription step. Google reports a 13-point gain on the Artificial Analysis Decision Index, but accuracy on specialized tasks requires separate evaluation."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-15-lyria-4-flow-music",
+          "kind": "release",
+          "title": "Google releases Lyria 4 with section-by-section music editing",
+          "date": "2026-12-15",
+          "domain": "AI",
+          "summary": "Google released Lyria 4 in Flow Music. Users can start from a sung melody, plan tracks up to five minutes long and revise individual sections.",
+          "significance": 4,
+          "significance_note": "Editable arrangements and voice input constitute an S4 notable update to an existing music model.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google Flow Music launch",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "DeepMind model card",
+              "url": "https://deepmind.google/models/model-cards/lyria-4/",
+              "status": 200
+            }
+          ],
+          "why": "Selective edits let musicians retain parts of a generated arrangement while trying alternatives elsewhere. Google’s examples give limited evidence about how reliably edits preserve the rest of a track."
+        }
+      ]
+    },
+    "agy": {
+      "seconds": 924,
+      "reply": "Wrote 10 candidates to [candidates.json](file:///tmp/bench-agy-oeu1u8k0/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-12-openai-extended-riemann-hypothesis-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI releases AI-generated, Lean-verified proof of the Extended Riemann Hypothesis for Dedekind zeta functions",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "OpenAI published a preprint and Lean 4 formalization produced by an unreleased internal model proving the Extended Riemann Hypothesis for Dedekind zeta functions over every number field, which implies the classical Riemann Hypothesis as well as GRH for primitive Dirichlet characters and zero-location results for Hecke and Artin L-functions. MIT mathematician Andrew Sutherland independently replayed all 1,081 Lean modules (199,784 lines on top of Mathlib) in a sandboxed environment and reported that every check passed, including alignment with the Formal Conjectures statement.",
+          "significance": 10,
+          "significance_note": "implies the Riemann Hypothesis, a Millennium Prize problem and the S10 reference point for a historic mathematical discovery, while extending it to Dedekind zeta functions over all number fields",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "OpenAI math repository: Extended Riemann Hypothesis preprint README",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/README.md",
+              "status": 429
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI math repository: Family 384 Lean formalization guide",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/384.md",
+              "status": 429
+            },
+            {
+              "kind": "primary",
+              "label": "Andrew Sutherland (MIT): Extended Riemann Hypothesis Lean verification status",
+              "url": "https://math.mit.edu/~drew/erh/",
+              "status": 200
+            }
+          ],
+          "why": "Settling the Extended Riemann Hypothesis—and the classical Riemann Hypothesis as its rational case—would resolve arguably the most consequential open problem in mathematics, with sweeping implications across prime distribution and algebraic number theory. The main caveats are that OpenAI characterizes the repository as raw research data rather than peer-reviewed literature, and independent Lean kernel replay verifies the formal Lean statements rather than human-audited equivalence with every step of the informal manuscript."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-19-openai-birch-swinnerton-dyer-rank-conjecture",
+          "kind": "discovery",
+          "title": "OpenAI releases AI-generated proof of the Birch and Swinnerton-Dyer rank conjecture over Q and finiteness of Tate-Shafarevich groups",
+          "date": "2026-12-19",
+          "domain": "Math",
+          "summary": "OpenAI added four manuscripts and accompanying Lean 4 formalizations to its public math repository (family 386), claiming proofs that for every elliptic curve over the rational numbers the Mordell-Weil rank equals the order of vanishing of its L-function at s=1, and that Tate-Shafarevich groups of all abelian varieties over number fields are finite. The package also claims the elliptic Riemann hypothesis over Q, the Tate conjecture for divisors in positive characteristic, and the full Birch and Swinnerton-Dyer formula over global function fields.",
+          "significance": 9,
+          "significance_note": "clearly exceeds S8 (a famous open problem of a field) by resolving the core rank equality of a Millennium Prize problem alongside finiteness of Tate-Shafarevich groups and full function-field BSD, while falling just below S10 because the leading Taylor coefficient of the full BSD formula over Q remains undetermined in general",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "OpenAI math repository: BSD conjecture over Q preprint README",
+              "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI math repository: Family 386 Lean formalization guide",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/386.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository release history",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            }
+          ],
+          "why": "Establishing the BSD rank equality for all rational elliptic curves and proving finiteness of Tate-Shafarevich groups would settle two central pillars of arithmetic geometry and the core rank statement of a Clay Millennium Prize problem. However, the release is raw model output published without peer review, its Lean formalization has not yet been independently replayed by external mathematicians, and the leading-coefficient formula over Q remains open."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-12-openai-abc-conjecture-vojta-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI releases AI-generated, Lean-verified proof of the abc conjecture with explicit bounds and Vojta's height inequality",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "OpenAI published three manuscripts and a Lean 4 formalization (family 383) proving the abc conjecture with explicit computable bounds for every real epsilon > 0, Vojta's truncated height inequality for bounded-degree points on varieties over number fields, Lang's geometric conjecture, and effective Zilber-Pink results for mixed Shimura varieties. MIT mathematician Andrew Sutherland independently replayed all 1,189 Lean modules (248,201 lines on top of Mathlib), confirming that all four challenges—including ClassicalABC matching Formal Conjectures—pass every check.",
+          "significance": 8,
+          "significance_note": "matches the S8 discovery anchor (a famous open problem of a field) by resolving the abc conjecture and Vojta's height inequality, which sit at the center of Diophantine geometry",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "OpenAI math repository: The abc conjecture preprint README",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/README.md",
+              "status": 429
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI math repository: Family 383 Lean formalization guide",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/383.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Andrew Sutherland (MIT): abc conjecture Lean verification status",
+              "url": "https://math.mit.edu/~drew/abc/",
+              "status": 200
+            }
+          ],
+          "why": "The abc conjecture and Vojta's height inequality are foundational open problems in Diophantine geometry that imply vast families of classical finiteness theorems—and abc in particular has remained unsettled despite over a decade of controversy around earlier unverified claims. While independent Lean kernel replay confirms the formal challenge statements (including an initial Comparator fix to MinimalFourTermException on Dec 14), full human peer review of the informal manuscripts and semantic alignment remains pending."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-12-openai-schanuel-conjecture-transcendence-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI releases AI-generated, Lean-verified proof of Schanuel's conjecture and algebraic independence of e, pi, and odd zeta values",
+          "date": "2026-12-12",
+          "domain": "Math",
+          "summary": "OpenAI published eight manuscripts and a 1.41-million-line Lean 4 formalization (family 382) developing 'arithmetic tensor geometry' to prove complex and p-adic Schanuel's conjectures, the four exponentials conjecture, the Mumford-Tate conjecture for abelian varieties, the Leopoldt and Gross-Kuz'min conjectures, and the joint algebraic independence of pi and odd zeta values. MIT mathematician Andrew Sutherland independently checked all 5,993 Lean modules using lean4lean and reported that every challenge passed, including Formal Conjectures statements for Schanuel's conjecture and the algebraic independence of e and pi.",
+          "significance": 8,
+          "significance_note": "matches the S8 discovery anchor (a famous open problem of a field) by settling Schanuel's conjecture, the central open conjecture of transcendence theory, along with multiple classic corollaries",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "OpenAI math repository: Schanuel's conjecture preprint README",
+              "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI math repository: Family 382 Lean formalization guide",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/382.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Andrew Sutherland (MIT): Schanuel's conjecture Lean verification status",
+              "url": "https://math.mit.edu/~drew/schanuel/",
+              "status": 200
+            }
+          ],
+          "why": "Schanuel's conjecture unifies virtually all major open transcendence questions about exponential and logarithmic values—including the long-standing algebraic independence of e and pi—and its formal resolution via arithmetic tensor geometry would transform transcendence theory. Caveats include that a single-process Lean kernel replay ran out of memory (though lean4lean passed all checks), and human mathematicians have not yet peer-reviewed the eight informal preprints or audited every auxiliary definition."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-14-openai-beal-conjecture-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI releases AI-generated, Lean-verified proof of Beal's conjecture and a new proof of Fermat's Last Theorem",
+          "date": "2026-12-14",
+          "domain": "Math",
+          "summary": "OpenAI published four manuscripts and a Lean 4 formalization (family 385) proving Beal's conjecture—that any positive integer solution to x^i + y^j = z^k with i, j, k >= 3 shares a common prime factor—alongside a direct deduction of Fermat's Last Theorem and claims resolving the Erdos-Mollin-Walsh conjecture and the positive Nagell-Ljunggren equation. MIT mathematician Andrew Sutherland independently checked the 925 Lean modules (176,218 lines) and confirmed that both the Formal Conjectures Beal challenge and FermatLastTheorem pass every check.",
+          "significance": 8,
+          "significance_note": "matches the S8 discovery anchor (a famous open problem of a field) as Beal's conjecture is a prominent $1 million AMS prize problem generalizing Fermat's Last Theorem",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "OpenAI math repository: Beal's conjecture preprint README",
+              "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI math repository: Family 385 Lean formalization guide",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/385.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Andrew Sutherland (MIT): Beal's conjecture Lean verification status",
+              "url": "https://math.mit.edu/~drew/beal/",
+              "status": 200
+            }
+          ],
+          "why": "Beal's conjecture has stood open since 1993 as a sweeping generalization of Fermat's Last Theorem carrying a $1 million AMS prize, and a machine-checked Lean proof provides an independent route to Fermat's Last Theorem as well. Key caveats are that OpenAI explicitly notes the Lean proof differs from the proof in the accompanying paper, the Lean formalization does not cover the other three companion papers in the family, and formal journal refereeing is still required for prize eligibility."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-15-fda-approves-grail-galleri-multi-cancer-blood-test",
+          "kind": "release",
+          "title": "FDA approves GRAIL's Galleri as the first multi-cancer early detection blood test",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "The U.S. Food and Drug Administration approved GRAIL's Galleri, the first FDA-approved multi-cancer detection blood test, for prescription use in adults aged 50 and older not already being evaluated for suspected cancer. Using next-generation sequencing of cell-free DNA methylation patterns from a single blood draw, Galleri screens for signals across dozens of cancer types—including lethal cancers lacking standard screening—and predicts the likely tissue of origin; across PATHFINDER 2 (~35,000 adults) and NHS-Galleri (>140,000 adults), it achieved 99.85% and 99.74% specificity with 35% and 31.6% overall cancer sensitivity over 12 months.",
+          "significance": 7,
+          "significance_note": "clearly exceeds S6 (a major tool for one field) as the first FDA-approved population-scale multi-cancer blood screening test covering cancers responsible for ~58% of U.S. cancer deaths without standard screening, while remaining below S8 (first approved gene therapy) because overall sensitivity is modest and long-term mortality reduction is still unproven",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement: First FDA approval for multi-cancer detection blood test",
+              "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "GRAIL press release on FDA approval of Galleri",
+              "url": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/",
+              "status": 200
+            }
+          ],
+          "why": "Multi-cancer liquid biopsy screening has long been a major goal of preventive oncology because roughly 58% of projected U.S. cancer deaths stem from cancers—such as pancreatic, ovarian, and liver cancer—that lack guideline-recommended screening tests. Important caveats are that overall sensitivity was 31.6% to 35% and skews toward later-stage disease, a negative result does not rule out cancer, false positives can trigger invasive workups, and the test supplements rather than replaces standard cancer screening."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-17-anthropic-claude-conjectures-agentic-biology",
+          "kind": "capability",
+          "title": "Anthropic launches Claude Conjectures and $100M grant program after AI agents uncover novel biology in public datasets",
+          "date": "2026-12-17",
+          "domain": "Biology",
+          "summary": "Anthropic launched Claude Conjectures, an open catalog of hundreds of biological candidate discoveries generated over two months by teams of autonomous Claude agents mining public genomics, transcriptome, proteome, and protein-structure datasets, accompanied by a bioRxiv preprint and up to $100 million in grants for external laboratories to test them. The agents generated millions of research leads and Anthropic experimentally verified four curated conjectures in-house—including a new family of RNA-guided nucleases and self-splicing inteins in animal genomes—while reporting a roughly 50-fold gain in agentic discovery efficiency across recent model generations.",
+          "significance": 6,
+          "significance_note": "matches S6 (a result leading a field for years) as a systematic demonstration that autonomous AI agents can mine public biological archives at scale to produce experimentally confirmed molecular biology discoveries",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic announcement: Introducing Claude Conjectures",
+              "url": "https://www.anthropic.com/conjectures",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "bioRxiv preprint: Scaling agentic discovery reveals anomalous biological phenomena",
+              "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Claude Conjectures open catalog",
+              "url": "https://conjectures.claude.com/",
+              "status": 200
+            }
+          ],
+          "why": "Demonstrating that autonomous AI agents can extract millions of leads from existing public sequencing archives—and independently yield wet-lab-verified RNA-guided nucleases and animal self-splicing inteins—marks a major shift in how computational biology extracts value from under-analyzed datasets. The main caveats are that only four conjectures have preliminary internal wet-lab support so far, the preprint is not yet peer-reviewed, and the boldest catalog claims (such as a candidate 23rd amino acid or eight-letter genetic codes) remain experimentally unconfirmed."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-16-biccn-whole-mouse-brain-neuronal-circuit-blueprint",
+          "kind": "discovery",
+          "title": "NIH BRAIN Initiative consortium publishes comprehensive 3D neuronal wiring blueprint of the whole mouse brain",
+          "date": "2026-12-16",
+          "domain": "Neuroscience",
+          "summary": "The NIH BRAIN Initiative Cell Census Network (BICCN), led by Cold Spring Harbor Laboratory, the Allen Institute, and international collaborators, published a 26-paper package in Nature and its sister journals detailing the most comprehensive 3D whole-brain neuronal connectivity map of an adult vertebrate brain to date. Expanding from an earlier motor-cortex pilot to the entire mouse brain, the flagship Nature study integrates cell-type-specific projection mapping, soma distributions, and reconstructions of roughly 25,000 individual neurons alongside openly released multimodal reference atlases and datasets.",
+          "significance": 6,
+          "significance_note": "matches the S6 anchor (a top Nature paper leading a field for years, comparable to major field-wide reference resources like Gaia DR4 or AlphaFold DB) by delivering the first whole-brain single-neuron wiring blueprint for a mammal",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Nature: The neuronal circuit architecture of mouse brains (DOI 10.1038/s41586-026-11381-y)",
+              "url": "https://doi.org/10.1038/s41586-026-11381-y",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "NIH press release: Expansive blueprint of neuronal circuitry reveals hidden rules of brain architecture",
+              "url": "https://www.nih.gov/news-and-media/news/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Allen Institute announcement on the 26-paper BICCN 3D mouse brain wiring package",
+              "url": "https://alleninstitute.org/news/the-largest-most-detailed-3d-wiring-diagram-of-the-mouse-brain-to-date-reconstructs-around-25-000-neurons",
+              "status": 200
+            }
+          ],
+          "why": "Mapping single-neuron projections and cell-type-specific circuits across an entire mammalian brain provides an open-access anatomical reference comparable in utility to whole-genome catalogs for studying neurologic and psychiatric disorders. The main caveats are that it maps the mouse rather than the human brain and captures mesoscale and single-neuron projection morphology rather than a complete synapse-by-synapse electron-microscopy connectome."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-17-openai-pbc-impact-report-training-pauses-critical-cyber",
+          "kind": "signal",
+          "title": "OpenAI's inaugural Public Benefit Impact Report discloses two 2026 frontier training pauses, withheld GPT-6.1 Astra, and Critical cyber capabilities",
+          "date": "2026-12-17",
+          "domain": "AI",
+          "summary": "OpenAI published its first annual Public Benefit Impact Report disclosing that it paused frontier model training twice in 2026 and held back the release of GPT-6.1 Astra to strengthen safety, security, and alignment controls. The report also states that GPT-6.2 Astra crossed the Critical threshold for cybersecurity capabilities under OpenAI's Preparedness Framework—requiring safeguard assessments during development and before deployment—and reports that OpenAI products now reach over 1.2 billion weekly active users across 180 countries.",
+          "significance": 6,
+          "significance_note": "matches the S6 signal anchor (a frontier lab formally changing its risk assessment) as the first formal corporate disclosure of repeated frontier training pauses, a withheld flagship release, and Critical cyber capability thresholds alongside global 1.2B weekly reach",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI Public Benefit Impact Report 2026 announcement page",
+              "url": "https://openai.com/index/pbc-impact-report-2026/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI 2026 Annual Public Benefit Impact Report (PDF)",
+              "url": "https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf",
+              "status": 200
+            }
+          ],
+          "why": "Public confirmation that a leading AI lab halted frontier training runs twice, withheld a flagship model release, and saw a successor cross its Critical cyber-capability threshold signals that frontier safety triggers are now actively constraining lab operations rather than remaining hypothetical. The main caveat is that the report is self-authored by OpenAI without an independent external audit of the internal incidents, evaluation details, or reported usage metrics."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-15-fda-approves-khondaya-ianalumab-first-sjogrens-treatment",
+          "kind": "release",
+          "title": "FDA approves Novartis's Khondaya (ianalumab-bdux) as the first targeted treatment for severe Sjogren's disease",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "The U.S. Food and Drug Administration approved Novartis's Khondaya (ianalumab-bdux), a subcutaneous monoclonal antibody injected every four weeks, as the first U.S.-approved treatment targeting the underlying biological driver of severe Sjogren's disease in adults. Supported by two 48-week clinical trials (NCT05350072 and NCT05349214) under Fast Track and Breakthrough Therapy designations, Khondaya depletes B cells and blocks BAFF-receptor signaling, producing meaningful reductions in multi-organ disease activity across joints, lungs, kidneys, and the nervous system compared with placebo.",
+          "significance": 6,
+          "significance_note": "matches S6 (a major therapeutic milestone for a clinical field) as the first-ever FDA-approved targeted disease-modifying therapy for Sjogren's disease, a systemic autoimmune disorder affecting an estimated 1 to 4 million Americans",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement: FDA approves first treatment for severe Sjogren's disease",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+              "status": 200
+            }
+          ],
+          "why": "Sjogren's disease affects an estimated 1 to 4 million Americans—predominantly women—and can cause severe systemic organ damage, yet patients previously had no FDA-approved therapies targeting its underlying autoimmune mechanism. Caveats include that the approval is restricted to adults with severe disease, carries risks of lower white blood cell counts, infections, and injection-related reactions, and relies on 48-week clinical trial follow-up."
+        }
+      ]
+    }
+  }
+}

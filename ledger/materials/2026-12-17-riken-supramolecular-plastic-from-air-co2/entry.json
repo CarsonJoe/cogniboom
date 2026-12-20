@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-17-riken-supramolecular-plastic-from-air-co2",
+  "kind": "capability",
+  "title": "RIKEN turns CO2, including from ambient air, into recyclable supramolecular plastics at room temperature",
+  "date": "2026-12-17",
+  "domain": "Materials",
+  "summary": "In Science on 2026-12-17, Takuzo Aida's group at RIKEN CEMS reported plastics that use CO2 as a monomer. A room-temperature liquid mix of multitopic amines and guanidines captures CO2 and forms a salt-bridged poly-guanidinium carbamate: within seconds from pure CO2, or over several hours from air (0.045% CO2). The materials are thermally stable to 140 °C and range from soft to high-modulus thermoplastics, one of them impact-stiffening. Treatment with calcium hydroxide recovers the amine and guanidine for reuse and locks the CO2 into calcium carbonate.",
+  "significance": 4,
+  "significance_note": "prior CO2-based plastics needed high pressure, catalysts and heat and did not span soft to stiff (per RIKEN); polymerising airborne CO2 at ambient conditions into recyclable plastics is a strong result leading its subfield (S4), with scale-up, cost and lifecycle emissions untested, so not field-leading (S6)",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "RIKEN press release: plastics from carbon dioxide (2026-12-18)",
+      "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2026/20261218_1/index.html",
+      "status": 200,
+      "checked": "2026-12-19",
+      "archived": "sources/01-riken-press-release-plastics-from-carbon.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "Hong et al., Supramolecular plastics from carbon dioxide, Science 394:1330 (record and abstract)",
+      "url": "https://www.lifescience.net/publications/2359695/supramolecular-plastics-from-carbon-dioxide/",
+      "status": 200,
+      "checked": "2026-12-19",
+      "archived": "sources/02-hong-et-al-supramolecular-plastics-from-.txt"
+    }
+  ],
+  "logged": "2026-12-19",
+  "updated": "2026-12-19",
+  "history": [
+    {
+      "date": "2026-12-19",
+      "change": "logged",
+      "note": "found by codex in the daily scout; RIKEN release and the Science abstract (doi 10.1126/science.aeg3072, published 2026-12-17)"
+    }
+  ]
+}

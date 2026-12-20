@@ -1012,5 +1012,67 @@
   ],
   "lag_days": 3,
   "legacy": false
+ },
+ "2026-12-20-openai-bsd-rank-conjecture-sha-finiteness": {
+  "date": "2026-12-20",
+  "logged": "2026-12-20",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 9,
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "claude",
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": false
+ },
+ "2026-12-18-google-gemini-helium": {
+  "date": "2026-12-18",
+  "logged": "2026-12-19",
+  "domain": "AI",
+  "kind": "release",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-18-fda-trialblazer-clinical-trial-rule": {
+  "date": "2026-12-18",
+  "logged": "2026-12-19",
+  "domain": "Medicine",
+  "kind": "signal",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "codex"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-17-riken-supramolecular-plastic-from-air-co2": {
+  "date": "2026-12-17",
+  "logged": "2026-12-19",
+  "domain": "Materials",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 2,
+  "legacy": false
  }
 }

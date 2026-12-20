@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-18-fda-trialblazer-clinical-trial-rule",
+  "kind": "signal",
+  "title": "FDA proposes the first major overhaul of US clinical trial regulations in nearly 40 years (Operation TrialBlazer)",
+  "date": "2026-12-18",
+  "domain": "Medicine",
+  "summary": "On 2026-12-18 the FDA proposed a rule rewriting its clinical trial framework, which it calls the first major overhaul in nearly 40 years. It would require sponsors to scale quality management to potential impact, better define sponsor and investigator responsibilities, support new trial designs, digital health technologies and novel data sources, cut paperwork and align with international guidelines. The FDA also picked nine sponsor–institution pairs from more than 100 applicants for an Expedited IND pilot to speed first-in-human trials. It gives no quantified savings, and the rule is only proposed.",
+  "significance": 4,
+  "significance_note": "a notable regulatory proposal (S4 signal anchor) affecting every FDA-regulated trial; not yet final and not driven by a new capability, so below a government reshaping policy because of a capability (S8)",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "claude",
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "FDA: FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "status": 200,
+      "checked": "2026-12-19",
+      "archived": "sources/01-fda-fda-proposes-first-major-clinical-tr.txt"
+    }
+  ],
+  "logged": "2026-12-19",
+  "updated": "2026-12-19",
+  "history": [
+    {
+      "date": "2026-12-19",
+      "change": "logged",
+      "note": "found by claude and codex in the daily scout; facts from the FDA release (2026-12-18), which links Federal Register document 2026-25972"
+    }
+  ]
+}

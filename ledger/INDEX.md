@@ -3,9 +3,13 @@
 One line per story: path | date | kind | significance | verification | readiness | title.
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
+- ledger/math/2026-12-20-openai-bsd-rank-conjecture-sha-finiteness | 2026-12-20 | discovery | S9 | replicated | research | OpenAI model claims Lean-checked proofs of the Birch and Swinnerton-Dyer rank conjecture over Q and finiteness of Tate–Shafarevich groups
+- ledger/ai/2026-12-18-google-gemini-helium | 2026-12-18 | release | S4 | claim | available | Google releases Gemini Helium, an efficient model for high-volume work and subagents, succeeding Gemini Hydrogen
+- ledger/medicine/2026-12-18-fda-trialblazer-clinical-trial-rule | 2026-12-18 | signal | S4 | documented | - | FDA proposes the first major overhaul of US clinical trial regulations in nearly 40 years (Operation TrialBlazer)
 - ledger/ai/2026-12-17-mistral-5-nano-flash-preview | 2026-12-17 | release | S4 | claim | available | Mistral previews Mistral 5 Nano and Flash, open-weight MoE models built with NVIDIA
 - ledger/biology/2026-12-17-claude-conjectures-agentic-biology-discovery | 2026-12-17 | capability | S7 | documented | research | Swarms of Claude agents mine public biology data for 2.3 million leads; Anthropic lab-verifies four, including a new RNA-guided nuclease family, and publishes 270 conjectures
 - ledger/energy/2026-12-17-inl-marvel-microreactor-criticality | 2026-12-17 | milestone | S4 | claim | - | DOE's MARVEL microreactor reaches zero-power criticality at Idaho National Laboratory
+- ledger/materials/2026-12-17-riken-supramolecular-plastic-from-air-co2 | 2026-12-17 | capability | S4 | reviewed | research | RIKEN turns CO2, including from ambient air, into recyclable supramolecular plastics at room temperature
 - ledger/medicine/2026-12-17-fda-glemway-semaglutide-cagrilintide | 2026-12-17 | release | S5 | reviewed | available | FDA approves Glemway (semaglutide + cagrilintide), the first GLP-1 and amylin-analog combination for weight loss
 - ledger/medicine/2026-12-17-intismeran-keytruda-bladder-cancer-interim-dfs | 2026-12-17 | capability | S4 | claim | prototype | Moderna/Merck individualized mRNA cancer vaccine plus Keytruda meets interim disease-free survival threshold in bladder cancer
 - ledger/ai/2026-12-16-google-gemini-titanium-cyber-defense | 2026-12-16 | release | S4 | claim | available | Google releases Gemini Titanium, a frontier cybersecurity model, only to vetted partners

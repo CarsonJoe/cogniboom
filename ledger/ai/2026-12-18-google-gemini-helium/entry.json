@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-18-google-gemini-helium",
+  "kind": "release",
+  "title": "Google releases Gemini Helium, an efficient model for high-volume work and subagents, succeeding Gemini Hydrogen",
+  "date": "2026-12-18",
+  "domain": "AI",
+  "summary": "On 2026-12-18 Google released Gemini Helium, the successor to Gemini Hydrogen, aimed at high-volume workloads, parallel subagents and everyday tasks. Google reports that it scores 55 on the Artificial Analysis Intelligence Index v5.1 (Hydrogen 50), 86.8% on GraphWalks long-context (58.5%) and 64.7% on HLE-Diamond (58.8%), and matches Hydrogen's top score with over 40% fewer output tokens. It costs $1.50/$7.50 per million input/output tokens with a 1M-token context. It is rolling out in the Gemini API, AI Studio, Antigravity and the Gemini app, and is the default model for the Gemini agent.",
+  "significance": 4,
+  "significance_note": "prior best was its predecessor Gemini Hydrogen; a notable efficiency-tier model update (the S4 release anchor), not a new frontier model class",
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Google blog: Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "status": 200,
+      "checked": "2026-12-19",
+      "archived": "sources/01-google-blog-introducing-gemini-helium.txt"
+    }
+  ],
+  "logged": "2026-12-19",
+  "updated": "2026-12-19",
+  "history": [
+    {
+      "date": "2026-12-19",
+      "change": "logged",
+      "note": "found by claude in the daily scout; facts from Google's launch post (2026-12-18), all benchmarks Google-reported"
+    }
+  ]
+}

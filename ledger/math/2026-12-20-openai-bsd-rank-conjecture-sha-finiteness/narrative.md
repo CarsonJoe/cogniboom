@@ -1,0 +1,80 @@
+# OpenAI model claims Lean-checked proofs of the Birch and Swinnerton-Dyer rank conjecture over Q and finiteness of Tate–Shafarevich groups
+
+## What happened
+
+OpenAI's `openai/math` repository added a "December 19, 2026" batch in commit `da599f2` ("Add December 19 mathematics
+manuscripts and Lean formalizations", authored by Dan Roberts 2026-12-20 00:51 UTC). It was merged as PR #10 at
+01:19 UTC. The first public appearance is therefore 2026-12-20 UTC. The Beal story (2026-12-15) used the same UTC
+convention.
+
+`history.md` lists it as family 386, "The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups". It
+contains four manuscripts:
+
+1. On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ
+2. Finiteness of Tate–Shafarevich groups of abelian varieties over number fields
+3. The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers
+4. The Tate conjecture for divisors in positive characteristic
+
+The BSD README claims the rank part only: for every elliptic curve E over ℚ, the rank of E(ℚ) equals the order of
+vanishing of L(E,s) at s = 1. The two inequalities are proved separately, "using results from the papers on symmetric
+powers and Tate–Shafarevich groups". README and history.md both say the rank equality "leaves the leading coefficient
+undetermined in general". They point to OpenAI's earlier (October 7) low-Selmer-corank paper for the full formula in
+coranks zero and one. The fourth paper gives the full BSD formula and Sha finiteness over global function fields.
+Neither document names a model. The repo README attributes its manuscripts to an internal OpenAI model, as quoted in
+the Beal and Schanuel stories.
+
+## Why it matters
+
+BSD is one of the seven Clay Millennium Prize problems. Before this, the rank statement was known only for curves of
+analytic rank 0 or 1 (Gross–Zagier, Kolyvagin) and for a positive proportion of curves (Bhargava–Skinner–Zhang).
+Finiteness of Sha was open in general. If correct, the batch settles the rank conjecture for every curve over ℚ and
+proves Sha finite for all abelian varieties over number fields, two central problems of arithmetic geometry. It is the
+latest in OpenAI's December run of AI-generated claims on famous conjectures (Schanuel, abc, ERH, Beal).
+
+## Evidence
+
+- `history.md` and the BSD README (opened 2026-12-19/20): claims and scope as above. history.md mentions no Lean
+  status, no external check and no correction.
+- `CONTENTS.md`, as seen in the PR #10 diff by the fetch agent (not opened directly): says "This resolves the Birch and
+  Swinnerton-Dyer conjecture in its Millennium Prize formulation". That is stronger than README and history.md, which
+  leave the leading coefficient open. The challenge file's docstring also calls the statement "a Clay Millennium Prize
+  Problem".
+- `lean/docs/386.md`: Lean covers:
+  - rank = order of vanishing over ℚ (weak BSD);
+  - Sha finite for every abelian variety over a number field, with p-primary Selmer corank = rank;
+  - the elliptic Riemann hypothesis over ℚ, as part of the rank argument (stated in the completed normalisation as real
+    part 1);
+  - the full BSD formula and Sha finiteness over global function fields;
+  - the Tate conjecture for divisors on smooth projective schemes of dimension ≤ 2 over finite fields.
+
+  Not covered: higher symmetric powers, the arbitrary-dimension Tate extension, and the leading coefficient over ℚ.
+- PR #10 (api.github.com): the author writes "I did not run Lean or Comparator locally". They compared the six
+  Comparator theorem headers with their solution counterparts: "All six match after normalizing whitespace".
+- Andrew Sutherland (MIT), "Lean exports of OpenAI's proofs of weak BSD and related results" (last updated 2026-12-20
+  05:50 UTC, run "with Claude Code"; commit `25d68c0`, Lean/Mathlib v4.34.1):
+  - Five challenges: BSD (`WeierstrassCurve.Affine.Rat.weakBSD`), ShaFiniteness, ShaAV, FunctionFieldBSD and
+    TateDivisorsSurface. "All 40 checks passed".
+  - Checks: challenge export, Comparator (v4.36.0), con-leche/con-ron compare, and the Lean paranoid, nanoda,
+    con-leche and con-ron kernels rechecking every declaration.
+  - Axioms: propext, Classical.choice and Quot.sound only.
+  - Size: the BSD closure is 14,694 modules; all five challenges total 19,775 modules (about 2.94M lines).
+  - lean4lean (v4.36) refuses the exports, so it was not used.
+  - The weak BSD statement: a meromorphic L agreeing with the Hasse–Weil series for Re s > 3/2, whose order at s = 1
+    equals the rank. It covers rank and continuation, not the leading coefficient.
+  - He notes that the kernels "do not say what the theorems state". The statement was copied from Formal Conjectures
+    and compared by source text only.
+- No expert reaction found yet: the batch was hours old when logged.
+
+## Open questions
+
+- Expert review of the manuscripts, and an expert check that the Lean statements say what BSD and Sha finiteness mean.
+- The higher symmetric power RH and the general Tate extension are unformalized.
+- Does OpenAI claim the Millennium formulation (CONTENTS.md) or only the rank part (README)?
+- Which model did the work and what humans did.
+
+## Log
+
+- 2026-12-20: daily scout (bench 2026-12-19). Found by claude (rank 2) and agy (rank 2). Read history.md, the BSD
+  README, lean/docs/386.md, the commit and PR #10 metadata via the GitHub API, and Sutherland's check page (all 40
+  checks pass), so `replicated`. No `builds_on` link: the sources tie family 386 only to sibling papers and to an
+  October paper that is not in the ledger, not to the arithmetic tensor geometry families.

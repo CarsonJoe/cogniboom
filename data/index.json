@@ -1,5 +1,146 @@
 [
  {
+  "id": "2026-12-20-openai-bsd-rank-conjecture-sha-finiteness",
+  "kind": "discovery",
+  "title": "OpenAI model claims Lean-checked proofs of the Birch and Swinnerton-Dyer rank conjecture over Q and finiteness of Tate–Shafarevich groups",
+  "date": "2026-12-20",
+  "domain": "Math",
+  "summary": "On 2026-12-20 UTC (labelled December 19) OpenAI's openai/math repo added family 386: four manuscripts claiming the Birch and Swinnerton-Dyer rank conjecture (rank equals analytic rank) for every elliptic curve over Q, finiteness of Tate–Shafarevich groups for every abelian variety over a number field, the Riemann hypothesis for elliptic curves over Q and their symmetric powers, and the Tate conjecture for divisors in positive characteristic, with the full BSD formula over global function fields. OpenAI says the leading coefficient over Q stays undetermined in general. A few hours later Andrew Sutherland (MIT) reported that all five Lean challenges (weak BSD, Sha finiteness for elliptic curves and for abelian varieties, function-field BSD, Tate for surfaces) pass Comparator and four independent kernels. No expert has reviewed the manuscripts.",
+  "significance": 9,
+  "significance_note": "prior best: BSD rank known only for analytic rank ≤1 (Gross–Zagier, Kolyvagin) and for a positive proportion of curves (Bhargava–Skinner–Zhang); this claims the rank part of a Millennium Prize problem for all curves over Q plus Sha finiteness, clearly beyond a field's famous open problem (S8), but below the RH anchor (S10) because the full BSD leading-coefficient formula over Q is not claimed",
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "claude",
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI math repo: history (December 19, 2026 batch, family 386)",
+    "url": "https://github.com/openai/math/blob/main/history.md",
+    "status": 200,
+    "checked": "2026-12-19",
+    "archived": "sources/01-openai-math-repo-history-december-19-202.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "OpenAI: On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q (README)",
+    "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md",
+    "status": 200,
+    "checked": "2026-12-19",
+    "archived": "sources/02-openai-on-the-birch-and-swinnerton-dyer-.txt"
+   },
+   {
+    "kind": "code",
+    "label": "OpenAI Lean scope, family 386",
+    "url": "https://github.com/openai/math/blob/main/lean/docs/386.md",
+    "status": 429,
+    "checked": "2026-12-19"
+   },
+   {
+    "kind": "code",
+    "label": "openai/math PR #10 (December 19 manuscripts and Lean formalizations)",
+    "url": "https://api.github.com/repos/openai/math/pulls/10",
+    "status": 200,
+    "checked": "2026-12-19",
+    "archived": "sources/04-openai-math-pr-10-december-19-manuscript.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Andrew Sutherland (MIT): Lean exports of OpenAI's proofs of weak BSD and related results",
+    "url": "https://math.mit.edu/~drew/openai-bsd",
+    "status": 200,
+    "checked": "2026-12-19",
+    "archived": "sources/05-andrew-sutherland-mit-lean-exports-of-op.txt"
+   }
+  ],
+  "logged": "2026-12-20",
+  "updated": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "change": "logged",
+    "note": "daily scout (claude rank 2, agy rank 2): openai/math commit da599f2 (2026-12-20 00:51 UTC, PR #10 merged 01:19 UTC), history.md, the BSD README and lean/docs/386.md; Sutherland's MIT page (updated 2026-12-20 05:50 UTC) reports all 40 checks pass for the five family 386 challenges, so replicated"
+   }
+  ],
+  "path": "ledger/math/2026-12-20-openai-bsd-rank-conjecture-sha-finiteness"
+ },
+ {
+  "id": "2026-12-18-google-gemini-helium",
+  "kind": "release",
+  "title": "Google releases Gemini Helium, an efficient model for high-volume work and subagents, succeeding Gemini Hydrogen",
+  "date": "2026-12-18",
+  "domain": "AI",
+  "summary": "On 2026-12-18 Google released Gemini Helium, the successor to Gemini Hydrogen, aimed at high-volume workloads, parallel subagents and everyday tasks. Google reports that it scores 55 on the Artificial Analysis Intelligence Index v5.1 (Hydrogen 50), 86.8% on GraphWalks long-context (58.5%) and 64.7% on HLE-Diamond (58.8%), and matches Hydrogen's top score with over 40% fewer output tokens. It costs $1.50/$7.50 per million input/output tokens with a 1M-token context. It is rolling out in the Gemini API, AI Studio, Antigravity and the Gemini app, and is the default model for the Gemini agent.",
+  "significance": 4,
+  "significance_note": "prior best was its predecessor Gemini Hydrogen; a notable efficiency-tier model update (the S4 release anchor), not a new frontier model class",
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Google blog: Introducing Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "status": 200,
+    "checked": "2026-12-19",
+    "archived": "sources/01-google-blog-introducing-gemini-helium.txt"
+   }
+  ],
+  "logged": "2026-12-19",
+  "updated": "2026-12-19",
+  "history": [
+   {
+    "date": "2026-12-19",
+    "change": "logged",
+    "note": "found by claude in the daily scout; facts from Google's launch post (2026-12-18), all benchmarks Google-reported"
+   }
+  ],
+  "path": "ledger/ai/2026-12-18-google-gemini-helium"
+ },
+ {
+  "id": "2026-12-18-fda-trialblazer-clinical-trial-rule",
+  "kind": "signal",
+  "title": "FDA proposes the first major overhaul of US clinical trial regulations in nearly 40 years (Operation TrialBlazer)",
+  "date": "2026-12-18",
+  "domain": "Medicine",
+  "summary": "On 2026-12-18 the FDA proposed a rule rewriting its clinical trial framework, which it calls the first major overhaul in nearly 40 years. It would require sponsors to scale quality management to potential impact, better define sponsor and investigator responsibilities, support new trial designs, digital health technologies and novel data sources, cut paperwork and align with international guidelines. The FDA also picked nine sponsor–institution pairs from more than 100 applicants for an Expedited IND pilot to speed first-in-human trials. It gives no quantified savings, and the rule is only proposed.",
+  "significance": 4,
+  "significance_note": "a notable regulatory proposal (S4 signal anchor) affecting every FDA-regulated trial; not yet final and not driven by a new capability, so below a government reshaping policy because of a capability (S8)",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "FDA: FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+    "status": 200,
+    "checked": "2026-12-19",
+    "archived": "sources/01-fda-fda-proposes-first-major-clinical-tr.txt"
+   }
+  ],
+  "logged": "2026-12-19",
+  "updated": "2026-12-19",
+  "history": [
+   {
+    "date": "2026-12-19",
+    "change": "logged",
+    "note": "found by claude and codex in the daily scout; facts from the FDA release (2026-12-18), which links Federal Register document 2026-25972"
+   }
+  ],
+  "path": "ledger/medicine/2026-12-18-fda-trialblazer-clinical-trial-rule"
+ },
+ {
   "id": "2026-12-17-mistral-5-nano-flash-preview",
   "kind": "release",
   "title": "Mistral previews Mistral 5 Nano and Flash, open-weight MoE models built with NVIDIA",
@@ -153,6 +294,50 @@
    }
   ],
   "path": "ledger/energy/2026-12-17-inl-marvel-microreactor-criticality"
+ },
+ {
+  "id": "2026-12-17-riken-supramolecular-plastic-from-air-co2",
+  "kind": "capability",
+  "title": "RIKEN turns CO2, including from ambient air, into recyclable supramolecular plastics at room temperature",
+  "date": "2026-12-17",
+  "domain": "Materials",
+  "summary": "In Science on 2026-12-17, Takuzo Aida's group at RIKEN CEMS reported plastics that use CO2 as a monomer. A room-temperature liquid mix of multitopic amines and guanidines captures CO2 and forms a salt-bridged poly-guanidinium carbamate: within seconds from pure CO2, or over several hours from air (0.045% CO2). The materials are thermally stable to 140 °C and range from soft to high-modulus thermoplastics, one of them impact-stiffening. Treatment with calcium hydroxide recovers the amine and guanidine for reuse and locks the CO2 into calcium carbonate.",
+  "significance": 4,
+  "significance_note": "prior CO2-based plastics needed high pressure, catalysts and heat and did not span soft to stiff (per RIKEN); polymerising airborne CO2 at ambient conditions into recyclable plastics is a strong result leading its subfield (S4), with scale-up, cost and lifecycle emissions untested, so not field-leading (S6)",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "RIKEN press release: plastics from carbon dioxide (2026-12-18)",
+    "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2026/20261218_1/index.html",
+    "status": 200,
+    "checked": "2026-12-19",
+    "archived": "sources/01-riken-press-release-plastics-from-carbon.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "Hong et al., Supramolecular plastics from carbon dioxide, Science 394:1330 (record and abstract)",
+    "url": "https://www.lifescience.net/publications/2359695/supramolecular-plastics-from-carbon-dioxide/",
+    "status": 200,
+    "checked": "2026-12-19",
+    "archived": "sources/02-hong-et-al-supramolecular-plastics-from-.txt"
+   }
+  ],
+  "logged": "2026-12-19",
+  "updated": "2026-12-19",
+  "history": [
+   {
+    "date": "2026-12-19",
+    "change": "logged",
+    "note": "found by codex in the daily scout; RIKEN release and the Science abstract (doi 10.1126/science.aeg3072, published 2026-12-17)"
+   }
+  ],
+  "path": "ledger/materials/2026-12-17-riken-supramolecular-plastic-from-air-co2"
  },
  {
   "id": "2026-12-17-fda-glemway-semaglutide-cagrilintide",
@@ -1049,7 +1234,7 @@
     "label": "Chip Dispatch: OpenAI claims Lean-verified proofs of Schanuel, abc and Riemann",
     "url": "https://chipdispatch.com/articles/openai-claims-lean-verified-proofs-of-schanuel-abc-and-riemann",
     "status": 403,
-    "checked": "2026-12-12"
+    "checked": "2026-12-19"
    },
    {
     "kind": "post",
@@ -2514,8 +2699,9 @@
     "kind": "paper",
     "label": "OpenAI: The abc conjecture (preprint)",
     "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-    "status": 429,
-    "checked": "2026-12-12"
+    "status": 200,
+    "checked": "2026-12-19",
+    "archived": "sources/09-openai-the-abc-conjecture-preprint.txt"
    },
    {
     "kind": "paper",
