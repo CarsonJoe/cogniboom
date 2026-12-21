@@ -4,7 +4,7 @@
   "title": "OpenAI model claims Lean-checked proofs of the Birch and Swinnerton-Dyer rank conjecture over Q and finiteness of Tate–Shafarevich groups",
   "date": "2026-12-20",
   "domain": "Math",
-  "summary": "On 2026-12-20 UTC (labelled December 19) OpenAI's openai/math repo added family 386: four manuscripts claiming the Birch and Swinnerton-Dyer rank conjecture (rank equals analytic rank) for every elliptic curve over Q, finiteness of Tate–Shafarevich groups for every abelian variety over a number field, the Riemann hypothesis for elliptic curves over Q and their symmetric powers, and the Tate conjecture for divisors in positive characteristic, with the full BSD formula over global function fields. OpenAI says the leading coefficient over Q stays undetermined in general. A few hours later Andrew Sutherland (MIT) reported that all five Lean challenges (weak BSD, Sha finiteness for elliptic curves and for abelian varieties, function-field BSD, Tate for surfaces) pass Comparator and four independent kernels. No expert has reviewed the manuscripts.",
+  "summary": "On 2026-12-20 UTC (labelled December 19) OpenAI's openai/math repo added family 386: four manuscripts claiming the Birch and Swinnerton-Dyer rank conjecture (rank equals analytic rank) for every elliptic curve over Q, finiteness of Tate–Shafarevich groups for every abelian variety over a number field, the Riemann hypothesis for elliptic curves over Q and their symmetric powers, and the Tate conjecture for divisors in positive characteristic, with the full BSD formula over global function fields. OpenAI says the leading coefficient over Q stays undetermined in general. Andrew Sutherland (MIT) reported the same day that all five Lean challenges (weak BSD, Sha finiteness for elliptic curves and for abelian varieties, function-field BSD, Tate for surfaces) pass Comparator and independent kernels; by 22:42 UTC he had added a sixth challenge he extracted himself, the Riemann hypothesis for elliptic curves over Q, with all 48 of 48 checks passing (19,775 modules, about 2.94 million lines, standard axioms only). RH for symmetric powers is not formally checked. No expert has reviewed the manuscripts.",
   "significance": 9,
   "significance_note": "prior best: BSD rank known only for analytic rank ≤1 (Gross–Zagier, Kolyvagin) and for a positive proportion of curves (Bhargava–Skinner–Zhang); this claims the rank part of a Millennium Prize problem for all curves over Q plus Sha finiteness, clearly beyond a field's famous open problem (S8), but below the RH anchor (S10) because the full BSD leading-coefficient formula over Q is not claimed",
   "verification": "replicated",
@@ -34,9 +34,10 @@
     {
       "kind": "code",
       "label": "OpenAI Lean scope, family 386",
-      "url": "https://github.com/openai/math/blob/main/lean/docs/386.md",
-      "status": 429,
-      "checked": "2026-12-19"
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/386.md",
+      "status": 200,
+      "checked": "2026-12-20",
+      "archived": "sources/03-openai-lean-scope-family-386.txt"
     },
     {
       "kind": "code",
@@ -62,6 +63,11 @@
       "date": "2026-12-20",
       "change": "logged",
       "note": "daily scout (claude rank 2, agy rank 2): openai/math commit da599f2 (2026-12-20 00:51 UTC, PR #10 merged 01:19 UTC), history.md, the BSD README and lean/docs/386.md; Sutherland's MIT page (updated 2026-12-20 05:50 UTC) reports all 40 checks pass for the five family 386 challenges, so replicated"
+    },
+    {
+      "date": "2026-12-20",
+      "change": "facts",
+      "note": "daily scout (agy rank 1, already credited): Sutherland's page, re-read at its 22:42 UTC update, now checks six challenges, adding his own extraction of the elliptic-curve Riemann hypothesis over Q, with 48/48 checks passing (19,775 modules, 2,937,788 lines; propext, Classical.choice, Quot.sound only). The Lean scope doc now cites its raw.githubusercontent copy, which agy loaded, in place of the github.com page that returned 429"
     }
   ]
 }

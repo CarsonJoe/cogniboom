@@ -1074,5 +1074,52 @@
   ],
   "lag_days": 2,
   "legacy": false
+ },
+ "2026-12-18-anthropic-blocks-pretraining-research-assistance": {
+  "date": "2026-12-18",
+  "logged": "2026-12-20",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 5,
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "codex",
+   "agy"
+  ],
+  "lag_days": 2,
+  "legacy": false
+ },
+ "2026-12-18-openai-codex-research-design-decisions": {
+  "date": "2026-12-18",
+  "logged": "2026-12-20",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 2,
+  "legacy": false
+ },
+ "2026-12-18-openai-etched-ai-written-asic-kernels": {
+  "date": "2026-12-18",
+  "logged": "2026-12-20",
+  "domain": "Computing",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "major",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 2,
+  "legacy": false
  }
 }

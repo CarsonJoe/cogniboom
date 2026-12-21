@@ -11,7 +11,8 @@
   "readiness": "available",
   "ai_role": "unknown",
   "found_by": [
-    "claude"
+    "claude",
+    "codex"
   ],
   "sources": [
     {
@@ -24,12 +25,17 @@
     }
   ],
   "logged": "2026-12-19",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "history": [
     {
       "date": "2026-12-19",
       "change": "logged",
       "note": "found by claude in the daily scout; facts from Google's launch post (2026-12-18), all benchmarks Google-reported"
+    },
+    {
+      "date": "2026-12-20",
+      "change": "context",
+      "note": "daily scout: found by codex (rank 7, same Google launch post); no new facts"
     }
   ]
 }

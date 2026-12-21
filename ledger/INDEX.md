@@ -4,7 +4,10 @@ One line per story: path | date | kind | significance | verification | readiness
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
 - ledger/math/2026-12-20-openai-bsd-rank-conjecture-sha-finiteness | 2026-12-20 | discovery | S9 | replicated | research | OpenAI model claims Lean-checked proofs of the Birch and Swinnerton-Dyer rank conjecture over Q and finiteness of Tate–Shafarevich groups
+- ledger/ai/2026-12-18-anthropic-blocks-pretraining-research-assistance | 2026-12-18 | signal | S5 | claim | - | Anthropic will block Claude from LLM pretraining research and says it has trained released models to gain more slowly at AI R&D
 - ledger/ai/2026-12-18-google-gemini-helium | 2026-12-18 | release | S4 | claim | available | Google releases Gemini Helium, an efficient model for high-volume work and subagents, succeeding Gemini Hydrogen
+- ledger/ai/2026-12-18-openai-codex-research-design-decisions | 2026-12-18 | signal | S4 | claim | - | OpenAI measures Codex making 16x more research design decisions in eight months, and researchers missing many of them
+- ledger/computing/2026-12-18-openai-etched-ai-written-asic-kernels | 2026-12-18 | capability | S4 | claim | prototype | OpenAI models write an inference kernel for Etched's unfamiliar ASIC and reach 97% of roofline in 28 hours
 - ledger/medicine/2026-12-18-fda-trialblazer-clinical-trial-rule | 2026-12-18 | signal | S4 | documented | - | FDA proposes the first major overhaul of US clinical trial regulations in nearly 40 years (Operation TrialBlazer)
 - ledger/ai/2026-12-17-mistral-5-nano-flash-preview | 2026-12-17 | release | S4 | claim | available | Mistral previews Mistral 5 Nano and Flash, open-weight MoE models built with NVIDIA
 - ledger/biology/2026-12-17-claude-conjectures-agentic-biology-discovery | 2026-12-17 | capability | S7 | documented | research | Swarms of Claude agents mine public biology data for 2.3 million leads; Anthropic lab-verifies four, including a new RNA-guided nuclease family, and publishes 270 conjectures

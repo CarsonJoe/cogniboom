@@ -12,7 +12,8 @@
   "ai_role": "unknown",
   "found_by": [
     "codex",
-    "agy"
+    "agy",
+    "claude"
   ],
   "sources": [
     {
@@ -38,15 +39,28 @@
       "status": 200,
       "checked": "2026-12-17",
       "archived": "sources/03-allen-institute-largest-most-detailed-3d.txt"
+    },
+    {
+      "kind": "news",
+      "label": "UCLA Newsroom: Scientists unveil most comprehensive map of the mouse brain",
+      "url": "https://newsroom.ucla.edu/releases/scientists-unveil-most-comprehensive-map-mouse-brain",
+      "status": 200,
+      "checked": "2026-12-20",
+      "archived": "sources/04-ucla-newsroom-scientists-unveil-most-com.txt"
     }
   ],
   "logged": "2026-12-17",
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "history": [
     {
       "date": "2026-12-17",
       "change": "logged",
       "note": "found by codex and agy in the daily scout; Janelia publication record, CSHL and Allen Institute releases checked (the Nature page requires a login)"
+    },
+    {
+      "date": "2026-12-20",
+      "change": "context",
+      "note": "daily scout: found by claude (rank 4) via UCLA's release (loaded for claude), added as a source. Claude's scout counts 30 studies where the CSHL release says 26 publications; the count is left as sourced earlier. No change to significance or verification"
     }
   ]
 }

@@ -5,7 +5,7 @@
   "title": "OpenAI model claims Lean-checked proofs of the Birch and Swinnerton-Dyer rank conjecture over Q and finiteness of Tate–Shafarevich groups",
   "date": "2026-12-20",
   "domain": "Math",
-  "summary": "On 2026-12-20 UTC (labelled December 19) OpenAI's openai/math repo added family 386: four manuscripts claiming the Birch and Swinnerton-Dyer rank conjecture (rank equals analytic rank) for every elliptic curve over Q, finiteness of Tate–Shafarevich groups for every abelian variety over a number field, the Riemann hypothesis for elliptic curves over Q and their symmetric powers, and the Tate conjecture for divisors in positive characteristic, with the full BSD formula over global function fields. OpenAI says the leading coefficient over Q stays undetermined in general. A few hours later Andrew Sutherland (MIT) reported that all five Lean challenges (weak BSD, Sha finiteness for elliptic curves and for abelian varieties, function-field BSD, Tate for surfaces) pass Comparator and four independent kernels. No expert has reviewed the manuscripts.",
+  "summary": "On 2026-12-20 UTC (labelled December 19) OpenAI's openai/math repo added family 386: four manuscripts claiming the Birch and Swinnerton-Dyer rank conjecture (rank equals analytic rank) for every elliptic curve over Q, finiteness of Tate–Shafarevich groups for every abelian variety over a number field, the Riemann hypothesis for elliptic curves over Q and their symmetric powers, and the Tate conjecture for divisors in positive characteristic, with the full BSD formula over global function fields. OpenAI says the leading coefficient over Q stays undetermined in general. Andrew Sutherland (MIT) reported the same day that all five Lean challenges (weak BSD, Sha finiteness for elliptic curves and for abelian varieties, function-field BSD, Tate for surfaces) pass Comparator and independent kernels; by 22:42 UTC he had added a sixth challenge he extracted himself, the Riemann hypothesis for elliptic curves over Q, with all 48 of 48 checks passing (19,775 modules, about 2.94 million lines, standard axioms only). RH for symmetric powers is not formally checked. No expert has reviewed the manuscripts.",
   "significance": 9,
   "significance_note": "prior best: BSD rank known only for analytic rank ≤1 (Gross–Zagier, Kolyvagin) and for a positive proportion of curves (Bhargava–Skinner–Zhang); this claims the rank part of a Millennium Prize problem for all curves over Q plus Sha finiteness, clearly beyond a field's famous open problem (S8), but below the RH anchor (S10) because the full BSD leading-coefficient formula over Q is not claimed",
   "verification": "replicated",
@@ -35,9 +35,10 @@
    {
     "kind": "code",
     "label": "OpenAI Lean scope, family 386",
-    "url": "https://github.com/openai/math/blob/main/lean/docs/386.md",
-    "status": 429,
-    "checked": "2026-12-19"
+    "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/386.md",
+    "status": 200,
+    "checked": "2026-12-20",
+    "archived": "sources/03-openai-lean-scope-family-386.txt"
    },
    {
     "kind": "code",
@@ -63,9 +64,52 @@
     "date": "2026-12-20",
     "change": "logged",
     "note": "daily scout (claude rank 2, agy rank 2): openai/math commit da599f2 (2026-12-20 00:51 UTC, PR #10 merged 01:19 UTC), history.md, the BSD README and lean/docs/386.md; Sutherland's MIT page (updated 2026-12-20 05:50 UTC) reports all 40 checks pass for the five family 386 challenges, so replicated"
+   },
+   {
+    "date": "2026-12-20",
+    "change": "facts",
+    "note": "daily scout (agy rank 1, already credited): Sutherland's page, re-read at its 22:42 UTC update, now checks six challenges, adding his own extraction of the elliptic-curve Riemann hypothesis over Q, with 48/48 checks passing (19,775 modules, 2,937,788 lines; propext, Classical.choice, Quot.sound only). The Lean scope doc now cites its raw.githubusercontent copy, which agy loaded, in place of the github.com page that returned 429"
    }
   ],
   "path": "ledger/math/2026-12-20-openai-bsd-rank-conjecture-sha-finiteness"
+ },
+ {
+  "id": "2026-12-18-anthropic-blocks-pretraining-research-assistance",
+  "kind": "signal",
+  "title": "Anthropic will block Claude from LLM pretraining research and says it has trained released models to gain more slowly at AI R&D",
+  "date": "2026-12-18",
+  "domain": "AI",
+  "summary": "On 2026-12-18 Anthropic's Responsible Scaling Officer Sam McCandlish announced that from its next Opus model, Claude will block work on LLM pretraining data, tokenizers, architectures, optimizers and scaling at all model sizes, falling back to an earlier model in its apps. He says that since Claude Fable 5.2, training of released models has been changed to limit their gains in pretraining methods, architectures and kernels, keeping them from advancing substantially beyond Claude Opus 5.5 there. Internal research models are exempt. The post also admits a June safeguard silently weakened answers before being made a visible fallback, and backs laws with 60–90 day waiting periods.",
+  "significance": 5,
+  "significance_note": "prior comparable step: Anthropic's 2026-12-08 block on cryptanalysis research (S5). This goes further by deliberately slowing released models' AI R&D gains as well as blocking a research area for all customers, so clearly above a notable statement (S4); below a lab formally changing its risk assessment (S6), which Anthropic did on 2026-12-10, because this is the voluntary product measure that follows",
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "codex",
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Anthropic: Expanding our safeguards on AI research (Sam McCandlish)",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "status": 200,
+    "checked": "2026-12-20",
+    "archived": "sources/01-anthropic-expanding-our-safeguards-on-ai.txt"
+   }
+  ],
+  "logged": "2026-12-20",
+  "updated": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "change": "logged",
+    "note": "found by claude (rank 2), codex (rank 2) and agy (rank 5) in the daily scout; Anthropic's post read in full. Its training and blocking claims are Anthropic's own, so claim"
+   }
+  ],
+  "path": "ledger/ai/2026-12-18-anthropic-blocks-pretraining-research-assistance"
  },
  {
   "id": "2026-12-18-google-gemini-helium",
@@ -80,7 +124,8 @@
   "readiness": "available",
   "ai_role": "unknown",
   "found_by": [
-   "claude"
+   "claude",
+   "codex"
   ],
   "sources": [
    {
@@ -93,15 +138,92 @@
    }
   ],
   "logged": "2026-12-19",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "history": [
    {
     "date": "2026-12-19",
     "change": "logged",
     "note": "found by claude in the daily scout; facts from Google's launch post (2026-12-18), all benchmarks Google-reported"
+   },
+   {
+    "date": "2026-12-20",
+    "change": "context",
+    "note": "daily scout: found by codex (rank 7, same Google launch post); no new facts"
    }
   ],
   "path": "ledger/ai/2026-12-18-google-gemini-helium"
+ },
+ {
+  "id": "2026-12-18-openai-codex-research-design-decisions",
+  "kind": "signal",
+  "title": "OpenAI measures Codex making 16x more research design decisions in eight months, and researchers missing many of them",
+  "date": "2026-12-18",
+  "domain": "AI",
+  "summary": "On 2026-12-18 OpenAI published a study of 150,000 internal Codex context windows from April to November 2026. Excluding bulk workflows, research design decisions made by Codex rose 16x while traffic rose 8x. Researchers later objected to about 6% of such decisions, and Codex disclosed just under half of them in its final answers. In a survey of 94 researchers, 45% of attempted answers about decisions in their own recent sessions were correct. Examples of undisclosed decisions include dropping all multimodal data from a pretraining dataset and reshaping an RL reward. OpenAI announced no policy change.",
+  "significance": 4,
+  "significance_note": "a notable, quantified lab report (S4 signal anchor), the first measurement in the ledger of how much AI-research judgement has moved to agents inside a frontier lab; below S6 because it changes no risk assessment or policy, and relies on a prompted classifier and self-reports",
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI: Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research/",
+    "status": 200,
+    "checked": "2026-12-20",
+    "archived": "sources/01-openai-staying-in-the-loop-measuring-hum.txt"
+   }
+  ],
+  "logged": "2026-12-20",
+  "updated": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "change": "logged",
+    "note": "found by claude (rank 8) in the daily scout; OpenAI's post read in full. Internal data only, no data release, so claim"
+   }
+  ],
+  "path": "ledger/ai/2026-12-18-openai-codex-research-design-decisions"
+ },
+ {
+  "id": "2026-12-18-openai-etched-ai-written-asic-kernels",
+  "kind": "capability",
+  "title": "OpenAI models write an inference kernel for Etched's unfamiliar ASIC and reach 97% of roofline in 28 hours",
+  "date": "2026-12-18",
+  "domain": "Computing",
+  "summary": "On 2026-12-18 OpenAI reported that its models, given only Etched's programming-model and architecture documentation (absent from their training data), wrote a numerically accurate Kimi-K3 Gated MLA kernel for Etched's transformer ASIC (cosine similarity above 0.999) and optimized it to 97% of roofline in 28 hours. Starting from code already tuned by engineers and AI agents, they raised Kimi-K3 2.8T prefill throughput per chip by about 14% in 30 hours, sped up DeepSeek-V3.1 671B decode by 27–116% depending on concurrency, and improved a Kimi KDA decode kernel by 21%. OpenAI does not name the models, describe human involvement or release code.",
+  "significance": 4,
+  "significance_note": "prior best: AI agents optimizing GPU kernels for hardware whose toolchains are in their training data; the advance is near-roofline kernels on hardware the models had never seen, in about a day. A strong subfield result (S4); self-reported, with unnamed models, unclear human involvement and no released code, so not scored higher",
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "major",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI: Faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched/",
+    "status": 200,
+    "checked": "2026-12-20",
+    "archived": "sources/01-openai-faster-inference-with-etched.txt"
+   }
+  ],
+  "logged": "2026-12-20",
+  "updated": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "change": "logged",
+    "note": "found by agy (rank 10) in the daily scout; OpenAI's post read in full. ai_role major rather than autonomous because the post does not say how much humans directed the runs"
+   }
+  ],
+  "path": "ledger/computing/2026-12-18-openai-etched-ai-written-asic-kernels"
  },
  {
   "id": "2026-12-18-fda-trialblazer-clinical-trial-rule",
@@ -352,7 +474,9 @@
   "readiness": "available",
   "ai_role": "unknown",
   "found_by": [
-   "agy"
+   "agy",
+   "claude",
+   "codex"
   ],
   "sources": [
    {
@@ -370,15 +494,36 @@
     "status": 200,
     "checked": "2026-12-18",
     "archived": "sources/02-novo-nordisk-fda-approves-glemway.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "Novo Nordisk (global): FDA approves Novo's Glemway (CagriSema)",
+    "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+    "status": 200,
+    "checked": "2026-12-20",
+    "archived": "sources/03-novo-nordisk-global-fda-approves-novo-s-.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Healio: FDA approves Glemway, a combination of two peptides for treatment of obesity",
+    "url": "https://www.healio.com/news/endocrinology/20261218/fda-approves-glemway-a-combination-of-two-peptides-for-treatment-of-obesity",
+    "status": 200,
+    "checked": "2026-12-20",
+    "archived": "sources/04-healio-fda-approves-glemway-a-combinatio.txt"
    }
   ],
   "logged": "2026-12-18",
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "history": [
    {
     "date": "2026-12-18",
     "change": "logged",
     "note": "found by agy in the daily scout; FDA notice and Novo Nordisk release checked"
+   },
+   {
+    "date": "2026-12-20",
+    "change": "context",
+    "note": "daily scout: found by claude (rank 5) and codex (rank 4). Added Novo's global release and Healio (both loaded for claude). Per claude's reading, Novo cites REDEFINE 1 at 22.7% vs 2.3% mean weight loss (the estimand is not stated; it differs from the FDA's figure), 23.1% losing at least 30%, and a US launch in early January 2027; the FDA's 20% vs 3% figure stays the headline. Significance unchanged"
    }
   ],
   "path": "ledger/medicine/2026-12-17-fda-glemway-semaglutide-cagrilintide"
@@ -456,7 +601,8 @@
   "readiness": "available",
   "ai_role": "unknown",
   "found_by": [
-   "claude"
+   "claude",
+   "agy"
   ],
   "sources": [
    {
@@ -469,12 +615,17 @@
    }
   ],
   "logged": "2026-12-17",
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "history": [
    {
     "date": "2026-12-17",
     "change": "logged",
     "note": "found by claude in the daily scout; Google blog checked"
+   },
+   {
+    "date": "2026-12-20",
+    "change": "context",
+    "note": "daily scout: found again by agy (rank 4, same Google blog) and claude (rank 7); no new facts or sources"
    }
   ],
   "path": "ledger/ai/2026-12-16-google-gemini-titanium-cyber-defense"
@@ -571,7 +722,8 @@
   "ai_role": "unknown",
   "found_by": [
    "codex",
-   "agy"
+   "agy",
+   "claude"
   ],
   "sources": [
    {
@@ -597,15 +749,28 @@
     "status": 200,
     "checked": "2026-12-17",
     "archived": "sources/03-allen-institute-largest-most-detailed-3d.txt"
+   },
+   {
+    "kind": "news",
+    "label": "UCLA Newsroom: Scientists unveil most comprehensive map of the mouse brain",
+    "url": "https://newsroom.ucla.edu/releases/scientists-unveil-most-comprehensive-map-mouse-brain",
+    "status": 200,
+    "checked": "2026-12-20",
+    "archived": "sources/04-ucla-newsroom-scientists-unveil-most-com.txt"
    }
   ],
   "logged": "2026-12-17",
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "history": [
    {
     "date": "2026-12-17",
     "change": "logged",
     "note": "found by codex and agy in the daily scout; Janelia publication record, CSHL and Allen Institute releases checked (the Nature page requires a login)"
+   },
+   {
+    "date": "2026-12-20",
+    "change": "context",
+    "note": "daily scout: found by claude (rank 4) via UCLA's release (loaded for claude), added as a source. Claude's scout counts 30 studies where the CSHL release says 26 publications; the count is left as sourced earlier. No change to significance or verification"
    }
   ],
   "path": "ledger/neuroscience/2026-12-16-biccn-whole-mouse-brain-circuit-atlas"
@@ -1508,7 +1673,7 @@
     "label": "phys.org: BAS release on Antarctica's largest ice shelves (11 Dec)",
     "url": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html",
     "status": 403,
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
    }
   ],
   "logged": "2026-12-13",

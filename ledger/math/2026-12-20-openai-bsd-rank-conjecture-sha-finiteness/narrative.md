@@ -63,6 +63,11 @@ latest in OpenAI's December run of AI-generated claims on famous conjectures (Sc
     equals the rank. It covers rank and continuation, not the leading coefficient.
   - He notes that the kernels "do not say what the theorems state". The statement was copied from Formal Conjectures
     and compared by source text only.
+  - Update at 2026-12-20 22:42 UTC: a sixth challenge, EllipticRH, which the page's authors extracted from the BSD
+    proof (`OAI.NumberTheory.EllipticRank.arithmetic`: every zero of the completed Hasse–Weil L-function of an
+    elliptic curve over ℚ has real part 1), since none of OpenAI's five challenges states it directly. All 48 of 48
+    checks pass. The six closures total 19,775 modules, 2,937,788 lines. The page lists RH for symmetric powers, RH
+    for ζ, GRH for Dirichlet L-functions and ERH for Dedekind zeta as not covered.
 - No expert reaction found yet: the batch was hours old when logged.
 
 ## Open questions
@@ -78,3 +83,7 @@ latest in OpenAI's December run of AI-generated claims on famous conjectures (Sc
   README, lean/docs/386.md, the commit and PR #10 metadata via the GitHub API, and Sutherland's check page (all 40
   checks pass), so `replicated`. No `builds_on` link: the sources tie family 386 only to sibling papers and to an
   October paper that is not in the ledger, not to the arithmetic tensor geometry families.
+- 2026-12-20: daily scout (bench 2026-12-20), agy rank 1 again. Re-read Sutherland's page (22:42 UTC): six challenges
+  including the elliptic-curve RH over ℚ, 48/48 checks pass. Swapped the Lean scope doc to the raw.githubusercontent
+  copy (the github.com page returned 429 to the archiver). Significance unchanged at S9: the leading coefficient over
+  ℚ is still not claimed.

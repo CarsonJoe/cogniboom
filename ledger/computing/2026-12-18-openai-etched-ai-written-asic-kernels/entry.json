@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-18-openai-etched-ai-written-asic-kernels",
+  "kind": "capability",
+  "title": "OpenAI models write an inference kernel for Etched's unfamiliar ASIC and reach 97% of roofline in 28 hours",
+  "date": "2026-12-18",
+  "domain": "Computing",
+  "summary": "On 2026-12-18 OpenAI reported that its models, given only Etched's programming-model and architecture documentation (absent from their training data), wrote a numerically accurate Kimi-K3 Gated MLA kernel for Etched's transformer ASIC (cosine similarity above 0.999) and optimized it to 97% of roofline in 28 hours. Starting from code already tuned by engineers and AI agents, they raised Kimi-K3 2.8T prefill throughput per chip by about 14% in 30 hours, sped up DeepSeek-V3.1 671B decode by 27–116% depending on concurrency, and improved a Kimi KDA decode kernel by 21%. OpenAI does not name the models, describe human involvement or release code.",
+  "significance": 4,
+  "significance_note": "prior best: AI agents optimizing GPU kernels for hardware whose toolchains are in their training data; the advance is near-roofline kernels on hardware the models had never seen, in about a day. A strong subfield result (S4); self-reported, with unnamed models, unclear human involvement and no released code, so not scored higher",
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "major",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OpenAI: Faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "status": 200,
+      "checked": "2026-12-20",
+      "archived": "sources/01-openai-faster-inference-with-etched.txt"
+    }
+  ],
+  "logged": "2026-12-20",
+  "updated": "2026-12-20",
+  "history": [
+    {
+      "date": "2026-12-20",
+      "change": "logged",
+      "note": "found by agy (rank 10) in the daily scout; OpenAI's post read in full. ai_role major rather than autonomous because the post does not say how much humans directed the runs"
+    }
+  ]
+}

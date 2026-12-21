@@ -49,3 +49,6 @@ base for studies of circuit disorders.
 - 2026-12-17: logged from the daily scout (codex rank 6, agy rank 7). Opened the Janelia record, CSHL and Allen
   releases; the Nature page needs a login. Kind `release` because the core contribution is the open atlas, with
   findings alongside.
+- 2026-12-20: daily scout. Found by claude (rank 4) via UCLA's newsroom release, now added as a source. Claude's scout
+  speaks of 30 studies and more than 200,000 imaged neurons; CSHL's count of 26 publications is kept until the
+  collection page can be read.

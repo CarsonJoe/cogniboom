@@ -43,3 +43,7 @@ tirzepatide's, so it widens the class rather than resetting the bar.
 ## Log
 
 - 2026-12-18: logged from the daily scout (agy rank 6). Opened the FDA notice and the Novo Nordisk release.
+- 2026-12-20: daily scout. Found by claude (rank 5) and codex (rank 4). Added Novo's global release and Healio, which
+  loaded for claude's scout. Per that scout, Novo reports REDEFINE 1 mean weight loss of 22.7% vs 2.3% (a different
+  estimand from the FDA's 20% vs 3%), 23.1% of patients losing at least 30%, and a US launch in early January 2027.
+  It also notes CagriSema missed non-inferiority to tirzepatide head-to-head, which supports keeping S5.

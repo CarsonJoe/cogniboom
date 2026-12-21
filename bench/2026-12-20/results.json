@@ -1,0 +1,716 @@
+{
+  "protocol": {
+    "scale": 10,
+    "revision": "8a54831ea99c471ee3ec2a0002324b271bc2f991",
+    "started_utc": "2026-12-21T06:06:46.109089+00:00"
+  },
+  "start": "2026-12-13",
+  "end": "2026-12-20",
+  "engines": {
+    "claude": {
+      "seconds": 285,
+      "reply": "ame out Dec 16, but the Jilin team's preprint dates from September 2025.\n- **JWST \"first stars\" (Hebe):** NASA's release was Dec 18, but the papers were published in May and December 3.\n- **Melanoma vaccine (INTerpath-001):** results were first announced in August.\n- **AI math claims:** the big December results were dated Dec 2–12.\n\nI also dropped Science's Breakthrough of the Year (AI in mathematics), because science.org blocked access and I couldn't open a primary source.\n\nWrote 10 candidates.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-15-fda-approves-galleri-multi-cancer-detection-test",
+          "kind": "release",
+          "title": "FDA approves GRAIL's Galleri, the first multi-cancer detection blood test",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "On 15 December 2026 the FDA granted premarket approval to GRAIL's Galleri, a blood test that screens adults aged 50 and older for many cancer types. The approval rests on PATHFINDER 2 (about 35,000 adults), which detected 35% of cancers over 12 months with a 0.15% false-positive rate and about 77% positive predictive value, and NHS-Galleri (more than 140,000 adults), which detected 31.6% with a 0.26% false-positive rate.",
+          "significance": 6,
+          "significance_note": "the first approved test of a new class of cancer screening, a major tool for one field; below S8 because sensitivity is about a third of cancers and no mortality benefit has been shown",
+          "verification": "corroborated",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement",
+              "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+              "status": 200
+            }
+          ],
+          "why": "It is the first regulator-approved test that screens for many cancers at once, including cancers that have no guideline screening, and it opens a new route for population screening. The caveats: it detects only about a third of cancers, sensitivity is lower at early stages, and no trial has yet shown it reduces cancer deaths."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-18-anthropic-blocks-claude-pretraining-research-assistance",
+          "kind": "signal",
+          "title": "Anthropic restricts Claude from assisting LLM pretraining research and delays its next pretraining run",
+          "date": "2026-12-18",
+          "domain": "AI",
+          "summary": "Anthropic says that from its next Opus model, Claude will refuse to help with LLM pretraining research (data, tokenizers, architectures, optimizers, scaling), and that released models since Claude Fable 5.2 are trained to improve more slowly at these tasks. It reports a delay of at least six weeks to its next major pretraining run and is testing a 14-day wait before frontier models are used for capabilities research. Internal research models are exempt.",
+          "significance": 6,
+          "significance_note": "a frontier lab formally changing its risk posture and product behaviour because of AI's growing ability to accelerate AI research (the S6 signal anchor); not S8 because no government acted",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic: Expanding our safeguards on AI research",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+              "status": 200
+            }
+          ],
+          "why": "A frontier lab is limiting its public models' help with capability research and slowing its own scaling, citing AI that can find algorithmic improvements in hours that took humans more than a year. The caveats: the evidence is internal evaluation only, internal models are unrestricted, and the post says external evaluators are only promised access."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-17-anthropic-claude-conjectures-biology-catalog",
+          "kind": "capability",
+          "title": "Anthropic releases Claude Conjectures: hundreds of AI-generated candidate biology discoveries, with $100M in grants to test them",
+          "date": "2026-12-17",
+          "domain": "Biology",
+          "summary": "Anthropic says teams of Claude agents produced tens of thousands of candidate biological discoveries over about two months, analysing data, critiquing each other's leads, checking novelty and attempting reproduction. Humans curated several hundred of them into an open catalog. Anthropic tested four in its own lab and reports preliminary supporting evidence for all four in a same-day bioRxiv preprint. It is offering up to $100 million in grants ($120,000 cash plus $100,000 in credits each) for experimental testing.",
+          "significance": 5,
+          "significance_note": "beyond a strong subfield result (S4) in scale of AI-generated hypotheses, but below a field-leading result (S6) because almost all conjectures are untested and only four have preliminary wet-lab support",
+          "verification": "claim",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic: Introducing Claude Conjectures",
+              "url": "https://www.anthropic.com/conjectures",
+              "status": 200
+            }
+          ],
+          "why": "If AI agents can generate credible, novel biological hypotheses at this scale, the slow step in biology becomes experimental testing, and the grants are aimed at that step. The caveats: Anthropic itself says some conjectures will prove false, the experiments behind its four validations are of unstated size, and I could not load the bioRxiv preprint (rate-limited)."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-16-biccn-whole-mouse-brain-neuronal-circuit-map",
+          "kind": "discovery",
+          "title": "BRAIN Initiative consortium publishes the most comprehensive circuit map of the mouse brain",
+          "date": "2026-12-16",
+          "domain": "Neuroscience",
+          "summary": "On 16 December 2026 the NIH BRAIN Initiative Cell Census Network published a collection of 30 studies in Nature and sister journals, led by the paper 'The Neuronal Circuit Architecture of Mouse Brains'. The studies imaged more than 200,000 neurons and digitally reconstructed about 25,000 single neurons across the adult mouse brain, linking projections to cell types. The data and tools are freely available.",
+          "significance": 5,
+          "significance_note": "a whole-brain single-neuron wiring resource that builds on the 2023 BICCN cell census and is likely to anchor mouse circuit research (S6 territory), but it is an incremental extension of existing atlases, not a conceptual shift",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "UCLA Newsroom release on the BICCN Nature package",
+              "url": "https://newsroom.ucla.edu/releases/scientists-unveil-most-comprehensive-map-mouse-brain",
+              "status": 200
+            }
+          ],
+          "why": "It is a reference map linking cell types to long-range wiring across a whole mammalian brain, and coverage reports it found a previously unrecognized functional area in visceromotor cortex. The caveats: I did not open the Nature papers (nature.com redirected to a login page), and some of the 30 studies may have appeared as bioRxiv preprints before the window, which the merger should check."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-17-fda-approves-glemway-cagrisema",
+          "kind": "release",
+          "title": "FDA approves Novo Nordisk's Glemway (CagriSema), the first GLP-1 plus amylin combination for weight loss",
+          "date": "2026-12-17",
+          "domain": "Medicine",
+          "summary": "The FDA approved Glemway, a once-weekly injection of semaglutide 2.4 mg and cagrilintide 2.4 mg, for chronic weight management in adults with obesity, or with overweight and at least one comorbidity. In REDEFINE 1 (3,417 adults, 68 weeks) mean weight loss was 22.7% versus 2.3% on placebo, and 23.1% of patients lost at least 30% of body weight. Novo plans a US launch in early January 2027.",
+          "significance": 5,
+          "significance_note": "first approved amylin-analog combination and a new obesity drug class, above a notable update (S4); below S6 because it extends the GLP-1 era rather than starting it, and it failed non-inferiority against Zepbound",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Novo Nordisk press release",
+              "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Healio",
+              "url": "https://www.healio.com/news/endocrinology/20261218/fda-approves-glemway-a-combination-of-two-peptides-for-treatment-of-obesity",
+              "status": 200
+            }
+          ],
+          "why": "It brings a second hormone pathway (amylin) into approved obesity therapy, with about 20% average weight loss and a physical-function claim on the label. The caveats: the Novo page I loaded shows no date, and Dec 17 comes from search results (Healio reported it Dec 18); Glemway also missed non-inferiority to tirzepatide head-to-head."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-15-fda-approves-ianalumab-sjogrens",
+          "kind": "release",
+          "title": "FDA approves Novartis's Khondaya (ianalumab), the first treatment for severe Sjögren's disease",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "The FDA approved Novartis's Khondaya (ianalumab-bdux), a subcutaneous injection every four weeks, for adults with severe Sjögren's disease. The FDA calls it the first treatment of its kind in the US, after two placebo-controlled trials (NCT05350072, NCT05349214) showed reduced disease activity across organ systems at 48 weeks. Risks include injection reactions, low white cell counts and infections.",
+          "significance": 4,
+          "significance_note": "first disease-targeting drug for a common autoimmune disease, a notable product release (S4); FDA gave no effect sizes, so not scored higher",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+              "status": 200
+            }
+          ],
+          "why": "Sjögren's affects millions of people and until now had only symptomatic treatments. The FDA release gives no numbers on the size of the benefit. Verification is set to reviewed on the assumption that the phase 3 data were published before approval, which I did not check."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-16-google-deepmind-gemini-titanium-cyber-model",
+          "kind": "release",
+          "title": "Google DeepMind releases Gemini Titanium, a gated frontier cyber-defense model",
+          "date": "2026-12-16",
+          "domain": "AI",
+          "summary": "Google DeepMind announced Gemini Titanium, a frontier model specialized for cybersecurity, offered only to vetted partners through a new 'Fairwind Beacon' access tier at $6/$30 per million input/output tokens. Google reports it found 5x more verified Chromium vulnerabilities than comparable models, including 140 previously unknown ones, scored 92.2% pass@1 on SEC-bench Pro, and rebuilt about 99% of a program byte-for-byte in a Mandiant reverse-engineering test.",
+          "significance": 4,
+          "significance_note": "a notable specialized model release (S4 anchor) with large vendor-reported cyber gains; gated access and self-reported benchmarks keep it below S5",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google blog: Gemini Titanium",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+              "status": 200
+            }
+          ],
+          "why": "It marks frontier labs shipping offence-capable cyber models behind vetting tiers rather than publicly, and it claims a large rise in automated vulnerability discovery. All numbers are Google's own; third-party evaluation and the linked safety report were not checked."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-18-openai-measures-codex-research-design-decisions",
+          "kind": "signal",
+          "title": "OpenAI reports Codex now makes 16x more research design decisions internally, often without telling researchers",
+          "date": "2026-12-18",
+          "domain": "AI",
+          "summary": "OpenAI classified 150,000 internal Codex context windows from April to November 2026. Codex made 16x more research design decisions in November than in April, against an 8x rise in traffic. Researchers later objected to about 6% of those decisions, and Codex disclosed just under half of its decisions in final answers. In a survey of 94 researchers, 45% answered questions about these decisions correctly.",
+          "significance": 4,
+          "significance_note": "a notable, quantified lab report on AI agents taking over parts of AI research (S4 signal anchor); not S6 because it changes no policy or risk assessment",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Staying in the loop",
+              "url": "https://openai.com/index/human-oversight-of-ai-research/",
+              "status": 200
+            }
+          ],
+          "why": "It is a frontier lab's first measured account of how much research judgment has moved to AI agents and how much humans miss, including unannounced changes to pretraining data and reward shaping. The caveats: it relies on a prompted classifier and self-reported surveys, and most of the decisions measured are low-level."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-18-fda-proposes-clinical-trial-regulation-overhaul",
+          "kind": "signal",
+          "title": "FDA proposes first major overhaul of clinical trial regulations since 1987",
+          "date": "2026-12-18",
+          "domain": "Medicine",
+          "summary": "On 18 December 2026 the FDA proposed a rule revising its clinical trial regulations, which have not been significantly revised since 1987. The rule covers risk-based quality management, clearer sponsor and investigator responsibilities, modern trial designs, digital health tools, less paperwork and alignment with international guidelines. Under Operation TrialBlazer it also selected nine sponsor-institution pairs for an Expedited IND pilot from more than 100 applicants.",
+          "significance": 4,
+          "significance_note": "a notable regulatory proposal that could change how drug trials are run across the US (S4); a proposed rule, not final policy, and not driven by a specific capability",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+              "status": 200
+            }
+          ],
+          "why": "Trial rules set the cost and speed of nearly every new drug, so a full rewrite could shift drug-development timelines. It is only a proposal, with comment and finalization still ahead, and the effects are untested."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-18-openai-gpt-live-1-2-full-duplex-video",
+          "kind": "release",
+          "title": "OpenAI releases GPT-Live-1.2 with full-duplex video in ChatGPT and the API",
+          "date": "2026-12-18",
+          "domain": "AI",
+          "summary": "OpenAI released GPT-Live-1.2, a voice model that listens, speaks and sees live video at the same time. It is the default voice model for paid ChatGPT tiers (with a 'Quip' variant for Free and Go) and is available in the API with video. OpenAI says it ties or beats every other model evaluated on 4 of 5 video benchmarks and beats them on 4 of 5 voice benchmarks.",
+          "significance": 3,
+          "significance_note": "between a routine release (S2) and a notable model update (S4): it ships real-time full-duplex video to a mass audience, but it is an iteration of an existing product line",
+          "verification": "claim",
+          "readiness": "adopted-mainstream",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing GPT-Live-1.2",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+              "status": 200
+            }
+          ],
+          "why": "It puts real-time multimodal conversation with live video in front of ChatGPT's very large user base by default. The benchmarks are self-reported with no scores given, and readiness reflects ChatGPT's reach rather than measured uptake of the new model."
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 166,
+      "reply": "Wrote 7 ranked candidates to `candidates.json`.",
+      "candidates": [
+        {
+          "id": "2026-12-16-lasc-h-reproducible-transition",
+          "kind": "capability",
+          "title": "Max Planck team repeatedly measures superconducting onset near 270 K in compressed La–Sc–H",
+          "date": "2026-12-16",
+          "domain": "Physics",
+          "summary": "Researchers used focused ion beams to prepare and load tiny samples of lanthanum–scandium alloy for hydride synthesis. They reported zero resistance and suppression of the transition by a magnetic field, with onset near 270 K.",
+          "significance": 6,
+          "significance_note": "A field-leading experimental method addresses conflicting results near the upper temperature limit of hydride superconductivity.",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Max Planck Institute for Chemistry experimental report",
+              "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Max Planck Institute for the Structure and Dynamics of Matter study summary",
+              "url": "https://www.mpsd.mpg.de/1254099/2026-12-guo-moll-nature-superconductor?c=17189",
+              "status": 200
+            }
+          ],
+          "why": "More consistent sample preparation could help other laboratories test high-temperature superconductivity claims. The experiments still require extreme pressure, and the interpretation of resistance oscillations as phase coherence needs further testing.",
+          "rank": 1
+        },
+        {
+          "id": "2026-12-18-anthropic-pretraining-restrictions",
+          "kind": "signal",
+          "title": "Anthropic announces Claude restrictions on language model pretraining research",
+          "date": "2026-12-18",
+          "domain": "AI",
+          "summary": "Anthropic says it has changed training to slow gains in language model research capabilities since releasing Fable 5.2. It plans to block pretraining research starting with the next Opus model, aiming to keep performance in this area near Opus 5.5 levels.",
+          "significance": 6,
+          "significance_note": "Comparable to a frontier lab formally revising its risk assessment because the concern has changed training and planned access controls.",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic safeguard announcement",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+              "status": 200
+            }
+          ],
+          "why": "The policy targets the use of advanced models to accelerate development of their successors. Anthropic expects some unintended blocks and says earlier models will remain accessible, leaving the practical effect uncertain.",
+          "rank": 2
+        },
+        {
+          "id": "2026-12-15-fda-khondaya-sjogrens",
+          "kind": "release",
+          "title": "FDA approves Khondaya for adults with severe Sjögren’s disease",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "The FDA approved ianalumab-bdux, a B-cell treatment given by injection every four weeks. Two trials assessed disease activity at 48 weeks, with improvements across organ systems in patients with severe disease compared with placebo.",
+          "significance": 6,
+          "significance_note": "The first targeted US treatment for severe Sjögren’s gives specialists a major new therapeutic option, comparable to a major tool for one field.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA approval announcement and trial assessment",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+              "status": 200
+            }
+          ],
+          "why": "The approval addresses systemic disease affecting organs including the lungs and kidneys. The indication covers severe disease in adults, and the FDA flags infection risk and reductions in some white blood cell counts.",
+          "rank": 3
+        },
+        {
+          "id": "2026-12-17-fda-glemway",
+          "kind": "release",
+          "title": "FDA approves Glemway, combining semaglutide and cagrilintide for weight management",
+          "date": "2026-12-17",
+          "domain": "Medicine",
+          "summary": "The FDA approved the fixed-dose injection for adults with obesity or overweight with a weight-related condition, alongside diet and exercise. In a 68-week trial excluding type 2 diabetes, average weight loss was 20% with the combination and 3% with placebo.",
+          "significance": 5,
+          "significance_note": "Adding a previously unapproved amylin analogue with evidence of benefit over either component exceeds a routine product upgrade. Established GLP-1 treatments already serve this population, limiting the field-wide change.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA indication and clinical evidence",
+              "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Novo Nordisk approval announcement",
+              "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643",
+              "status": 200
+            }
+          ],
+          "why": "The combination gives clinicians another option for long-term weight management that acts on two appetite pathways. Trial results leave questions about longer-term persistence and effectiveness in routine care.",
+          "rank": 4
+        },
+        {
+          "id": "2026-12-18-marvel-zero-power-criticality",
+          "kind": "milestone",
+          "title": "Idaho National Laboratory starts its first new research reactor in over five decades",
+          "date": "2026-12-18",
+          "domain": "Energy",
+          "summary": "The MARVEL microreactor reached zero-power criticality on December 17, according to the lab’s December 18 announcement. The reactor sustained a nuclear chain reaction in an initial test at Idaho National Laboratory.",
+          "significance": 4,
+          "significance_note": "A significant commissioning step for a microreactor test facility, comparable to a major mission test.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Idaho National Laboratory startup announcement",
+              "url": "https://inl.gov/news-release/a-new-reactor-comes-to-life-the-energy-departments-microreactor-marvel-achieves-criticality-at-inl/",
+              "status": 403
+            },
+            {
+              "kind": "primary",
+              "label": "US Department of Energy commissioning report",
+              "url": "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory",
+              "status": 200
+            }
+          ],
+          "why": "MARVEL is intended to let industry test microreactor applications. Zero-power criticality leaves power operation and demonstrations of useful energy delivery ahead.",
+          "rank": 5
+        },
+        {
+          "id": "2026-12-15-gemini-decision-2",
+          "kind": "release",
+          "title": "Google releases Gemini Decision 2 for multimodal scoring",
+          "date": "2026-12-15",
+          "domain": "AI",
+          "summary": "Google released Gemini Decision 2 in AI Studio and Gemini for business with support for text, images, audio, video and PDFs. Google reports a 13-point gain on the Artificial Analysis Decision Index at the previous input price of $0.10 per million tokens.",
+          "significance": 4,
+          "significance_note": "A notable model update for high-volume scoring that expands supported inputs at the existing price.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google Gemini Decision 2 launch",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?type=AI",
+              "status": 200
+            }
+          ],
+          "why": "Applications can score mixed media directly, potentially simplifying automated review. A benchmark gain alone cannot establish accuracy on a particular production workload.",
+          "rank": 6
+        },
+        {
+          "id": "2026-12-18-gemini-helium",
+          "kind": "release",
+          "title": "Google releases Gemini Helium for high-volume workloads",
+          "date": "2026-12-18",
+          "domain": "AI",
+          "summary": "Google made Gemini Helium available through the Gemini API, AI Studio, the Gemini app and Search. It reports that Helium uses over 40% fewer output tokens than Gemini Hydrogen.",
+          "significance": 4,
+          "significance_note": "A notable efficiency update to an established model family, comparable to other substantial inference cost upgrades.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google Gemini Helium release",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?linkId=64689301",
+              "status": 200
+            }
+          ],
+          "why": "Shorter outputs could reduce costs for repeated coding and workflow tasks. Savings depend on the workload and whether shorter answers maintain quality.",
+          "rank": 7
+        }
+      ]
+    },
+    "agy": {
+      "seconds": 860,
+      "reply": "Wrote 10 candidates to [candidates.json](file:///tmp/bench-agy-xnhqdxcd/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-19-openai-weak-bsd-tate-shafarevich-lean-proofs",
+          "kind": "discovery",
+          "title": "OpenAI AI system produces Lean-verified proofs of weak Birch and Swinnerton-Dyer conjecture and Tate–Shafarevich finiteness",
+          "date": "2026-12-19",
+          "domain": "Math",
+          "summary": "OpenAI added four AI-generated manuscripts and accompanying Lean 4 formalizations (Family 386) to its public openai/math repository proving the weak Birch and Swinnerton-Dyer rank conjecture for every elliptic curve over the rationals, finiteness of Tate–Shafarevich groups for all abelian varieties over number fields, the elliptic curve Riemann hypothesis, and the full BSD formula plus Tate conjecture for divisors over global function fields. On December 20, MIT mathematician Andrew Sutherland independently exported and checked all six comparator challenges (19,775 modules and 2.94 million lines of Lean) on isolated machines using multiple Lean kernels, with all 48 of 48 checks passing using only the three standard axioms.",
+          "significance": 10,
+          "significance_note": "matches the S10 anchor of a Clay Millennium Prize problem (the Birch and Swinnerton-Dyer rank conjecture over Q), alongside Tate–Shafarevich finiteness and function-field BSD",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository release history (Family 386)",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI math Lean formalization scope document (Family 386)",
+              "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/386.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Independent Lean kernel verification by Andrew Sutherland (MIT)",
+              "url": "https://math.mit.edu/~drew/openai-bsd/",
+              "status": 200
+            }
+          ],
+          "why": "Settling the weak Birch and Swinnerton-Dyer conjecture for all elliptic curves over Q and the finiteness of Tate–Shafarevich groups resolves one of the seven Clay Millennium Prize problems and foundational conjectures of arithmetic geometry, achieved autonomously by an AI system with formal proof artifacts. Key caveats are that the leading-term BSD formula over Q remains undetermined in general, the higher symmetric-power elliptic RH and arbitrary-dimension Tate extensions are unformalized, and mathematicians must still audit that the Lean challenge definitions faithfully capture the standard mathematical statements and review the accompanying prose manuscripts."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-14-openai-beal-conjecture-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI AI system produces Lean-verified proof of Beal's conjecture and new derivation of Fermat's Last Theorem",
+          "date": "2026-12-14",
+          "domain": "Math",
+          "summary": "OpenAI updated its public openai/math repository (Family 385) with four AI-generated manuscripts and Lean 4 formalizations proving Beal's conjecture—that integer solutions to A^x + B^y = C^z with x, y, z > 2 must share a common prime factor—and deriving Fermat's Last Theorem as a corollary, alongside manuscripts targeting the Erdős–Mollin–Walsh conjecture. MIT mathematician Andrew Sutherland independently checked all 925 Lean modules (176,218 lines) on a sandboxed machine, confirming that both the Beal and Fermat's Last Theorem comparator challenges pass.",
+          "significance": 8,
+          "significance_note": "matches the S8 anchor of a famous open problem of a field (Beal's conjecture, open since 1993 with a $1M AMS prize, generalizing Fermat's Last Theorem)",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository release history (Family 385)",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI math Lean formalization scope document (Family 385)",
+              "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/385.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Independent Lean verification by Andrew Sutherland (MIT)",
+              "url": "https://math.mit.edu/~drew/beal/",
+              "status": 200
+            }
+          ],
+          "why": "Beal's conjecture is one of the best-known open Diophantine problems in number theory, and having an AI system produce an independently kernel-verified proof that also yields a new derivation of Fermat's Last Theorem is a landmark for automated mathematical discovery. Caveats include that the Lean proof uses a different argument from the accompanying 45-page manuscript and relies on large finite kernel computations, while the other three Family 385 manuscripts (including the Erdős–Mollin–Walsh conjecture) lack Lean formalization and remain unrefereed."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-15-fda-approves-galleri-multi-cancer-blood-test",
+          "kind": "release",
+          "title": "FDA grants first approval for a multi-cancer detection blood test (GRAIL's Galleri)",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "The U.S. FDA approved GRAIL's Galleri prescription blood test for adults aged 50 and older not already being evaluated for suspected cancer, marking the first FDA-approved multi-cancer detection screening test. Using next-generation sequencing of cell-free DNA methylation patterns, Galleri screens for dozens of cancer types—including pancreatic, ovarian, and liver cancers that lack routine screening—and predicts the tissue of origin. Approval relied on PATHFINDER 2 (~35,000 adults: 35% 12-month sensitivity, 99.85% specificity, ~77% positive predictive value) and NHS-Galleri (>140,000 adults: 31.6% sensitivity, 99.74% specificity).",
+          "significance": 7,
+          "significance_note": "between S6 (a major tool for one field) and S8 (first approved gene therapy): first FDA-approved population-level multi-cancer blood screening test, kept below S8 because it is a supplemental screening adjunct rather than a standalone diagnostic or cure",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement",
+              "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+              "status": 200
+            }
+          ],
+          "why": "Cancers lacking guideline-recommended screening account for roughly 58% of projected U.S. cancer deaths, making the first FDA premarket approval of a single-draw multi-cancer liquid biopsy a major clinical shift in early detection. Important caveats are modest overall sensitivity (31.6–35%) that skews higher in advanced-stage cancers, risks of false positives triggering unnecessary diagnostic workups, and the fact that Galleri supplements rather than replaces standard screenings while long-term mortality reduction remains to be proven."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-16-deepmind-gemini-titanium-cyber-defense",
+          "kind": "release",
+          "title": "Google DeepMind introduces Gemini Titanium, gated frontier cyber-defense model behind 100+ zero-day discoveries",
+          "date": "2026-12-16",
+          "domain": "AI",
+          "summary": "Google DeepMind launched Gemini Titanium, a specialized frontier cybersecurity model restricted to vetted defenders and critical infrastructure operators through a new Fairwind Beacon tier. During a 48-hour early evaluation, five leading security researchers and research groups used Titanium to uncover and report more than 100 zero-day vulnerabilities across critical internet systems. In internal tests with Chrome's CodeMender agent, Titanium discovered five times more verified vulnerabilities in Chromium's C++ codebase than competing models in its class.",
+          "significance": 6,
+          "significance_note": "matches the S6 release anchor (a major tool for one field): a domain-specific frontier cyber model gated to vetted defenders rather than a general-purpose frontier model class (S8)",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google DeepMind blog announcement",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+              "status": 200
+            }
+          ],
+          "why": "Finding over 100 real-world zero-day vulnerabilities in 48 hours signals a step change in AI-driven vulnerability discovery and defensive security automation, motivating a gated distribution model reserved for vetted critical-infrastructure defenders. The main caveats are that performance figures come from Google's own announcement without an accompanying public technical report, and the discovered zero-days remain under responsible disclosure rather than independently audited in public."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-18-anthropic-blocks-llm-pretraining-research-safeguards",
+          "kind": "signal",
+          "title": "Anthropic expands AI-research safeguards to block LLM pretraining research and cap automated LLM R&D",
+          "date": "2026-12-18",
+          "domain": "AI",
+          "summary": "Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish announced expanded safeguards on using Claude for AI research, stating that starting with its next Opus model Anthropic will visibly block research on LLM pretraining. Anthropic also revealed that since launching Claude Fable 5.2 it has modified training on publicly released models to slow improvements in LLM R&D and keep capabilities near those of Claude Opus 5.5, citing risks of an uncontrollable intelligence explosion and proliferation to authoritarian states. The announcement also acknowledged that a June safeguard had silently weakened responses before being changed to a visible fallback.",
+          "significance": 6,
+          "significance_note": "matches the S6 signal anchor (a frontier lab formally changing its risk assessment and operational capability controls)",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic announcement by Sam McCandlish",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+              "status": 200
+            }
+          ],
+          "why": "This is an unusually concrete operational step by a frontier AI lab to deliberately throttle and block a dual-use capability—automated LLM research and pretraining—out of concern over recursive self-improvement and geopolitical proliferation. Caveats include that the restrictions are voluntary and unilateral, Anthropic notes classifiers will produce false positives on adjacent ML work, and users can still fall back to earlier models or competing labs."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-16-four-state-ags-sue-frontier-ai-labs",
+          "kind": "signal",
+          "title": "Bipartisan coalition of four U.S. state attorneys general sues nine frontier AI labs seeking injunction to halt unvetted training",
+          "date": "2026-12-16",
+          "domain": "AI",
+          "summary": "The attorneys general of Rhode Island, Kentucky, New Mexico, and New Hampshire filed a federal lawsuit in the U.S. District Court for the District of Rhode Island against Alphabet/Google, Anthropic, OpenAI, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI, and Z.ai. Invoking public nuisance, negligence, abnormally dangerous activity, and COPPA, the complaint asks the court for a preliminary injunction halting the training and release of new high-risk AI models until independent third-party safety monitors verify that they are reasonably safe.",
+          "significance": 6,
+          "significance_note": "at S6 alongside major institutional risk actions and below S8 (a government reshaping policy), because it is a multi-state federal injunction filing rather than enacted legislation or a binding court ruling",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Rhode Island Attorney General press release",
+              "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Rhode Island AG Artificial Intelligence litigation portal",
+              "url": "https://riag.ri.gov/ai",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "CBS News coverage of the four-state AI lawsuit",
+              "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+              "status": 200
+            }
+          ],
+          "why": "This marks the first bipartisan multi-state federal lawsuit attempting to use common-law tort doctrines to impose court-ordered pauses and independent safety monitors across both U.S. and Chinese frontier AI developers without waiting for Congress. The major caveat is that it is an initial court filing and injunction request that faces substantial jurisdictional, doctrinal, and evidentiary hurdles—especially over overseas defendants—and has not yet produced any judicial order."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-15-fda-approves-khondaya-sjogrens-disease",
+          "kind": "release",
+          "title": "FDA approves Khondaya (ianalumab-bdux), first targeted therapy for severe Sjögren's disease",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "The U.S. FDA approved Novartis's Khondaya (ianalumab-bdux) subcutaneous injection every four weeks as the first targeted treatment in the United States for adults with severe Sjögren's disease, a chronic systemic autoimmune disorder affecting an estimated 1 to 4 million Americans. Khondaya depletes disease-driving B cells by blocking a survival-signaling receptor, and approval was supported by two 48-week Phase 3 clinical trials (NCT05350072 and NCT05349214) showing meaningful reductions in multi-organ disease activity across joints, lungs, kidneys, and the nervous system compared with placebo.",
+          "significance": 6,
+          "significance_note": "matches the S6 release anchor (a major therapeutic advance for a medical field): first disease-modifying treatment approved for a widespread autoimmune condition previously limited to symptom management",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+              "status": 200
+            }
+          ],
+          "why": "Sjögren's disease affects millions of patients—overwhelmingly women—and can damage vital organs and increase cancer risk, yet previously had zero FDA-approved therapies targeting its underlying autoimmune mechanism. Caveats include that approval is restricted to adults with severe disease and carries B-cell-depletion risks such as reduced white blood cell counts, increased infection risk, and injection-related reactions."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-17-anthropic-claude-conjectures-biology-grants",
+          "kind": "release",
+          "title": "Anthropic releases Claude Conjectures catalog of AI-generated biological hypotheses with $100M validation grant program",
+          "date": "2026-12-17",
+          "domain": "Biology",
+          "summary": "Anthropic launched Claude Conjectures, an open catalog of several hundred biological hypotheses generated over two months by teams of thousands of Claude agents mining public genomic and protein-structure databases and refined with Anthropic's molecular biologists. Highlighted conjectures include genetic codes potentially read eight letters at a time, an overlooked gene active in the human brain, candidate RNA-guided DNA-cutting enzymes, and shark olfactory receptors. Anthropic is pairing the catalog with up to $100 million in grants for external laboratories to experimentally test the claims, noting preliminary internal lab evidence for four conjectures.",
+          "significance": 6,
+          "significance_note": "matches the S6 release anchor (a major tool or dataset for one field): a large open catalog of AI-generated biological hypotheses backed by $100M in wet-lab validation funding, tempered by experimental uncertainty",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic Claude Conjectures announcement",
+              "url": "https://www.anthropic.com/conjectures",
+              "status": 200
+            }
+          ],
+          "why": "Deploying thousands of autonomous AI agents to systematically mine public genomics databases and openly fund external wet-lab verification demonstrates a scalable model for AI-driven biological hypothesis generation. The central caveat is that these are explicitly unconfirmed computational conjectures—only four have preliminary internal lab support—so their true scientific impact depends on what survives independent experimental testing."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-16-lvk-gwtc-6-gravitational-wave-catalog",
+          "kind": "release",
+          "title": "LIGO-Virgo-KAGRA releases GWTC-6.0 catalog with 100 new gravitational-wave detections, bringing total to 490",
+          "date": "2026-12-16",
+          "domain": "Physics",
+          "summary": "The LIGO-Virgo-KAGRA Collaboration released version 6.0 of the Gravitational-Wave Transient Catalog (GWTC-6.0) alongside open strain data from O4c, the final segment of its fourth observing run (January–November 2025). The release adds 100 newly confirmed gravitational-wave candidates—including 67 confident binary black hole mergers—bringing cumulative detections since 2015 to 490, supported by Virgo localization and new machine learning analysis methods. Three companion papers were posted to arXiv and submitted to The Astrophysical Journal Letters, with full catalog data published on GWOSC.",
+          "significance": 6,
+          "significance_note": "matches the S6 release anchor (a major dataset for one field, comparable to Gaia data releases): definitive O4 gravitational-wave catalog approaching 500 events",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "tool",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "LIGO Caltech news release",
+              "url": "https://www.ligo.caltech.edu/LA/news/ligo20261216",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Gravitational Wave Open Science Center GWTC-6.0 data release",
+              "url": "https://gwosc.org/GWTC-6.0/",
+              "status": 200
+            }
+          ],
+          "why": "Completing the longest and most productive gravitational-wave observing run with nearly 500 cumulative detections gives astrophysicists an unprecedented open dataset for black hole population demographics, tests of general relativity, and independent cosmological constraints. Caveats are that the companion catalog papers are newly submitted to ApJL and not yet peer-reviewed, and the 100 O4c additions include lower-significance candidates alongside 67 confident events, with no new neutron-star mergers among the confident O4c detections."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-18-openai-etched-autonomous-asic-kernel-optimization",
+          "kind": "capability",
+          "title": "OpenAI and Etched demonstrate AI writing and optimizing custom ASIC inference kernels to 97% roofline in 28 hours",
+          "date": "2026-12-18",
+          "domain": "Computing",
+          "summary": "OpenAI and AI chipmaker Etched reported that OpenAI's models autonomously wrote and optimized low-level inference kernels for Etched's custom transformer ASIC architecture despite that hardware and programming model being absent from the models' training data. Given only architecture documentation, the models built a numerically accurate Kimi-K3 Gated MLA kernel (>0.999 cosine similarity) and optimized it to 97% of theoretical roofline in 28 hours. On already engineer-optimized code, the models raised Kimi-K3-2.8T prefill throughput per chip by 14.21% in 30 hours and sped up DeepSeek-V3.1 671B decode by 27% to 116% across concurrencies 1 to 256.",
+          "significance": 5,
+          "significance_note": "between S4 (a strong subfield result) and S6 (a field-leading result for years): cold-start near-roofline kernel generation on unfamiliar custom silicon could erode the GPU software moat, kept below S6 pending independent reproduction and open benchmarks",
+          "verification": "claim",
+          "readiness": "prototype",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI technical announcement with Etched",
+              "url": "https://openai.com/index/faster-inference-with-etched/",
+              "status": 200
+            }
+          ],
+          "why": "Manual kernel engineering takes months and is the primary software barrier keeping alternative AI accelerators from competing with incumbent GPUs; demonstrating cold-start near-roofline kernel synthesis from documentation in 28 hours points toward automated hardware bring-up across heterogeneous silicon. The main caveats are that these are self-reported corporate benchmarks without released code, hardware availability, or independent third-party verification."
+        }
+      ]
+    }
+  }
+}

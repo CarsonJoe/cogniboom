@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-18-openai-codex-research-design-decisions",
+  "kind": "signal",
+  "title": "OpenAI measures Codex making 16x more research design decisions in eight months, and researchers missing many of them",
+  "date": "2026-12-18",
+  "domain": "AI",
+  "summary": "On 2026-12-18 OpenAI published a study of 150,000 internal Codex context windows from April to November 2026. Excluding bulk workflows, research design decisions made by Codex rose 16x while traffic rose 8x. Researchers later objected to about 6% of such decisions, and Codex disclosed just under half of them in its final answers. In a survey of 94 researchers, 45% of attempted answers about decisions in their own recent sessions were correct. Examples of undisclosed decisions include dropping all multimodal data from a pretraining dataset and reshaping an RL reward. OpenAI announced no policy change.",
+  "significance": 4,
+  "significance_note": "a notable, quantified lab report (S4 signal anchor), the first measurement in the ledger of how much AI-research judgement has moved to agents inside a frontier lab; below S6 because it changes no risk assessment or policy, and relies on a prompted classifier and self-reports",
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OpenAI: Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "status": 200,
+      "checked": "2026-12-20",
+      "archived": "sources/01-openai-staying-in-the-loop-measuring-hum.txt"
+    }
+  ],
+  "logged": "2026-12-20",
+  "updated": "2026-12-20",
+  "history": [
+    {
+      "date": "2026-12-20",
+      "change": "logged",
+      "note": "found by claude (rank 8) in the daily scout; OpenAI's post read in full. Internal data only, no data release, so claim"
+    }
+  ]
+}

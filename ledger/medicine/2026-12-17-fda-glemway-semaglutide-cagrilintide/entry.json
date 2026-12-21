@@ -11,7 +11,9 @@
   "readiness": "available",
   "ai_role": "unknown",
   "found_by": [
-    "agy"
+    "agy",
+    "claude",
+    "codex"
   ],
   "sources": [
     {
@@ -29,15 +31,36 @@
       "status": 200,
       "checked": "2026-12-18",
       "archived": "sources/02-novo-nordisk-fda-approves-glemway.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "Novo Nordisk (global): FDA approves Novo's Glemway (CagriSema)",
+      "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+      "status": 200,
+      "checked": "2026-12-20",
+      "archived": "sources/03-novo-nordisk-global-fda-approves-novo-s-.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Healio: FDA approves Glemway, a combination of two peptides for treatment of obesity",
+      "url": "https://www.healio.com/news/endocrinology/20261218/fda-approves-glemway-a-combination-of-two-peptides-for-treatment-of-obesity",
+      "status": 200,
+      "checked": "2026-12-20",
+      "archived": "sources/04-healio-fda-approves-glemway-a-combinatio.txt"
     }
   ],
   "logged": "2026-12-18",
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "history": [
     {
       "date": "2026-12-18",
       "change": "logged",
       "note": "found by agy in the daily scout; FDA notice and Novo Nordisk release checked"
+    },
+    {
+      "date": "2026-12-20",
+      "change": "context",
+      "note": "daily scout: found by claude (rank 5) and codex (rank 4). Added Novo's global release and Healio (both loaded for claude). Per claude's reading, Novo cites REDEFINE 1 at 22.7% vs 2.3% mean weight loss (the estimand is not stated; it differs from the FDA's figure), 23.1% losing at least 30%, and a US launch in early January 2027; the FDA's 20% vs 3% figure stays the headline. Significance unchanged"
     }
   ]
 }
