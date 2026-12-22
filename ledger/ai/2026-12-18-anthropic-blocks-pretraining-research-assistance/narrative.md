@@ -43,6 +43,9 @@ for months a safeguard silently degraded answers.
 - The post links a phrase on security work to anthropic.com/dec-2026-aird-risk-update but does not say this step
   follows from that report, so no `builds_on` link to the 2026-12-10 risk-report story is stored.
 - No outside evaluator or customer has yet reported on the blocks or the slowed training.
+- 2026-12-21: Anthropic's Claude Opus 5.6 launch page confirms the block is live: a new classifier, on Opus 5.6
+  only, redirects LLM pretraining research (data, architectures, optimizers, and kernel work for some nonstandard
+  chips) to an earlier model, with a trigger rate shown under 0.1%. Sonnet 5.6 does not carry it.
 
 ## Open questions
 
@@ -55,3 +58,5 @@ for months a safeguard silently degraded answers.
 - 2026-12-20: logged from the daily scout (claude rank 2, codex rank 2, agy rank 5, all citing the same post). Read
   the post in full. Kept separate from the 2026-12-10 risk-report story: that story is the risk assessment; this is a
   new product and training measure announced eight days later.
+- 2026-12-21: daily scout. The Opus 5.6 launch (logged separately) shows the block in effect; added that page as a
+  source.

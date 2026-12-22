@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-16-remap-cap-oseltamivir-critically-ill-influenza",
+  "kind": "discovery",
+  "title": "REMAP-CAP: oseltamivir does not improve survival in critically ill influenza patients, and may harm",
+  "date": "2026-12-16",
+  "domain": "Medicine",
+  "summary": "A Lancet paper from the REMAP-CAP adaptive platform trial, published 2026-12-16, randomised 442 critically ill patients with confirmed influenza at 139 hospitals in 18 countries (2020–2026) to 5 or 10 days of oseltamivir or no antiviral. 90-day mortality was 20% (32/162) and 19% (30/155) on oseltamivir versus 14% (17/124) without it, about 5 extra deaths per 100 treated (range from almost no difference to nearly 10). The University of Manchester calls it the first randomised trial against no treatment in this group; the authors say it does not apply to milder or early-treated influenza.",
+  "significance": 4,
+  "significance_note": "prior evidence for oseltamivir in critical illness was mostly observational; a first randomised test against no antiviral that challenges standard ICU practice is a strong result leading its subfield (S4). Not S5: small, open-label, with a wide uncertainty range and baseline imbalances",
+  "verification": "reviewed",
+  "readiness": "adopted-field",
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "University of Manchester: Antiviral oseltamivir does not improve survival in critically ill patients with influenza (REMAP-CAP, The Lancet)",
+      "url": "https://www.manchester.ac.uk/about/news/antiviral-oseltamivir-does-not-improve-survival-in-critically-ill-patients-with-influenza-compared-with-no-treatment-trial-finds/",
+      "status": 200,
+      "checked": "2026-12-21",
+      "archived": "sources/01-university-of-manchester-antiviral-oselt.txt"
+    }
+  ],
+  "logged": "2026-12-21",
+  "updated": "2026-12-21",
+  "history": [
+    {
+      "date": "2026-12-21",
+      "change": "logged",
+      "note": "found by claude (rank 5) in the daily scout; University of Manchester release read; the Lancet article returned 403 and is not cited"
+    }
+  ]
+}

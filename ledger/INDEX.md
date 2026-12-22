@@ -3,6 +3,9 @@
 One line per story: path | date | kind | significance | verification | readiness | title.
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
+- ledger/ai/2026-12-21-anthropic-claude-opus-sonnet-5-6 | 2026-12-21 | release | S5 | claim | available | Anthropic releases Claude Opus 5.6 and Sonnet 5.6, and says Opus 5.6 meets its CB-2 biology threshold without safeguards
+- ledger/ai/2026-12-21-openai-gpt-ada-voyager-preview | 2026-12-21 | release | S5 | claim | prototype | OpenAI opens GPT-Ada to invited partners through Voyager, reporting it designs a 64-bit RISC-V core that beats a reference core
+- ledger/ai/2026-12-21-us-congress-export-controls-modernization-act | 2026-12-21 | signal | S5 | corroborated | - | US Congress passes the Export Controls Modernization Act, writing AI-chip, cloud-access and chip-tool controls into law
 - ledger/math/2026-12-20-openai-bsd-rank-conjecture-sha-finiteness | 2026-12-20 | discovery | S9 | replicated | research | OpenAI model claims Lean-checked proofs of the Birch and Swinnerton-Dyer rank conjecture over Q and finiteness of Tate–Shafarevich groups
 - ledger/ai/2026-12-18-anthropic-blocks-pretraining-research-assistance | 2026-12-18 | signal | S5 | claim | - | Anthropic will block Claude from LLM pretraining research and says it has trained released models to gain more slowly at AI R&D
 - ledger/ai/2026-12-18-google-gemini-helium | 2026-12-18 | release | S4 | claim | available | Google releases Gemini Helium, an efficient model for high-volume work and subagents, succeeding Gemini Hydrogen
@@ -18,6 +21,7 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/ai/2026-12-16-google-gemini-titanium-cyber-defense | 2026-12-16 | release | S4 | claim | available | Google releases Gemini Titanium, a frontier cybersecurity model, only to vetted partners
 - ledger/energy/2026-12-16-radiant-kaleidos-dome-criticality | 2026-12-16 | milestone | S4 | corroborated | - | Radiant's Kaleidos microreactor reaches criticality, the first reactor in DOE's DOME test bed
 - ledger/medicine/2026-12-16-car-dc1-dendritic-cells-solid-tumors | 2026-12-16 | capability | S4 | reviewed | research | CAR-engineered type 1 dendritic cells trigger broad T-cell attacks that clear solid tumors in mice
+- ledger/medicine/2026-12-16-remap-cap-oseltamivir-critically-ill-influenza | 2026-12-16 | discovery | S4 | reviewed | adopted-field | REMAP-CAP: oseltamivir does not improve survival in critically ill influenza patients, and may harm
 - ledger/neuroscience/2026-12-16-biccn-whole-mouse-brain-circuit-atlas | 2026-12-16 | release | S5 | reviewed | available | BRAIN Initiative consortium releases a whole-mouse-brain circuit atlas with about 25,000 single-neuron reconstructions
 - ledger/physics/2026-12-16-la-sc-h-superconductivity-near-270k | 2026-12-16 | discovery | S5 | replicated | research | Max Planck team reports superconductivity onset near 270 K in La–Sc–H at about 250 GPa
 - ledger/ai/2026-12-15-anthropic-scaling-agents-internal-workforce | 2026-12-15 | adoption | S5 | documented | adopted-niche | Anthropic reports ~43,000 internal Claude agents running at once and Claude leading 26% of its AI R&D

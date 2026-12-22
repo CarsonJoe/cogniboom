@@ -1,0 +1,782 @@
+{
+  "protocol": {
+    "scale": 10,
+    "revision": "3e9c31972de8c3d96468bba896329805a474baf3",
+    "started_utc": "2026-12-22T06:21:10.893877+00:00"
+  },
+  "start": "2026-12-14",
+  "end": "2026-12-21",
+  "engines": {
+    "claude": {
+      "seconds": 423,
+      "reply": " from Google and its partners.\n\nCoverage was thinnest outside AI and medicine. The Nature issue page redirected to a sign-in page and Science's contents page returned 403. I left out stories dated before 14 December, including OpenAI's 12 December abc and extended Riemann claims and the 12 December ASH base-editing results. I also left out smaller in-window items: the Mistral 5 previews, a new US shrew species, a cooling fabric and the Toba magma estimate.\n\nWrote 7 candidates to candidates.json.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-19-openai-bsd-rank-conjecture-proof",
+          "kind": "discovery",
+          "title": "OpenAI posts AI-generated proof of the rank part of the Birch and Swinnerton-Dyer conjecture",
+          "date": "2026-12-19",
+          "domain": "Math",
+          "summary": "On 19 December 2026 OpenAI posted four manuscripts to its openai/math GitHub repository claiming that an AI model proved, for every elliptic curve over Q, that the rank equals the order of vanishing of its L-function at s=1. The README says this leaves the leading coefficient undetermined in general, so the full BSD formula over Q is still open. The same batch also claims finiteness of Tate–Shafarevich groups and related results. LTCC Online reports that Andrew Sutherland (MIT) ran 48 Lean checks, all of which passed, and that no independent human review has been published yet.",
+          "significance": 9,
+          "significance_note": "the rank half of a Millennium Prize problem (anchor S10). It sits one step below because the leading-coefficient formula is not settled in general.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI openai/math: On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q (Dec 19, 2026)",
+              "url": "https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "openai/math history.md (family 386 entry, Dec 19)",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "LTCC Online: OpenAI BSD Conjecture Claim: What Is Proved and What Is Not",
+              "url": "https://ltcconline.net/openai-bsd-conjecture-claim/",
+              "status": 200
+            }
+          ],
+          "why": "If correct, this is the biggest piece of a Millennium Prize problem to fall, and it was produced by AI. Caveats: the leading-coefficient part stays open, and the Lean checks (reported secondhand) confirm the formal statements, not the papers. RH for symmetric powers is claimed but not formalized, and no human referee has weighed in yet."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-14-openai-beal-conjecture-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI AI-generated proof of Beal's conjecture passes independent Lean checks",
+          "date": "2026-12-14",
+          "domain": "Math",
+          "summary": "On 14 December 2026 OpenAI posted four manuscripts in its openai/math repository claiming a proof of Beal's conjecture, which also gives a new proof of Fermat's Last Theorem. Andrew Sutherland (MIT) ran the Lean formalization through sandboxed builds, axiom audits and several independent kernel checkers. His page, last updated 15 December, says every check passed. The formalized challenge statement matches Google DeepMind's formal-conjectures library.",
+          "significance": 8,
+          "significance_note": "a famous open problem of number theory, generalizing Fermat's Last Theorem (anchor S8: the smooth 4D Poincaré conjecture, a famous open problem of a field)",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI openai/math: Beal's conjecture and primes of order three (Dec 14, 2026)",
+              "url": "https://github.com/openai/math/tree/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Andrew Sutherland (MIT): Lean verification of the Beal proof",
+              "url": "https://math.mit.edu/~drew/beal/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Techno-Science: Another million-dollar puzzle solved by AI?",
+              "url": "https://www.techno-science.net/en/news/beal-conjecture-ai-proof-million-29958",
+              "status": 200
+            }
+          ],
+          "why": "A decades-old conjecture with a $1M AMS-administered prize was proved by AI and machine-checked by an independent mathematician within a day. Caveats: Sutherland's page notes that the Lean proof differs from the paper proof, and the checks don't establish that the papers' prose is correct. The prize requires peer review and a two-year wait."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-17-anthropic-claude-conjectures-biology",
+          "kind": "capability",
+          "title": "Anthropic releases Claude Conjectures: hundreds of biology hypotheses from thousands of Claude agents, with $100M to test them",
+          "date": "2026-12-17",
+          "domain": "Biology",
+          "summary": "Anthropic says teams of thousands of Claude agents mined public genome and protein-structure data and produced tens of thousands of candidate discoveries. Several hundred of these were curated with human scientists into an open catalog. Anthropic reports preliminary lab evidence for four, including a new family of RNA-guided DNA-cutting enzymes it calls FRIDGE, in a bioRxiv preprint. It is offering up to $100M in grants, at $120k cash plus $100k in credits per conjecture, for outside labs to test them.",
+          "significance": 6,
+          "significance_note": "comparable to a top Nature/Science result that could shape a field for years (anchor S6). Only four of several hundred conjectures have preliminary support, which keeps it well below a field-defining tool.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic: Claude Conjectures",
+              "url": "https://www.anthropic.com/conjectures",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "OfficeChai: Anthropic releases hundreds of biology conjectures found by thousands of Claude agents",
+              "url": "https://officechai.com/ai/anthropic-releases-hundreds-of-biology-conjectures-found-by-thousands-of-claude-agents-puts-up-to-100-million-on-the-table-to-test-them/",
+              "status": 200
+            }
+          ],
+          "why": "This is AI-driven hypothesis generation across the tree of life, at scale and in the open, with real money for experimental follow-up. Caveats: most conjectures are untested and some may be known or false. An earlier Anthropic enzyme claim drew criticism. The bioRxiv preprint linked from Anthropic's page returned HTTP 429 when checked, so it was not read or cited."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-17-fda-approves-glemway-cagrisema",
+          "kind": "release",
+          "title": "FDA approves Novo Nordisk's Glemway (CagriSema), the first GLP-1 plus amylin combination for obesity",
+          "date": "2026-12-17",
+          "domain": "Medicine",
+          "summary": "On 17 December 2026 the FDA approved Glemway, a once-weekly injection of semaglutide 2.4 mg plus the amylin analogue cagrilintide 2.4 mg, for chronic weight management. In REDEFINE 1 (3,417 adults, 68 weeks) patients lost 22.7% of body weight on average, and 23.1% lost at least 30%. Novo plans a US launch in early January 2027.",
+          "significance": 6,
+          "significance_note": "a new drug class combination in the largest drug market. It exceeds a notable product update (S4) but falls short of a new-modality first like the first approved gene therapy (S8).",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Novo Nordisk: FDA approves Novo's Glemway (CagriSema)",
+              "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "STAT: FDA approves next-generation weight loss treatment from Novo Nordisk",
+              "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway",
+              "status": 200
+            }
+          ],
+          "why": "This is the first approved obesity drug that adds amylin agonism to GLP-1, opening a new mechanism to a market of tens of millions of patients. Caveat: a head-to-head trial missed showing non-inferiority to tirzepatide (Zepbound), so its edge over existing options is unclear."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-16-remap-cap-oseltamivir-critically-ill-influenza",
+          "kind": "discovery",
+          "title": "REMAP-CAP: oseltamivir does not improve survival in critically ill influenza patients",
+          "date": "2026-12-16",
+          "domain": "Medicine",
+          "summary": "A Lancet paper from the REMAP-CAP adaptive platform trial randomised 442 critically ill influenza patients at 139 hospitals in 18 countries to 5 or 10 days of oseltamivir or to no antiviral. 90-day mortality was about 20% with 5 days and 19% with 10 days, versus 14% without the drug. The adjusted estimate is about 5 extra deaths per 100 treated, ranging from almost no difference to nearly 10 per 100. The authors say this does not change the drug's benefit in milder influenza.",
+          "significance": 4,
+          "significance_note": "a strong randomized result likely to change one area of critical-care practice (anchor S4: a strong result leading its subfield)",
+          "verification": "reviewed",
+          "readiness": "adopted-field",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "University of Manchester press release on the REMAP-CAP Lancet paper (16 Dec 2026)",
+              "url": "https://www.manchester.ac.uk/about/news/antiviral-oseltamivir-does-not-improve-survival-in-critically-ill-patients-with-influenza-compared-with-no-treatment-trial-finds/",
+              "status": 200
+            }
+          ],
+          "why": "Oseltamivir is standard care for severe influenza in ICUs worldwide. This is the first large randomized test against no antiviral in that group, and it found no benefit and possible harm. Caveats: the trial was open-label and small for its 6-year span, with a wide confidence interval and possible residual imbalance. The Lancet paper (linked from the Manchester release) was not opened directly, so it is not cited here."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-16-google-gemini-titanium-cyber-model",
+          "kind": "release",
+          "title": "Google releases Gemini Titanium, a frontier cyber-defense model, to vetted organizations",
+          "date": "2026-12-16",
+          "domain": "AI",
+          "summary": "Google released Gemini Titanium, a model trained for vulnerability discovery, exploitation, pentesting, patching, reverse engineering, security operations and AI red teaming. Access is limited to approved critical-infrastructure operators, allied governments and authorized security firms. Google reports that Chrome's security team found 140 previously unknown Chromium vulnerabilities with it, and that five researchers with 48 hours of access reported more than 100 zero-days. It scores 92.2% pass@1 on SEC-bench Pro.",
+          "significance": 4,
+          "significance_note": "a notable model update (anchor S4). Gated access and vendor-only results keep it below a major field tool (S6).",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google blog: Gemini Titanium for frontier cyber defense",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+              "status": 200
+            }
+          ],
+          "why": "Frontier labs are now shipping dedicated offensive-capable cyber models under tiered access, a shift in both capability and governance. Caveat: every number is reported by Google or its partners, with no independent evaluation."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-18-google-gemini-helium",
+          "kind": "release",
+          "title": "Google releases Gemini Helium, matching its prior top model at lower cost",
+          "date": "2026-12-18",
+          "domain": "AI",
+          "summary": "Google DeepMind released Gemini Helium, adapted from Gemini 4 Hydrogen, across the Gemini API, AI Studio and the Gemini app at $1.50/$7.50 per million tokens with 1M context. It scores 55 on the Artificial Analysis Intelligence Index v5.1 at xhigh, up from Hydrogen's 50, and 64.7% on HLE-Diamond. The model card says DeepMind could not rule out its biological and cybersecurity critical capability levels after targeted testing.",
+          "significance": 4,
+          "significance_note": "a notable model update (anchor S4), not a new frontier model class",
+          "verification": "corroborated",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google blog: Introducing Gemini Helium",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Google DeepMind Gemini Helium model card",
+              "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+              "status": 200
+            }
+          ],
+          "why": "It brings near-frontier capability to a much lower price point. The model card's note that DeepMind could not rule out the bio and cyber CCLs is a notable safety signal. Caveat: most benchmarks are Google's own, though Artificial Analysis lists the same index score."
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 166,
+      "reply": "Wrote 10 ranked candidates to candidates.json.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-21-gpt-ada-risc-v",
+          "kind": "capability",
+          "title": "GPT-Ada designs a 64-bit CPU core that boots Linux in simulation",
+          "date": "2026-12-21",
+          "domain": "Computing",
+          "summary": "OpenAI gave GPT-Ada a written specification and let it choose the microarchitecture and write the RTL. At maximum reasoning effort, 90% of designs passed its checks for correctness, area and performance. Passing designs averaged five times the reference core’s estimated throughput.",
+          "significance": 6,
+          "significance_note": "Moving from simple 32-bit designs to competitive 64-bit out-of-order cores under an area constraint is a field-leading automated design result.",
+          "verification": "claim",
+          "readiness": "prototype",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI Voyager launch and chip design evaluation",
+              "url": "https://openai.com/index/voyager/",
+              "status": 200
+            }
+          ],
+          "why": "The model made architectural decisions that affect performance across workloads. OpenAI combined simulated instruction counts with estimated clock speeds, so fabricated chips could perform differently."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-15-khondaya-severe-sjogrens",
+          "kind": "release",
+          "title": "FDA approves the first targeted treatment for severe Sjögren’s disease",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "The FDA approved Khondaya (ianalumab) for adults with severe Sjögren’s disease. In two trials, patients with severe disease showed greater reductions in disease activity across organ systems than those on placebo at 48 weeks.",
+          "significance": 6,
+          "significance_note": "A first targeted therapy for a systemic autoimmune disease gives specialists a major new treatment option, comparable to a major tool for one field.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA approval and trial findings",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Novartis approval announcement",
+              "url": "https://www.novartis.com/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease",
+              "status": 403
+            }
+          ],
+          "why": "The approval gives clinicians a way to target disease affecting organs such as the lungs and kidneys. The indication covers severe disease in adults, and treatment increases infection risk."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-21-openai-voyager-gpt-ada",
+          "kind": "release",
+          "title": "OpenAI opens partner access to GPT-Ada through Voyager",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "OpenAI introduced Voyager for companies and research organizations working with its teams on emerging models. GPT-Ada is the first model offered through the program, with partners reporting early use in chip design.",
+          "significance": 5,
+          "significance_note": "Access to a new research model for engineering partners exceeds a routine model update, but selective access limits its reach compared with a field-wide tool.",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI Voyager launch and chip design evaluation",
+              "url": "https://openai.com/index/voyager/",
+              "status": 200
+            }
+          ],
+          "why": "Partners can test the model on proprietary engineering problems and help develop specialized capabilities. OpenAI selected the examples and has yet to establish how broadly the gains transfer."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-18-fda-clinical-investigation-proposal",
+          "kind": "signal",
+          "title": "FDA proposes revising oversight of US drug trials",
+          "date": "2026-12-18",
+          "domain": "Medicine",
+          "summary": "The FDA proposed changes to sponsor and investigator responsibilities in clinical trials of drugs and biologics. The draft addresses digital technologies, data reliability and reporting obligations from early through late development.",
+          "significance": 6,
+          "significance_note": "A formal proposal spanning the drug trial system is comparable in scope to a major institutional reassessment of risk.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA TrialBlazer announcement",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Proposed rule FDA-2026-N-14105",
+              "url": "https://public-inspection.federalregister.gov/2026-25972.pdf#page=1",
+              "status": 200
+            }
+          ],
+          "why": "Clearer oversight rules could make it easier to use new data sources across trials. The proposal remains open to revision and projected savings are unproven."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-16-radiant-kaleidos-criticality",
+          "kind": "milestone",
+          "title": "Radiant’s Kaleidos microreactor reaches first criticality",
+          "date": "2026-12-16",
+          "domain": "Energy",
+          "summary": "Radiant sustained a nuclear chain reaction at Idaho National Laboratory’s DOME facility. The test used the full commercial core and fuel load intended for its transportable reactor.",
+          "significance": 4,
+          "significance_note": "First criticality with commercial hardware is a significant test campaign step comparable to a mission systems test.",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Radiant test announcement",
+              "url": "https://www.radiantnuclear.com/news/radiant-starts-full-power-test-with-criticality",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "DOE confirmation at DOME",
+              "url": "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving",
+              "status": 200
+            }
+          ],
+          "why": "This starts nuclear testing of the design intended for customers. Extended operation at full power and commercial deliveries remain ahead."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-18-marvel-zero-power-criticality",
+          "kind": "milestone",
+          "title": "Idaho’s MARVEL research microreactor reaches zero-power criticality",
+          "date": "2026-12-18",
+          "domain": "Energy",
+          "summary": "Idaho National Laboratory and DOE announced on December 18 that MARVEL had reached zero-power criticality on December 17. The reactor is intended as a test facility for microreactor applications.",
+          "significance": 4,
+          "significance_note": "Starting the chain reaction in a dedicated research reactor is a significant commissioning step comparable to a major mission test.",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Idaho National Laboratory announcement",
+              "url": "https://inl.gov/news-release/a-new-reactor-comes-to-life-the-energy-departments-microreactor-marvel-achieves-criticality-at-inl/",
+              "status": 403
+            },
+            {
+              "kind": "primary",
+              "label": "DOE milestone report",
+              "url": "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory",
+              "status": 200
+            }
+          ],
+          "why": "A shared reactor could let industry and researchers test applications on operating hardware. Zero-power criticality leaves performance under load to later tests."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-18-fda-xylazine-urine-tests",
+          "kind": "release",
+          "title": "FDA authorizes the first human xylazine screening tests",
+          "date": "2026-12-18",
+          "domain": "Medicine",
+          "summary": "The FDA authorized the ARK laboratory assay and the Instanosis rapid urine test for detecting xylazine exposure. The rapid test gives a visual result in five minutes and is authorized for point-of-care and over-the-counter use.",
+          "significance": 4,
+          "significance_note": "First authorized screening across clinical and home settings is a notable diagnostic release for a specific exposure.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA announcement covering both tests",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "FDA Instanosis decision record",
+              "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN260008",
+              "status": 200
+            }
+          ],
+          "why": "The rapid test extends screening beyond laboratories when exposure to an unexpected sedative is suspected. A urine screen alone cannot establish what caused an overdose."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-21-claude-opus-sonnet-5-6",
+          "kind": "release",
+          "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "Anthropic released both models at their predecessors’ prices. It reports better visual and spatial reasoning for Opus and more reliable high-volume work for Sonnet.",
+          "significance": 4,
+          "significance_note": "A notable update to two existing model lines fits the S4 model release anchor.",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic launch and evaluation",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+              "status": 200
+            }
+          ],
+          "why": "Better spatial reasoning could help developers interpret charts and build visualizations. The improvements are vendor assessments and may vary across workloads."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-17-embeddinggemma-biomedicine",
+          "kind": "release",
+          "title": "Google releases a shared search model for medical images, text and single cells",
+          "date": "2026-12-17",
+          "domain": "Computing",
+          "summary": "Google released EmbeddingGemma for Biomedicine, an open model that represents medical images, clinical text and single-cell gene expression in a common vector space. Developers can run it locally for search and classification.",
+          "significance": 4,
+          "significance_note": "Adding three biomedical data types to an existing compact model family is a notable specialized tool update.",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google Health model release",
+              "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/?authuser=7",
+              "status": 200
+            }
+          ],
+          "why": "Local processing lets teams search sensitive data without sending it to an external service. Retrieval performance alone cannot establish clinical usefulness."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-14-sr1-brayton-conversion",
+          "kind": "milestone",
+          "title": "NASA names Sierra Lobo to supply SR-1 Freedom’s power conversion system",
+          "date": "2026-12-14",
+          "domain": "Space",
+          "summary": "NASA announced contract actions for the nuclear power module of its planned Mars mission. Sierra Lobo will supply a closed Brayton cycle system to turn heat from Idaho National Laboratory’s reactor into electricity for propulsion and onboard systems.",
+          "significance": 3,
+          "significance_note": "Securing a central propulsion subsystem supplier exceeds routine administration but falls short of an integrated mission test.",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NASA Glenn contract announcement",
+              "url": "https://www.nasa.gov/centers-and-facilities/glenn/sr-1-freedom-advances-with-progress-on-nuclear-power-module/",
+              "status": 200
+            }
+          ],
+          "why": "The agreement assigns responsibility for the link between the reactor and electric propulsion system. Hardware integration and flight demonstration remain ahead."
+        }
+      ]
+    },
+    "agy": {
+      "seconds": 954,
+      "reply": "Wrote 10 candidates to [candidates.json](file:///tmp/bench-agy-ikpuhbgf/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-19-openai-bsd-rank-conjecture-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI releases machine-checked Lean proof of the Birch and Swinnerton-Dyer rank conjecture",
+          "date": "2026-12-19",
+          "domain": "Math",
+          "summary": "OpenAI published four manuscripts and Lean 4 formalizations generated by an unnamed internal model claiming proofs of the Birch and Swinnerton-Dyer rank conjecture for all elliptic curves over the rationals, finiteness of Tate-Shafarevich groups for all abelian varieties over number fields, the Riemann hypothesis for elliptic curves over Q and their symmetric powers, and the Tate conjecture for divisors in positive characteristic. On December 20, 2026, MIT mathematician Andrew Sutherland independently verified all six extracted Lean challenges across 48 isolated kernel checks using Lean v4.34.1 and Mathlib with only standard axioms.",
+          "significance": 10,
+          "significance_note": "resolves the Millennium Prize rank formulation of the Birch and Swinnerton-Dyer conjecture alongside Tate-Shafarevich finiteness, matching the S10 anchor for a Millennium Prize problem",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI Math repository — BSD preprint family",
+              "url": "https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI Math Lean formalization scope (Family 386)",
+              "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/386.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "MIT independent Lean verification report (Andrew Sutherland)",
+              "url": "https://math.mit.edu/~drew/openai-bsd/",
+              "status": 200
+            }
+          ],
+          "why": "If the formal statements match the intended mathematical definitions without subtle flaws, this settles one of the seven Clay Millennium Prize Problems plus finiteness of Tate-Shafarevich groups and full BSD over global function fields. The main caveats are that machine-checking confirms kernel validity of the formalized statements rather than human mathematical understanding or peer review, the exact leading-coefficient BSD formula over Q remains open in general, and the higher symmetric-power Riemann hypothesis paper is not formalized in Lean."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-14-openai-beal-conjecture-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI releases machine-checked Lean proof of Beal's conjecture and companion number-theory manuscripts",
+          "date": "2026-12-14",
+          "domain": "Math",
+          "summary": "OpenAI added four manuscripts and a 176,218-line, 925-module Lean 4 formalization produced by an unnamed internal model claiming a proof of Beal's conjecture, a corollary proof of Fermat's Last Theorem, and a resolution of the Erdos-Mollin-Walsh conjecture on three consecutive powerful integers. On December 15, 2026, MIT mathematician Andrew Sutherland independently ran sandboxed Lean kernel and export checks on the Beal and Fermat's Last Theorem challenges and confirmed all checks passed.",
+          "significance": 8,
+          "significance_note": "a famous open problem of a field: Beal's conjecture is a $1 million Diophantine problem open since 1993 that generalizes Fermat's Last Theorem",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI Math repository — Beal's conjecture preprint",
+              "url": "https://github.com/openai/math/tree/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI Math Lean formalization scope (Family 385)",
+              "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/385.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "MIT independent Lean verification status (Andrew Sutherland)",
+              "url": "https://math.mit.edu/~drew/beal/",
+              "status": 200
+            }
+          ],
+          "why": "Beal's conjecture is a flagship unsolved Diophantine equation generalizing Fermat's Last Theorem, and its automated formalization demonstrates AI-generated proofs scaling to nearly 180,000 lines of kernel-checked Lean. Key caveats are that OpenAI notes the Lean proof uses a different mathematical argument than the 45-page prose preprint, the three companion papers including Erdos-Mollin-Walsh lack Lean formalizations, and human peer review and formal mathematical community acceptance remain pending."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-21-us-congress-passes-export-controls-modernization-act",
+          "kind": "signal",
+          "title": "U.S. Congress unanimously passes Export Controls Modernization Act of 2026 tightening AI chip and cloud controls",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "Following unanimous Senate passage on December 20, the U.S. House voted 331-0 on December 21, 2026 to pass the Export Controls Modernization Act of 2026 (S. 6088) and send it to the President. The package codifies restrictions keeping advanced AI chips such as Nvidia's Blackwell and H200-class processors out of China, requires anti-smuggling security measures on exported chips, tightens remote cloud access controls, pressures allies to match chipmaking tool controls within 150 days, authorizes sanctions for AI model theft, and doubles civil export penalties.",
+          "significance": 8,
+          "significance_note": "a government reshaping policy because of a capability, matching the S8 signal anchor as the broadest statutory AI compute and semiconductor export-control overhaul in U.S. history",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "House Foreign Affairs Committee press release on S. 6088 passage",
+              "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "The Guardian explainer on the U.S. export controls bill",
+              "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+              "status": 200
+            }
+          ],
+          "why": "Unanimous bipartisan passage in both chambers moves AI hardware, remote cloud compute, and semiconductor-equipment controls from executive rules into durable statute with hardware anti-smuggling mandates and secondary pressure on allied toolmakers. The main caveat is that the bill still requires presidential signature to become law, and enforcement of chip-tracking, remote-access, and allied-alignment provisions faces technical and diplomatic hurdles."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-21-openai-voyager-gpt-ada-preview",
+          "kind": "release",
+          "title": "OpenAI launches Voyager enterprise preview with GPT-Ada, its first model rated Critical in cybersecurity and High in AI self-improvement",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "On December 21, 2026, OpenAI introduced OpenAI Voyager, an invitation-only program giving vetted enterprises and research partners access to unreleased frontier capabilities, starting with GPT-Ada. OpenAI reported GPT-Ada designed a high-performance 64-bit out-of-order RISC-V CPU core from scratch and outperformed generational hardware gains on software optimization, while its Preparedness Framework assessment rated GPT-Ada at the Critical threshold for cybersecurity and High thresholds for biological/chemical capabilities and AI self-improvement.",
+          "significance": 8,
+          "significance_note": "a new frontier AI model class (S8 release anchor), paired with OpenAI's first Preparedness Critical cybersecurity determination and High AI self-improvement rating",
+          "verification": "documented",
+          "readiness": "prototype",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Introducing OpenAI Voyager (OpenAI)",
+              "url": "https://openai.com/index/voyager/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+              "url": "https://deploymentsafety.openai.com/gpt-ada",
+              "status": 200
+            }
+          ],
+          "why": "GPT-Ada marks a sharp capability and governance threshold: OpenAI's own safety card places it at Critical cybersecurity risk and High AI self-improvement risk while shifting distribution to gated enterprise partnerships rather than broad public release. The main caveats are that performance claims in chip design and software engineering come from OpenAI and select launch partners, and invite-only access limits independent public benchmarking."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-21-anthropic-claude-opus-5-6-and-sonnet-5-6",
+          "kind": "release",
+          "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, with Opus 5.6 crossing the CB-2 novel chemical and biological weapons threshold",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21, 2026 at unchanged pricing, reporting major gains in agentic coding, science, and spatial reasoning (Opus 5.6 reached 57.6% on FrontierCode 2.0 Main versus 47.3% for Opus 5.5, 73.0% on Terminal-Bench 4.1, and 79.3% on Terminal-Bench-Science 0.1). In the accompanying system card, Anthropic determined that Opus 5.6 crosses its Responsible Scaling Policy CB-2 threshold for novel chemical and biological weapons production, prompting a delayed rollout and strict redirect safeguards covering biology, cybersecurity, cryptography, and LLM pretraining research.",
+          "significance": 7,
+          "significance_note": "exceeds S6 (major tool/model release) because Opus 5.6 combines large frontier coding/science jumps with crossing the CB-2 novel weapons threshold and blocking LLM pretraining research, but sits below S8 as a 5.6 generation update rather than a new model class",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic announcement — Claude Opus 5.6 and Claude Sonnet 5.6",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card (PDF)",
+              "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+              "status": 200
+            }
+          ],
+          "why": "Releasing a generally available model assessed at CB-2—where Anthropic judges that unsafeguarded outputs could substitute for scarce expertise in novel chemical or biological weapons—sets a consequential precedent for frontier bio-risk mitigations and model-redirect safeguards. Caveats include that benchmark scores and CB-2 residual-risk assessments are self-reported at launch and Anthropic acknowledges high uncertainty alongside false positives from conservative filters."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-17-fda-approves-glemway-cagrisema-obesity",
+          "kind": "release",
+          "title": "FDA approves Novo Nordisk's Glemway (CagriSema), the first dual GLP-1 and amylin analog therapy for obesity",
+          "date": "2026-12-17",
+          "domain": "Medicine",
+          "summary": "On December 17, 2026, the U.S. FDA approved Novo Nordisk's once-weekly injection Glemway (semaglutide and cagrilintide, known as CagriSema) for weight reduction and long-term weight maintenance in adults with obesity or overweight with a weight-related comorbidity. Backed by the REDEFINE clinical program—where REDEFINE 1 showed 22.7% mean weight loss at 68 weeks and 23.1% of patients losing at least 30% of body weight—Glemway is the first approved obesity drug combining a GLP-1 receptor agonist with an amylin analog and the first with physical-function improvement in its label.",
+          "significance": 6,
+          "significance_note": "a major approved therapeutic class combination for a condition affecting tens of millions, matching the S6 release anchor",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA Novel Drug Therapy Approvals for 2026",
+              "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Novo Nordisk FDA approval announcement for Glemway (CagriSema)",
+              "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+              "status": 200
+            }
+          ],
+          "why": "Adding an amylin pathway to semaglutide opens a new dual-mechanism class of obesity therapeutics with near-surgical weight-loss efficacy and cardiovascular risk reduction included on label. The main caveats are that commercial U.S. rollout begins in early January 2027, real-world tolerability and adherence outside trials remain to be measured, and pricing and insurance coverage will determine patient access."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-14-fda-approves-khondaya-ianalumab-sjogrens-disease",
+          "kind": "release",
+          "title": "FDA approves Khondaya (ianalumab-bdux), the first targeted disease-modifying therapy for severe Sjögren's disease",
+          "date": "2026-12-14",
+          "domain": "Medicine",
+          "summary": "The U.S. FDA approved Khondaya (ianalumab-bdux) on December 14, 2026 (announced December 15) as the first U.S.-approved medicine targeting the underlying immune cause of severe Sjögren's disease, a chronic systemic autoimmune disorder affecting an estimated 1 to 4 million Americans. Administered subcutaneously every four weeks to deplete B cells and block BAFF-R signaling, Khondaya demonstrated meaningful 48-week reductions in multi-organ disease activity across two randomized clinical trials (NCT05350072 and NCT05349214).",
+          "significance": 6,
+          "significance_note": "first-ever FDA-approved targeted therapy for one of the most prevalent systemic autoimmune diseases, matching the S6 release anchor for a major medical advance",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement — Khondaya approval for severe Sjögren's disease",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "FDA Novel Drug Therapy Approvals for 2026",
+              "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+              "status": 200
+            }
+          ],
+          "why": "Patients with Sjögren's disease previously had no FDA-approved therapies targeting its underlying autoimmune mechanism, leaving systemic organ damage managed largely with off-label drugs and symptom relief. Key caveats are that approval is restricted to adults with severe disease, long-term real-world safety of chronic B-cell depletion requires post-marketing monitoring, and cost and access will shape uptake."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-16-biccn-cshl-mouse-whole-brain-circuit-architecture",
+          "kind": "discovery",
+          "title": "BICCN and Cold Spring Harbor Laboratory unveil 3D whole-brain neuronal wiring map of the adult mouse across 26 Nature papers",
+          "date": "2026-12-16",
+          "domain": "Neuroscience",
+          "summary": "On December 16, 2026, researchers led by Cold Spring Harbor Laboratory, the Allen Institute, and global collaborators in the NIH BRAIN Initiative Cell Census Network published a 26-paper Nature portfolio package led by 'The neuronal circuit architecture of mouse brains' (DOI 10.1038/s41586-026-11381-y). Combining whole-brain tracer projections with 3D reconstructions of around 25,000 individual neurons—including dendrites and axons—the openly released atlas delivers the most comprehensive whole-brain connectivity blueprint assembled for an adult vertebrate.",
+          "significance": 6,
+          "significance_note": "a flagship Nature discovery and open reference atlas expected to guide neuroscience for years, matching the S6 discovery/dataset anchor",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Cold Spring Harbor Laboratory announcement",
+              "url": "https://www.cshl.edu/scientists-unveil-comprehensive-brain-circuit-architecture/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Allen Institute announcement on the 26-paper BICCN mouse wiring package",
+              "url": "https://alleninstitute.org/news/the-largest-most-detailed-3d-wiring-diagram-of-the-mouse-brain-to-date-reconstructs-around-25-000-neurons",
+              "status": 200
+            }
+          ],
+          "why": "Linking regional projection maps with tens of thousands of single-neuron morphologies across an entire adult mammalian brain provides an open structural reference for studying neurological and psychiatric circuit disorders. The main caveats are that ~25,000 reconstructed neurons represent a tiny fraction of the roughly 70 million neurons in a mouse brain and map mesoscale anatomy rather than synaptic-level connectomics or live neural activity."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-17-anthropic-claude-conjectures-biology-grants",
+          "kind": "release",
+          "title": "Anthropic launches Claude Conjectures open biology hypothesis catalog with up to $100M in wet-lab verification grants",
+          "date": "2026-12-17",
+          "domain": "Biology",
+          "summary": "On December 17, 2026, Anthropic launched Claude Conjectures, an open catalog of several hundred curated biological hypotheses distilled from tens of thousands of candidate patterns found by teams of Claude agents and Anthropic biologists analyzing public genomics data over two months. Spanning potential eight-letter genetic codes, an overlooked gene active in the human brain, natural gene editors, and autoimmune RNA splicing, the release is backed by up to $100 million in external grants ($120,000 initial cash plus $100,000 in Claude credits per accepted project) for academic labs to test the leads experimentally.",
+          "significance": 6,
+          "significance_note": "a major open research resource and funded experimental pipeline for biology, matching the S6 release anchor for a field-level tool or dataset",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic — Claude Conjectures",
+              "url": "https://www.anthropic.com/conjectures",
+              "status": 200
+            }
+          ],
+          "why": "Pairing large-scale autonomous AI hypothesis mining across public genomic archives with $100 million in open wet-lab grants creates a landmark real-world test of whether frontier agents can generate genuine biological discoveries at scale. The crucial caveat is that Anthropic explicitly classifies the entries as unconfirmed computational conjectures—none are yet validated by wet-lab experiments, and the false-positive rate remains unknown."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-16-doe-fervo-energy-4-3b-enhanced-geothermal-loan",
+          "kind": "milestone",
+          "title": "U.S. DOE announces $4.3 billion conditional loan commitment to Fervo Energy for 1 GW enhanced geothermal project",
+          "date": "2026-12-16",
+          "domain": "Energy",
+          "summary": "On December 16, 2026, the U.S. Department of Energy's Office of Energy Dominance Financing announced its first enhanced geothermal conditional loan commitment—up to $4.3 billion in principal—to support 1 gigawatt of new round-the-clock generating capacity at Fervo Energy's Project Cape Expansion in Utah. Upon completion, Project Cape would become the world's largest enhanced geothermal power plant, with hyperscalers covering the full cost of contracted power generated by the expansion.",
+          "significance": 6,
+          "significance_note": "a flagship clean-energy infrastructure financing milestone scaling enhanced geothermal to 1 GW baseload power, matching the S6 milestone anchor",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "U.S. Department of Energy announcement — $4.3B Fervo Energy loan commitment",
+              "url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
+              "status": 200
+            }
+          ],
+          "why": "Backing enhanced geothermal at gigawatt scale marks a turning point for firm, carbon-free baseload electricity powered by oil-and-gas drilling techniques and hyperscaler power demand. The main caveat is that this is a conditional commitment rather than closed financing—Fervo must still satisfy technical, legal, environmental, and financial conditions before funds are disbursed and 1 GW capacity is built."
+        }
+      ]
+    }
+  }
+}

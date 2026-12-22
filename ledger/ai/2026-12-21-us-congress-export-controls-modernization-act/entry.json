@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-21-us-congress-export-controls-modernization-act",
+  "kind": "signal",
+  "title": "US Congress passes the Export Controls Modernization Act, writing AI-chip, cloud-access and chip-tool controls into law",
+  "date": "2026-12-21",
+  "domain": "AI",
+  "summary": "The US Senate passed S.6088, the Export Controls Modernization Act of 2026, by unanimous consent on 2026-12-20, and the House passed it 331-0 on 2026-12-21. It codifies keeping advanced AI chips such as Nvidia's Blackwell out of China with congressional review of licenses, restricts remote cloud access to such chips, requires anti-smuggling security measures (Newsweek: including location verification), gives allies 150 days to match US chipmaking-tool controls, authorizes sanctions over theft of US AI models and doubles civil penalty multiples. It awaits the President's signature.",
+  "significance": 5,
+  "significance_note": "closest reference: the White House's NSPM-19 AI cyber directive (S6, 2026-12-11). Durable statute passed unanimously, so above a notable statement (S4); kept below S6 because much of it codifies existing executive chip and cloud restrictions and it is not yet signed; well short of a government reshaping policy because of a capability (S8)",
+  "verification": "corroborated",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "House Foreign Affairs Committee: Chairman Mast applauds House passage of the Export Controls Modernization Act of 2026",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+      "status": 200,
+      "checked": "2026-12-21",
+      "archived": "sources/01-house-foreign-affairs-committee-chairman.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Newsweek: Senate passes AI chip export controls package, House vote next",
+      "url": "https://newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
+      "status": 200,
+      "checked": "2026-12-21",
+      "archived": "sources/02-newsweek-senate-passes-ai-chip-export-co.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Fox Business: Senate passes bipartisan AI chip export controls targeting China",
+      "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house.amp",
+      "status": 200,
+      "checked": "2026-12-21",
+      "archived": "sources/03-fox-business-senate-passes-bipartisan-ai.txt"
+    }
+  ],
+  "logged": "2026-12-21",
+  "updated": "2026-12-21",
+  "history": [
+    {
+      "date": "2026-12-21",
+      "change": "logged",
+      "note": "found by agy (rank 3) in the daily scout; House committee release (331-0) plus Newsweek and Fox Business on the 2026-12-20 Senate vote. agy's Guardian explainer could not be fetched and is not cited"
+    }
+  ]
+}

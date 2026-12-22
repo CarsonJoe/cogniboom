@@ -1121,5 +1121,67 @@
   ],
   "lag_days": 2,
   "legacy": false
+ },
+ "2026-12-21-anthropic-claude-opus-sonnet-5-6": {
+  "date": "2026-12-21",
+  "logged": "2026-12-21",
+  "domain": "AI",
+  "kind": "release",
+  "significance": 5,
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex",
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": false
+ },
+ "2026-12-21-openai-gpt-ada-voyager-preview": {
+  "date": "2026-12-21",
+  "logged": "2026-12-21",
+  "domain": "AI",
+  "kind": "release",
+  "significance": 5,
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex",
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": false
+ },
+ "2026-12-21-us-congress-export-controls-modernization-act": {
+  "date": "2026-12-21",
+  "logged": "2026-12-21",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 5,
+  "verification": "corroborated",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": false
+ },
+ "2026-12-16-remap-cap-oseltamivir-critically-ill-influenza": {
+  "date": "2026-12-16",
+  "logged": "2026-12-21",
+  "domain": "Medicine",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "adopted-field",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 5,
+  "legacy": false
  }
 }

@@ -4,7 +4,7 @@
   "title": "Anthropic will block Claude from LLM pretraining research and says it has trained released models to gain more slowly at AI R&D",
   "date": "2026-12-18",
   "domain": "AI",
-  "summary": "On 2026-12-18 Anthropic's Responsible Scaling Officer Sam McCandlish announced that from its next Opus model, Claude will block work on LLM pretraining data, tokenizers, architectures, optimizers and scaling at all model sizes, falling back to an earlier model in its apps. He says that since Claude Fable 5.2, training of released models has been changed to limit their gains in pretraining methods, architectures and kernels, keeping them from advancing substantially beyond Claude Opus 5.5 there. Internal research models are exempt. The post also admits a June safeguard silently weakened answers before being made a visible fallback, and backs laws with 60–90 day waiting periods.",
+  "summary": "On 2026-12-18 Anthropic's Responsible Scaling Officer Sam McCandlish announced that from its next Opus model, Claude will block work on LLM pretraining data, tokenizers, architectures, optimizers and scaling at all model sizes, falling back to an earlier model in its apps. He says that since Claude Fable 5.2, training of released models has been changed to limit their gains in pretraining methods, architectures and kernels, keeping them from advancing substantially beyond Claude Opus 5.5 there. Internal research models are exempt. The block took effect with Claude Opus 5.6 on 2026-12-21. The post also admits a June safeguard silently weakened answers before being made a visible fallback, and backs laws with 60–90 day waiting periods.",
   "significance": 5,
   "significance_note": "prior comparable step: Anthropic's 2026-12-08 block on cryptanalysis research (S5). This goes further by deliberately slowing released models' AI R&D gains as well as blocking a research area for all customers, so clearly above a notable statement (S4); below a lab formally changing its risk assessment (S6), which Anthropic did on 2026-12-10, because this is the voluntary product measure that follows",
   "verification": "claim",
@@ -23,15 +23,28 @@
       "status": 200,
       "checked": "2026-12-20",
       "archived": "sources/01-anthropic-expanding-our-safeguards-on-ai.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "Anthropic: Claude Opus 5.6 and Claude Sonnet 5.6 (pretraining-research classifier in effect)",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "status": 200,
+      "checked": "2026-12-21",
+      "archived": "sources/02-anthropic-claude-opus-5-6-and-claude-son.txt"
     }
   ],
   "logged": "2026-12-20",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "history": [
     {
       "date": "2026-12-20",
       "change": "logged",
       "note": "found by claude (rank 2), codex (rank 2) and agy (rank 5) in the daily scout; Anthropic's post read in full. Its training and blocking claims are Anthropic's own, so claim"
+    },
+    {
+      "date": "2026-12-21",
+      "change": "facts",
+      "note": "the block took effect with Claude Opus 5.6 (released 2026-12-21): Anthropic's launch page describes a classifier on Opus 5.6 only that redirects LLM pretraining research (data, architectures, optimizers, some nonstandard-chip kernels) to an earlier model, trigger rate under 0.1%"
     }
   ]
 }

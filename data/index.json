@@ -1,5 +1,139 @@
 [
  {
+  "id": "2026-12-21-anthropic-claude-opus-sonnet-5-6",
+  "kind": "release",
+  "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, and says Opus 5.6 meets its CB-2 biology threshold without safeguards",
+  "date": "2026-12-21",
+  "domain": "AI",
+  "summary": "On 2026-12-21 Anthropic released Claude Opus 5.6 and Sonnet 5.6 at their predecessors' prices. Anthropic reports Opus 5.6 at 57.6% on FrontierCode 2.0 Main (Opus 5.5: 47.3%), 65 on the Artificial Analysis Intelligence Index v5.1 (55) and 63.0% on AutomationBench 1.5 (27.0%). Anthropic determined that without safeguards Opus 5.6 meets its CB-2 threshold for chemical and biological weapons, delayed its public deployment until safeguards improved, and routes flagged biology, cryptography and LLM-pretraining requests to earlier models.",
+  "significance": 5,
+  "significance_note": "prior best: Claude Opus 5.5; comparable to a point update of a frontier line such as GPT-6.3 Astra (S4), but the gains are large (AutomationBench 27% to 63%, AA index 55 to 65) and it is the first Anthropic model determined to meet CB-2. Below S6: a point release, and the risk determination is part of a launch rather than a standalone policy change",
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex",
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Anthropic: Claude Opus 5.6 and Claude Sonnet 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "status": 200,
+    "checked": "2026-12-21",
+    "archived": "sources/01-anthropic-claude-opus-5-6-and-claude-son.txt"
+   }
+  ],
+  "logged": "2026-12-21",
+  "updated": "2026-12-21",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "logged",
+    "note": "found by codex (rank 8) and agy (rank 5) in the daily scout; Anthropic launch page read (system card PDF too large to fetch); all figures Anthropic-reported"
+   }
+  ],
+  "path": "ledger/ai/2026-12-21-anthropic-claude-opus-sonnet-5-6"
+ },
+ {
+  "id": "2026-12-21-openai-gpt-ada-voyager-preview",
+  "kind": "release",
+  "title": "OpenAI opens GPT-Ada to invited partners through Voyager, reporting it designs a 64-bit RISC-V core that beats a reference core",
+  "date": "2026-12-21",
+  "domain": "AI",
+  "summary": "On 2026-12-21 OpenAI launched Voyager, an invitation-only preview for companies and research organizations, with GPT-Ada as its first model (its system card is an addendum to GPT-6.3 Astra's). OpenAI reports that, given a written spec, GPT-Ada chose the microarchitecture and wrote the RTL for a 64-bit RISC-V (RV64GC) core: at maximum effort 90% of its designs met all criteria and passing designs averaged an estimated 5.0x a reference out-of-order core's throughput (GPT-6.3 Astra 2.1x), and one boots Linux in simulation. OpenAI rates it Critical for cybersecurity and High for bio/chem and AI self-improvement, the same tiers as GPT-6.3 Astra.",
+  "significance": 5,
+  "significance_note": "prior best: GPT-6.3 Astra (S4, 2026-12-11), which reached 2.1x on the same CPU-design evaluation; GPT-Ada's 5.0x, 90% pass rate on a harder 64-bit out-of-order task and more than double Fable 5.2 on SemiAnalysis GDPx clearly exceed a point update (S4). Below a major field tool or new model class (S6/S8): invitation-only, all results vendor-reported, throughput estimated in simulation not silicon",
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex",
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI: Introducing OpenAI Voyager (GPT-Ada, chip design evaluation)",
+    "url": "https://openai.com/index/voyager/",
+    "status": 200,
+    "checked": "2026-12-21",
+    "archived": "sources/01-openai-introducing-openai-voyager-gpt-ad.txt"
+   },
+   {
+    "kind": "data",
+    "label": "OpenAI Deployment Safety: Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+    "url": "https://deploymentsafety.openai.com/gpt-ada",
+    "status": 200,
+    "checked": "2026-12-21",
+    "archived": "sources/02-openai-deployment-safety-addendum-to-gpt.txt"
+   }
+  ],
+  "logged": "2026-12-21",
+  "updated": "2026-12-21",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "logged",
+    "note": "found by codex (ranks 1 and 3, chip-design capability and the Voyager release, merged as one launch) and agy (rank 4) in the daily scout; Voyager page read in full, system card partly read; all figures OpenAI-reported"
+   }
+  ],
+  "path": "ledger/ai/2026-12-21-openai-gpt-ada-voyager-preview"
+ },
+ {
+  "id": "2026-12-21-us-congress-export-controls-modernization-act",
+  "kind": "signal",
+  "title": "US Congress passes the Export Controls Modernization Act, writing AI-chip, cloud-access and chip-tool controls into law",
+  "date": "2026-12-21",
+  "domain": "AI",
+  "summary": "The US Senate passed S.6088, the Export Controls Modernization Act of 2026, by unanimous consent on 2026-12-20, and the House passed it 331-0 on 2026-12-21. It codifies keeping advanced AI chips such as Nvidia's Blackwell out of China with congressional review of licenses, restricts remote cloud access to such chips, requires anti-smuggling security measures (Newsweek: including location verification), gives allies 150 days to match US chipmaking-tool controls, authorizes sanctions over theft of US AI models and doubles civil penalty multiples. It awaits the President's signature.",
+  "significance": 5,
+  "significance_note": "closest reference: the White House's NSPM-19 AI cyber directive (S6, 2026-12-11). Durable statute passed unanimously, so above a notable statement (S4); kept below S6 because much of it codifies existing executive chip and cloud restrictions and it is not yet signed; well short of a government reshaping policy because of a capability (S8)",
+  "verification": "corroborated",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "House Foreign Affairs Committee: Chairman Mast applauds House passage of the Export Controls Modernization Act of 2026",
+    "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+    "status": 200,
+    "checked": "2026-12-21",
+    "archived": "sources/01-house-foreign-affairs-committee-chairman.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Newsweek: Senate passes AI chip export controls package, House vote next",
+    "url": "https://newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
+    "status": 200,
+    "checked": "2026-12-21",
+    "archived": "sources/02-newsweek-senate-passes-ai-chip-export-co.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Fox Business: Senate passes bipartisan AI chip export controls targeting China",
+    "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house.amp",
+    "status": 200,
+    "checked": "2026-12-21",
+    "archived": "sources/03-fox-business-senate-passes-bipartisan-ai.txt"
+   }
+  ],
+  "logged": "2026-12-21",
+  "updated": "2026-12-21",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "logged",
+    "note": "found by agy (rank 3) in the daily scout; House committee release (331-0) plus Newsweek and Fox Business on the 2026-12-20 Senate vote. agy's Guardian explainer could not be fetched and is not cited"
+   }
+  ],
+  "path": "ledger/ai/2026-12-21-us-congress-export-controls-modernization-act"
+ },
+ {
   "id": "2026-12-20-openai-bsd-rank-conjecture-sha-finiteness",
   "kind": "discovery",
   "title": "OpenAI model claims Lean-checked proofs of the Birch and Swinnerton-Dyer rank conjecture over Q and finiteness of Tate–Shafarevich groups",
@@ -79,7 +213,7 @@
   "title": "Anthropic will block Claude from LLM pretraining research and says it has trained released models to gain more slowly at AI R&D",
   "date": "2026-12-18",
   "domain": "AI",
-  "summary": "On 2026-12-18 Anthropic's Responsible Scaling Officer Sam McCandlish announced that from its next Opus model, Claude will block work on LLM pretraining data, tokenizers, architectures, optimizers and scaling at all model sizes, falling back to an earlier model in its apps. He says that since Claude Fable 5.2, training of released models has been changed to limit their gains in pretraining methods, architectures and kernels, keeping them from advancing substantially beyond Claude Opus 5.5 there. Internal research models are exempt. The post also admits a June safeguard silently weakened answers before being made a visible fallback, and backs laws with 60–90 day waiting periods.",
+  "summary": "On 2026-12-18 Anthropic's Responsible Scaling Officer Sam McCandlish announced that from its next Opus model, Claude will block work on LLM pretraining data, tokenizers, architectures, optimizers and scaling at all model sizes, falling back to an earlier model in its apps. He says that since Claude Fable 5.2, training of released models has been changed to limit their gains in pretraining methods, architectures and kernels, keeping them from advancing substantially beyond Claude Opus 5.5 there. Internal research models are exempt. The block took effect with Claude Opus 5.6 on 2026-12-21. The post also admits a June safeguard silently weakened answers before being made a visible fallback, and backs laws with 60–90 day waiting periods.",
   "significance": 5,
   "significance_note": "prior comparable step: Anthropic's 2026-12-08 block on cryptanalysis research (S5). This goes further by deliberately slowing released models' AI R&D gains as well as blocking a research area for all customers, so clearly above a notable statement (S4); below a lab formally changing its risk assessment (S6), which Anthropic did on 2026-12-10, because this is the voluntary product measure that follows",
   "verification": "claim",
@@ -98,15 +232,28 @@
     "status": 200,
     "checked": "2026-12-20",
     "archived": "sources/01-anthropic-expanding-our-safeguards-on-ai.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "Anthropic: Claude Opus 5.6 and Claude Sonnet 5.6 (pretraining-research classifier in effect)",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "status": 200,
+    "checked": "2026-12-21",
+    "archived": "sources/02-anthropic-claude-opus-5-6-and-claude-son.txt"
    }
   ],
   "logged": "2026-12-20",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "history": [
    {
     "date": "2026-12-20",
     "change": "logged",
     "note": "found by claude (rank 2), codex (rank 2) and agy (rank 5) in the daily scout; Anthropic's post read in full. Its training and blocking claims are Anthropic's own, so claim"
+   },
+   {
+    "date": "2026-12-21",
+    "change": "facts",
+    "note": "the block took effect with Claude Opus 5.6 (released 2026-12-21): Anthropic's launch page describes a classifier on Opus 5.6 only that redirects LLM pretraining research (data, architectures, optimizers, some nonstandard-chip kernels) to an earlier model, trigger rate under 0.1%"
    }
   ],
   "path": "ledger/ai/2026-12-18-anthropic-blocks-pretraining-research-assistance"
@@ -707,6 +854,42 @@
    }
   ],
   "path": "ledger/medicine/2026-12-16-car-dc1-dendritic-cells-solid-tumors"
+ },
+ {
+  "id": "2026-12-16-remap-cap-oseltamivir-critically-ill-influenza",
+  "kind": "discovery",
+  "title": "REMAP-CAP: oseltamivir does not improve survival in critically ill influenza patients, and may harm",
+  "date": "2026-12-16",
+  "domain": "Medicine",
+  "summary": "A Lancet paper from the REMAP-CAP adaptive platform trial, published 2026-12-16, randomised 442 critically ill patients with confirmed influenza at 139 hospitals in 18 countries (2020–2026) to 5 or 10 days of oseltamivir or no antiviral. 90-day mortality was 20% (32/162) and 19% (30/155) on oseltamivir versus 14% (17/124) without it, about 5 extra deaths per 100 treated (range from almost no difference to nearly 10). The University of Manchester calls it the first randomised trial against no treatment in this group; the authors say it does not apply to milder or early-treated influenza.",
+  "significance": 4,
+  "significance_note": "prior evidence for oseltamivir in critical illness was mostly observational; a first randomised test against no antiviral that challenges standard ICU practice is a strong result leading its subfield (S4). Not S5: small, open-label, with a wide uncertainty range and baseline imbalances",
+  "verification": "reviewed",
+  "readiness": "adopted-field",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "University of Manchester: Antiviral oseltamivir does not improve survival in critically ill patients with influenza (REMAP-CAP, The Lancet)",
+    "url": "https://www.manchester.ac.uk/about/news/antiviral-oseltamivir-does-not-improve-survival-in-critically-ill-patients-with-influenza-compared-with-no-treatment-trial-finds/",
+    "status": 200,
+    "checked": "2026-12-21",
+    "archived": "sources/01-university-of-manchester-antiviral-oselt.txt"
+   }
+  ],
+  "logged": "2026-12-21",
+  "updated": "2026-12-21",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "change": "logged",
+    "note": "found by claude (rank 5) in the daily scout; University of Manchester release read; the Lancet article returned 403 and is not cited"
+   }
+  ],
+  "path": "ledger/medicine/2026-12-16-remap-cap-oseltamivir-critically-ill-influenza"
  },
  {
   "id": "2026-12-16-biccn-whole-mouse-brain-circuit-atlas",

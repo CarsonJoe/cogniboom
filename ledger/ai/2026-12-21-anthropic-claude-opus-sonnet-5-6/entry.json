@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-21-anthropic-claude-opus-sonnet-5-6",
+  "kind": "release",
+  "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, and says Opus 5.6 meets its CB-2 biology threshold without safeguards",
+  "date": "2026-12-21",
+  "domain": "AI",
+  "summary": "On 2026-12-21 Anthropic released Claude Opus 5.6 and Sonnet 5.6 at their predecessors' prices. Anthropic reports Opus 5.6 at 57.6% on FrontierCode 2.0 Main (Opus 5.5: 47.3%), 65 on the Artificial Analysis Intelligence Index v5.1 (55) and 63.0% on AutomationBench 1.5 (27.0%). Anthropic determined that without safeguards Opus 5.6 meets its CB-2 threshold for chemical and biological weapons, delayed its public deployment until safeguards improved, and routes flagged biology, cryptography and LLM-pretraining requests to earlier models.",
+  "significance": 5,
+  "significance_note": "prior best: Claude Opus 5.5; comparable to a point update of a frontier line such as GPT-6.3 Astra (S4), but the gains are large (AutomationBench 27% to 63%, AA index 55 to 65) and it is the first Anthropic model determined to meet CB-2. Below S6: a point release, and the risk determination is part of a launch rather than a standalone policy change",
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+    "codex",
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Anthropic: Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "status": 200,
+      "checked": "2026-12-21",
+      "archived": "sources/01-anthropic-claude-opus-5-6-and-claude-son.txt"
+    }
+  ],
+  "logged": "2026-12-21",
+  "updated": "2026-12-21",
+  "history": [
+    {
+      "date": "2026-12-21",
+      "change": "logged",
+      "note": "found by codex (rank 8) and agy (rank 5) in the daily scout; Anthropic launch page read (system card PDF too large to fetch); all figures Anthropic-reported"
+    }
+  ]
+}

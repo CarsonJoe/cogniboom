@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-21-openai-gpt-ada-voyager-preview",
+  "kind": "release",
+  "title": "OpenAI opens GPT-Ada to invited partners through Voyager, reporting it designs a 64-bit RISC-V core that beats a reference core",
+  "date": "2026-12-21",
+  "domain": "AI",
+  "summary": "On 2026-12-21 OpenAI launched Voyager, an invitation-only preview for companies and research organizations, with GPT-Ada as its first model (its system card is an addendum to GPT-6.3 Astra's). OpenAI reports that, given a written spec, GPT-Ada chose the microarchitecture and wrote the RTL for a 64-bit RISC-V (RV64GC) core: at maximum effort 90% of its designs met all criteria and passing designs averaged an estimated 5.0x a reference out-of-order core's throughput (GPT-6.3 Astra 2.1x), and one boots Linux in simulation. OpenAI rates it Critical for cybersecurity and High for bio/chem and AI self-improvement, the same tiers as GPT-6.3 Astra.",
+  "significance": 5,
+  "significance_note": "prior best: GPT-6.3 Astra (S4, 2026-12-11), which reached 2.1x on the same CPU-design evaluation; GPT-Ada's 5.0x, 90% pass rate on a harder 64-bit out-of-order task and more than double Fable 5.2 on SemiAnalysis GDPx clearly exceed a point update (S4). Below a major field tool or new model class (S6/S8): invitation-only, all results vendor-reported, throughput estimated in simulation not silicon",
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+    "codex",
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OpenAI: Introducing OpenAI Voyager (GPT-Ada, chip design evaluation)",
+      "url": "https://openai.com/index/voyager/",
+      "status": 200,
+      "checked": "2026-12-21",
+      "archived": "sources/01-openai-introducing-openai-voyager-gpt-ad.txt"
+    },
+    {
+      "kind": "data",
+      "label": "OpenAI Deployment Safety: Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+      "url": "https://deploymentsafety.openai.com/gpt-ada",
+      "status": 200,
+      "checked": "2026-12-21",
+      "archived": "sources/02-openai-deployment-safety-addendum-to-gpt.txt"
+    }
+  ],
+  "logged": "2026-12-21",
+  "updated": "2026-12-21",
+  "history": [
+    {
+      "date": "2026-12-21",
+      "change": "logged",
+      "note": "found by codex (ranks 1 and 3, chip-design capability and the Voyager release, merged as one launch) and agy (rank 4) in the daily scout; Voyager page read in full, system card partly read; all figures OpenAI-reported"
+    }
+  ]
+}
