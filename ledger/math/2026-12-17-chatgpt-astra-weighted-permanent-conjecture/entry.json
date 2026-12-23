@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-17-chatgpt-astra-weighted-permanent-conjecture",
+  "kind": "discovery",
+  "title": "Wu and Yang prove Saxton's permanent conjecture and Yu's weighted version in characteristic zero, implying Kahn–Tarsi; the proof was obtained by ChatGPT 6.2 Astra",
+  "date": "2026-12-17",
+  "domain": "Math",
+  "summary": "A 13-page arXiv preprint (2612.29378, posted 2026-12-17) by Hehui Wu and Ningyuan Yang proves that an r×n matrix over a field of characteristic zero, in which every k rows together have nonzero entries in at least 2k−1 columns, has an r×r submatrix with nonzero permanent, and extends it to a weighted version conjectured by Yu. This proves a conjecture of Saxton and implies the Kahn–Tarsi permanent conjecture in characteristic zero. The abstract states that the proof was obtained by ChatGPT 6.2 Astra. Positive characteristic stays open, and there is no formal check or peer review yet.",
+  "significance": 4,
+  "significance_note": "prior best: the Kahn–Tarsi and Saxton conjectures were open in characteristic zero; settling them is a strong result leading its subfield of algebraic combinatorics (S4), comparable to the Gemini-assisted proof of Yu's q-stability conjecture (S4). Not S5: a short specialist result, with positive characteristic unresolved",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "label": "Wu and Yang, Proof of the Weighted Permanent Conjecture (arXiv:2612.29378)",
+      "url": "https://arxiv.org/abs/2612.29378",
+      "status": 200,
+      "checked": "2026-12-22",
+      "archived": "sources/01-wu-and-yang-proof-of-the-weighted-perman.txt"
+    }
+  ],
+  "logged": "2026-12-22",
+  "updated": "2026-12-22",
+  "history": [
+    {
+      "date": "2026-12-22",
+      "change": "logged",
+      "note": "found by agy (rank 8) in the daily scout; arXiv abstract page read (v1 2026-12-17 18:48 UTC)"
+    }
+  ]
+}

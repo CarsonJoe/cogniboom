@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-22-waymo-2026-15-cities-925k-weekly-rides",
+  "kind": "adoption",
+  "title": "Waymo grows commercial driverless service from 5 to 15 US cities in 2026, with over 925,000 rides a week and 420 million autonomous miles",
+  "date": "2026-12-22",
+  "domain": "Robotics",
+  "summary": "In its 2026 year in review (2026-12-22), Waymo says it grew its commercial driverless service from five major US cities to 15 during the year, adding cities including Dallas, Denver, Houston, Las Vegas, Miami, Nashville, Orlando, San Antonio, San Diego and Tampa, and serves six major airports. It reports a fleet of over 7,000 vehicles, more than 925,000 rides and 7 million autonomous miles in the last week, and over 420 million fully autonomous miles in total, more than half of them driven in 2026. All figures are Waymo's own.",
+  "significance": 4,
+  "significance_note": "prior best: Waymo's commercial service in five US cities at the start of 2026; tripling to 15 cities and nearing a million weekly rides is documented uptake of driverless transport (S4 adoption anchor). Below a standard adopted across an industry (S6): one operator, US only, company-reported",
+  "verification": "claim",
+  "readiness": "adopted-niche",
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Waymo: From 5 cities to 15, how Waymo scaled in 2026",
+      "url": "https://waymo.com/blog/2026/12/2026-year-in-review/",
+      "status": 200,
+      "checked": "2026-12-22",
+      "archived": "sources/01-waymo-from-5-cities-to-15-how-waymo-scal.txt"
+    }
+  ],
+  "logged": "2026-12-22",
+  "updated": "2026-12-22",
+  "history": [
+    {
+      "date": "2026-12-22",
+      "change": "logged",
+      "note": "found by agy (rank 9) in the daily scout; Waymo's year-in-review post read; all figures company-reported"
+    }
+  ]
+}

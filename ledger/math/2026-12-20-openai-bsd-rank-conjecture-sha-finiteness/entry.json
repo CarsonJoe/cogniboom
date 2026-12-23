@@ -4,7 +4,7 @@
   "title": "OpenAI model claims Lean-checked proofs of the Birch and Swinnerton-Dyer rank conjecture over Q and finiteness of Tate–Shafarevich groups",
   "date": "2026-12-20",
   "domain": "Math",
-  "summary": "On 2026-12-20 UTC (labelled December 19) OpenAI's openai/math repo added family 386: four manuscripts claiming the Birch and Swinnerton-Dyer rank conjecture (rank equals analytic rank) for every elliptic curve over Q, finiteness of Tate–Shafarevich groups for every abelian variety over a number field, the Riemann hypothesis for elliptic curves over Q and their symmetric powers, and the Tate conjecture for divisors in positive characteristic, with the full BSD formula over global function fields. OpenAI says the leading coefficient over Q stays undetermined in general. Andrew Sutherland (MIT) reported the same day that all five Lean challenges (weak BSD, Sha finiteness for elliptic curves and for abelian varieties, function-field BSD, Tate for surfaces) pass Comparator and independent kernels; by 22:42 UTC he had added a sixth challenge he extracted himself, the Riemann hypothesis for elliptic curves over Q, with all 48 of 48 checks passing (19,775 modules, about 2.94 million lines, standard axioms only). RH for symmetric powers is not formally checked. No expert has reviewed the manuscripts.",
+  "summary": "On 2026-12-20 UTC (labelled December 19) OpenAI's openai/math repo added family 386: four manuscripts claiming the Birch and Swinnerton-Dyer rank conjecture (rank equals analytic rank) for every elliptic curve over Q, finiteness of Tate–Shafarevich groups for every abelian variety over a number field, the Riemann hypothesis for elliptic curves over Q and their symmetric powers, and the Tate conjecture for divisors in positive characteristic, with the full BSD formula over global function fields. OpenAI says the leading coefficient over Q stays undetermined in general. Andrew Sutherland (MIT) reported the same day that all five Lean challenges (weak BSD, Sha finiteness for elliptic curves and for abelian varieties, function-field BSD, Tate for surfaces) pass Comparator and independent kernels; by 22:42 UTC he had added a sixth challenge he extracted himself, the Riemann hypothesis for elliptic curves over Q, with all 48 of 48 checks passing (19,775 modules, about 2.94 million lines, standard axioms only). RH for symmetric powers is not formally checked. Quanta (2026-12-21) reports an 896-page manuscript and quotes Samit Dasgupta and Bartosz Naskręcki praising the technique, but says experts have not yet unpacked the proof in detail.",
   "significance": 9,
   "significance_note": "prior best: BSD rank known only for analytic rank ≤1 (Gross–Zagier, Kolyvagin) and for a positive proportion of curves (Bhargava–Skinner–Zhang); this claims the rank part of a Millennium Prize problem for all curves over Q plus Sha finiteness, clearly beyond a field's famous open problem (S8), but below the RH anchor (S10) because the full BSD leading-coefficient formula over Q is not claimed",
   "verification": "replicated",
@@ -54,10 +54,18 @@
       "status": 200,
       "checked": "2026-12-19",
       "archived": "sources/05-andrew-sutherland-mit-lean-exports-of-op.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Quanta Magazine: OpenAI claims another Millennium Prize Problem",
+      "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+      "status": 200,
+      "checked": "2026-12-22",
+      "archived": "sources/06-quanta-magazine-openai-claims-another-mi.txt"
     }
   ],
   "logged": "2026-12-20",
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "history": [
     {
       "date": "2026-12-20",
@@ -68,6 +76,11 @@
       "date": "2026-12-20",
       "change": "facts",
       "note": "daily scout (agy rank 1, already credited): Sutherland's page, re-read at its 22:42 UTC update, now checks six challenges, adding his own extraction of the elliptic-curve Riemann hypothesis over Q, with 48/48 checks passing (19,775 modules, 2,937,788 lines; propext, Classical.choice, Quot.sound only). The Lean scope doc now cites its raw.githubusercontent copy, which agy loaded, in place of the github.com page that returned 429"
+    },
+    {
+      "date": "2026-12-22",
+      "change": "context",
+      "note": "daily scout (claude rank 1, already credited): Quanta (2026-12-21) reports an 896-page manuscript and ~2.1M-line Lean proof and quotes the first expert reactions, Dasgupta (Duke) and Naskręcki (Poznań), both positive. Quanta says experts have not yet unpacked the proof. Verification and significance unchanged"
     }
   ]
 }

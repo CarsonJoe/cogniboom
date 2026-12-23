@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-18-openai-gpt-live-1-2-full-duplex-video",
+  "kind": "release",
+  "title": "OpenAI releases GPT-Live-1.2, a voice model that listens, speaks and watches live video at the same time, as ChatGPT's default voice",
+  "date": "2026-12-18",
+  "domain": "AI",
+  "summary": "On 2026-12-18 OpenAI released GPT-Live-1.2, extending GPT-Live-1's full-duplex audio to full-duplex video: the model listens, speaks and sees the phone camera or shared screen at the same time. It is the default voice model for ChatGPT Plus, Pro, Business and Enterprise users and powers voice in Codex; free and Go users get a smaller 'GPT-Live-1.2 Quip'. Live video and screen sharing run on iOS and Android, and the model is in the API. OpenAI says it led or tied every model it evaluated on 4 of 5 video benchmarks and led on 4 of 5 voice benchmarks.",
+  "significance": 4,
+  "significance_note": "prior best: GPT-Live-1/1.1 (full-duplex audio) and turn-based voice with camera input; simultaneous voice and video by default in ChatGPT is a notable product update (S4), like Skydive (S4). Not a new capability class or a major field tool (S6)",
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "status": 200,
+      "checked": "2026-12-22",
+      "archived": "sources/01-openai-introducing-gpt-live-1-2-with-ful.txt"
+    }
+  ],
+  "logged": "2026-12-22",
+  "updated": "2026-12-22",
+  "history": [
+    {
+      "date": "2026-12-22",
+      "change": "logged",
+      "note": "found by codex (rank 5) in the daily scout; OpenAI launch post read (benchmark tables did not come through in text); all figures OpenAI-reported"
+    }
+  ]
+}

@@ -1,5 +1,102 @@
 [
  {
+  "id": "2026-12-22-waymo-2026-15-cities-925k-weekly-rides",
+  "kind": "adoption",
+  "title": "Waymo grows commercial driverless service from 5 to 15 US cities in 2026, with over 925,000 rides a week and 420 million autonomous miles",
+  "date": "2026-12-22",
+  "domain": "Robotics",
+  "summary": "In its 2026 year in review (2026-12-22), Waymo says it grew its commercial driverless service from five major US cities to 15 during the year, adding cities including Dallas, Denver, Houston, Las Vegas, Miami, Nashville, Orlando, San Antonio, San Diego and Tampa, and serves six major airports. It reports a fleet of over 7,000 vehicles, more than 925,000 rides and 7 million autonomous miles in the last week, and over 420 million fully autonomous miles in total, more than half of them driven in 2026. All figures are Waymo's own.",
+  "significance": 4,
+  "significance_note": "prior best: Waymo's commercial service in five US cities at the start of 2026; tripling to 15 cities and nearing a million weekly rides is documented uptake of driverless transport (S4 adoption anchor). Below a standard adopted across an industry (S6): one operator, US only, company-reported",
+  "verification": "claim",
+  "readiness": "adopted-niche",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Waymo: From 5 cities to 15, how Waymo scaled in 2026",
+    "url": "https://waymo.com/blog/2026/12/2026-year-in-review/",
+    "status": 200,
+    "checked": "2026-12-22",
+    "archived": "sources/01-waymo-from-5-cities-to-15-how-waymo-scal.txt"
+   }
+  ],
+  "logged": "2026-12-22",
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-22",
+    "change": "logged",
+    "note": "found by agy (rank 9) in the daily scout; Waymo's year-in-review post read; all figures company-reported"
+   }
+  ],
+  "path": "ledger/robotics/2026-12-22-waymo-2026-15-cities-925k-weekly-rides"
+ },
+ {
+  "id": "2026-12-22-starship-flight-16-full-recovery",
+  "kind": "milestone",
+  "title": "Starship Flight 16: SpaceX catches both the Super Heavy booster and the orbital Ship on the tower, the first full recovery of an orbital rocket",
+  "date": "2026-12-22",
+  "domain": "Space",
+  "summary": "Starship Flight 16 lifted off from Starbase, Texas on 2026-12-21 at about 21:14 UTC. The Super Heavy booster was caught at the tower about 6.5 minutes later, the first catch of a V3 booster. Ship 43 reached orbit, deployed 24 Starlink V3 satellites and, about 22.5 hours after launch, was caught by the tower arms on 2026-12-22 at about 19:45 UTC. Elon Musk called it the first time an orbital rocket has been recovered in its entirety and said both stages will be reflown. Booster catches date from 2024, and the first Ship catch was on Flight 15 in November 2026; this is the first flight to recover both.",
+  "significance": 6,
+  "significance_note": "prior best: separate booster catches (since 2024) and a first Ship catch on Flight 15 (November 2026); recovering both stages of one orbital flight is an operational step on the order of a flagship first light (S6). Not S7: each half had already been shown, and no recovered stack has reflown, so it is short of a step like the first image of a black hole (S8)",
+  "verification": "corroborated",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Elon Musk on X: first time an orbital rocket has been recovered in its entirety",
+    "url": "https://api.fxtwitter.com/elonmusk/status/2135465970013499459",
+    "status": 200,
+    "checked": "2026-12-22",
+    "archived": "sources/01-elon-musk-on-x-first-time-an-orbital-roc.txt"
+   },
+   {
+    "kind": "post",
+    "label": "NASA Administrator on X: an extraordinary threshold crossed",
+    "url": "https://api.fxtwitter.com/NASAAdmin/status/2135463672940265763",
+    "status": 200,
+    "checked": "2026-12-22",
+    "archived": "sources/02-nasa-administrator-on-x-an-extraordinary.txt"
+   },
+   {
+    "kind": "news",
+    "label": "SpacePolicyOnline: Starship demonstrates full reusability on Flight 16",
+    "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+    "status": 200,
+    "checked": "2026-12-22",
+    "archived": "sources/03-spacepolicyonline-starship-demonstrates-.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Space.com: Starship Flight 16 ship landing, 'holy grail of rocketry'",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+    "status": 200,
+    "checked": "2026-12-22",
+    "archived": "sources/04-space-com-starship-flight-16-ship-landin.txt"
+   }
+  ],
+  "logged": "2026-12-22",
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-22",
+    "change": "logged",
+    "note": "found by claude (rank 3) and agy (rank 1) in the daily scout; Musk and NASA Administrator posts, SpacePolicyOnline and Space.com read. SpaceX's mission page loaded only as a script shell and is not cited"
+   }
+  ],
+  "path": "ledger/space/2026-12-22-starship-flight-16-full-recovery"
+ },
+ {
   "id": "2026-12-21-anthropic-claude-opus-sonnet-5-6",
   "kind": "release",
   "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, and says Opus 5.6 meets its CB-2 biology threshold without safeguards",
@@ -139,7 +236,7 @@
   "title": "OpenAI model claims Lean-checked proofs of the Birch and Swinnerton-Dyer rank conjecture over Q and finiteness of Tate–Shafarevich groups",
   "date": "2026-12-20",
   "domain": "Math",
-  "summary": "On 2026-12-20 UTC (labelled December 19) OpenAI's openai/math repo added family 386: four manuscripts claiming the Birch and Swinnerton-Dyer rank conjecture (rank equals analytic rank) for every elliptic curve over Q, finiteness of Tate–Shafarevich groups for every abelian variety over a number field, the Riemann hypothesis for elliptic curves over Q and their symmetric powers, and the Tate conjecture for divisors in positive characteristic, with the full BSD formula over global function fields. OpenAI says the leading coefficient over Q stays undetermined in general. Andrew Sutherland (MIT) reported the same day that all five Lean challenges (weak BSD, Sha finiteness for elliptic curves and for abelian varieties, function-field BSD, Tate for surfaces) pass Comparator and independent kernels; by 22:42 UTC he had added a sixth challenge he extracted himself, the Riemann hypothesis for elliptic curves over Q, with all 48 of 48 checks passing (19,775 modules, about 2.94 million lines, standard axioms only). RH for symmetric powers is not formally checked. No expert has reviewed the manuscripts.",
+  "summary": "On 2026-12-20 UTC (labelled December 19) OpenAI's openai/math repo added family 386: four manuscripts claiming the Birch and Swinnerton-Dyer rank conjecture (rank equals analytic rank) for every elliptic curve over Q, finiteness of Tate–Shafarevich groups for every abelian variety over a number field, the Riemann hypothesis for elliptic curves over Q and their symmetric powers, and the Tate conjecture for divisors in positive characteristic, with the full BSD formula over global function fields. OpenAI says the leading coefficient over Q stays undetermined in general. Andrew Sutherland (MIT) reported the same day that all five Lean challenges (weak BSD, Sha finiteness for elliptic curves and for abelian varieties, function-field BSD, Tate for surfaces) pass Comparator and independent kernels; by 22:42 UTC he had added a sixth challenge he extracted himself, the Riemann hypothesis for elliptic curves over Q, with all 48 of 48 checks passing (19,775 modules, about 2.94 million lines, standard axioms only). RH for symmetric powers is not formally checked. Quanta (2026-12-21) reports an 896-page manuscript and quotes Samit Dasgupta and Bartosz Naskręcki praising the technique, but says experts have not yet unpacked the proof in detail.",
   "significance": 9,
   "significance_note": "prior best: BSD rank known only for analytic rank ≤1 (Gross–Zagier, Kolyvagin) and for a positive proportion of curves (Bhargava–Skinner–Zhang); this claims the rank part of a Millennium Prize problem for all curves over Q plus Sha finiteness, clearly beyond a field's famous open problem (S8), but below the RH anchor (S10) because the full BSD leading-coefficient formula over Q is not claimed",
   "verification": "replicated",
@@ -189,10 +286,18 @@
     "status": 200,
     "checked": "2026-12-19",
     "archived": "sources/05-andrew-sutherland-mit-lean-exports-of-op.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Quanta Magazine: OpenAI claims another Millennium Prize Problem",
+    "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+    "status": 200,
+    "checked": "2026-12-22",
+    "archived": "sources/06-quanta-magazine-openai-claims-another-mi.txt"
    }
   ],
   "logged": "2026-12-20",
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "history": [
    {
     "date": "2026-12-20",
@@ -203,6 +308,11 @@
     "date": "2026-12-20",
     "change": "facts",
     "note": "daily scout (agy rank 1, already credited): Sutherland's page, re-read at its 22:42 UTC update, now checks six challenges, adding his own extraction of the elliptic-curve Riemann hypothesis over Q, with 48/48 checks passing (19,775 modules, 2,937,788 lines; propext, Classical.choice, Quot.sound only). The Lean scope doc now cites its raw.githubusercontent copy, which agy loaded, in place of the github.com page that returned 429"
+   },
+   {
+    "date": "2026-12-22",
+    "change": "context",
+    "note": "daily scout (claude rank 1, already credited): Quanta (2026-12-21) reports an 896-page manuscript and ~2.1M-line Lean proof and quotes the first expert reactions, Dasgupta (Duke) and Naskręcki (Poznań), both positive. Quanta says experts have not yet unpacked the proof. Verification and significance unchanged"
    }
   ],
   "path": "ledger/math/2026-12-20-openai-bsd-rank-conjecture-sha-finiteness"
@@ -335,6 +445,42 @@
    }
   ],
   "path": "ledger/ai/2026-12-18-openai-codex-research-design-decisions"
+ },
+ {
+  "id": "2026-12-18-openai-gpt-live-1-2-full-duplex-video",
+  "kind": "release",
+  "title": "OpenAI releases GPT-Live-1.2, a voice model that listens, speaks and watches live video at the same time, as ChatGPT's default voice",
+  "date": "2026-12-18",
+  "domain": "AI",
+  "summary": "On 2026-12-18 OpenAI released GPT-Live-1.2, extending GPT-Live-1's full-duplex audio to full-duplex video: the model listens, speaks and sees the phone camera or shared screen at the same time. It is the default voice model for ChatGPT Plus, Pro, Business and Enterprise users and powers voice in Codex; free and Go users get a smaller 'GPT-Live-1.2 Quip'. Live video and screen sharing run on iOS and Android, and the model is in the API. OpenAI says it led or tied every model it evaluated on 4 of 5 video benchmarks and led on 4 of 5 voice benchmarks.",
+  "significance": 4,
+  "significance_note": "prior best: GPT-Live-1/1.1 (full-duplex audio) and turn-based voice with camera input; simultaneous voice and video by default in ChatGPT is a notable product update (S4), like Skydive (S4). Not a new capability class or a major field tool (S6)",
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "status": 200,
+    "checked": "2026-12-22",
+    "archived": "sources/01-openai-introducing-gpt-live-1-2-with-ful.txt"
+   }
+  ],
+  "logged": "2026-12-22",
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-22",
+    "change": "logged",
+    "note": "found by codex (rank 5) in the daily scout; OpenAI launch post read (benchmark tables did not come through in text); all figures OpenAI-reported"
+   }
+  ],
+  "path": "ledger/ai/2026-12-18-openai-gpt-live-1-2-full-duplex-video"
  },
  {
   "id": "2026-12-18-openai-etched-ai-written-asic-kernels",
@@ -607,6 +753,42 @@
    }
   ],
   "path": "ledger/materials/2026-12-17-riken-supramolecular-plastic-from-air-co2"
+ },
+ {
+  "id": "2026-12-17-chatgpt-astra-weighted-permanent-conjecture",
+  "kind": "discovery",
+  "title": "Wu and Yang prove Saxton's permanent conjecture and Yu's weighted version in characteristic zero, implying Kahn–Tarsi; the proof was obtained by ChatGPT 6.2 Astra",
+  "date": "2026-12-17",
+  "domain": "Math",
+  "summary": "A 13-page arXiv preprint (2612.29378, posted 2026-12-17) by Hehui Wu and Ningyuan Yang proves that an r×n matrix over a field of characteristic zero, in which every k rows together have nonzero entries in at least 2k−1 columns, has an r×r submatrix with nonzero permanent, and extends it to a weighted version conjectured by Yu. This proves a conjecture of Saxton and implies the Kahn–Tarsi permanent conjecture in characteristic zero. The abstract states that the proof was obtained by ChatGPT 6.2 Astra. Positive characteristic stays open, and there is no formal check or peer review yet.",
+  "significance": 4,
+  "significance_note": "prior best: the Kahn–Tarsi and Saxton conjectures were open in characteristic zero; settling them is a strong result leading its subfield of algebraic combinatorics (S4), comparable to the Gemini-assisted proof of Yu's q-stability conjecture (S4). Not S5: a short specialist result, with positive characteristic unresolved",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "Wu and Yang, Proof of the Weighted Permanent Conjecture (arXiv:2612.29378)",
+    "url": "https://arxiv.org/abs/2612.29378",
+    "status": 200,
+    "checked": "2026-12-22",
+    "archived": "sources/01-wu-and-yang-proof-of-the-weighted-perman.txt"
+   }
+  ],
+  "logged": "2026-12-22",
+  "updated": "2026-12-22",
+  "history": [
+   {
+    "date": "2026-12-22",
+    "change": "logged",
+    "note": "found by agy (rank 8) in the daily scout; arXiv abstract page read (v1 2026-12-17 18:48 UTC)"
+   }
+  ],
+  "path": "ledger/math/2026-12-17-chatgpt-astra-weighted-permanent-conjecture"
  },
  {
   "id": "2026-12-17-fda-glemway-semaglutide-cagrilintide",
@@ -1098,15 +1280,17 @@
     "kind": "paper",
     "label": "OpenAI: Beal's conjecture and primes of order three (preprint)",
     "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-    "status": 429,
-    "checked": "2026-12-15"
+    "status": 200,
+    "checked": "2026-12-22",
+    "archived": "sources/02-openai-beal-s-conjecture-and-primes-of-o.txt"
    },
    {
     "kind": "paper",
     "label": "OpenAI: The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions (preprint)",
     "url": "https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf",
-    "status": 429,
-    "checked": "2026-12-15"
+    "status": 200,
+    "checked": "2026-12-22",
+    "archived": "sources/03-openai-the-erd-s-mollin-walsh-conjecture.txt"
    },
    {
     "kind": "code",
@@ -1353,7 +1537,8 @@
   "readiness": null,
   "ai_role": "unknown",
   "found_by": [
-   "codex"
+   "codex",
+   "claude"
   ],
   "sources": [
    {
@@ -1372,6 +1557,11 @@
     "date": "2026-12-16",
     "change": "logged",
     "note": "found by codex in the daily scout; ESA announcement opened"
+   },
+   {
+    "date": "2026-12-22",
+    "change": "context",
+    "note": "found by claude (rank 7) in the daily scout, citing the same ESA release plus SpacePolicyOnline (not opened here); no new facts recorded"
    }
   ],
   "path": "ledger/space/2026-12-15-esa-european-crew-transport-preparation"

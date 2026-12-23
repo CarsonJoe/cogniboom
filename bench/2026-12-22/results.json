@@ -1,0 +1,821 @@
+{
+  "protocol": {
+    "scale": 10,
+    "revision": "21289bbb32bca41959fd64d4478e77fcd08acc6b",
+    "started_utc": "2026-12-23T06:37:11.505004+00:00"
+  },
+  "start": "2026-12-15",
+  "end": "2026-12-22",
+  "engines": {
+    "claude": {
+      "seconds": 374,
+      "reply": "nthropic's announcement and catalog.\n- **REMAP-CAP (rank 6):** The Lancet page returned 403, so the cited source is the EurekAlert press release.\n\nLeft out on date grounds:\n- **Beal conjecture (OpenAI):** posted 12-14, one day before the window.\n- **Exponential time hypothesis refutation:** first made public 10-26, though Quanta covered it on 12-21.\n- **Near-0 °C superconductivity papers in Nature (12-16):** I believe there were earlier preprints, but I didn't confirm that.\n\nWrote 10 candidates.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-19-openai-birch-swinnerton-dyer-rank-proof",
+          "kind": "discovery",
+          "title": "OpenAI claims an AI-produced proof of the Birch and Swinnerton-Dyer rank conjecture over Q, Lean-checked by MIT's Sutherland",
+          "date": "2026-12-19",
+          "domain": "Math",
+          "summary": "On 2026-12-19 OpenAI posted four manuscripts (family 386) claiming the Birch and Swinnerton-Dyer rank conjecture for every elliptic curve over Q, the Riemann hypothesis for those curves and their symmetric powers, finiteness of Tate–Shafarevich groups of abelian varieties over number fields, and the Tate conjecture for divisors in positive characteristic. Quanta reports an 896-page manuscript and a Lean proof of nearly 2.1 million lines. Andrew Sutherland (MIT) independently ran eight kernel and comparator checks on the weak-BSD challenge (order of vanishing of L(E,s) at s=1 equals rank of E(Q)) and the elliptic-curve Riemann hypothesis, and all passed on 2026-12-20.",
+          "significance": 10,
+          "significance_note": "a Millennium Prize problem, the table's reference point for a historic discovery",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository history (December 19, 2026 entry)",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Andrew Sutherland: independent Lean verification of OpenAI BSD proof",
+              "url": "https://math.mit.edu/~drew/openai-bsd/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Quanta: OpenAI claims another Millennium Prize Problem",
+              "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+              "status": 200
+            }
+          ],
+          "why": "If it holds, this settles the rank part of a Millennium Prize problem, which is the part stated in Clay's official problem description, and it brings several other central conjectures in arithmetic geometry with it. Quanta quotes Naskręcki calling it 'the deepest discovery in number theory in many years', and Dasgupta saying AI deserves the lion's share of the credit. Caveats: the Lean check confirms the formal statement and proof but no human has yet digested the mathematics. The leading-coefficient part of full BSD stays open in general. The symmetric-power RH claim is not formalized. OpenAI withdrew three manuscripts in October 2026 after a sign error, though those were unformalized."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-15-fda-approves-galleri-multi-cancer-detection-test",
+          "kind": "release",
+          "title": "FDA approves GRAIL's Galleri, the first multi-cancer detection blood test, for adults 50 and older",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "On 2026-12-15 the FDA granted premarket approval to GRAIL's Galleri, a blood test that screens for signals from about 100 cancer types in adults aged 50+ not suspected of cancer. In PATHFINDER 2 (~35,000 adults) it detected 35% of cancers over 12 months, with a 0.15% false-positive rate and about 77% of positives confirmed as cancer. In NHS-Galleri (>140,000 adults) it detected 31.6%, with a 0.26% false-positive rate. GRAIL cut the self-pay price from $949 to $799, and a post-approval study is required.",
+          "significance": 7,
+          "significance_note": "first approval of a whole new screening category, above a notable release (S4); modest sensitivity and NHS-Galleri missing its primary endpoint keep it below the first approved gene therapy (S8)",
+          "verification": "corroborated",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement",
+              "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "MedTech Dive",
+              "url": "https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042/",
+              "status": 403
+            }
+          ],
+          "why": "This is the first regulatory approval of single-blood-draw screening for many cancers, most of which have no recommended screening test, and a 2026 US law ties Medicare coverage from 2028 to FDA approval. Caveats: the test catches only about a third of cancers in a year. NHS-Galleri missed its primary endpoint (February 2026), and press reports say the advisory panel voted only 6–4 on effectiveness. No mortality benefit has been shown, and there is a risk of false reassurance."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-22-starship-flight-16-first-full-orbital-rocket-recovery",
+          "kind": "milestone",
+          "title": "Starship Flight 16: SpaceX catches both booster and ship on the tower, the first full recovery of an orbital rocket",
+          "date": "2026-12-22",
+          "domain": "Space",
+          "summary": "Starship Flight 16 launched from Starbase, Texas on 2026-12-21. The Super Heavy booster was caught at the pad shortly after liftoff. Ship 43 deployed 24 Starlink V3 satellites and, after a ~22.5-hour flight, was caught in the tower's arms on 2026-12-22 at about 19:45 UTC. Elon Musk said both stages are in good shape and will be reflown, and NASA's Administrator called it 'an extraordinary threshold crossed in space exploration'.",
+          "significance": 7,
+          "significance_note": "first full recovery of an orbital launch system, beyond a flagship first light (S6); still short of the first image of a black hole (S8) until a recovered stack is reflown",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "post",
+              "label": "Elon Musk on X",
+              "url": "https://api.fxtwitter.com/elonmusk/status/2135465970013499459",
+              "status": 200
+            },
+            {
+              "kind": "post",
+              "label": "NASA Administrator on X",
+              "url": "https://api.fxtwitter.com/NASAAdmin/status/2135463672940265763",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Space.com live coverage",
+              "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+              "status": 200
+            }
+          ],
+          "why": "Recovering both stages of an orbital vehicle intact is the step that full, rapid reusability depends on, and full reusability is the basis of Starship's cost claims and of its role in Artemis lunar landings. Caveats: refurbishment and reflight haven't been shown yet. Sources so far are SpaceX leadership posts and live press coverage, not a technical SpaceX report."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-17-anthropic-claude-conjectures-biology-catalog",
+          "kind": "capability",
+          "title": "Anthropic releases Claude Conjectures: hundreds of AI-agent-generated candidate biology discoveries, with up to $100M in grants to test them",
+          "date": "2026-12-17",
+          "domain": "Biology",
+          "summary": "On 2026-12-17 Anthropic published an open catalog of several hundred 'conjectures': candidate biological discoveries that teams of thousands of Claude agents produced from public genomic and protein-structure data, curated from tens of thousands of leads and refined by Anthropic scientists. Anthropic reports preliminary wet-lab evidence for four of them, including a new family of RNA-guided DNA-cutting enzymes (FRIDGE) and possible self-splicing proteins in animals. It offers grants of $120k cash plus $100k in Claude credits per conjecture, up to $100M in total, and released an mgdb connector and the VIA-align tool.",
+          "significance": 5,
+          "significance_note": "a large AI-generated hypothesis set with a few early wet-lab hits, above a strong subfield result (S4) in scale; nothing confirmed or peer-reviewed yet, so below a field-leading result (S6)",
+          "verification": "claim",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic: Introducing Claude Conjectures",
+              "url": "https://www.anthropic.com/conjectures",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Claude Conjectures catalog",
+              "url": "https://conjectures.claude.com/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants",
+              "status": 200
+            }
+          ],
+          "why": "This is the largest public attempt so far to have AI agents generate biological discoveries at scale and then fund outside labs to test them, so the hit rate will be a measurable test of AI-driven science. Caveats: only four conjectures have preliminary support, from Anthropic's own lab. Anthropic says some conjectures will be false or already known. Critics worry about an AI company setting research priorities. The accompanying bioRxiv preprint did not load in this pass."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-15-fda-approves-ianalumab-severe-sjogrens",
+          "kind": "release",
+          "title": "FDA approves Novartis's ianalumab (Khondaya), the first treatment for severe Sjögren's disease",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "On 2026-12-15 the FDA approved Khondaya (ianalumab-bdux), a B-cell-depleting injection given every four weeks, for adults with severe Sjögren's disease. The FDA calls it the first treatment of its kind in the US. Approval rested on two placebo-controlled trials (NCT05350072, NCT05349214) assessed at 48 weeks, which the FDA says showed meaningful reductions in disease activity across joints, lungs, kidneys and the nervous system. It carried Fast Track and Breakthrough Therapy designations.",
+          "significance": 5,
+          "significance_note": "first approved disease-modifying therapy for a common systemic autoimmune disease, above a notable product update (S4); an incremental B-cell mechanism keeps it below a major field-wide release (S6)",
+          "verification": "corroborated",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+              "status": 200
+            }
+          ],
+          "why": "Sjögren's affects millions of people and until now has had only symptomatic treatment, so this is the first targeted therapy for its systemic form. Caveats: the FDA release gives no effect sizes. The label is limited to severe disease, and B-cell depletion carries a risk of infection."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-16-remap-cap-oseltamivir-critically-ill-influenza",
+          "kind": "discovery",
+          "title": "REMAP-CAP: oseltamivir did not improve 90-day survival in critically ill influenza patients (Lancet)",
+          "date": "2026-12-16",
+          "domain": "Medicine",
+          "summary": "The REMAP-CAP adaptive platform trial, published in The Lancet on 2026-12-16, randomised 442 ICU patients with confirmed influenza across 139 hospitals in 18 countries (2020–2026) to 5 or 10 days of oseltamivir or no antiviral. 90-day mortality was about 20% with 5-day oseltamivir (32/162) and 19% with 10-day (30/155), versus 14% with no antiviral (17/124), about 5 extra deaths per 100 treated after adjustment. The authors call the result unexpected and not proof of harm, and limit it to critically ill patients.",
+          "significance": 4,
+          "significance_note": "a strong randomised result challenging standard ICU practice in its subfield; open-label design and imbalanced arms keep it below a field-leading result",
+          "verification": "reviewed",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "The Lancet press release via EurekAlert",
+              "url": "https://www.eurekalert.org/news-releases/1156152",
+              "status": 200
+            }
+          ],
+          "why": "Oseltamivir is guideline-standard for hospitalised influenza, and this is the first sizable randomised test in ICU patients, so it could change practice. Caveats: the trial was open-label, the no-antiviral arm was small, and 44% of patients came from sites that didn't offer the no-antiviral option. The oseltamivir groups were younger and sicker, and 10.5% of controls got oseltamivir anyway. Readiness is null because this is a trial finding, not a product."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-15-esa-european-human-spaceflight-decision",
+          "kind": "signal",
+          "title": "ESA member states agree to develop Europe's own crew transport to orbit",
+          "date": "2026-12-15",
+          "domain": "Space",
+          "summary": "At the Intermediate Ministerial Meeting (IMM26) in Rome on 2026-12-15, ESA's 23 member states adopted the resolution 'Boosting European Space Exploration', committing to prepare autonomous European human transport to and from low Earth orbit, with Ariane 6 as the reference launcher. They reallocated €260M: €100M for crew-transport preparation, €100M for robotic lunar activities and €60M for Orion service modules 7–8 under an Artemis agreement with NASA. Full development funding is deferred to the 2028 ministerial.",
+          "significance": 4,
+          "significance_note": "a notable policy decision ending Europe's reliance on partners for crew launch; reallocated rather than new money and no approved development programme keep it below a government reshaping policy at scale (S8)",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "ESA press release",
+              "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "SpacePolicyOnline",
+              "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/",
+              "status": 200
+            }
+          ],
+          "why": "This is Europe's first formal commitment to independent crewed launch, a capability so far held only by the US, Russia and China (India is close). Caveats: only €260M was reallocated, against an estimated €9–10B over a decade. Real funding waits for CM28, and timelines in coverage range from 2029 to 2036."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-18-fda-proposes-clinical-trial-regulatory-overhaul",
+          "kind": "signal",
+          "title": "FDA proposes the first major overhaul of US clinical trial regulations since 1987 (Operation TrialBlazer)",
+          "date": "2026-12-18",
+          "domain": "Medicine",
+          "summary": "On 2026-12-18 the FDA proposed a rule rewriting sponsor and investigator responsibilities for drug and biologic clinical investigations, which it describes as the first major overhaul in nearly 40 years. The rule would require risk-scaled quality management, clarify oversight of novel trial designs, update rules for digital health technologies and novel data sources, cut paperwork and align with international harmonized guidelines. The FDA also named nine sponsor–institution pairs for an Expedited IND pilot to speed first-in-human trials.",
+          "significance": 4,
+          "significance_note": "a notable regulatory proposal affecting all US drug trials; still only a proposed rule, so short of an enacted policy shift",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+              "status": 200
+            }
+          ],
+          "why": "The framework governing every US drug trial has barely changed since 1987, and modernising it for decentralised, adaptive and digital trials could speed drug development across the field. Caveats: the rule is only proposed, the comment period and final text are pending, and the release gives few specifics."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-18-google-gemini-helium",
+          "kind": "release",
+          "title": "Google releases Gemini Helium, a faster, cheaper model that beats Gemini Hydrogen on Google's benchmarks",
+          "date": "2026-12-18",
+          "domain": "AI",
+          "summary": "On 2026-12-18 Google DeepMind released Gemini Helium across the Gemini API, AI Studio, Antigravity, Gemini for business and the Gemini app, priced at $1.50/$7.50 per million input/output tokens with a 1M-token context. Google reports it beats Gemini Hydrogen on its own benchmarks, for example an Artificial Analysis Intelligence Index of 55 vs 50, HLE-Diamond 64.7% vs 58.8% and GraphWalks long-context 86.8% vs 58.5%. It matches Hydrogen's top score using over 40% fewer output tokens and is the default for the new Gemini agent.",
+          "significance": 4,
+          "significance_note": "a notable model update from a frontier lab, not a new model class (S8)",
+          "verification": "claim",
+          "readiness": "adopted-mainstream",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google blog: Introducing Gemini Helium",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+              "status": 200
+            }
+          ],
+          "why": "It pushes frontier-level capability to a lower price and latency for a mass-market product and agent workloads. Caveats: all benchmarks are Google's own and haven't been independently reproduced. It is an efficiency tier rather than a capability frontier step."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-17-shor-cuts-rsa-2048-fewer-logical-qubits",
+          "kind": "discovery",
+          "title": "'Shor Cuts': Alice & Bob and CISPA cut the logical qubits for factoring RSA-2048 to about 1,200–1,388",
+          "date": "2026-12-17",
+          "domain": "Computing",
+          "summary": "An arXiv preprint posted 2026-12-17 by Chailloux, Goudarzi, Joux, de la Vieuville and Pappalardo improves each stage of Shor's algorithm for RSA-2048, using the structure of RSA moduli, phase encoding of some arithmetic and multi-logarithm post-processing. It reports up to 20% fewer Toffoli gates at the state-of-the-art qubit count, about 100 fewer logical qubits at equal Toffoli count (1,388 vs Gidney's 1,432), or about 1,200 logical qubits at just under four times the Toffoli gates. All figures assume error-free logical qubits.",
+          "significance": 3,
+          "significance_note": "beyond a solid incremental result (S2) as a further cut to the leading RSA-2048 resource estimate; a ~3–16% qubit reduction is below a subfield-leading advance (S4)",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "arXiv:2612.28634",
+              "url": "https://arxiv.org/abs/2612.28634",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048/",
+              "status": 200
+            }
+          ],
+          "why": "Every cut to the resources needed to break RSA-2048 brings forward the deadline for moving to post-quantum cryptography. Caveats: these are logical-level estimates on an idealised machine. The gains over Gidney 2025 are modest, and the preprint has not been peer-reviewed."
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 192,
+      "reply": "Wrote 10 ranked candidates to candidates.json.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-15-fda-galleri",
+          "kind": "release",
+          "title": "Galleri becomes the first FDA-approved multi-cancer blood test",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "The FDA approved Galleri for adults 50 and older who are not undergoing evaluation for suspected cancer. The prescription test looks for cancer signals in blood and predicts their likely tissue of origin.",
+          "significance": 6,
+          "significance_note": "A major screening tool for oncology at the S6 field-wide tool anchor. The advance is regulatory approval of an existing test.",
+          "verification": "corroborated",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA approval of Galleri",
+              "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+              "status": 200
+            }
+          ],
+          "why": "One draw can screen for cancers that lack routine screening options. The two studies detected only 31.6% and 35% of cancers, and approval does not establish a mortality benefit."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-15-three-dimensional-random-walk-universality",
+          "kind": "discovery",
+          "title": "Three-dimensional random walks with loops erased share a limiting law across diverse networks",
+          "date": "2026-12-15",
+          "domain": "Math",
+          "summary": "Cai and colleagues report that loop-erased walks, wired uniform spanning trees and loop-catchers converge to their respective cubic-lattice limits on a class of three-dimensional networks. This settles the supercritical percolation case of a conjecture by Kozma.",
+          "significance": 6,
+          "significance_note": "At the S6 field-leading result anchor, a common theorem extends three scaling limits across periodic and disordered geometries.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Cai et al., arXiv 2612.24071",
+              "url": "https://arxiv.org/abs/2612.24071",
+              "status": 200
+            }
+          ],
+          "why": "The theorem explains when microscopic disorder leaves large-scale random geometry unchanged. The preprint requires bounds on jumps and Green functions and awaits independent checking."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-15-fda-khondaya-sjogren",
+          "kind": "release",
+          "title": "FDA approves the first targeted treatment for severe Sjögren’s disease",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "The FDA approved ianalumab, marketed as Khondaya, for adults with severe Sjögren’s disease. The antibody reduces B cells and lowered disease activity across multiple organs compared with placebo at 48 weeks.",
+          "significance": 5,
+          "significance_note": "A first targeted option exceeds an S4 product update, with a narrower population than an S6 field-wide tool.",
+          "verification": "corroborated",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA decision on Khondaya",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+              "status": 200
+            }
+          ],
+          "why": "Patients with severe disease gain a treatment directed at an immune driver of organ damage. The indication excludes milder disease, and risks include infections and low white blood cell counts."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-16-qribomap-ageing-brain",
+          "kind": "capability",
+          "title": "qRIBOmap tracks RNA abundance and translation together in individual brain cells",
+          "date": "2026-12-16",
+          "domain": "Neuroscience",
+          "summary": "Researchers mapped total and translating RNA for 2,043 genes in brain tissue from young and aged mice. Age-related shifts were stronger in ribosome-associated RNA, particularly in neurons.",
+          "significance": 5,
+          "significance_note": "Measuring both processes in place across thousands of genes exceeds an S4 single-assay advance. The mouse demonstration leaves field-wide utility at S6 unestablished.",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Tian et al., Nature",
+              "url": "https://www.nature.com/articles/s41586-026-11434-2.pdf#page=1",
+              "status": 200
+            }
+          ],
+          "why": "The paired measurements reveal changes that RNA counts alone can miss. Ribosome association is an indirect measure of protein production, and the ageing results come from mice."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-18-gpt-live-1-2-video",
+          "kind": "release",
+          "title": "OpenAI adds simultaneous live video and two-way voice to GPT-Live-1.2",
+          "date": "2026-12-18",
+          "domain": "AI",
+          "summary": "OpenAI made GPT-Live-1.2 the default voice model on several paid ChatGPT plans. It processes live camera or screen input while listening and speaking on mobile.",
+          "significance": 4,
+          "significance_note": "An S4 notable model update extending an existing voice product to streaming visual input.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI GPT-Live-1.2 launch",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+              "status": 200
+            }
+          ],
+          "why": "Users can get feedback as a physical task unfolds without stopping to send images. The release establishes availability, with accuracy in unfamiliar settings still uncertain."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-21-claude-opus-sonnet-5-6",
+          "kind": "release",
+          "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "Anthropic released both models to paying Claude users and developers and made Sonnet 5.6 the free default. It reports improved spatial reasoning and introduced 3D model creation in Claude.",
+          "significance": 4,
+          "significance_note": "An S4 notable update to two existing model lines with new spatial capabilities.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic 5.6 release announcement",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+              "status": 200
+            }
+          ],
+          "why": "The release makes interactive 3D design accessible through ordinary language. Anthropic supplies the performance evidence, and some requests route to older models."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-16-metal-recycling-carbon-leakage",
+          "kind": "discovery",
+          "title": "Up to 41% of metal recycling emissions occur outside the region completing recycling",
+          "date": "2026-12-16",
+          "domain": "Climate",
+          "summary": "Xia and colleagues estimated that metal recycling generated 1.17 billion tonnes of CO₂ equivalent across 160 regions in 2017. Depending on the metal category, 23.9% to 40.8% occurred outside the region completing recycling.",
+          "significance": 4,
+          "significance_note": "An S4 subfield benchmark for cross-border emissions accounting in secondary metals.",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Xia et al., Nature",
+              "url": "https://www.nature.com/articles/s41586-026-11371-0.pdf#page=1",
+              "status": 200
+            }
+          ],
+          "why": "Territorial accounts can miss a substantial share of the footprint of recycled inputs. The estimates rely on 2017 supply chains, and recycling generally still emits less than primary production."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-16-snevily-rearrangement",
+          "kind": "discovery",
+          "title": "Di and Peng report a proof of Snevily’s 1999 rearrangement conjecture",
+          "date": "2026-12-16",
+          "domain": "Math",
+          "summary": "For any list of k residues modulo n with k less than n, the authors show how to order them so adding each position produces distinct residues. The result allows repeated inputs and removes the previous restriction that 2k be at most n plus one.",
+          "significance": 4,
+          "significance_note": "An S4 subfield result completing a decades-old partial theorem in additive combinatorics.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Di and Peng, arXiv 2612.26628",
+              "url": "https://arxiv.org/abs/2612.26628",
+              "status": 200
+            }
+          ],
+          "why": "The result covers dense lists where almost every residue must appear among the outputs. The proof is public as a preprint and awaits independent verification."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-18-fda-clinical-trial-rule",
+          "kind": "signal",
+          "title": "FDA proposes changes to clinical trial oversight and data requirements",
+          "date": "2026-12-18",
+          "domain": "Medicine",
+          "summary": "The FDA proposed requiring sponsors to manage risks in proportion to their impact on participants and data reliability. The proposal also clarifies oversight for novel trial designs and addresses digital health data.",
+          "significance": 4,
+          "significance_note": "An S4 policy announcement with broad potential scope but no binding change yet.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA Operation TrialBlazer proposed rule",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+              "status": 200
+            }
+          ],
+          "why": "A final rule could change how sponsors monitor trials that use new data sources. The proposal has yet to take effect, and projected savings remain uncertain."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-21-frankl-sperner-bounded-unions",
+          "kind": "discovery",
+          "title": "Li and Wu report proofs of Frankl’s bounded-union conjectures",
+          "date": "2026-12-21",
+          "domain": "Math",
+          "summary": "The authors derive sharp size bounds for families of sets subject to simultaneous limits on nested chains and pairwise unions. They address both even and odd union limits using paired compressions and matching.",
+          "significance": 4,
+          "significance_note": "An S4 extremal combinatorics result extending an asymptotic even-case theorem to both parities.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Li and Wu, arXiv 2612.34910",
+              "url": "https://arxiv.org/abs/2612.34910",
+              "status": 200
+            }
+          ],
+          "why": "The bounds unify restrictions previously understood in separate regimes. The paper is a preprint and the odd case retains a secondary optimization problem."
+        }
+      ]
+    },
+    "agy": {
+      "seconds": 833,
+      "reply": "Wrote 10 candidates to [candidates.json](file:///tmp/bench-agy-6y3y8lcv/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-22-spacex-starship-flight-16-full-orbital-recovery",
+          "kind": "capability",
+          "title": "SpaceX Starship Flight 16 achieves first full recovery of an orbital-class launch vehicle",
+          "date": "2026-12-22",
+          "domain": "Space",
+          "summary": "SpaceX completed the first intact recovery of both stages of an orbital-class rocket during Starship Flight 16 from Starbase, Texas. After liftoff on December 21, Super Heavy Booster 23 returned to the launch tower and was caught by its mechanical arms roughly 6.5 minutes into flight, marking the first Block 3 booster catch. The Ship 43 upper stage reached orbit, deployed 24 Starlink V3 satellites over more than 21 hours in space, and returned to Starbase on December 22 for a mid-air tower catch.",
+          "significance": 8,
+          "significance_note": "Matches the S8 capability anchor (resolving a famous open engineering challenge of a field) by demonstrating full two-stage intact recovery of an orbital-class launch system; below S10 because rapid refurbishment and orbital reflight of the recovered stack remain to be demonstrated.",
+          "verification": "corroborated",
+          "readiness": "prototype",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "SpaceX Starship Flight 16 mission page",
+              "url": "https://www.spacex.com/launches/starship-flight-16",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "SpacePolicyOnline: Starship Demonstrates Full Reusability on Flight 16",
+              "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Space.com coverage of Starship Flight 16 dual tower catch",
+              "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+              "status": 200
+            }
+          ],
+          "why": "Recovering both a super-heavy booster and an orbital upper stage intact at the launch tower clears the core technical barrier to fully reusable orbital spaceflight, which could sharply cut launch costs and raise payload cadence to orbit and beyond. The main caveats are that Flight 16 still represents an experimental test vehicle and SpaceX has yet to prove fast, low-cost refurbishment and repeated orbital reflight of the recovered Block 3 hardware."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-15-fda-approves-galleri-multi-cancer-blood-test",
+          "kind": "release",
+          "title": "FDA approves GRAIL's Galleri as the first multi-cancer early detection blood test",
+          "date": "2026-12-15",
+          "domain": "Medicine",
+          "summary": "The U.S. FDA approved GRAIL's Galleri, the first prescription multi-cancer detection blood test cleared for adults aged 50 and older not already being evaluated for suspected cancer. Using next-generation sequencing of cell-free DNA methylation patterns from a single blood draw, the test screens for cancer signals across dozens of cancer types and predicts the likely tissue of origin. Approval drew on PATHFINDER 2 (~35,000 participants; 35% sensitivity, 99.85% specificity, 77% positive predictive value) and NHS-Galleri (>140,000 participants; 31.6% sensitivity, 99.74% specificity).",
+          "significance": 7,
+          "significance_note": "Exceeds the S6 release anchor (a major tool for one field) as the first FDA-approved blood screening test targeting dozens of cancers, including unscreened cancers responsible for roughly 58% of U.S. cancer deaths; kept below S8 (first approved gene therapy) by modest overall sensitivity (31.6–35%) and unproven mortality reduction.",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement approving Galleri",
+              "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "GRAIL press release on Galleri FDA approval",
+              "url": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/",
+              "status": 200
+            }
+          ],
+          "why": "This is the first regulatory approval of a multi-cancer liquid biopsy screening test, opening population-level screening for lethal malignancies such as pancreatic, ovarian, and liver cancers that lack recommended screening options. Key caveats are low-to-moderate sensitivity—especially in early-stage tumors—alongside false-positive workups, false reassurance from negative results, and the lack of definitive proof yet that screening lowers cancer mortality."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-21-openai-voyager-gpt-ada-frontier-engineering",
+          "kind": "release",
+          "title": "OpenAI introduces Voyager partner program and GPT-Ada for frontier chip design and engineering",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "OpenAI launched Voyager, an invitation-only program giving select enterprises and research partners early access to unreleased frontier models, beginning with GPT-Ada. In OpenAI's benchmarks, GPT-Ada designed 64-bit out-of-order RISC-V CPU cores from scratch that booted Linux in simulation and averaged 5.0x reference-core throughput (versus 2.1x for GPT-6.3 Astra), scored 37.1 on SemiAnalysis's GDPx chip-design benchmark, and boosted GPT-6.3 Astra Codex inference throughput by more than 30% via agentic GPU kernel optimization. Early partners include AMD, Shopify, Epic Games, Higgsfield, and Diode Computers.",
+          "significance": 6,
+          "significance_note": "Matches the S6 release anchor (a major tool for a field) for introducing a gated frontier engineering model tier demonstrating a sharp step-up in autonomous silicon design and AI-driven systems optimization; kept below S8 (new frontier model class) because access is restricted and performance claims are self-reported.",
+          "verification": "claim",
+          "readiness": "prototype",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing OpenAI Voyager and GPT-Ada",
+              "url": "https://openai.com/index/voyager/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI Developer Community announcement for Voyager and GPT-Ada",
+              "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+              "status": 200
+            }
+          ],
+          "why": "Automated RTL chip design at 5x reference throughput and >30% inference-kernel speedups point toward tighter AI self-acceleration loops in hardware and systems engineering, with OpenAI gating access specifically because of frontier risk and compute-acceleration implications. The primary caveats are that GPT-Ada is closed and invitation-only, simulation throughput is not taped-out silicon, and external benchmarks have not yet verified OpenAI's claims."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-17-fda-approves-glemway-cagrisema-obesity",
+          "kind": "release",
+          "title": "FDA approves Novo Nordisk's Glemway (CagriSema), first GLP-1 and amylin combination for obesity",
+          "date": "2026-12-17",
+          "domain": "Medicine",
+          "summary": "The U.S. FDA approved Novo Nordisk's Glemway (semaglutide and cagrilintide, formerly CagriSema), the first fixed-dose weekly injectable combining a GLP-1 receptor agonist with a long-acting amylin analog for chronic weight management in adults with obesity or overweight with weight-related comorbidities. In the Phase 3 REDEFINE 1 trial at 68 weeks, participants achieved an average weight reduction of 20.4% (48 lb) regardless of treatment adherence—or ~23% (54 lb) if all stayed on treatment—with 23.1% of on-treatment patients losing at least 30% of body weight.",
+          "significance": 6,
+          "significance_note": "Matches the S6 release anchor (a major tool for one field) as the first FDA-approved dual GLP-1 plus amylin combination therapy for obesity; kept below S8 as a second-wave multi-hormone evolution rather than an entirely new therapeutic paradigm.",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA Novel Drug Approvals for 2026",
+              "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Novo Nordisk press release on Glemway FDA approval",
+              "url": "https://www.novonordisk-us.com/media/press-releases/fda-approves-glemway-obesity.html",
+              "status": 200
+            }
+          ],
+          "why": "Combining amylin and GLP-1 signaling opens a new dual-pathway clinical option for obesity that delivers >20% average weight loss and improved physical function scores. Caveats include ongoing gastrointestinal tolerability and discontinuation effects reflected in the gap between on-treatment (~23%) and treatment-policy (20.4%) efficacy, as well as real-world cost, access, and long-term outcomes."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-16-lvk-gwtc-6-o4c-gravitational-wave-catalog",
+          "kind": "release",
+          "title": "LIGO-Virgo-KAGRA releases GWTC-6.0 catalog and O4c data, reaching 490 gravitational-wave detections",
+          "date": "2026-12-16",
+          "domain": "Physics",
+          "summary": "The LIGO-Virgo-KAGRA (LVK) Collaboration released the sixth Gravitational-Wave Transient Catalog (GWTC-6.0) alongside open strain data from the final segment (O4c) of its fourth observing run. The release adds 100 unvetoed compact binary coalescence candidates (67 with false-alarm rates below 1 per year and full parameter estimation), bringing the cumulative catalog to 490 gravitational-wave signals across O1 through O4.",
+          "significance": 6,
+          "significance_note": "Directly matches the S6 release anchor (a major open dataset for one field, comparable to Gaia DR4) by completing the fourth observing run data release and pushing cumulative gravitational-wave detections to 490.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "LIGO Scientific Collaboration O4c Catalog (GWTC-6.0) release",
+              "url": "https://ligo.org/detections/o4c-catalog/",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "GWOSC GWTC-6.0 Data Release Documentation",
+              "url": "https://gwosc.org/GWTC-6.0/",
+              "status": 200
+            }
+          ],
+          "why": "Releasing nearly 500 cumulative merger detections and full O4c interferometric strain data gives astrophysicists unprecedented statistical power to study black hole and neutron star populations, binary formation channels, and cosmology. Caveats are that 33 of the 100 new candidates remain lower-confidence triggers (FAR >= 1/yr) and the accompanying LVK catalog papers are still undergoing journal peer review."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-15-us-bis-quantum-semiconductor-export-controls",
+          "kind": "signal",
+          "title": "U.S. BIS imposes worldwide export controls on critical quantum and semiconductor technologies",
+          "date": "2026-12-15",
+          "domain": "Computing",
+          "summary": "The U.S. Bureau of Industry and Security (BIS) published an interim final rule taking effect immediately on December 15, 2026, establishing worldwide export-licensing requirements for critical quantum and advanced semiconductor technologies. The rule adds four new Export Control Classification Numbers and revises four others covering large-scale helium refrigeration systems, cryogenic electronic design automation (Cryo-ECAD) software, ultra-stable resonator cavities, and backside power delivery (BSPD) software and technology.",
+          "significance": 6,
+          "significance_note": "Matches the S6 signal anchor (formal risk/policy change) by imposing binding worldwide licensing controls on enabling quantum-computing and leading-edge semiconductor infrastructure; kept below S8 as targeted technical export controls rather than a sweeping national policy overhaul.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Federal Register: BIS Interim Final Rule on Critical Quantum and Semiconductor Technologies (2026-25447)",
+              "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+              "status": 200
+            }
+          ],
+          "why": "Placing global export controls on large-scale cryogenic refrigeration, Cryo-ECAD, optical cavities, and backside power delivery signals heightened government concern over cryptographically relevant quantum computing and next-generation chip bottlenecks, directly affecting international research and hardware supply chains. Because it is an interim final rule open for public comment, specific thresholds, license exceptions, and multilateral alignment could still be revised."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-21-anthropic-claude-opus-5-6-sonnet-5-6",
+          "kind": "release",
+          "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with expanded high-risk safeguards",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 at the same token pricing as their 5.5 predecessors, introducing major gains in agentic coding, scientific research, spatial/3D modeling, and business workflow automation. Anthropic reported Opus 5.6 scoring 57.6% on FrontierCode 2.0 Main (vs. 47.3% for Opus 5.5 and 44.1% for GPT-6.3 Astra), 79.3% on Terminal-Bench-Science 0.1, 63.0% on AutomationBench 1.5, and 91.2% on internal CVE rediscovery with safeguards off. Anthropic stated it held back Opus 5.6's general release to strengthen safeguards across biology, cybersecurity, cryptography, and LLM pretraining.",
+          "significance": 5,
+          "significance_note": "Exceeds the S4 release anchor (a notable model update) with large cross-domain benchmark leaps and held-back high-risk safeguards spanning bio, cyber, cryptography, and AI pretraining; kept below S6/S8 as a point update within the Claude 5 generation.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic announcement of Claude Opus 5.6 and Sonnet 5.6",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Claude Opus 5.6 developer documentation overview",
+              "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+              "status": 200
+            }
+          ],
+          "why": "Beyond setting new reported marks in agentic coding and scientific workflows—and making Sonnet 5.6 the default free model on claude.ai—the release is notable because Anthropic explicitly delayed general availability to tighten safeguards across four sensitive domains including LLM pretraining and cryptography. Caveats include reliance on vendor-run evaluations for several benchmarks and Anthropic's own acknowledgment that strict redirect safeguards may initially cause false positives for legitimate users."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-17-chatgpt-6-2-astra-proves-weighted-permanent-conjecture",
+          "kind": "discovery",
+          "title": "ChatGPT 6.2 Astra produces proof settling Saxton's and Kahn-Tarsi permanent conjectures in characteristic zero",
+          "date": "2026-12-17",
+          "domain": "Math",
+          "summary": "Mathematicians Hehui Wu (Fudan University) and Ningyuan Yang (Fudan University and IBS) posted an arXiv preprint proving that any r-by-n matrix over a field of characteristic zero whose every k rows span at least 2k-1 nonzero columns contains an r-by-r submatrix with nonzero permanent, along with Yu's weighted generalization. The result settles a conjecture of Saxton and implies the Kahn-Tarsi and Tarsi permanent conjectures in characteristic zero. The abstract explicitly states that the proof was obtained by ChatGPT 6.2 Astra.",
+          "significance": 5,
+          "significance_note": "Exceeds the S4 discovery anchor (a strong subfield result) by settling multiple long-standing combinatorics conjectures on matrix permanents over characteristic zero with an AI-obtained proof; kept below S6 as a specialized combinatorics result still awaiting peer review and formal verification, with positive characteristic unresolved.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "arXiv:2612.29378 Proof of the Weighted Permanent Conjecture",
+              "url": "https://arxiv.org/abs/2612.29378",
+              "status": 200
+            }
+          ],
+          "why": "Settling the Kahn-Tarsi and Saxton permanent conjectures in characteristic zero resolves decades-old open problems in combinatorics while providing a concrete, public example of a frontier LLM generating a research-level mathematical proof. The main caveats are that the 13-page preprint has not yet been peer-reviewed or formally machine-checked, positive-characteristic fields remain open, and the paper does not detail the human prompting or verification workflow."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-22-waymo-scales-to-15-cities-420m-autonomous-miles",
+          "kind": "adoption",
+          "title": "Waymo triples commercial robotaxi footprint to 15 U.S. cities, surpassing 420 million autonomous miles",
+          "date": "2026-12-22",
+          "domain": "Robotics",
+          "summary": "In its 2026 year-end review, Waymo reported expanding commercial driverless ride-hailing from five to 15 U.S. cities—including Dallas, Denver, Houston, Las Vegas, Miami, Nashville, Orlando, San Antonio, San Diego, and Tampa—while serving six major airports and growing its fleet past 7,000 vehicles. The Waymo Driver now logs more than 7 million autonomous miles and over 925,000 passenger rides per week, bringing lifetime fully autonomous mileage past 420 million miles, more than half driven in 2026.",
+          "significance": 5,
+          "significance_note": "Exceeds the S4 adoption anchor (early documented uptake) by documenting rapid commercial scaling of driverless transport to 15 U.S. metros and nearly 1 million weekly rides; kept below S6 (industry-wide standard) as a single operator's U.S. rollout based on company-reported figures.",
+          "verification": "claim",
+          "readiness": "adopted-niche",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Waymo 2026 Year in Review",
+              "url": "https://waymo.com/blog/2026/12/2026-year-in-review/",
+              "status": 200
+            }
+          ],
+          "why": "Scaling from five to 15 cities and approaching one million weekly driverless rides shows commercial autonomous vehicles moving beyond localized pilots into multi-region daily urban transit. Caveats are that these milestones rely on company-reported figures without independent unit-economics or city-by-city safety breakdowns, and commercial deployment remains concentrated in select U.S. metros."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-22-figure-ai-the-loop-400-humanoid-rl-facility",
+          "kind": "milestone",
+          "title": "Figure AI launches 'The Loop', a 400-humanoid-robot real-world reinforcement learning facility",
+          "date": "2026-12-22",
+          "domain": "Robotics",
+          "summary": "Figure AI unveiled 'The Loop', a dedicated research facility operating 400 humanoid robots continuously around the clock on real-world household dishwashing and dishwasher-loading stations. Every five minutes, the entire 400-robot fleet uploads trial-and-error successes and failures to fine-tune Figure's models and push updated policies back over the air, testing whether fleet-scale physical reinforcement learning can replace brittle teleoperation and simulation-only pipelines.",
+          "significance": 4,
+          "significance_note": "Matches the S4 milestone anchor (a significant operational or trial step) as the largest disclosed physical reinforcement-learning facility for humanoid robots; below S6 because it announces training infrastructure rather than independently validated general-purpose task performance.",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Figure AI: Introducing The Loop — Real-World Reinforcement Learning at Fleet Scale",
+              "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+              "status": 200
+            }
+          ],
+          "why": "Running 400 physical humanoids in a continuous five-minute experience-to-policy update loop represents a notable infrastructure milestone for tackling the real-world data bottleneck in embodied AI. Key caveats are that Figure has not yet released quantitative learning curves, failure-rate metrics, or evidence that policies trained in controlled mock-kitchen stations generalize to unstructured homes."
+        }
+      ]
+    }
+  }
+}

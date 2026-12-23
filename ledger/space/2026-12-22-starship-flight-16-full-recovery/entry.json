@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-22-starship-flight-16-full-recovery",
+  "kind": "milestone",
+  "title": "Starship Flight 16: SpaceX catches both the Super Heavy booster and the orbital Ship on the tower, the first full recovery of an orbital rocket",
+  "date": "2026-12-22",
+  "domain": "Space",
+  "summary": "Starship Flight 16 lifted off from Starbase, Texas on 2026-12-21 at about 21:14 UTC. The Super Heavy booster was caught at the tower about 6.5 minutes later, the first catch of a V3 booster. Ship 43 reached orbit, deployed 24 Starlink V3 satellites and, about 22.5 hours after launch, was caught by the tower arms on 2026-12-22 at about 19:45 UTC. Elon Musk called it the first time an orbital rocket has been recovered in its entirety and said both stages will be reflown. Booster catches date from 2024, and the first Ship catch was on Flight 15 in November 2026; this is the first flight to recover both.",
+  "significance": 6,
+  "significance_note": "prior best: separate booster catches (since 2024) and a first Ship catch on Flight 15 (November 2026); recovering both stages of one orbital flight is an operational step on the order of a flagship first light (S6). Not S7: each half had already been shown, and no recovered stack has reflown, so it is short of a step like the first image of a black hole (S8)",
+  "verification": "corroborated",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "claude",
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Elon Musk on X: first time an orbital rocket has been recovered in its entirety",
+      "url": "https://api.fxtwitter.com/elonmusk/status/2135465970013499459",
+      "status": 200,
+      "checked": "2026-12-22",
+      "archived": "sources/01-elon-musk-on-x-first-time-an-orbital-roc.txt"
+    },
+    {
+      "kind": "post",
+      "label": "NASA Administrator on X: an extraordinary threshold crossed",
+      "url": "https://api.fxtwitter.com/NASAAdmin/status/2135463672940265763",
+      "status": 200,
+      "checked": "2026-12-22",
+      "archived": "sources/02-nasa-administrator-on-x-an-extraordinary.txt"
+    },
+    {
+      "kind": "news",
+      "label": "SpacePolicyOnline: Starship demonstrates full reusability on Flight 16",
+      "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+      "status": 200,
+      "checked": "2026-12-22",
+      "archived": "sources/03-spacepolicyonline-starship-demonstrates-.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Space.com: Starship Flight 16 ship landing, 'holy grail of rocketry'",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+      "status": 200,
+      "checked": "2026-12-22",
+      "archived": "sources/04-space-com-starship-flight-16-ship-landin.txt"
+    }
+  ],
+  "logged": "2026-12-22",
+  "updated": "2026-12-22",
+  "history": [
+    {
+      "date": "2026-12-22",
+      "change": "logged",
+      "note": "found by claude (rank 3) and agy (rank 1) in the daily scout; Musk and NASA Administrator posts, SpacePolicyOnline and Space.com read. SpaceX's mission page loaded only as a script shell and is not cited"
+    }
+  ]
+}

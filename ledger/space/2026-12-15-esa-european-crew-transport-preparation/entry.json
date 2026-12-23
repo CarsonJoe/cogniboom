@@ -11,7 +11,8 @@
   "readiness": null,
   "ai_role": "unknown",
   "found_by": [
-    "codex"
+    "codex",
+    "claude"
   ],
   "sources": [
     {
@@ -30,6 +31,11 @@
       "date": "2026-12-16",
       "change": "logged",
       "note": "found by codex in the daily scout; ESA announcement opened"
+    },
+    {
+      "date": "2026-12-22",
+      "change": "context",
+      "note": "found by claude (rank 7) in the daily scout, citing the same ESA release plus SpacePolicyOnline (not opened here); no new facts recorded"
     }
   ]
 }

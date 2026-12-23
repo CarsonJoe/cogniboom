@@ -68,7 +68,17 @@ latest in OpenAI's December run of AI-generated claims on famous conjectures (Sc
     elliptic curve over ℚ has real part 1), since none of OpenAI's five challenges states it directly. All 48 of 48
     checks pass. The six closures total 19,775 modules, 2,937,788 lines. The page lists RH for symmetric powers, RH
     for ζ, GRH for Dirichlet L-functions and ERH for Dedekind zeta as not covered.
-- No expert reaction found yet: the batch was hours old when logged.
+- Quanta Magazine, Konstantin Kakaes, 2026-12-21 (corrected 2026-12-22): reports an 896-page manuscript and a Lean proof
+  of "nearly 2.1 million lines" that Sutherland "among others" independently verified (the others are not named). It
+  says the technique is the "arithmetic tensor geometry" OpenAI's model developed and earlier used for abc, an extended
+  RH and Schanuel. It also says "experts have not yet had time to unpack the proof in detail". Expert reactions it quotes:
+  - Samit Dasgupta (Duke) says "AI deserves the lion's share of the credit for developing a groundbreaking technique".
+    He calls it "theory-building at the highest level", but also says he does not claim to understand arithmetic tensor
+    geometry.
+  - Bartosz Naskręcki (Adam Mickiewicz University) calls it "the deepest discovery in number theory in many years".
+
+  No critical expert is quoted. Quanta's line count (~2.1M) differs from Sutherland's 2.94M for all six challenge
+  closures. The figures likely measure different things, which Quanta doesn't specify.
 
 ## Open questions
 
@@ -87,3 +97,6 @@ latest in OpenAI's December run of AI-generated claims on famous conjectures (Sc
   including the elliptic-curve RH over ℚ, 48/48 checks pass. Swapped the Lean scope doc to the raw.githubusercontent
   copy (the github.com page returned 429 to the archiver). Significance unchanged at S9: the leading coefficient over
   ℚ is still not claimed.
+- 2026-12-22: daily scout, claude rank 1 (already credited). Added Quanta (2026-12-21): manuscript length and the first
+  named expert reactions (Dasgupta, Naskręcki), both positive but neither a review of the proof. Verification and
+  significance unchanged.

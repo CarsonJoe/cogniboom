@@ -1183,5 +1183,66 @@
   ],
   "lag_days": 5,
   "legacy": false
+ },
+ "2026-12-22-waymo-2026-15-cities-925k-weekly-rides": {
+  "date": "2026-12-22",
+  "logged": "2026-12-22",
+  "domain": "Robotics",
+  "kind": "adoption",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": "adopted-niche",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": false
+ },
+ "2026-12-22-starship-flight-16-full-recovery": {
+  "date": "2026-12-22",
+  "logged": "2026-12-22",
+  "domain": "Space",
+  "kind": "milestone",
+  "significance": 6,
+  "verification": "corroborated",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": false
+ },
+ "2026-12-18-openai-gpt-live-1-2-full-duplex-video": {
+  "date": "2026-12-18",
+  "logged": "2026-12-22",
+  "domain": "AI",
+  "kind": "release",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 4,
+  "legacy": false
+ },
+ "2026-12-17-chatgpt-astra-weighted-permanent-conjecture": {
+  "date": "2026-12-17",
+  "logged": "2026-12-22",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 5,
+  "legacy": false
  }
 }
