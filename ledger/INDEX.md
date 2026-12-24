@@ -3,9 +3,11 @@
 One line per story: path | date | kind | significance | verification | readiness | title.
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
+- ledger/math/2026-12-23-jordan-claude-quantum-topology-lean-library | 2026-12-23 | capability | S6 | documented | research | Claude agents build a 77-million-line Lean library of quantum topology with David Jordan, proving 380 landmark results
 - ledger/robotics/2026-12-22-waymo-2026-15-cities-925k-weekly-rides | 2026-12-22 | adoption | S4 | claim | adopted-niche | Waymo grows commercial driverless service from 5 to 15 US cities in 2026, with over 925,000 rides a week and 420 million autonomous miles
 - ledger/space/2026-12-22-starship-flight-16-full-recovery | 2026-12-22 | milestone | S6 | corroborated | - | Starship Flight 16: SpaceX catches both the Super Heavy booster and the orbital Ship on the tower, the first full recovery of an orbital rocket
 - ledger/ai/2026-12-21-anthropic-claude-opus-sonnet-5-6 | 2026-12-21 | release | S5 | claim | available | Anthropic releases Claude Opus 5.6 and Sonnet 5.6, and says Opus 5.6 meets its CB-2 biology threshold without safeguards
+- ledger/ai/2026-12-21-openai-gpt-6-2-cyber-daybreak-red | 2026-12-21 | release | S4 | claim | available | OpenAI releases GPT-6.2 Cyber, an exploit-and-patch variant of GPT-6.2 Astra, to vetted Daybreak Red customers
 - ledger/ai/2026-12-21-openai-gpt-ada-voyager-preview | 2026-12-21 | release | S5 | claim | prototype | OpenAI opens GPT-Ada to invited partners through Voyager, reporting it designs a 64-bit RISC-V core that beats a reference core
 - ledger/ai/2026-12-21-us-congress-export-controls-modernization-act | 2026-12-21 | signal | S5 | corroborated | - | US Congress passes the Export Controls Modernization Act, writing AI-chip, cloud-access and chip-tool controls into law
 - ledger/math/2026-12-20-openai-bsd-rank-conjecture-sha-finiteness | 2026-12-20 | discovery | S9 | replicated | research | OpenAI model claims Lean-checked proofs of the Birch and Swinnerton-Dyer rank conjecture over Q and finiteness of Tate–Shafarevich groups

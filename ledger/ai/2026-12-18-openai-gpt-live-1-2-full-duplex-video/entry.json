@@ -11,7 +11,8 @@
   "readiness": "available",
   "ai_role": "unknown",
   "found_by": [
-    "codex"
+    "codex",
+    "claude"
   ],
   "sources": [
     {
@@ -30,6 +31,11 @@
       "date": "2026-12-22",
       "change": "logged",
       "note": "found by codex (rank 5) in the daily scout; OpenAI launch post read (benchmark tables did not come through in text); all figures OpenAI-reported"
+    },
+    {
+      "date": "2026-12-23",
+      "change": "context",
+      "note": "found by claude (rank 7) in the daily scout; same launch post, nothing new"
     }
   ]
 }

@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-23-jordan-claude-quantum-topology-lean-library",
+  "kind": "capability",
+  "title": "Claude agents build a 77-million-line Lean library of quantum topology with David Jordan, proving 380 landmark results",
+  "date": "2026-12-23",
+  "domain": "Math",
+  "summary": "On 2026-12-23 Anthropic published a guest post by Edinburgh quantum topologist David Jordan and released an open Lean 4 library of quantum topology (knots, 3- and 4-manifolds, quantum groups, tensor categories, TQFTs) written by Claude Opus 5.5, Opus 5.6 and Fable 5.2 agents. The README lists about 77 million lines in 356,343 files, 24,957 definitions, 1,819 proved results and 421 landmark 'pinnacles', of which 380 are fully proved, including the geometric Langlands equivalence in characteristic zero 'in a formulation of our own'; a framed cobordism hypothesis is stated in 15,661 lines. The authors say Lean cannot tell whether a definition means what its source means, that most audits were done by AI, and that no mathematician has refereed the proofs.",
+  "significance": 6,
+  "significance_note": "prior best: the largest AI-written Lean developments were single-result libraries such as Alpöge's ~17M-line RH proof (S10, 2026-11-20) and the 4.5M-line resolution of singularities (S8, 2026-12-06); this formalizes most of a research field's landmark theorems at once, a result likely to lead AI formalization for years (S6 anchor). Below S8: it mostly machine-checks known mathematics in its own formulations rather than settling a famous open problem, and definition fidelity is audited mainly by AI",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Anthropic (guest post by David Jordan): Tools for building a golden library for all of mathematics",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "status": 200,
+      "checked": "2026-12-23",
+      "archived": "sources/01-anthropic-guest-post-by-david-jordan-too.txt"
+    },
+    {
+      "kind": "code",
+      "label": "formal-math-library/quantum-topology (GitHub)",
+      "url": "https://github.com/formal-math-library/quantum-topology",
+      "status": 200,
+      "checked": "2026-12-23",
+      "archived": "sources/02-formal-math-library-quantum-topology-git.txt"
+    }
+  ],
+  "logged": "2026-12-23",
+  "updated": "2026-12-23",
+  "history": [
+    {
+      "date": "2026-12-23",
+      "change": "logged",
+      "note": "daily scout (agy rank 4); blog (partly verbatim) and full README read. agy's 'formal proofs of the cobordism hypothesis' not confirmed: the README counts 34 pinnacles with conjectures stated without proof, and the sources disagree on whether the cobordism hypothesis is among them. Release kind changed to capability: the advance is what the agents built"
+    }
+  ]
+}

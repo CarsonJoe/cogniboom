@@ -1244,5 +1244,35 @@
   ],
   "lag_days": 5,
   "legacy": false
+ },
+ "2026-12-23-jordan-claude-quantum-topology-lean-library": {
+  "date": "2026-12-23",
+  "logged": "2026-12-23",
+  "domain": "Math",
+  "kind": "capability",
+  "significance": 6,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": false
+ },
+ "2026-12-21-openai-gpt-6-2-cyber-daybreak-red": {
+  "date": "2026-12-21",
+  "logged": "2026-12-23",
+  "domain": "AI",
+  "kind": "release",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 2,
+  "legacy": false
  }
 }

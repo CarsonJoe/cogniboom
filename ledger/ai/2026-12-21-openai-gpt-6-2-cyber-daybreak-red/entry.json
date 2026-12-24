@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-21-openai-gpt-6-2-cyber-daybreak-red",
+  "kind": "release",
+  "title": "OpenAI releases GPT-6.2 Cyber, an exploit-and-patch variant of GPT-6.2 Astra, to vetted Daybreak Red customers",
+  "date": "2026-12-21",
+  "domain": "AI",
+  "summary": "On 2026-12-21 OpenAI released GPT-6.2 Cyber, a cyber-specialized variant of GPT-6.2 Astra for authorized security work, to a limited group of vetted Daybreak Red members through its API, Codex and Amazon Bedrock. OpenAI reports 82.7% arbitrary code execution on ExploitBench Plus (Chrome renderer) against 63.5% for Google's Gemini Titanium, using over 5x fewer output tokens, 93.3% on Binary ExploitBench (GPT-6 Cyber 21.7%) and 100% on RemoteExploitBench (GPT-6.3 Astra 0%). Its system card gives it the same Preparedness ratings as GPT-6.2 Astra: Critical for cybersecurity, High for bio/chem and AI self-improvement. All figures are OpenAI's own.",
+  "significance": 4,
+  "significance_note": "prior best: Google's Gemini Titanium (S4, 2026-12-16), the leading vetted-access cyber model at 63.5% on ExploitBench Plus; GPT-6.2 Cyber reports 82.7%, a notable model update (S4 release anchor). Not above it: a specialized variant of an existing model, gated to vetted customers, with a Critical cyber rating GPT-6.2 Astra already carried, so no new risk tier (S6 signal) or new model class",
+  "verification": "claim",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OpenAI: Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "status": 200,
+      "checked": "2026-12-23",
+      "archived": "sources/01-openai-introducing-gpt-6-2-cyber-and-cyb.txt"
+    },
+    {
+      "kind": "data",
+      "label": "OpenAI Deployment Safety Hub: GPT-6.2 Cyber System Card",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+      "status": 200,
+      "checked": "2026-12-23",
+      "archived": "sources/02-openai-deployment-safety-hub-gpt-6-2-cyb.txt"
+    }
+  ],
+  "logged": "2026-12-23",
+  "updated": "2026-12-23",
+  "history": [
+    {
+      "date": "2026-12-23",
+      "change": "logged",
+      "note": "daily scout (agy rank 5); OpenAI blog and system card read in full. agy's 'Critical' framing corrected: the system card says GPT-6.2 Astra already carries the same designations. All benchmarks vendor-reported, so claim"
+    }
+  ]
+}

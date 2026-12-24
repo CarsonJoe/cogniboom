@@ -12,7 +12,8 @@
   "ai_role": "autonomous",
   "found_by": [
     "claude",
-    "agy"
+    "agy",
+    "codex"
   ],
   "sources": [
     {
@@ -81,6 +82,11 @@
       "date": "2026-12-22",
       "change": "context",
       "note": "daily scout (claude rank 1, already credited): Quanta (2026-12-21) reports an 896-page manuscript and ~2.1M-line Lean proof and quotes the first expert reactions, Dasgupta (Duke) and Naskręcki (Poznań), both positive. Quanta says experts have not yet unpacked the proof. Verification and significance unchanged"
+    },
+    {
+      "date": "2026-12-23",
+      "change": "context",
+      "note": "found by codex in the daily scout, split into five candidates (ranks 1-5: weak BSD, Sha finiteness, elliptic RH, Tate for surfaces, function-field BSD), all from the same family 386 release and Sutherland checks, so merged here; nothing new"
     }
   ]
 }

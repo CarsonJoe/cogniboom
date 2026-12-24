@@ -12,7 +12,8 @@
   "ai_role": "unknown",
   "found_by": [
     "codex",
-    "agy"
+    "agy",
+    "claude"
   ],
   "sources": [
     {
@@ -31,6 +32,11 @@
       "date": "2026-12-21",
       "change": "logged",
       "note": "found by codex (rank 8) and agy (rank 5) in the daily scout; Anthropic launch page read (system card PDF too large to fetch); all figures Anthropic-reported"
+    },
+    {
+      "date": "2026-12-23",
+      "change": "context",
+      "note": "found by claude (rank 3) in the daily scout, citing anthropic.com/news/claude-opus-5-6; same figures and CB-2 statement as the launch page; nothing new"
     }
   ]
 }

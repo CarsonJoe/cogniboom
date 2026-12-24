@@ -1,0 +1,812 @@
+{
+  "protocol": {
+    "scale": 10,
+    "revision": "5797e6474641e716a09af4c6511f634b6abf6176",
+    "started_utc": "2026-12-24T06:51:09.644427+00:00"
+  },
+  "start": "2026-12-16",
+  "end": "2026-12-23",
+  "engines": {
+    "claude": {
+      "seconds": 396,
+      "reply": "utomated requests.\n  - Two physics papers, nuclear-spin control in silicon (Science) and coupled time crystals (Nature Communications): the journal pages were blocked.\n- **Public before Dec 16:** the Galleri multi-cancer blood test approval (Dec 15), the PNAS spinal stimulation study (Dec 7), the mRNA melanoma vaccine trial (topline in August), and the AI-found superconductor (preprint from 2025).\n- **Commentary, not a result:** Science's Breakthrough of the Year (Dec 18).\n\n7 candidates written.",
+      "candidates": [
+        {
+          "id": "2026-12-21-openai-gpt-ada-critical-cyber",
+          "kind": "signal",
+          "title": "OpenAI rates GPT-Ada Critical for cybersecurity under its Preparedness Framework, limits it to vetted Voyager partners",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "On 2026-12-21 OpenAI launched Voyager, an early-access program for selected companies and research organizations, with GPT-Ada as its first model. The GPT-Ada system card addendum says the model meets the Critical threshold for cybersecurity and the High thresholds for biological/chemical capability and AI self-improvement, and restricts it to an invitation-only preview for vetted enterprises. OpenAI's own claims include from-scratch 64-bit RISC-V core designs averaging 5.0x a reference core's estimated throughput (vs 2.1x for GPT-6.3 Astra) and 14.5% lower forecast error than consensus on 824 ForecastBench questions.",
+          "significance": 6,
+          "significance_note": "a frontier lab formally changing its risk assessment (S6 anchor): the top 'Critical' cyber tier applied to a model, with deployment restricted as a result; below a government reshaping policy (S8)",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing OpenAI Voyager",
+              "url": "https://openai.com/index/voyager/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI: Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+              "url": "https://deploymentsafety.openai.com/gpt-ada",
+              "status": 200
+            }
+          ],
+          "why": "The first time a frontier lab publicly says a model crosses its own Critical cyber threshold, and the reason access is gated to vetted partners. All capability figures are OpenAI's own and untested by others; the announcement page is vague on how broadly API access will open.",
+          "rank": 1
+        },
+        {
+          "id": "2026-12-23-our-goldbach-ai-crowd-proves-corradi-katai",
+          "kind": "capability",
+          "title": "Open AI-assisted community 'Our Goldbach' proves the 1969 Corrádi–Kátai conjecture and settles further open problems in 27 days",
+          "date": "2026-12-23",
+          "domain": "Math",
+          "summary": "An arXiv preprint (2612.38135, submitted 2026-12-23) from the 'Our Goldbach' collaboration reports that more than 1,200 accounts, each using their own AI system, with acceptance gated by a proof checker, proved the Corrádi–Kátai conjecture (open since 1969) in the project's first 27 days. It also claims Chen's '1+2' theorem for every even number from 4 on conditional on GRH, Goldbach for large-degree polynomials over F2, the Fon-Der-Flaass conjecture, a ground-state uniqueness result for the Thomas–Fermi–Choquard equation, improved bounds on nine problems and seven further conjectures or questions.",
+          "significance": 5,
+          "significance_note": "above a strong subfield result (S4): one open, AI-driven community settling a decades-old conjecture plus several more problems within a month; below a field-leading result (S6), since none is a famous problem of a whole field",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "arXiv 2612.38135: Massively Collaborative Mathematics in the AI Era",
+              "url": "https://arxiv.org/abs/2612.38135",
+              "status": 200
+            }
+          ],
+          "why": "It shows a new way of doing research mathematics: crowds of people each using AI, with a proof checker as gatekeeper, closing old conjectures quickly. It's a preprint, not peer-reviewed, and the abstract doesn't name the proof checker (I couldn't confirm Lean). Independent experts haven't vetted the claims yet, and some results are conditional (GRH) or weaker variants (polynomials over F2).",
+          "rank": 2
+        },
+        {
+          "id": "2026-12-21-anthropic-claude-opus-5-6-sonnet-5-6",
+          "kind": "release",
+          "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6; Opus 5.6 meets the RSP CB-2 biology threshold without safeguards",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 2026-12-21 at unchanged prices. Its reported scores for Opus 5.6 vs Opus 5.5: FrontierCode 2.0 57.6% vs 47.3%, Terminal-Bench-Science 79.3% vs 58.7%, AutomationBench 1.5 63.0% vs 27.0%, AA Intelligence Index v5.1 65 vs 55. Anthropic says that without safeguards Opus 5.6 meets its Responsible Scaling Policy CB-2 threshold for biology, so it delayed general release to strengthen protections and redirects blocked biology requests to an older model.",
+          "significance": 4,
+          "significance_note": "a notable frontier model update (S4 release anchor), not a new model class (S8)",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+              "url": "https://www.anthropic.com/news/claude-opus-5-6",
+              "status": 200
+            }
+          ],
+          "why": "It's a broadly available frontier model with big self-reported gains on agentic and science benchmarks, and a lab saying its model crosses a bio-risk threshold. Benchmarks are vendor-reported. I couldn't read the system card PDF (over 10 MB), so the safety details come from the announcement only.",
+          "rank": 3
+        },
+        {
+          "id": "2026-12-18-fda-proposes-clinical-trial-rule-overhaul",
+          "kind": "signal",
+          "title": "FDA proposes the first major overhaul of US clinical-trial sponsor and investigator rules since 1987",
+          "date": "2026-12-18",
+          "domain": "Medicine",
+          "summary": "On 2026-12-18 the FDA proposed a rule revising sponsor and investigator responsibilities for drug and biologic clinical investigations, which it calls the first major overhaul in nearly 40 years (rules largely unchanged since 1987). It covers risk-proportionate quality management, clearer oversight of novel trial designs, digital health technologies and new data sources, less paperwork, and alignment with international guidelines. As part of 'Operation TrialBlazer', it also named nine sponsor and institution pairs, chosen from more than 100 applicants, for an Expedited IND pilot.",
+          "significance": 4,
+          "significance_note": "a notable regulator policy proposal (S4 signal anchor); a proposed rule, not yet final, and not driven by a specific new capability (S8)",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA press announcement",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+              "status": 200
+            }
+          ],
+          "why": "The rules for running US drug trials shape how fast every new therapy can be tested, and these haven't changed much since 1987. It's only a proposal: it goes to public comment, and the final text and its effect are open.",
+          "rank": 4
+        },
+        {
+          "id": "2026-12-16-mouse-brain-neuronal-circuit-architecture",
+          "kind": "discovery",
+          "title": "Brain-wide map of mouse neuronal circuit architecture from more than 25,000 reconstructed neurons",
+          "date": "2026-12-16",
+          "domain": "Neuroscience",
+          "summary": "Mitra et al. report in Nature (DOI 10.1038/s41586-026-11381-y) that they reconstructed more than 25,000 individual neurons across the mouse brain. CSHL, announcing it on 2026-12-16, says the maps reach circuit resolution an order of magnitude beyond earlier whole-brain work, and that the resource lets others reconstruct about 100,000 neurons without new experiments. The paper leads a Nature package of brain-wide connectivity maps in the 17 December 2026 issue.",
+          "significance": 4,
+          "significance_note": "a strong resource-type result leading its subfield (S4), comparable to earlier mesoscale connectome atlases; not field-defining like a whole-brain synaptic connectome (S6)",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "CSHL: Scientists unveil comprehensive brain circuit architecture",
+              "url": "https://www.cshl.edu/scientists-unveil-comprehensive-brain-circuit-architecture/",
+              "status": 200
+            }
+          ],
+          "why": "Single-neuron, brain-wide projection maps are core infrastructure for systems neuroscience. Caveat: I couldn't open the Nature article (login wall) or check for an earlier preprint, so the date should be checked before merging.",
+          "rank": 5
+        },
+        {
+          "id": "2026-12-18-google-gemini-helium",
+          "kind": "release",
+          "title": "Google releases Gemini Helium, a fast model replacing Gemini 4 Hydrogen",
+          "date": "2026-12-18",
+          "domain": "AI",
+          "summary": "Google released Gemini Helium on 2026-12-18 for high-volume workloads, parallel subagents and everyday tasks, at $1.50/$7.50 per million input/output tokens with a 1M-token context. Google says it scores 55 on the Artificial Analysis Intelligence Index v5.1 (vs 50 for Hydrogen), and that at default thinking it matches Hydrogen's top score using over 40% fewer output tokens. It is available in the Gemini API, AI Studio, Antigravity, the Gemini app and Search AI Mode. A 2026-12-23 update added 'Helium for cyber' for approved accounts.",
+          "significance": 3,
+          "significance_note": "between a routine release (S2) and a notable model update (S4): a widely deployed efficiency-tier model, not a frontier step",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google blog: Introducing Gemini Helium",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+              "status": 200
+            }
+          ],
+          "why": "Cheaper, faster models reach most users and agent workloads. The gains over Hydrogen are modest and vendor-reported.",
+          "rank": 6
+        },
+        {
+          "id": "2026-12-18-openai-gpt-live-1-2-full-duplex-video",
+          "kind": "release",
+          "title": "OpenAI releases GPT-Live-1.2 with full-duplex live video in ChatGPT and the API",
+          "date": "2026-12-18",
+          "domain": "AI",
+          "summary": "OpenAI released GPT-Live-1.2 on 2026-12-18, extending its real-time voice model to live video so it can listen, speak and see at once. It is the default voice model for paid ChatGPT plans, with live video and screen sharing on iOS and Android; free users get a cheaper 'Quip' variant, and the API supports full-duplex video. OpenAI says it scored higher than or tied every other evaluated model on 4 of 5 video benchmarks.",
+          "significance": 3,
+          "significance_note": "between a routine release (S2) and a notable product update (S4): mass-market real-time multimodal interaction, an incremental step over earlier live voice/video modes",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+              "status": 200
+            }
+          ],
+          "why": "It puts real-time see-and-talk assistants in front of a very large user base and developers. Benchmarks are vendor-reported, and the capability builds on earlier live voice and video features.",
+          "rank": 7
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 161,
+      "reply": "Wrote 10 ranked candidates to candidates.json.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-19-bsd-rank-over-rationals",
+          "kind": "discovery",
+          "title": "OpenAI proves the Birch and Swinnerton-Dyer rank conjecture over the rationals",
+          "date": "2026-12-19",
+          "domain": "Math",
+          "summary": "An internal OpenAI model proved that for every elliptic curve over the rationals, the order of vanishing of its L-series at 1 equals the rank of its rational points. Andrew Sutherland at MIT independently checked the Lean proof on December 20.",
+          "significance": 10,
+          "significance_note": "The rank statement is the Clay Millennium Prize problem itself.",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "math/history.md at main · openai/math · GitHub",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "GitHub - openai/math · GitHub",
+              "url": "https://github.com/openai/math",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Lean exports of OpenAI’s proofs of weak BSD and related results",
+              "url": "https://math.mit.edu/~drew/openai-bsd/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "OpenAI claims another Millennium Prize Problem | Quanta Magazine",
+              "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+              "status": 200
+            }
+          ],
+          "why": "This connects the behavior of an analytic function to the number of independent points of infinite order. The stronger formula for the leading coefficient remains open in general, and formal verification does not confer a Clay prize."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-19-sha-finiteness-number-fields",
+          "kind": "discovery",
+          "title": "Tate–Shafarevich groups are finite for abelian varieties over number fields",
+          "date": "2026-12-19",
+          "domain": "Math",
+          "summary": "OpenAI’s model proved finiteness for every abelian variety over any number field. The result includes elliptic curves of arbitrary rank. Andrew Sutherland at MIT independently checked the Lean proof on December 20.",
+          "significance": 8,
+          "significance_note": "A longstanding foundational conjecture in arithmetic geometry on the scale of a major field problem.",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "math/history.md at main · openai/math · GitHub",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "GitHub - openai/math · GitHub",
+              "url": "https://github.com/openai/math",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Lean exports of OpenAI’s proofs of weak BSD and related results",
+              "url": "https://math.mit.edu/~drew/openai-bsd/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "OpenAI claims another Millennium Prize Problem | Quanta Magazine",
+              "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+              "status": 200
+            }
+          ],
+          "why": "Finiteness removes a common conditional assumption in the study of obstructions to rational points. It supplies no universal numerical bound on group size."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-19-elliptic-riemann-hypothesis",
+          "kind": "discovery",
+          "title": "OpenAI proves the Riemann hypothesis for elliptic curves over the rationals",
+          "date": "2026-12-19",
+          "domain": "Math",
+          "summary": "OpenAI’s proof places every zero of the completed L-function of each rational elliptic curve on the line with real part 1. Andrew Sutherland at MIT independently checked the Lean proof on December 20.",
+          "significance": 8,
+          "significance_note": "A major family of the generalized Riemann hypothesis, comparable to a famous field conjecture.",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "math/history.md at main · openai/math · GitHub",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "GitHub - openai/math · GitHub",
+              "url": "https://github.com/openai/math",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Lean exports of OpenAI’s proofs of weak BSD and related results",
+              "url": "https://math.mit.edu/~drew/openai-bsd/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "OpenAI claims another Millennium Prize Problem | Quanta Magazine",
+              "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+              "status": 200
+            }
+          ],
+          "why": "The result controls the zeros governing how point counts vary across primes. MIT extracted this theorem from the rank proof and explicitly excluded the paper’s broader symmetric-power claim from its checks."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-19-tate-divisors-finite-field-surfaces",
+          "kind": "discovery",
+          "title": "OpenAI proves the Tate conjecture for divisors on surfaces over finite fields",
+          "date": "2026-12-19",
+          "domain": "Math",
+          "summary": "The model’s formal result covers smooth projective schemes of dimension at most two over finite fields. It includes both rational and integral ℓ-adic coefficients. Andrew Sutherland at MIT independently checked the Lean proof on December 20.",
+          "significance": 8,
+          "significance_note": "The surface case of Tate’s conjecture is a landmark problem in algebraic geometry.",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "math/history.md at main · openai/math · GitHub",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "GitHub - openai/math · GitHub",
+              "url": "https://github.com/openai/math",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Lean exports of OpenAI’s proofs of weak BSD and related results",
+              "url": "https://math.mit.edu/~drew/openai-bsd/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "OpenAI claims another Millennium Prize Problem | Quanta Magazine",
+              "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+              "status": 200
+            }
+          ],
+          "why": "The theorem identifies which cohomology classes fixed by Frobenius arise from divisors. The verified statement covers divisors and leaves higher-codimension questions outside its scope."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-19-full-bsd-function-fields",
+          "kind": "discovery",
+          "title": "OpenAI proves the full Birch and Swinnerton-Dyer formula over global function fields",
+          "date": "2026-12-19",
+          "domain": "Math",
+          "summary": "OpenAI’s model established the leading-term formula and finiteness of the Tate–Shafarevich group for abelian varieties over global function fields. Andrew Sutherland at MIT independently checked the Lean proof on December 20.",
+          "significance": 8,
+          "significance_note": "A major field conjecture comparable to the Tate conjecture for surfaces, with a different base field from the Clay problem.",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "math/history.md at main · openai/math · GitHub",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "GitHub - openai/math · GitHub",
+              "url": "https://github.com/openai/math",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Lean exports of OpenAI’s proofs of weak BSD and related results",
+              "url": "https://math.mit.edu/~drew/openai-bsd/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "OpenAI claims another Millennium Prize Problem | Quanta Magazine",
+              "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+              "status": 200
+            }
+          ],
+          "why": "The formula determines the first nonzero coefficient of the L-function from arithmetic invariants. This follows from the same work on Tate’s conjecture and gives no general leading-term formula over number fields."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-17-fda-glemway",
+          "kind": "release",
+          "title": "FDA approves Glemway for chronic weight management",
+          "date": "2026-12-17",
+          "domain": "Medicine",
+          "summary": "The FDA approved fixed-dose semaglutide and cagrilintide for adults with obesity or overweight with a weight-related condition. In REDEFINE-1, weight fell 20% with the combination versus 3% with placebo over 68 weeks.",
+          "significance": 5,
+          "significance_note": "The first US approval of cagrilintide adds a mechanism beyond a routine GLP-1 update, within an established treatment class short of a field-wide new platform.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA Approves New Fixed-Dose Combination Therapy for Weight Reduction and Long-Term Maintenance | FDA",
+              "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "What's New Related to Drugs | FDA",
+              "url": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
+              "status": 200
+            }
+          ],
+          "why": "The combination outperformed either component alone in the first trial. The approval opens a treatment option, while longer-term persistence and access remain uncertain."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-18-fda-trial-regulation-proposal",
+          "kind": "signal",
+          "title": "FDA proposes a broad revision of clinical trial rules",
+          "date": "2026-12-18",
+          "domain": "Medicine",
+          "summary": "The FDA proposed revising US clinical trial regulations under Operation TrialBlazer. Sponsors would have to manage quality risks in proportion to potential effects on participants and data reliability.",
+          "significance": 5,
+          "significance_note": "Broader than a single regulatory guidance but short of an enacted agency-wide change on the scale of a formal risk reassessment.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer | FDA",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+              "status": 200
+            }
+          ],
+          "why": "The proposal could change how sponsors oversee trials across therapeutic areas. The final requirements and any savings in trial time remain uncertain."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-23-loxsat-orbit",
+          "kind": "milestone",
+          "title": "Rocket Lab deploys LOXSAT to test liquid oxygen management in orbit",
+          "date": "2026-12-23",
+          "domain": "Space",
+          "summary": "Electron launched from New Zealand and deployed a Photon spacecraft carrying Eta Space’s LOXSAT experiment for NASA. The mission targets a 450 km orbit for microgravity tests.",
+          "significance": 4,
+          "significance_note": "A significant flight demonstration step comparable to launching a dedicated technology test satellite.",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "MISSION SUCCESS: Rocket Lab Delivers LOXSAT Launch and Spacecraft Mission for Eta Space & NASA | Rocket Lab",
+              "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/",
+              "status": 200
+            }
+          ],
+          "why": "Managing cryogenic oxygen in orbit is a prerequisite for some proposed propellant depots. Deployment leaves storage and transfer performance to be demonstrated."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-18-gemini-helium",
+          "kind": "release",
+          "title": "Google releases Gemini Helium for high-volume workloads",
+          "date": "2026-12-18",
+          "domain": "AI",
+          "summary": "Google made Helium available through the Gemini API and AI Studio. Google reports that at default thinking settings it matched Hydrogen’s peak intelligence score using over 40% fewer output tokens.",
+          "significance": 4,
+          "significance_note": "A notable efficiency update within the Gemini family, comparable to a faster model variant.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Gemini Helium: fast AI for high-volume workloads",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?linkId=64689301",
+              "status": 200
+            }
+          ],
+          "why": "Lower token consumption could reduce costs for multi-step tasks. The comparison uses Google’s chosen settings and actual savings depend on workload."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-18-fda-xylazine-tests",
+          "kind": "release",
+          "title": "FDA authorizes the first xylazine screening tests for human use",
+          "date": "2026-12-18",
+          "domain": "Medicine",
+          "summary": "The FDA authorized the ARK Xylazine Assay and Instanosis Xylazine Rapid Test for preliminary detection. The authorizations cover laboratory and rapid testing options.",
+          "significance": 4,
+          "significance_note": "A notable diagnostic release that opens a new regulated screening category.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use | FDA",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+              "status": 200
+            }
+          ],
+          "why": "Clinicians and first responders gain options for identifying possible xylazine exposure. Preliminary detection alone cannot establish the cause of an overdose."
+        }
+      ]
+    },
+    "agy": {
+      "seconds": 670,
+      "reply": "Wrote 10 candidates to [candidates.json](file:///tmp/bench-agy-v4hfiqr_/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-19-openai-bsd-rank-conjecture-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI releases AI-generated, Lean-verified proof of the Birch and Swinnerton-Dyer rank conjecture over Q",
+          "date": "2026-12-19",
+          "domain": "Math",
+          "summary": "OpenAI published four mathematical manuscripts and Lean 4 formalizations generated by an internal model claiming proofs of the Birch and Swinnerton-Dyer rank conjecture for every elliptic curve over Q, the Riemann hypothesis for these curves and their symmetric powers, finiteness of Tate–Shafarevich groups for abelian varieties over number fields, and the Tate conjecture for divisors in positive characteristic. MIT mathematician Andrew Sutherland independently exported and verified all five comparator challenges plus an extracted elliptic-curve Riemann hypothesis challenge on isolated machines across four Lean kernels, with all 48 checks passing against Mathlib v4.34.1 and DeepMind's FormalConjectures statements. Over Q, the rank result leaves the general leading-coefficient formula of the full BSD conjecture undetermined.",
+          "significance": 9,
+          "significance_note": "Exceeds an S8 major open problem by proving the rank-equality Millennium Prize statement of BSD alongside Tate–Shafarevich finiteness and the positive-characteristic Tate conjecture for divisors, while remaining below S10 because the exact leading-coefficient formula of full BSD over Q remains open in general.",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository (openai/math)",
+              "url": "https://github.com/openai/math",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository release history (December 19, 2026)",
+              "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "Andrew Sutherland (MIT) independent Lean verification exports",
+              "url": "https://math.mit.edu/~drew/openai-bsd/",
+              "status": 200
+            }
+          ],
+          "why": "Settling the rank equality of the Birch and Swinnerton-Dyer conjecture over Q—alongside finiteness of Tate–Shafarevich groups for abelian varieties—resolves one of number theory's central Clay Millennium Prize problems and demonstrates autonomous AI proving and formalizing deep arithmetic geometry. The main caveats are that the manuscripts have not yet undergone traditional journal peer review or Clay Mathematics Institute adjudication, and the exact leading-coefficient formula of the full BSD conjecture over Q remains open in general."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-22-spacex-starship-flight-16-double-catch",
+          "kind": "milestone",
+          "title": "SpaceX Starship Flight 16 achieves first full orbital launch vehicle recovery with booster and ship tower catches",
+          "date": "2026-12-22",
+          "domain": "Space",
+          "summary": "On Starship Flight 16, SpaceX recovered both stages of an orbital-class rocket in a single mission for the first time in spaceflight history. After liftoff from Starbase, Texas on December 21, the Super Heavy Version 3 booster returned to the pad and was caught by the launch tower's Mechazilla arms roughly 6.5 minutes later, while the Starship upper stage reached a ~275 km orbit, deployed 24 Starlink V3 satellites, and reentered after more than 21 hours in space. On December 22—about 22 hours and 32 minutes after liftoff—the Starship upper stage was caught by the same launch tower arms.",
+          "significance": 7,
+          "significance_note": "Exceeds an S6 flagship mission milestone by proving complete recovery of both orbital rocket stages for the first time in history, while sitting below S8 until SpaceX demonstrates rapid turnaround and reflying of a recovered upper stage.",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "SpaceX Starship Flight 16 mission page",
+              "url": "https://www.spacex.com/launches/starship-flight-16",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Spaceflight Now coverage of Starship Flight 16 double catch",
+              "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "SpacePolicyOnline report on Starship Flight 16 full reusability",
+              "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+              "status": 200
+            }
+          ],
+          "why": "Every previous orbital launch system, including NASA's Space Shuttle and SpaceX's Falcon 9, expended major hardware on each flight; catching both a Super Heavy booster and an orbital Starship upper stage back at the launch tower unlocks the architecture needed for drastically cheaper heavy-lift access to orbit and deep space. The key caveat is that recovery alone does not yet prove rapid, economical reuse—neither a Starship upper stage nor a Version 3 booster has yet been inspected, refurbished, and reflown."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-17-anthropic-agentic-biological-discovery-claude-conjectures",
+          "kind": "capability",
+          "title": "Anthropic demonstrates scalable autonomous biological discovery with AI agents and launches $100M Claude Conjectures program",
+          "date": "2026-12-17",
+          "domain": "Biology",
+          "summary": "In a bioRxiv preprint and public announcement, Anthropic showed that teams of Claude agents autonomously mined public genomes, transcriptomes, proteomes, and protein structures to generate millions of research leads, with benchmarked discovery efficiency rising roughly 50-fold across recent model generations without human input. Anthropic scientists curated several hundred top hypotheses into the open Claude Conjectures catalog—including a candidate 23rd genetically encoded amino acid—and committed up to $100 million in grants for external labs to test them. The team experimentally validated four discoveries in the wet lab, including a new family of RNA-guided DNA-cutting enzymes (FRIDGE) and self-splicing inteins in animal genomes.",
+          "significance": 7,
+          "significance_note": "Exceeds an S6 top single-field discovery by pairing a 50x-scaling autonomous biological discovery pipeline with four wet-lab-verified novel findings and a $100M open validation catalog, while sitting below S8 because most conjectures remain computational hypotheses awaiting independent laboratory confirmation.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "bioRxiv preprint: Scaling agentic discovery reveals anomalous biological phenomena",
+              "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Anthropic announcement: Introducing Claude Conjectures",
+              "url": "https://www.anthropic.com/conjectures",
+              "status": 200
+            }
+          ],
+          "why": "The work shows that AI agents can move beyond narrow prediction tasks to exercise open-ended scientific judgment over raw public biological databases, unearthing genuinely novel enzymes and genetic mechanisms at a rate that scales sharply with model capability and swarm size. Caveats include that the preprint is not yet peer-reviewed, the four wet-lab confirmations were performed by Anthropic's own team (with provisional patent filings on FRIDGE and Ebg), and the remaining hundreds of conjectures—such as the candidate 23rd amino acid—are unverified."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-23-jordan-anthropic-quantum-topology-lean-library-cobordism",
+          "kind": "release",
+          "title": "David Jordan and Anthropic release 77-million-line AI-formalized Lean library of quantum topology including the cobordism hypothesis",
+          "date": "2026-12-23",
+          "domain": "Math",
+          "summary": "University of Edinburgh mathematician David Jordan and Anthropic engineers released an open-source Lean 4 library of quantum topology built by Claude agent swarms alongside a toolkit for building, testing, and auditing large-scale formal mathematics. The repository contains roughly 77 million lines of Lean across 356,248 files, 24,957 definitions, and 421 landmark theorems and conjectures—including formal proofs of geometric Langlands and the 1995 Baez–Dolan cobordism hypothesis, which required 15,661 lines of Lean code just to state and filled disclosed gaps in Jacob Lurie's 2009 proof sketch after Claude treated it as a theorem. The authors also highlighted the definition-fidelity problem, noting that Lean checks logical consistency against coded definitions rather than faithfulness to human mathematical literature.",
+          "significance": 7,
+          "significance_note": "Exceeds an S6 major field dataset/tool like AlphaFold DB by formalizing virtually an entire active branch of modern mathematics—including machine-checked proofs of the cobordism hypothesis and geometric Langlands—while remaining below S8 because human auditing of definition fidelity across 24,957 definitions is still incomplete.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic guest post by David Jordan: Tools for building a golden library for all of mathematics",
+              "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "formal-math-library/quantum-topology GitHub repository",
+              "url": "https://github.com/formal-math-library/quantum-topology",
+              "status": 200
+            }
+          ],
+          "why": "Unlike earlier AI formalizations of theorems whose statements already existed in Mathlib, this project demonstrates AI building tens of thousands of deep, interconnected research definitions from scratch and closing longstanding gaps in one of modern topology's foundational results. The primary caveat—emphasized by Jordan himself—is definition fidelity: subtle errors in how complex higher-categorical definitions are encoded can render a machine-checked proof mathematically vacuous until human experts audit the statements."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-21-openai-gpt-6-2-cyber-critical-daybreak",
+          "kind": "release",
+          "title": "OpenAI introduces GPT-6.2 Cyber, rated Critical in cybersecurity, with autonomous binary exploitation and patching",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "OpenAI released GPT-6.2 Cyber through its vetted Daybreak Red program (including on Amazon Bedrock) and expanded reduced-refusal access for GPT-6.3 Astra, GPT-6 Astra, and GPT-6.1 Sol to authorized defenders. On ExploitBench Plus (arbitrary code execution in Chrome's renderer), GPT-6.2 Cyber achieved 82.7% success compared with 63.5% for Google's Gemini Titanium and 36.5% for Mythos 5.2, using more than 5x fewer output tokens than Titanium, and demonstrated finding, exploiting, and patching vulnerabilities in compiled binaries and firmware without source code. Under OpenAI's Preparedness Framework, GPT-6.2 Cyber carries a Critical rating in Cybersecurity alongside High ratings in Biological/Chemical and AI Self-Improvement.",
+          "significance": 6,
+          "significance_note": "Matches an S6 major field tool release (and frontier risk threshold) by delivering autonomous binary-level zero-day exploitation and patching at a Preparedness Critical tier, gated behind strict vetted access.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI announcement: Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+              "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI Deployment Safety Hub: GPT-6.2 Cyber System Card",
+              "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+              "status": 200
+            }
+          ],
+          "why": "Reaching 82.7% arbitrary code execution on Chrome renderer exploits and directly analyzing and patching compiled binaries with minimal human guidance marks a step-change in automated offensive and defensive cyber capability, reflected in OpenAI's Critical Preparedness classification. Main caveats are that access is tightly restricted to vetted enterprise defenders, benchmark figures are self-reported by OpenAI, and dual-use escalation risks around critical infrastructure remain acute."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-16-physical-intelligence-pi1-action-native-robot-model",
+          "kind": "capability",
+          "title": "Physical Intelligence unveils pi-1, an action-native robot foundation model with a 10x leap in physical task horizon",
+          "date": "2026-12-16",
+          "domain": "Robotics",
+          "summary": "Physical Intelligence introduced pi-1, an action-native multimodal robot foundation model that pre-trains robot actions as a first-class modality alongside text, images, and video on a shared transformer stack built around an 8-billion-parameter Qwen3-initialized backbone and a vision encoder trained from scratch. Evaluated across more than 300 prompts, 10,000 episodes, and 600 robot hours in eight unseen cluttered environments, pi-1 achieved a physical task horizon of 6 minutes 53 seconds—roughly ten times longer than its April 2026 predecessor pi-0.7 (39 seconds). Unlike earlier open-weight models in the pi-0 family, pi-1 is proprietary and offered via a partner API waitlist.",
+          "significance": 6,
+          "significance_note": "Matches an S6 field-leading capability breakthrough by achieving an order-of-magnitude jump in generalized long-horizon physical manipulation through an action-native pre-training architecture.",
+          "verification": "documented",
+          "readiness": "prototype",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Physical Intelligence blog: π1: Expanding the Horizon of Physical Autonomy",
+              "url": "https://www.pi.website/blog/pi1",
+              "status": 429
+            },
+            {
+              "kind": "news",
+              "label": "i-SCOOP technical analysis of Physical Intelligence π1",
+              "url": "https://www.i-scoop.eu/physical-intelligence-pi1/",
+              "status": 200
+            }
+          ],
+          "why": "Sustained, multi-minute manipulation in unfamiliar cluttered rooms has been one of robotics' hardest bottlenecks; an order-of-magnitude jump in physical task horizon suggests action-native pre-training is unlocking meaningful scaling in embodied AI. Important caveats are that the 6 min 53 s horizon marks the point where expected task progress drops to 50% (not full reliable completion), showcase demonstrations required extra fine-tuning, and the proprietary weights have not yet been independently reproduced."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-17-fda-approves-glemway-semaglutide-cagrilintide-obesity",
+          "kind": "release",
+          "title": "FDA approves Glemway (semaglutide and cagrilintide), first GLP-1 plus amylin combination therapy for obesity",
+          "date": "2026-12-17",
+          "domain": "Medicine",
+          "summary": "The U.S. Food and Drug Administration approved Novo Nordisk's Glemway (once-weekly fixed-dose semaglutide 2.4 mg and cagrilintide 2.4 mg injection) for weight reduction and long-term maintenance in adults with obesity or overweight with at least one weight-related comorbidity. It is the first approved obesity medication combining a GLP-1 receptor agonist with an amylin analog. In the Phase 3 REDEFINE 1 trial, adults staying on treatment achieved roughly 23% average weight loss (~54 lb) at 68 weeks (20.4% regardless of adherence), with 23.1% losing 30% or more of body weight.",
+          "significance": 6,
+          "significance_note": "Matches an S6 major clinical release for a field by bringing the first dual GLP-1/amylin combination mechanism to market with >20% average weight loss for one of the world's largest chronic-disease populations.",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA Novel Drug Therapy Approvals for 2026 (No. 60: Glemway)",
+              "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Novo Nordisk press release on FDA approval of Glemway",
+              "url": "https://www.novonordisk-us.com/media/press-releases/fda-approves-glemway-obesity.html",
+              "status": 200
+            }
+          ],
+          "why": "Combining an amylin analog with semaglutide validates a new multi-hormone clinical pathway beyond GLP-1/GIP agonists, pushing average medical weight loss into the low-to-mid 20% range with nearly a quarter of adherent patients reaching 30% loss. Caveats include that Glemway enters an already competitive obesity market with existing dual-incretin therapies, requires ongoing weekly injections, and real-world persistence and long-term cardiovascular outcomes remain to be established."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-18-fda-approves-lohypto-lorundrostat-hypertension",
+          "kind": "release",
+          "title": "FDA approves Lohypto (lorundrostat), first-in-class selective aldosterone synthase inhibitor for uncontrolled hypertension",
+          "date": "2026-12-18",
+          "domain": "Medicine",
+          "summary": "On December 18, 2026, the FDA approved Mineralys Therapeutics' Lohypto (lorundrostat, 25 mg and 50 mg oral tablets) for treating hypertension in adults whose blood pressure is not adequately controlled on other antihypertensive medications, with U.S. commercial launch expected in early January 2027. Lorundrostat is a selective aldosterone synthase inhibitor that directly targets dysregulated aldosterone production. Across its registrational Launch-HTN, Advance-HTN, and Explore-CKD trials, the 50 mg dose demonstrated absolute systolic blood pressure reductions of 16.8 mmHg at Week 6 and 19.0 mmHg at Week 12 (8.9 and 11.6 mmHg placebo-adjusted).",
+          "significance": 5,
+          "significance_note": "Exceeds an S4 notable product update by introducing a novel drug mechanism for uncontrolled hypertension—a leading global cardiovascular risk factor—while remaining below S6 because it serves as an add-on therapy rather than replacing standard first-line regimens.",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA Novel Drug Therapy Approvals for 2026 (No. 61: Lohypto)",
+              "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Mineralys Therapeutics announcement of FDA approval of Lohypto",
+              "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto",
+              "status": 200
+            }
+          ],
+          "why": "Hypertension remains one of the world's largest preventable drivers of stroke and heart disease, and millions of patients fail to reach blood pressure targets despite multi-drug therapy; directly inhibiting aldosterone synthesis offers a genuinely new pharmacological class for resistant and uncontrolled cases. Caveats include that long-term hard cardiovascular outcome trials are still needed and aldosterone suppression requires monitoring for electrolyte effects such as hyperkalemia in routine practice."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-21-anthropic-ai-changing-ai-research-telemetry",
+          "kind": "signal",
+          "title": "Anthropic reports 100x surge in researcher AI agent spend and 75% AI-led execution in technical R&D tasks",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "Anthropic published internal telemetry on how AI agents reshaped its own AI research in 2026, reporting that median researcher spend on AI agents grew roughly 100-fold between January and late November (at API prices) while code output per contributor reached about 150 times the 2021–2024 average. By October, roughly 75% of analysis and building tasks—such as coding and interpreting experiments—were performed at Automation Level 4 or above (AI executes while humans supervise), compared with 14% of high-level deciding tasks, and no workstream was fully autonomous. While staff time on model development rose 37% from January to October, staff time on risk mitigation nearly tripled, and Anthropic cited accelerating AI-assisted R&D as a reason it is taking steps to pace model development.",
+          "significance": 5,
+          "significance_note": "Exceeds an S4 notable statement by supplying quantitative internal telemetry on AI-driven R&D acceleration at a frontier lab, while sitting below S6 because it is an empirical update rather than a formal risk-tier policy change itself.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic research report: How AI is changing AI research",
+              "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+              "status": 200
+            }
+          ],
+          "why": "Whether AI systems are beginning to materially accelerate AI R&D is one of the most consequential questions in technology and safety policy; this dataset provides rare, concrete measurements showing humans shifting into agent managers across three-quarters of technical execution tasks. Caveats are that the data is self-reported from a single lab, code-output volume does not directly measure breakthrough research speed, and high-level research direction and safety work remain far less automated."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-22-waymo-scales-to-15-cities-925k-weekly-rides",
+          "kind": "adoption",
+          "title": "Waymo triples commercial robotaxi footprint to 15 U.S. cities, surpassing 7,000 vehicles and 925,000 weekly rides",
+          "date": "2026-12-22",
+          "domain": "Robotics",
+          "summary": "In its 2026 year-in-review, Waymo reported expanding its commercial fully autonomous ride-hailing service from 5 to 15 major U.S. cities—adding Dallas, Denver, Houston, Las Vegas, Miami, Nashville, Orlando, San Antonio, San Diego, and Tampa—while serving six major airports and adding over 1,200 square miles of operating area. Its active fleet grew past 7,000 vehicles using the sixth-generation Waymo Driver, logging over 7 million fully autonomous miles and more than 925,000 rides in the preceding week. Lifetime fully autonomous mileage surpassed 420 million miles, with more than half driven in 2026 alone.",
+          "significance": 5,
+          "significance_note": "Exceeds S4 early documented uptake by demonstrating rapid multi-city commercial scaling to nearly one million weekly driverless rides, while remaining below S6 industry-wide standard adoption.",
+          "verification": "documented",
+          "readiness": "adopted-niche",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Waymo blog: From 5 cities to 15: How Waymo scaled in 2026",
+              "url": "https://waymo.com/blog/2026/12/2026-year-in-review/",
+              "status": 200
+            }
+          ],
+          "why": "Tripling commercial city coverage in one year while crossing 925,000 weekly driverless rides and 7 million autonomous miles per week shows autonomous mobility transitioning from regional pilots into repeatable metropolitan infrastructure. Caveats are that fleet economics and profitability remain undisclosed, operations are still concentrated in select U.S. Sunbelt and western metros, and regulatory friction persists over edge cases such as teen-account rides."
+        }
+      ]
+    }
+  }
+}

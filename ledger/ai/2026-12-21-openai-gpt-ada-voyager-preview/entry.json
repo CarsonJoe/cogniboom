@@ -12,7 +12,8 @@
   "ai_role": "unknown",
   "found_by": [
     "codex",
-    "agy"
+    "agy",
+    "claude"
   ],
   "sources": [
     {
@@ -39,6 +40,11 @@
       "date": "2026-12-21",
       "change": "logged",
       "note": "found by codex (ranks 1 and 3, chip-design capability and the Voyager release, merged as one launch) and agy (rank 4) in the daily scout; Voyager page read in full, system card partly read; all figures OpenAI-reported"
+    },
+    {
+      "date": "2026-12-23",
+      "change": "context",
+      "note": "found by claude (rank 1) in the daily scout, framed as a Critical cyber signal; same two sources, and the Critical rating is not new (GPT-6.3 Astra has the same tiers), so it stays one release story; nothing new"
     }
   ]
 }
