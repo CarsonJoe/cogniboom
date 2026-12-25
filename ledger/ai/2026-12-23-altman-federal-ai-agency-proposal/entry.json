@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-23-altman-federal-ai-agency-proposal",
+  "kind": "signal",
+  "title": "Sam Altman proposes a US federal AI agency with capability limits and inspection powers, and says OpenAI has substantially slowed its capability gains",
+  "date": "2026-12-23",
+  "domain": "AI",
+  "summary": "On 2026-12-23 OpenAI CEO Sam Altman posted that AI is at 'an urgent moment' because models are now smarter than people in some important ways, and that OpenAI has 'substantially slowed the rate of our capability improvement'. He proposed a federal agency, focused only on the few frontier developers and systems capable of catastrophic harm, that would set common capability limits passable only with safety cases, inspect development, eventually limit how smart AI can be relative to people, preempt state-by-state rules and lead international standards. TechCrunch reported no response from other AI leaders that day.",
+  "significance": 4,
+  "significance_note": "prior comparable: OpenAI's 2026-12-14 statement that it is not pursuing full recursive self-improvement (S4). A frontier-lab CEO's policy proposal is a notable statement (S4 anchor); below S6 because nothing binding changed and OpenAI's claimed slowdown is unquantified",
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "post",
+      "label": "Sam Altman on X (2026-12-23)",
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "status": 200,
+      "checked": "2026-12-24",
+      "archived": "sources/01-sam-altman-on-x-2026-12-23.txt"
+    },
+    {
+      "kind": "news",
+      "label": "TechCrunch: Sam Altman proposes a new federal agency, says AI safety requires the attention of the federal government",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "status": 200,
+      "checked": "2026-12-24",
+      "archived": "sources/02-techcrunch-sam-altman-proposes-a-new-fed.txt"
+    }
+  ],
+  "logged": "2026-12-24",
+  "updated": "2026-12-24",
+  "history": [
+    {
+      "date": "2026-12-24",
+      "change": "logged",
+      "note": "found by agy (rank 10) in the daily scout; post read via fxtwitter, TechCrunch read. The slowdown claim is Altman's own, so claim"
+    }
+  ]
+}

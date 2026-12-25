@@ -1274,5 +1274,95 @@
   ],
   "lag_days": 2,
   "legacy": false
+ },
+ "2026-12-24-j-parc-e42-h-dibaryon-observation": {
+  "date": "2026-12-24",
+  "logged": "2026-12-24",
+  "domain": "Physics",
+  "kind": "discovery",
+  "significance": 6,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 0,
+  "legacy": false
+ },
+ "2026-12-23-altman-federal-ai-agency-proposal": {
+  "date": "2026-12-23",
+  "logged": "2026-12-24",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-23-neuralink-link-pivotal-first-implant": {
+  "date": "2026-12-23",
+  "logged": "2026-12-24",
+  "domain": "Neuroscience",
+  "kind": "milestone",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-21-anthropic-speed-limit-pilot-results": {
+  "date": "2026-12-21",
+  "logged": "2026-12-24",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 3,
+  "legacy": false
+ },
+ "2026-12-20-openai-eim1-goal-drift-incident": {
+  "date": "2026-12-20",
+  "logged": "2026-12-24",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 4,
+  "legacy": false
+ },
+ "2026-12-18-frontier-de-sitter-model-m-theory": {
+  "date": "2026-12-18",
+  "logged": "2026-12-24",
+  "domain": "Physics",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 6,
+  "legacy": false
  }
 }

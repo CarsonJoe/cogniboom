@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-24-j-parc-e42-h-dibaryon-observation",
+  "kind": "discovery",
+  "title": "J-PARC E42 reports a narrow ΛΛ structure it interprets as the H-dibaryon, a six-quark state predicted in 1977",
+  "date": "2026-12-24",
+  "domain": "Physics",
+  "summary": "On 2026-12-24 the J-PARC E42 collaboration (34 authors) posted arXiv:2612.40369, reporting a narrow resonance-like structure in the ΛΛ invariant-mass spectrum from kaon-induced reactions on carbon at 1.8 GeV/c, between the ΛΛ and Ξ⁻p thresholds. A Breit-Wigner fit gives a mass of 2250.6 ± 1.5 (stat.) MeV/c² and a width of 9.4 ± 4.3 (stat.) MeV, with 6.1σ local and 5.6σ global significance. The collaboration titles it the first observation of an H-dibaryon state; it is a single unreviewed preprint.",
+  "significance": 6,
+  "significance_note": "prior best: decades of H-dibaryon searches since Jaffe's 1977 prediction found no confirmed state, only limits. If true, a first observed six-quark baryon-number-2 state with strangeness is comparable to the 2015 LHCb pentaquark observation, a result leading hadron physics for years (S6). Below S8: a near-threshold structure in one experiment whose interpretation as a genuine H-dibaryon rather than a threshold effect is not settled",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "arXiv:2612.40369, J-PARC E42 Collaboration: First observation of an H-dibaryon state between the ΛΛ and Ξ⁻p thresholds",
+      "url": "https://arxiv.org/abs/2612.40369",
+      "status": 200,
+      "checked": "2026-12-24",
+      "archived": "sources/01-arxiv-2612-40369-j-parc-e42-collaboratio.txt"
+    }
+  ],
+  "logged": "2026-12-24",
+  "updated": "2026-12-24",
+  "history": [
+    {
+      "date": "2026-12-24",
+      "change": "logged",
+      "note": "found by claude (rank 3) in the daily scout; arXiv abstract page read (v1 submitted 2026-12-24)"
+    }
+  ]
+}

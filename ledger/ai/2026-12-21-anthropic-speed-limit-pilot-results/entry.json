@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-21-anthropic-speed-limit-pilot-results",
+  "kind": "signal",
+  "title": "Anthropic reports its 14-day 'speed limit' pilot cut a new frontier model's capabilities-research use by about 98%",
+  "date": "2026-12-21",
+  "domain": "AI",
+  "summary": "On 2026-12-21 Anthropic reported results of a pilot waiting period: for 14 days after its internal 'Model 8' finished training on 3 December, the model could be used for safety work but not capabilities research (compute multipliers, training speed-ups such as kernels, capabilities environments and data, or directing other models to do this). Anthropic estimates 0.3% of Model 8's compute (95% CI 0.1–1.1%) went to capabilities work, versus 12% (11–14%) in Model 7's first 14 days, roughly a 98% reduction. A rule keeping its math and science outputs out of training was lifted because it could not be enforced reliably; Anthropic calls the pilot a proof of concept and has not committed to continuing it.",
+  "significance": 4,
+  "significance_note": "prior comparable: Anthropic's 2026-12-18 block on pretraining-research assistance (S5), a standing measure for all customers. This is a temporary internal pilot with self-measured results, a notable statement (S4 anchor); below S6 because no formal risk assessment or standing policy changed",
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Anthropic: Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "status": 200,
+      "checked": "2026-12-24",
+      "archived": "sources/01-anthropic-piloting-a-speed-limit-on-ai-s.txt"
+    }
+  ],
+  "logged": "2026-12-24",
+  "updated": "2026-12-24",
+  "history": [
+    {
+      "date": "2026-12-24",
+      "change": "logged",
+      "note": "found by claude (rank 6) in the daily scout; Anthropic post read. Figures are Anthropic's own, unaudited, so claim"
+    }
+  ]
+}

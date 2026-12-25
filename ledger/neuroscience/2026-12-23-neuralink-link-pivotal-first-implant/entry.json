@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-23-neuralink-link-pivotal-first-implant",
+  "kind": "milestone",
+  "title": "Neuralink implants the first participant in its LINK Pivotal Study of its brain-computer interface for ALS",
+  "date": "2026-12-23",
+  "domain": "Neuroscience",
+  "summary": "On 2026-12-23 Neuralink announced the first surgery of its LINK Pivotal Study (NCT07990801), which evaluates its implanted brain-computer interface for restoring computer control to people with amyotrophic lateral sclerosis (ALS). The procedure was done at The Miami Project to Cure Paralysis and the University of Miami Miller School of Medicine's Department of Neurological Surgery, a site that had already performed 10 Neuralink implants in early feasibility studies.",
+  "significance": 4,
+  "significance_note": "prior step: Neuralink's early feasibility studies. Moving an implanted BCI into a pivotal (registration) trial is a significant trial step (S4 anchor); below S6 because no pivotal data exist yet",
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Neuralink: Neuralink Completes First Surgery of LINK Pivotal Study",
+      "url": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/",
+      "status": 200,
+      "checked": "2026-12-24",
+      "archived": "sources/01-neuralink-neuralink-completes-first-surg.txt"
+    }
+  ],
+  "logged": "2026-12-24",
+  "updated": "2026-12-24",
+  "history": [
+    {
+      "date": "2026-12-24",
+      "change": "logged",
+      "note": "found by agy (rank 7) in the daily scout; Neuralink announcement read"
+    }
+  ]
+}

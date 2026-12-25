@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-18-frontier-de-sitter-model-m-theory",
+  "kind": "discovery",
+  "title": "De Luca, Silverstein and Torroba present an explicit metastable de Sitter model in M-theory developed with a frontier OpenAI model",
+  "date": "2026-12-18",
+  "domain": "Physics",
+  "summary": "On 2026-12-18 G. Bruno De Luca, Eva Silverstein and Gonzalo Torroba posted arXiv:2612.30255, 'A Frontier de Sitter model in M theory' (111 pages, with Python code and Lean verification). The abstract presents an explicit de Sitter model with two-tiered stabilization, a metastable minimum at large radius and a cosmological constant of about 7×10⁻³⁵ in four-dimensional Planck units, with stability checks along Kaluza-Klein directions. It says the model was developed with a frontier OpenAI model that put existing literature contributions together in a novel way and supplied the Hessian-analysis reasoning; OpenAI later identified the model as GPT-Ada.",
+  "significance": 4,
+  "significance_note": "prior work: earlier de Sitter constructions in string/M-theory (e.g. KKLT and the authors' own Casimir-stabilized models), all contested. A cleaner explicit construction is a strong result in string cosmology (S4 anchor); below S6 because de Sitter vacua remain disputed and the construction is unreviewed",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "arXiv:2612.30255, De Luca, Silverstein, Torroba: A Frontier de Sitter model in M theory",
+      "url": "https://arxiv.org/abs/2612.30255",
+      "status": 200,
+      "checked": "2026-12-24",
+      "archived": "sources/01-arxiv-2612-30255-de-luca-silverstein-tor.txt"
+    },
+    {
+      "kind": "post",
+      "label": "OpenAI: GPT-Ada helps physicists make progress on decades-old problems (2026-12-21)",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "status": 200,
+      "checked": "2026-12-24",
+      "archived": "sources/02-openai-gpt-ada-helps-physicists-make-pro.txt"
+    }
+  ],
+  "logged": "2026-12-24",
+  "updated": "2026-12-24",
+  "history": [
+    {
+      "date": "2026-12-24",
+      "change": "logged",
+      "note": "found by claude (rank 9) in the daily scout; arXiv abstract (v1 2026-12-18) and OpenAI post read"
+    }
+  ]
+}
