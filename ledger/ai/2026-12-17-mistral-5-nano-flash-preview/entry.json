@@ -18,8 +18,9 @@
       "kind": "primary",
       "label": "Mistral AI: Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "status": "URLError",
-      "checked": "2026-12-18"
+      "status": 200,
+      "checked": "2026-12-25",
+      "archived": "sources/01-mistral-ai-mistral-5-nano-and-flash.txt"
     }
   ],
   "logged": "2026-12-18",

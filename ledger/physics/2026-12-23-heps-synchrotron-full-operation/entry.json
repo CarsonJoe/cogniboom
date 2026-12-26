@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-23-heps-synchrotron-full-operation",
+  "kind": "milestone",
+  "title": "China's High Energy Photon Source passes national acceptance and enters full operation as Asia's first fourth-generation synchrotron",
+  "date": "2026-12-23",
+  "domain": "Physics",
+  "summary": "The Chinese Academy of Sciences reports that the High Energy Photon Source (HEPS) in Huairou, Beijing, built by the Institute of High Energy Physics, passed its final national acceptance review on 2026-12-23 and is now in full operation, open to users worldwide. It is China's first high-energy synchrotron light source and Asia's first fourth-generation one. Construction began in 2019 and first X-rays came in October 2024. In five pilot rounds since December 2025, 15 beamlines ran more than 900 user proposals for over 3,500 researchers from 225 institutions, with 25,000+ hours of beamtime and 2.38 PB of data.",
+  "significance": 4,
+  "significance_note": "prior: fourth-generation high-energy sources already run in Europe and the US (ESRF-EBS, APS-U); HEPS has had first light since 2024 and pilot users since 2025. Formal entry into full operation of a major national light source is a significant facility step (S4 anchor). Below S6 (a flagship first light) because first light and pilot use came earlier",
+  "verification": "corroborated",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "claude",
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "CAS: China's High Energy Photon Source enters full operation after national acceptance",
+      "url": "https://english.cas.cn/newsroom/research-news/202612/t20261218_1249543.shtml",
+      "status": 200,
+      "checked": "2026-12-25",
+      "archived": "sources/01-cas-china-s-high-energy-photon-source-en.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "IHEP news release",
+      "url": "http://english.ihep.cas.cn/nw/han/y26/202612/t20261218_1249488.html",
+      "status": 200,
+      "checked": "2026-12-25",
+      "archived": "sources/02-ihep-news-release.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Hindusthan Samachar: China commissions ultra-bright X-ray facility",
+      "url": "https://english.hindusthansamachar.in/Encyc/2026/12/25/CHINA-SCIENCE-TEK-ACHIEVE.php",
+      "status": 200,
+      "checked": "2026-12-25",
+      "archived": "sources/03-hindusthan-samachar-china-commissions-ul.txt"
+    }
+  ],
+  "logged": "2026-12-25",
+  "updated": "2026-12-25",
+  "history": [
+    {
+      "date": "2026-12-25",
+      "change": "logged",
+      "note": "found by claude (rank 8) and agy (rank 6) in the daily scout; CAS article read (dated 2026-12-23); IHEP release and Hindusthan Samachar loaded for claude"
+    }
+  ]
+}

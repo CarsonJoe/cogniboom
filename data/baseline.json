@@ -1364,5 +1364,81 @@
   ],
   "lag_days": 6,
   "legacy": false
+ },
+ "2026-12-24-llms-abandon-safe-medical-advice-pushback": {
+  "date": "2026-12-24",
+  "logged": "2026-12-25",
+  "domain": "Medicine",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-23-heps-synchrotron-full-operation": {
+  "date": "2026-12-23",
+  "logged": "2026-12-25",
+  "domain": "Physics",
+  "kind": "milestone",
+  "significance": 4,
+  "verification": "corroborated",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude",
+   "agy"
+  ],
+  "lag_days": 2,
+  "legacy": false
+ },
+ "2026-12-22-er2001-intravenous-sirna-huntingtons": {
+  "date": "2026-12-22",
+  "logged": "2026-12-25",
+  "domain": "Medicine",
+  "kind": "capability",
+  "significance": 5,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 3,
+  "legacy": false
+ },
+ "2026-12-21-fda-anito-cel-zenddmya-myeloma": {
+  "date": "2026-12-21",
+  "logged": "2026-12-25",
+  "domain": "Medicine",
+  "kind": "release",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 4,
+  "legacy": false
+ },
+ "2026-12-21-fda-lorundrostat-lohypto-hypertension": {
+  "date": "2026-12-21",
+  "logged": "2026-12-25",
+  "domain": "Medicine",
+  "kind": "release",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 4,
+  "legacy": false
  }
 }

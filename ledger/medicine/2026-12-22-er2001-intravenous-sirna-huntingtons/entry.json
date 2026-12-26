@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-22-er2001-intravenous-sirna-huntingtons",
+  "kind": "capability",
+  "title": "ER2001, an intravenous siRNA made by the patient's own liver and carried into the brain, lowers mutant huntingtin in a first-in-human Huntington's trial",
+  "date": "2026-12-22",
+  "domain": "Medicine",
+  "summary": "On 2026-12-22 NEJM Evidence published first-in-human results for ER2001, from Nanjing University and ExoRNA Bioscience. In this intravenous therapy, liver cells make an siRNA against huntingtin (HTT) mRNA and package it into engineered extracellular vesicles that reach the central nervous system. In 10 patients with early manifest Huntington's disease, dosed at 0.04–0.32 mg/kg in an open-label dose-escalation study (NCT06024265), the release reports lower mutant huntingtin in cerebrospinal fluid, no dose-limiting toxicities or deaths, and early motor and composite-score improvement signals from week 3, lasting four to six months.",
+  "significance": 5,
+  "significance_note": "prior best: huntingtin lowering in people needed intrathecal antisense drugs (tominersen, halted for lack of benefit) or surgically delivered gene therapy (AMT-130). Showing in patients that an IV-dosed, liver-made siRNA reaches the brain and lowers CSF mutant huntingtin clearly exceeds a strong subfield result (S4), since the delivery route could extend to other brain diseases. Below S6 because it rests on 10 open-label patients, with the clinical signals uncontrolled and the size of the lowering not given in the release",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Nanjing University School of Life Sciences (EurekAlert!): ER2001 first-in-human results in NEJM Evidence",
+      "url": "https://www.eurekalert.org/news-releases/1157117",
+      "status": 200,
+      "checked": "2026-12-25",
+      "archived": "sources/01-nanjing-university-school-of-life-scienc.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "Crossref record: ER2001, an In Vivo Self-Assembled Small Interfering RNA Targeting Huntingtin in Huntington's Disease (NEJM Evidence, 10.1056/EVIDoa2600124)",
+      "url": "https://api.crossref.org/works/10.1056/EVIDoa2600124",
+      "status": 200,
+      "checked": "2026-12-25",
+      "archived": "sources/02-crossref-record-er2001-an-in-vivo-self-a.txt"
+    },
+    {
+      "kind": "data",
+      "label": "ClinicalTrials.gov NCT06024265",
+      "url": "https://clinicaltrials.gov/study/NCT06024265",
+      "status": 200,
+      "checked": "2026-12-25",
+      "archived": "sources/03-clinicaltrials-gov-nct06024265.txt"
+    }
+  ],
+  "logged": "2026-12-25",
+  "updated": "2026-12-25",
+  "history": [
+    {
+      "date": "2026-12-25",
+      "change": "logged",
+      "note": "found by agy (rank 8) in the daily scout; EurekAlert release and Crossref record read (published 2026-12-22); no earlier report of trial results found"
+    }
+  ]
+}

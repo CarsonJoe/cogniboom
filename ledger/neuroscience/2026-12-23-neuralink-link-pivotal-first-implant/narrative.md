@@ -16,7 +16,11 @@ intracortical BCI past feasibility testing toward a possible approved device.
 ## Evidence
 
 - Neuralink post (opened 2026-12-24): the facts above. It gives no enrolment target or endpoints in the parts read.
-- agy also cited a Miami Project page; it was not opened for this entry. No independent coverage was read.
+- The Miami Project page (opened 2026-12-25, dated December 2026) confirms that the first LINK Pivotal participant
+  received the implant "earlier this month". Jonathan Jagid, UM's principal investigator for LINK, did the surgery,
+  assisted by Michael Ivan, using the N1 System and R1 Robot. It calls Miami one of three US sites, says the trial
+  is open for enrolment and repeats the 10 prior feasibility implants. As the implanting institution, it is a
+  partner rather than a neutral observer. No independent press coverage was read.
 
 ## Open questions
 
@@ -27,3 +31,5 @@ intracortical BCI past feasibility testing toward a possible approved device.
 
 - 2026-12-24: logged from the daily scout (agy). Read the Neuralink post. Scored S4 against agy's S5: a
   significant trial step, with no outcome data yet.
+- 2026-12-25: daily scout, agy again (rank 9). Read the Miami Project page: the implanting site confirms the surgery,
+  so verification goes from claim to corroborated. Significance unchanged.
