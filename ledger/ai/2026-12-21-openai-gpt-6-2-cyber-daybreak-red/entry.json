@@ -11,7 +11,8 @@
   "readiness": "available",
   "ai_role": "unknown",
   "found_by": [
-    "agy"
+    "agy",
+    "claude"
   ],
   "sources": [
     {
@@ -38,6 +39,11 @@
       "date": "2026-12-23",
       "change": "logged",
       "note": "daily scout (agy rank 5); OpenAI blog and system card read in full. agy's 'Critical' framing corrected: the system card says GPT-6.2 Astra already carries the same designations. All benchmarks vendor-reported, so claim"
+    },
+    {
+      "date": "2026-12-26",
+      "change": "context",
+      "note": "found by claude in the daily scout (rank 9), same OpenAI post plus a Hacker News roundup; nothing new"
     }
   ]
 }

@@ -11,7 +11,8 @@
   "readiness": "research",
   "ai_role": "major",
   "found_by": [
-    "agy"
+    "agy",
+    "claude"
   ],
   "sources": [
     {
@@ -38,6 +39,11 @@
       "date": "2026-12-23",
       "change": "logged",
       "note": "daily scout (agy rank 4); blog (partly verbatim) and full README read. agy's 'formal proofs of the cobordism hypothesis' not confirmed: the README counts 34 pinnacles with conjectures stated without proof, and the sources disagree on whether the cobordism hypothesis is among them. Release kind changed to capability: the advance is what the agents built"
+    },
+    {
+      "date": "2026-12-26",
+      "change": "context",
+      "note": "found by claude in the daily scout (rank 3), same Anthropic post; nothing new"
     }
   ]
 }

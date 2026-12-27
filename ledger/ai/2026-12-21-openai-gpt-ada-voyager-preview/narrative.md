@@ -45,6 +45,12 @@ its strongest model to vetted partners first rather than releasing it broadly.
   claim, but its own report was not opened.
 - Throughput is an estimate from simulation, not measured silicon; the page gives no area or clock figures.
 - No independent evaluation exists yet; access is invitation-only.
+- Futurum (Brendan Burke, 2026-12-23, analyst opinion) argues the task is "a solved CPU design problem": open-source
+  RV64GC out-of-order cores that boot Linux, such as Berkeley's BOOM (first published 2015), have existed for about a
+  decade. It notes the 5.0x multiplies simulated IPC by an estimated clock, not post-layout timing, and that OpenAI
+  "disclosed no synthesis results, no post-layout timing, no process node, no power figure, and no tapeout" and did
+  not name the reference core. The hard, unsolved part is the backend (synthesis, place-and-route, timing closure,
+  signoff). It also says Claude Opus 5.6 tops the GDPx chip-design leaderboard at 61.0% against GPT-Ada's 37.1%.
 
 ## Open questions
 
@@ -57,3 +63,6 @@ its strongest model to vetted partners first rather than releasing it broadly.
 - 2026-12-21: logged from the daily scout. codex submitted the chip-design capability (rank 1) and the Voyager release
   (rank 3) separately; both rest on the same launch page and are one story. agy (rank 4) found the same launch.
   Read the Voyager page and part of the system card.
+- 2026-12-26: found again by codex (release and RISC-V core as two candidates), agy and claude. Read Futurum's
+  critique (above). Kept S5 and `claim`: it disputes how impressive the task is, not OpenAI's numbers. The GPT-Ada
+  physics post (Craig's chiral lattice work) is its own story, 2026-12-21-craig-gpt-ada-chiral-lattice-gauge-theories.

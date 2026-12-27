@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-21-craig-gpt-ada-chiral-lattice-gauge-theories",
+  "kind": "discovery",
+  "title": "Nathaniel Craig and GPT-Ada propose a Hamiltonian lattice formulation of 3+1D chiral gauge theories, gapping mirror fermions while preserving gauge symmetry",
+  "date": "2026-12-21",
+  "domain": "Physics",
+  "summary": "On 2026-12-21 Nathaniel Craig posted arXiv:2612.33953, a Hamiltonian (continuous-time) lattice formulation of 3+1-dimensional chiral gauge theories in which the unwanted mirror fermions are gapped by a gauge-symmetry-preserving pairing field. It gives two gauge-invariant Hamiltonians coupling three generations of 10 + 5̄ fermions to dynamical SU(5) gauge fields, says the same interaction admits the Standard Model gauge group, and calls the first a rigorous proof of principle and the second a realistic route to simulation (11 pages plus 213 pages of supplement). OpenAI's same-day post says GPT-Ada produced the in-principle proof. No independent check yet.",
+  "significance": 7,
+  "significance_note": "prior best: Lüscher's 1998-99 lattice construction of abelian chiral gauge theories with Ginsparg-Wilson fermions, while non-abelian chiral theories such as the Standard Model's weak sector had no accepted lattice regularization; mirror-fermion gapping (Eichten-Preskill 1986) had not been shown to work. If correct, a gauge-invariant lattice Hamiltonian for SU(5) and the Standard Model group clearly exceeds a field-leading result (S6). Below S8 (a field's famous open problem settled): a single-author preprint whose proof of principle has not been checked, in a Hamiltonian rather than Euclidean form, and practical simulation is only proposed",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "links": [
+    {
+      "rel": "builds_on",
+      "id": "2026-12-21-openai-gpt-ada-voyager-preview",
+      "source": "https://openai.com/index/gpt-ada-physics/"
+    }
+  ],
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "label": "Craig, Hamiltonian Formulation of Chiral Lattice Gauge Theories (arXiv:2612.33953)",
+      "url": "https://arxiv.org/abs/2612.33953",
+      "status": 200,
+      "checked": "2026-12-26",
+      "archived": "sources/01-craig-hamiltonian-formulation-of-chiral-.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "OpenAI: GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "status": 200,
+      "checked": "2026-12-26",
+      "archived": "sources/02-openai-gpt-ada-helps-physicists-make-pro.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "Craig, Hamiltonian Formulation of Chiral Lattice Gauge Theories (PDF hosted by OpenAI)",
+      "url": "https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf",
+      "status": 200,
+      "checked": "2026-12-26",
+      "archived": "sources/03-craig-hamiltonian-formulation-of-chiral-.txt"
+    }
+  ],
+  "logged": "2026-12-26",
+  "updated": "2026-12-26",
+  "history": [
+    {
+      "date": "2026-12-26",
+      "change": "logged",
+      "note": "found by codex (rank 2) in the daily scout; arXiv abstract page (v1 2026-12-21 03:56 UTC) and OpenAI post read. Scored S7 against codex's S6: if it holds it gives the first gauge-invariant lattice formulation of non-abelian chiral theories including the Standard Model group. ai_role major on OpenAI's statement that GPT-Ada produced the proof of principle"
+    }
+  ]
+}

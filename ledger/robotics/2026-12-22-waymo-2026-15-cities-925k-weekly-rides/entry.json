@@ -11,7 +11,8 @@
   "readiness": "adopted-niche",
   "ai_role": "unknown",
   "found_by": [
-    "agy"
+    "agy",
+    "codex"
   ],
   "sources": [
     {
@@ -30,6 +31,11 @@
       "date": "2026-12-22",
       "change": "logged",
       "note": "found by agy (rank 9) in the daily scout; Waymo's year-in-review post read; all figures company-reported"
+    },
+    {
+      "date": "2026-12-26",
+      "change": "context",
+      "note": "found by codex (rank 5) and again by agy (rank 8) in the daily scout; same Waymo post; nothing new"
     }
   ]
 }

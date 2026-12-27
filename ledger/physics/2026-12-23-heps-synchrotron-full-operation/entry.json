@@ -12,7 +12,8 @@
   "ai_role": "unknown",
   "found_by": [
     "claude",
-    "agy"
+    "agy",
+    "codex"
   ],
   "sources": [
     {
@@ -47,6 +48,11 @@
       "date": "2026-12-25",
       "change": "logged",
       "note": "found by claude (rank 8) and agy (rank 6) in the daily scout; CAS article read (dated 2026-12-23); IHEP release and Hindusthan Samachar loaded for claude"
+    },
+    {
+      "date": "2026-12-26",
+      "change": "context",
+      "note": "found by codex in the daily scout (rank 3), citing the same IHEP release; codex's S6 not adopted (no new facts); nothing new"
     }
   ]
 }

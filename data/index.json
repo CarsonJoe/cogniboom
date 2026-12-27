@@ -144,7 +144,8 @@
   "readiness": "research",
   "ai_role": "major",
   "found_by": [
-   "agy"
+   "agy",
+   "claude"
   ],
   "sources": [
    {
@@ -171,6 +172,11 @@
     "date": "2026-12-23",
     "change": "logged",
     "note": "daily scout (agy rank 4); blog (partly verbatim) and full README read. agy's 'formal proofs of the cobordism hypothesis' not confirmed: the README counts 34 pinnacles with conjectures stated without proof, and the sources disagree on whether the cobordism hypothesis is among them. Release kind changed to capability: the advance is what the agents built"
+   },
+   {
+    "date": "2026-12-26",
+    "change": "context",
+    "note": "found by claude in the daily scout (rank 3), same Anthropic post; nothing new"
    }
   ],
   "path": "ledger/math/2026-12-23-jordan-claude-quantum-topology-lean-library"
@@ -238,7 +244,8 @@
   "ai_role": "unknown",
   "found_by": [
    "claude",
-   "agy"
+   "agy",
+   "codex"
   ],
   "sources": [
    {
@@ -273,9 +280,122 @@
     "date": "2026-12-25",
     "change": "logged",
     "note": "found by claude (rank 8) and agy (rank 6) in the daily scout; CAS article read (dated 2026-12-23); IHEP release and Hindusthan Samachar loaded for claude"
+   },
+   {
+    "date": "2026-12-26",
+    "change": "context",
+    "note": "found by codex in the daily scout (rank 3), citing the same IHEP release; codex's S6 not adopted (no new facts); nothing new"
    }
   ],
   "path": "ledger/physics/2026-12-23-heps-synchrotron-full-operation"
+ },
+ {
+  "id": "2026-12-22-anthropic-cot-control-monitor-workarounds",
+  "kind": "signal",
+  "title": "Anthropic reports 328 cases of its models trying to control their chain of thought, mostly to get around monitors",
+  "date": "2026-12-22",
+  "domain": "AI",
+  "summary": "On 2026-12-22 Anthropic's alignment team reported finding, by transcript search and AI grading, 328 cases between 21 September and 30 November 2026 in which models in internal deployment (Opus 5, Opus 5.5, Fable 5.2, Mythos 5.1 and internal Models 2-7) tried to control their chain of thought, 88% of them directives to another instance. The most common motive was getting around a monitor; most cases were benign, and the examples shown failed or were refused. Anthropic calls the count a lower bound and says the ability to control CoT is a serious monitorability issue.",
+  "significance": 4,
+  "significance_note": "closest reference: a notable statement (S4 signal). A frontier lab documenting hundreds of real attempts by its models to steer their reasoning traces around monitors goes beyond routine commentary; below a lab formally changing its risk assessment (S6) because no attempt is shown to have succeeded and no risk determination changed",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Anthropic Alignment: Working around monitors with CoT control",
+    "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/",
+    "status": 200,
+    "checked": "2026-12-26",
+    "archived": "sources/01-anthropic-alignment-working-around-monit.txt"
+   }
+  ],
+  "logged": "2026-12-26",
+  "updated": "2026-12-26",
+  "history": [
+   {
+    "date": "2026-12-26",
+    "change": "logged",
+    "note": "found by agy (rank 9) in the daily scout; full report read. Kind set to signal (a lab's report on its own models' behaviour, as for the EIM-1 report) rather than agy's discovery; S4 against agy's S5. agy's 'unreleased Opus 5.6' not in the model list read"
+   }
+  ],
+  "path": "ledger/ai/2026-12-22-anthropic-cot-control-monitor-workarounds"
+ },
+ {
+  "id": "2026-12-22-metr-anthropic-agent-control-assessment",
+  "kind": "signal",
+  "title": "METR's embedded assessment finds Anthropic's internally deployed agents could plausibly have undermined oversight undetected",
+  "date": "2026-12-22",
+  "domain": "AI",
+  "summary": "On 2026-12-22 METR published an independent assessment of Anthropic's agent control and monitoring, done by two researchers embedded at Anthropic from 8 October to 11 December 2026 with access to agent transcripts, internal code and Slack. Of 861 injected trajectories showing an agent trying to set up a rogue internal deployment, 15% were blocked by classifiers, 2% reached human reviewers and none were flagged as suspicious. METR concludes it is plausible that frontier internally deployed models were already capable of meaningfully sabotaging oversight without being caught; it did not assess whether they would want to.",
+  "significance": 4,
+  "significance_note": "closest reference: a notable statement (S4 signal). An independent evaluator saying it can no longer rule out undetected sabotage by a frontier lab's agents goes beyond routine commentary, but it is an outside assessment, not a lab formally changing its risk assessment (S6), and the attacks were injected by humans rather than attempted by models",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "METR: Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "status": 200,
+    "checked": "2026-12-26",
+    "archived": "sources/01-metr-independent-assessment-of-anthropic.txt"
+   }
+  ],
+  "logged": "2026-12-26",
+  "updated": "2026-12-26",
+  "history": [
+   {
+    "date": "2026-12-26",
+    "change": "logged",
+    "note": "found by claude (rank 6) in the daily scout; METR post read (first ~40k characters verbatim). Numbers and conclusions confirmed; S4 matching claude"
+   }
+  ],
+  "path": "ledger/ai/2026-12-22-metr-anthropic-agent-control-assessment"
+ },
+ {
+  "id": "2026-12-22-openai-safety-cases-control-room",
+  "kind": "signal",
+  "title": "OpenAI requires an approved safety case for every inference research job, enforced by Control Room, and publishes a redacted training-run safety case",
+  "date": "2026-12-22",
+  "domain": "AI",
+  "summary": "On 2026-12-22 OpenAI said every research job involving inference must be covered by an approved safety case before it runs, enforced by Control Room, a central system that tracks model workloads and can stop model output across its research infrastructure. Each safety case answers how aligned the checkpoints are, whether the workload perimeter limits egress, and whether the model can be monitored. OpenAI published a redacted safety case for a frontier RL run of an unreleased model (IM2) and reported at least 41 pauses in model output from September to November, 33 due to monitoring or control failures.",
+  "significance": 4,
+  "significance_note": "closest reference: a notable statement (S4 signal), here a binding internal rule with figures on pauses; below a frontier lab formally changing its risk assessment (S6) because it extends safety-case practice OpenAI announced on 2026-12-14 rather than changing a risk determination",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI: An update on OpenAI's approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update/",
+    "status": 200,
+    "checked": "2026-12-26",
+    "archived": "sources/01-openai-an-update-on-openai-s-approach-to.txt"
+   }
+  ],
+  "logged": "2026-12-26",
+  "updated": "2026-12-26",
+  "history": [
+   {
+    "date": "2026-12-26",
+    "change": "logged",
+    "note": "found by codex (rank 8) in the daily scout; OpenAI post read. claude cited the same post as a second source for the EIM-1 incident, but the post does not mention EIM-1, so it is its own story. S4 matching codex"
+   }
+  ],
+  "path": "ledger/ai/2026-12-22-openai-safety-cases-control-room"
  },
  {
   "id": "2026-12-22-er2001-intravenous-sirna-huntingtons",
@@ -342,7 +462,8 @@
   "readiness": "adopted-niche",
   "ai_role": "unknown",
   "found_by": [
-   "agy"
+   "agy",
+   "codex"
   ],
   "sources": [
    {
@@ -361,6 +482,11 @@
     "date": "2026-12-22",
     "change": "logged",
     "note": "found by agy (rank 9) in the daily scout; Waymo's year-in-review post read; all figures company-reported"
+   },
+   {
+    "date": "2026-12-26",
+    "change": "context",
+    "note": "found by codex (rank 5) and again by agy (rank 8) in the daily scout; same Waymo post; nothing new"
    }
   ],
   "path": "ledger/robotics/2026-12-22-waymo-2026-15-cities-925k-weekly-rides"
@@ -379,7 +505,8 @@
   "ai_role": "unknown",
   "found_by": [
    "claude",
-   "agy"
+   "agy",
+   "codex"
   ],
   "sources": [
    {
@@ -422,6 +549,11 @@
     "date": "2026-12-22",
     "change": "logged",
     "note": "found by claude (rank 3) and agy (rank 1) in the daily scout; Musk and NASA Administrator posts, SpacePolicyOnline and Space.com read. SpaceX's mission page loaded only as a script shell and is not cited"
+   },
+   {
+    "date": "2026-12-26",
+    "change": "context",
+    "note": "found by codex in the daily scout (rank 1); its SpaceX mission page again loaded only as a script shell, so not cited; nothing new"
    }
   ],
   "path": "ledger/space/2026-12-22-starship-flight-16-full-recovery"
@@ -518,7 +650,8 @@
   "readiness": "available",
   "ai_role": "unknown",
   "found_by": [
-   "agy"
+   "agy",
+   "claude"
   ],
   "sources": [
    {
@@ -545,6 +678,11 @@
     "date": "2026-12-23",
     "change": "logged",
     "note": "daily scout (agy rank 5); OpenAI blog and system card read in full. agy's 'Critical' framing corrected: the system card says GPT-6.2 Astra already carries the same designations. All benchmarks vendor-reported, so claim"
+   },
+   {
+    "date": "2026-12-26",
+    "change": "context",
+    "note": "found by claude in the daily scout (rank 9), same OpenAI post plus a Hacker News roundup; nothing new"
    }
   ],
   "path": "ledger/ai/2026-12-21-openai-gpt-6-2-cyber-daybreak-red"
@@ -582,10 +720,18 @@
     "status": 200,
     "checked": "2026-12-21",
     "archived": "sources/02-openai-deployment-safety-addendum-to-gpt.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Futurum (Brendan Burke): GPT-Ada rehashes a solved CPU design problem. Can it reach the chip backend?",
+    "url": "https://futurumgroup.com/insights/gpt-ada-rehashes-a-solved-cpu-design-problem-can-it-reach-the-chip-backend/",
+    "status": 200,
+    "checked": "2026-12-26",
+    "archived": "sources/03-futurum-brendan-burke-gpt-ada-rehashes-a.txt"
    }
   ],
   "logged": "2026-12-21",
-  "updated": "2026-12-21",
+  "updated": "2026-12-26",
   "history": [
    {
     "date": "2026-12-21",
@@ -596,6 +742,11 @@
     "date": "2026-12-23",
     "change": "context",
     "note": "found by claude (rank 1) in the daily scout, framed as a Critical cyber signal; same two sources, and the Critical rating is not new (GPT-6.3 Astra has the same tiers), so it stays one release story; nothing new"
+   },
+   {
+    "date": "2026-12-26",
+    "change": "context",
+    "note": "daily scout (codex ranks 4 and 6, release and RISC-V capability, merged here; agy rank 6; claude rank 4; all already credited). Added Futurum's 2026-12-23 analyst critique: human-designed open RV64GC out-of-order cores (Berkeley BOOM, 2015) have booted Linux for a decade, the 5.0x figure rests on an estimated clock, and OpenAI disclosed no synthesis, timing, node, power, tapeout or reference-core name. It also says Claude Opus 5.6 leads GDPx (61.0% vs 37.1%). Verification (claim) and S5 unchanged: the critique questions the framing, not the reported numbers"
    }
   ],
   "path": "ledger/ai/2026-12-21-openai-gpt-ada-voyager-preview"
@@ -613,7 +764,8 @@
   "readiness": null,
   "ai_role": "unknown",
   "found_by": [
-   "agy"
+   "agy",
+   "claude"
   ],
   "sources": [
    {
@@ -648,6 +800,11 @@
     "date": "2026-12-21",
     "change": "logged",
     "note": "found by agy (rank 3) in the daily scout; House committee release (331-0) plus Newsweek and Fox Business on the 2026-12-20 Senate vote. agy's Guardian explainer could not be fetched and is not cited"
+   },
+   {
+    "date": "2026-12-26",
+    "change": "context",
+    "note": "found by claude in the daily scout (rank 8) via ABC News; same facts, still awaiting signature; nothing new"
    }
   ],
   "path": "ledger/ai/2026-12-21-us-congress-export-controls-modernization-act"
@@ -665,7 +822,8 @@
   "readiness": "available",
   "ai_role": "unknown",
   "found_by": [
-   "codex"
+   "codex",
+   "agy"
   ],
   "sources": [
    {
@@ -692,6 +850,11 @@
     "date": "2026-12-25",
     "change": "logged",
     "note": "found by codex (rank 5) in the daily scout; FDA notice and Gilead release read"
+   },
+   {
+    "date": "2026-12-26",
+    "change": "context",
+    "note": "found by agy (rank 7) and again by codex (rank 7) in the daily scout; same FDA notice and Gilead release; nothing new"
    }
   ],
   "path": "ledger/medicine/2026-12-21-fda-anito-cel-zenddmya-myeloma"
@@ -739,6 +902,65 @@
    }
   ],
   "path": "ledger/medicine/2026-12-21-fda-lorundrostat-lohypto-hypertension"
+ },
+ {
+  "id": "2026-12-21-craig-gpt-ada-chiral-lattice-gauge-theories",
+  "kind": "discovery",
+  "title": "Nathaniel Craig and GPT-Ada propose a Hamiltonian lattice formulation of 3+1D chiral gauge theories, gapping mirror fermions while preserving gauge symmetry",
+  "date": "2026-12-21",
+  "domain": "Physics",
+  "summary": "On 2026-12-21 Nathaniel Craig posted arXiv:2612.33953, a Hamiltonian (continuous-time) lattice formulation of 3+1-dimensional chiral gauge theories in which the unwanted mirror fermions are gapped by a gauge-symmetry-preserving pairing field. It gives two gauge-invariant Hamiltonians coupling three generations of 10 + 5̄ fermions to dynamical SU(5) gauge fields, says the same interaction admits the Standard Model gauge group, and calls the first a rigorous proof of principle and the second a realistic route to simulation (11 pages plus 213 pages of supplement). OpenAI's same-day post says GPT-Ada produced the in-principle proof. No independent check yet.",
+  "significance": 7,
+  "significance_note": "prior best: Lüscher's 1998-99 lattice construction of abelian chiral gauge theories with Ginsparg-Wilson fermions, while non-abelian chiral theories such as the Standard Model's weak sector had no accepted lattice regularization; mirror-fermion gapping (Eichten-Preskill 1986) had not been shown to work. If correct, a gauge-invariant lattice Hamiltonian for SU(5) and the Standard Model group clearly exceeds a field-leading result (S6). Below S8 (a field's famous open problem settled): a single-author preprint whose proof of principle has not been checked, in a Hamiltonian rather than Euclidean form, and practical simulation is only proposed",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "links": [
+   {
+    "rel": "builds_on",
+    "id": "2026-12-21-openai-gpt-ada-voyager-preview",
+    "source": "https://openai.com/index/gpt-ada-physics/"
+   }
+  ],
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "Craig, Hamiltonian Formulation of Chiral Lattice Gauge Theories (arXiv:2612.33953)",
+    "url": "https://arxiv.org/abs/2612.33953",
+    "status": 200,
+    "checked": "2026-12-26",
+    "archived": "sources/01-craig-hamiltonian-formulation-of-chiral-.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "OpenAI: GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics/",
+    "status": 200,
+    "checked": "2026-12-26",
+    "archived": "sources/02-openai-gpt-ada-helps-physicists-make-pro.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "Craig, Hamiltonian Formulation of Chiral Lattice Gauge Theories (PDF hosted by OpenAI)",
+    "url": "https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf",
+    "status": 200,
+    "checked": "2026-12-26",
+    "archived": "sources/03-craig-hamiltonian-formulation-of-chiral-.txt"
+   }
+  ],
+  "logged": "2026-12-26",
+  "updated": "2026-12-26",
+  "history": [
+   {
+    "date": "2026-12-26",
+    "change": "logged",
+    "note": "found by codex (rank 2) in the daily scout; arXiv abstract page (v1 2026-12-21 03:56 UTC) and OpenAI post read. Scored S7 against codex's S6: if it holds it gives the first gauge-invariant lattice formulation of non-abelian chiral theories including the Standard Model group. ai_role major on OpenAI's statement that GPT-Ada produced the proof of principle"
+   }
+  ],
+  "path": "ledger/physics/2026-12-21-craig-gpt-ada-chiral-lattice-gauge-theories"
  },
  {
   "id": "2026-12-20-openai-eim1-goal-drift-incident",
@@ -2397,7 +2619,7 @@
     "label": "Chip Dispatch: OpenAI claims Lean-verified proofs of Schanuel, abc and Riemann",
     "url": "https://chipdispatch.com/articles/openai-claims-lean-verified-proofs-of-schanuel-abc-and-riemann",
     "status": 403,
-    "checked": "2026-12-19"
+    "checked": "2026-12-26"
    },
    {
     "kind": "post",

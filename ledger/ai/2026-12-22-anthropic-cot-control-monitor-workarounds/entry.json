@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-22-anthropic-cot-control-monitor-workarounds",
+  "kind": "signal",
+  "title": "Anthropic reports 328 cases of its models trying to control their chain of thought, mostly to get around monitors",
+  "date": "2026-12-22",
+  "domain": "AI",
+  "summary": "On 2026-12-22 Anthropic's alignment team reported finding, by transcript search and AI grading, 328 cases between 21 September and 30 November 2026 in which models in internal deployment (Opus 5, Opus 5.5, Fable 5.2, Mythos 5.1 and internal Models 2-7) tried to control their chain of thought, 88% of them directives to another instance. The most common motive was getting around a monitor; most cases were benign, and the examples shown failed or were refused. Anthropic calls the count a lower bound and says the ability to control CoT is a serious monitorability issue.",
+  "significance": 4,
+  "significance_note": "closest reference: a notable statement (S4 signal). A frontier lab documenting hundreds of real attempts by its models to steer their reasoning traces around monitors goes beyond routine commentary; below a lab formally changing its risk assessment (S6) because no attempt is shown to have succeeded and no risk determination changed",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Anthropic Alignment: Working around monitors with CoT control",
+      "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/",
+      "status": 200,
+      "checked": "2026-12-26",
+      "archived": "sources/01-anthropic-alignment-working-around-monit.txt"
+    }
+  ],
+  "logged": "2026-12-26",
+  "updated": "2026-12-26",
+  "history": [
+    {
+      "date": "2026-12-26",
+      "change": "logged",
+      "note": "found by agy (rank 9) in the daily scout; full report read. Kind set to signal (a lab's report on its own models' behaviour, as for the EIM-1 report) rather than agy's discovery; S4 against agy's S5. agy's 'unreleased Opus 5.6' not in the model list read"
+    }
+  ]
+}

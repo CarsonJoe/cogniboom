@@ -11,7 +11,8 @@
   "readiness": "available",
   "ai_role": "unknown",
   "found_by": [
-    "codex"
+    "codex",
+    "agy"
   ],
   "sources": [
     {
@@ -38,6 +39,11 @@
       "date": "2026-12-25",
       "change": "logged",
       "note": "found by codex (rank 5) in the daily scout; FDA notice and Gilead release read"
+    },
+    {
+      "date": "2026-12-26",
+      "change": "context",
+      "note": "found by agy (rank 7) and again by codex (rank 7) in the daily scout; same FDA notice and Gilead release; nothing new"
     }
   ]
 }

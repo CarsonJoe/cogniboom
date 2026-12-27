@@ -11,7 +11,8 @@
   "readiness": null,
   "ai_role": "unknown",
   "found_by": [
-    "agy"
+    "agy",
+    "claude"
   ],
   "sources": [
     {
@@ -46,6 +47,11 @@
       "date": "2026-12-21",
       "change": "logged",
       "note": "found by agy (rank 3) in the daily scout; House committee release (331-0) plus Newsweek and Fox Business on the 2026-12-20 Senate vote. agy's Guardian explainer could not be fetched and is not cited"
+    },
+    {
+      "date": "2026-12-26",
+      "change": "context",
+      "note": "found by claude in the daily scout (rank 8) via ABC News; same facts, still awaiting signature; nothing new"
     }
   ]
 }

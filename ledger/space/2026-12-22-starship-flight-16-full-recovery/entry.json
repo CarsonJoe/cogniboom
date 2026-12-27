@@ -12,7 +12,8 @@
   "ai_role": "unknown",
   "found_by": [
     "claude",
-    "agy"
+    "agy",
+    "codex"
   ],
   "sources": [
     {
@@ -55,6 +56,11 @@
       "date": "2026-12-22",
       "change": "logged",
       "note": "found by claude (rank 3) and agy (rank 1) in the daily scout; Musk and NASA Administrator posts, SpacePolicyOnline and Space.com read. SpaceX's mission page loaded only as a script shell and is not cited"
+    },
+    {
+      "date": "2026-12-26",
+      "change": "context",
+      "note": "found by codex in the daily scout (rank 1); its SpaceX mission page again loaded only as a script shell, so not cited; nothing new"
     }
   ]
 }

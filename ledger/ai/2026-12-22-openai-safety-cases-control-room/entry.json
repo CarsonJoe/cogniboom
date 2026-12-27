@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-22-openai-safety-cases-control-room",
+  "kind": "signal",
+  "title": "OpenAI requires an approved safety case for every inference research job, enforced by Control Room, and publishes a redacted training-run safety case",
+  "date": "2026-12-22",
+  "domain": "AI",
+  "summary": "On 2026-12-22 OpenAI said every research job involving inference must be covered by an approved safety case before it runs, enforced by Control Room, a central system that tracks model workloads and can stop model output across its research infrastructure. Each safety case answers how aligned the checkpoints are, whether the workload perimeter limits egress, and whether the model can be monitored. OpenAI published a redacted safety case for a frontier RL run of an unreleased model (IM2) and reported at least 41 pauses in model output from September to November, 33 due to monitoring or control failures.",
+  "significance": 4,
+  "significance_note": "closest reference: a notable statement (S4 signal), here a binding internal rule with figures on pauses; below a frontier lab formally changing its risk assessment (S6) because it extends safety-case practice OpenAI announced on 2026-12-14 rather than changing a risk determination",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OpenAI: An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "status": 200,
+      "checked": "2026-12-26",
+      "archived": "sources/01-openai-an-update-on-openai-s-approach-to.txt"
+    }
+  ],
+  "logged": "2026-12-26",
+  "updated": "2026-12-26",
+  "history": [
+    {
+      "date": "2026-12-26",
+      "change": "logged",
+      "note": "found by codex (rank 8) in the daily scout; OpenAI post read. claude cited the same post as a second source for the EIM-1 incident, but the post does not mention EIM-1, so it is its own story. S4 matching codex"
+    }
+  ]
+}
