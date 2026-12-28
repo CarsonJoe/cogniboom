@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-21-rechargeable-lithium-carbon-fluoride-cathode",
+  "kind": "discovery",
+  "title": "UMD and SLAC make single-use lithium–carbon fluoride battery chemistry rechargeable in all-solid-state cells",
+  "date": "2026-12-21",
+  "domain": "Materials",
+  "summary": "A Nature Materials paper published online on 2026-12-21 (Zeyi Wang, …, Chunsheng Wang; University of Maryland with SLAC) reports reversible fluorine chemistry in a graphitic carbon fluoride cathode for all-solid-state lithium metal batteries. Li–CFx cells have been single-use. Here bromine and iodine in a solid halide material inside the cathode give fluorine a reversible route back into the graphite. UMD says a cell retained its initial capacity in a long-term cycling test. Capacity declined in thicker cathodes as solid particles lost contact.",
+  "significance": 4,
+  "significance_note": "prior best: Li–CFx used only as primary (single-use) cells because LiF formation is irreversible. Turning it into a rechargeable cathode chemistry in lab solid-state cells is a strong result leading its subfield (S4). Not S5 or S6: the release gives no capacity, energy-density or cycle figures, and thick cathodes still fade",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "University of Maryland Clark School: Maryland engineers make a single-use battery chemistry rechargeable",
+      "url": "https://eng.umd.edu/news/story/maryland-engineers-make-a-singleuse-battery-chemistry-rechargeable",
+      "status": 200,
+      "checked": "2026-12-27",
+      "archived": "sources/01-university-of-maryland-clark-school-mary.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Crossref record: Wang et al., Nature Materials, doi:10.1038/s41563-026-02814-0",
+      "url": "https://api.crossref.org/works/10.1038/s41563-026-02814-0",
+      "status": 200,
+      "checked": "2026-12-27",
+      "archived": "sources/02-crossref-record-wang-et-al-nature-materi.txt"
+    }
+  ],
+  "logged": "2026-12-27",
+  "updated": "2026-12-27",
+  "history": [
+    {
+      "date": "2026-12-27",
+      "change": "logged",
+      "note": "found by agy (rank 7) in the daily scout; read the UMD release (2026-12-21) and the Crossref record (published online 2026-12-21). nature.com was not opened"
+    }
+  ]
+}

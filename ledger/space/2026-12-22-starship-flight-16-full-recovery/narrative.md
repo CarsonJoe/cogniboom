@@ -30,6 +30,16 @@ prerequisite for reflying a whole stack.
 - The NASA Administrator's post independently acknowledges the event.
 - SpacePolicyOnline (2026-12-22, 4:09 pm ET) and Space.com report the timeline and call it the first full recovery of an
   orbital-class vehicle. Neither reports damage or anomalies.
+- Spaceflight Now (Houston Harwood, 2026-12-22, read 2026-12-27):
+  - Liftoff was at 4:13 pm EST (21:13 UTC) from Pad 2, a day late. The Sunday countdown stopped about 21 minutes out
+    because of "a significant leak" in the ground propellant system.
+  - Booster 23 was caught about 6.5 minutes after liftoff. "One of its three center engines failed to light for the
+    landing burn, but the others compensated."
+  - Ship 43 was caught at about 19:46 UTC on 2026-12-22, after 14 orbits. About two of roughly 19,000 heat-shield
+    tiles were lost on ascent, "none in an area of concern". SpaceX says it has contact with all 24 Starlink V3
+    satellites.
+  - Flight 16 was the fifth and last Starship launch of 2026.
+  These are the first anomalies reported for the flight. Neither affected the recovery.
 - SpaceX's own mission page returned only a script shell when fetched, so it is not cited.
 
 ## Open questions
@@ -41,3 +51,6 @@ prerequisite for reflying a whole stack.
 
 - 2026-12-22: daily scout. Found by claude (rank 3) and agy (rank 1). Read both X posts, SpacePolicyOnline and Space.com.
   Logged as a milestone at S6 rather than the scouts' S7/S8 because a Ship catch had already been shown on Flight 15.
+- 2026-12-27: daily scout, codex rank 1 and agy rank 2 (both already credited). Added Spaceflight Now: a booster
+  center-engine relight failure and two lost tiles, plus 14 orbits. S6 is unchanged (the scouts proposed S7 and S8 again).
+  Verification stays corroborated.

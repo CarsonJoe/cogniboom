@@ -1500,5 +1500,95 @@
   ],
   "lag_days": 5,
   "legacy": false
+ },
+ "2026-12-27-openai-full-bsd-abelian-varieties": {
+  "date": "2026-12-27",
+  "logged": "2026-12-27",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 10,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": false
+ },
+ "2026-12-24-gpt-astra-coarse-hadwiger-scott": {
+  "date": "2026-12-24",
+  "logged": "2026-12-27",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 3,
+  "legacy": false
+ },
+ "2026-12-22-anthropic-oss-scanner-maintainer-patches": {
+  "date": "2026-12-22",
+  "logged": "2026-12-27",
+  "domain": "Computing",
+  "kind": "adoption",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": "adopted-niche",
+  "ai_role": "major",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 5,
+  "legacy": false
+ },
+ "2026-12-22-hubble-ds-tucanae-ab-magnetic-siphoning": {
+  "date": "2026-12-22",
+  "logged": "2026-12-27",
+  "domain": "Space",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 5,
+  "legacy": false
+ },
+ "2026-12-21-deepmind-security-oversight-agent": {
+  "date": "2026-12-21",
+  "logged": "2026-12-27",
+  "domain": "AI",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 6,
+  "legacy": false
+ },
+ "2026-12-21-rechargeable-lithium-carbon-fluoride-cathode": {
+  "date": "2026-12-21",
+  "logged": "2026-12-27",
+  "domain": "Materials",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 6,
+  "legacy": false
  }
 }

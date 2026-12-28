@@ -32,7 +32,14 @@ pressures allied toolmakers, with unanimous support in both chambers.
 ## Evidence
 
 - House committee release (a chair's statement, read 2026-12-21) for the House vote and provisions; Newsweek and Fox
-  Business (both read) for the Senate vote and details. The bill text on congress.gov was not opened.
+  Business (both read) for the Senate vote and details.
+- GovInfo (read 2026-12-27) holds the official "Considered and Passed Senate" text of S. 6088, introduced by Sen. Tom
+  Cotton, with its last action on 2026-12-20. Its long title: "To require the Under Secretary of Commerce for Industry
+  and Security to require a license for the export, reexport, or in-country transfer of certain integrated circuits,
+  and for other purposes."
+- House Clerk Roll Call 382 (read 2026-12-27) records the 2026-12-21 4:33 pm vote on a motion to suspend the rules and
+  pass, which needs a two-thirds majority. It passed 331-0, with 0 present and 101 not voting: Republicans 166-0 (52 not
+  voting) and Democrats 165-0 (48 not voting).
 - agy also cited a Guardian explainer on EU reaction; the fetch was refused, so it is not cited and no foreign
   reactions are recorded here.
 
@@ -46,3 +53,6 @@ pressures allied toolmakers, with unanimous support in both chambers.
 
 - 2026-12-21: logged from the daily scout (agy rank 3). Confirmed the House vote from the committee release and the
   Senate vote from Newsweek and Fox Business.
+- 2026-12-27: daily scout, agy rank 3 again. Added the GovInfo bill record and the House roll call, so the passage is now
+  documented in official records: corroborated to documented. Significance unchanged at S5. No sign the bill has been
+  signed yet.

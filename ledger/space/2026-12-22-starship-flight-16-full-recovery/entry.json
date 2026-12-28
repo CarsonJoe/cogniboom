@@ -4,7 +4,7 @@
   "title": "Starship Flight 16: SpaceX catches both the Super Heavy booster and the orbital Ship on the tower, the first full recovery of an orbital rocket",
   "date": "2026-12-22",
   "domain": "Space",
-  "summary": "Starship Flight 16 lifted off from Starbase, Texas on 2026-12-21 at about 21:14 UTC. The Super Heavy booster was caught at the tower about 6.5 minutes later, the first catch of a V3 booster. Ship 43 reached orbit, deployed 24 Starlink V3 satellites and, about 22.5 hours after launch, was caught by the tower arms on 2026-12-22 at about 19:45 UTC. Elon Musk called it the first time an orbital rocket has been recovered in its entirety and said both stages will be reflown. Booster catches date from 2024, and the first Ship catch was on Flight 15 in November 2026; this is the first flight to recover both.",
+  "summary": "Starship Flight 16 lifted off from Starbase, Texas on 2026-12-21 at about 21:14 UTC. The Super Heavy booster was caught at the tower about 6.5 minutes later, the first catch of a V3 booster. Ship 43 reached orbit, deployed 24 Starlink V3 satellites and, about 22.5 hours after launch, was caught by the tower arms on 2026-12-22 at about 19:45 UTC. Elon Musk called it the first time an orbital rocket has been recovered in its entirety and said both stages will be reflown. Booster catches date from 2024, and the first Ship catch was on Flight 15 in November 2026; this is the first flight to recover both. Spaceflight Now reports one booster center engine failed to relight for landing and about two heat-shield tiles were lost on ascent.",
   "significance": 6,
   "significance_note": "prior best: separate booster catches (since 2024) and a first Ship catch on Flight 15 (November 2026); recovering both stages of one orbital flight is an operational step on the order of a flagship first light (S6). Not S7: each half had already been shown, and no recovered stack has reflown, so it is short of a step like the first image of a black hole (S8)",
   "verification": "corroborated",
@@ -47,10 +47,18 @@
       "status": 200,
       "checked": "2026-12-22",
       "archived": "sources/04-space-com-starship-flight-16-ship-landin.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Spaceflight Now: Double catch a historic milestone for SpaceX's revolutionary Starship launcher",
+      "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+      "status": 200,
+      "checked": "2026-12-27",
+      "archived": "sources/05-spaceflight-now-double-catch-a-historic-.txt"
     }
   ],
   "logged": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "history": [
     {
       "date": "2026-12-22",
@@ -61,6 +69,11 @@
       "date": "2026-12-26",
       "change": "context",
       "note": "found by codex in the daily scout (rank 1); its SpaceX mission page again loaded only as a script shell, so not cited; nothing new"
+    },
+    {
+      "date": "2026-12-27",
+      "change": "facts",
+      "note": "daily scout (codex rank 1, agy rank 2, both already credited): added Spaceflight Now (2026-12-22). It reports the first anomalies: one of the booster's three center engines failed to light for the landing burn, and about two of some 19,000 heat-shield tiles were lost on ascent, none in an area of concern. It also gives 14 orbits and says SpaceX has contact with all 24 Starlink V3 satellites. Significance and verification unchanged"
     }
   ]
 }

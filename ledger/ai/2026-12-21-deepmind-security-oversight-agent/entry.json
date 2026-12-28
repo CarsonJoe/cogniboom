@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-21-deepmind-security-oversight-agent",
+  "kind": "capability",
+  "title": "Google DeepMind's security oversight agent cuts successful prompt injections on Gemini agents nearly 3x in Gray Swan testing",
+  "date": "2026-12-21",
+  "domain": "AI",
+  "summary": "On 2026-12-21 Google DeepMind described a security oversight agent that inspects an AI agent's actions before they run and returns Allow, Ask or Deny. Most decisions are made in code, with selective LLM judging and session data-provenance tracking. In Gray Swan AI's third-party testing of a Gemini 3.8 Flash agent, adding it to existing safeguards cut successful prompt-injection attacks by nearly 3x. Against an external open-source attack framework, attacks succeeded about 4x less often than with a purely AI-based monitor. Nearly 99% of actions in Google's live internal workflows pass uninterrupted. It already guards internal developer actions and is rolling out in Antigravity's Auto mode and the Gemini app.",
+  "significance": 4,
+  "significance_note": "prior best: existing safeguards and purely AI-based monitors, which this beats by about 3x and 4x on successful attacks. A strong result leading agent-security defenses (S4). Below S6: relative reductions only, no absolute attack rates on the post, and tested on one model family",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Google DeepMind: Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "status": 200,
+      "checked": "2026-12-27",
+      "archived": "sources/01-google-deepmind-bringing-real-time-secur.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Google blog: security oversight for AI agents (summary)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "status": 200,
+      "checked": "2026-12-27",
+      "archived": "sources/02-google-blog-security-oversight-for-ai-ag.txt"
+    }
+  ],
+  "logged": "2026-12-27",
+  "updated": "2026-12-27",
+  "history": [
+    {
+      "date": "2026-12-27",
+      "change": "logged",
+      "note": "found by codex (rank 4) in the daily scout; read the DeepMind post (2026-12-21, links a white paper and the Gray Swan evaluation) and Google's 2026-12-22 summary"
+    }
+  ]
+}

@@ -1,5 +1,101 @@
 [
  {
+  "id": "2026-12-27-openai-full-bsd-abelian-varieties",
+  "kind": "discovery",
+  "title": "OpenAI model claims Lean-formalized proofs of the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
+  "date": "2026-12-27",
+  "domain": "Math",
+  "summary": "On 2026-12-27 OpenAI merged PR #11 into its openai/math repo. It adds family 387, labelled December 25: eight manuscripts and Lean formalizations claiming the full Birch and Swinnerton-Dyer conjecture for every abelian variety over every number field. The claim covers the order of vanishing equal to the rank and the leading Taylor coefficient given by the BSD formula. The batch also claims strong BSD for elliptic curves over Q, plus Sato–Tate for abelian varieties, independence of ℓ for monodromy and eleven Comparator challenges in all. Andrew Sutherland (MIT) is running independent checks on all eleven. At 17:27 UTC on 2026-12-27, 70 of 88 checks had passed. The independent kernels pass on every challenge, but Comparator and Lean paranoid checks are still running on nine, including the main BSD statement (18,097 modules, about 3.58 million lines, standard axioms only).",
+  "significance": 10,
+  "significance_note": "prior best: OpenAI's family 386 (S9, 2026-12-20), the BSD rank equality over Q with the leading coefficient left open, and before that Gross–Zagier–Kolyvagin for analytic rank ≤1. This claims the full Millennium Prize formulation, leading coefficient included, for all abelian varieties over all number fields: the S10 Millennium Prize anchor",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "openai/math PR #11: Add December 25 mathematics manuscripts and Lean formalizations",
+    "url": "https://github.com/openai/math/pull/11",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/01-openai-math-pr-11-add-december-25-mathem.txt"
+   },
+   {
+    "kind": "code",
+    "label": "OpenAI Lean scope, family 387",
+    "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/387.md",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/02-openai-lean-scope-family-387.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "OpenAI math repo: history (December 25, 2026 batch, family 387)",
+    "url": "https://github.com/openai/math/blob/main/history.md",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/03-openai-math-repo-history-december-25-202.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Andrew Sutherland (MIT): independent checks of OpenAI's Lean proofs for scope 387 (full BSD)",
+    "url": "https://math.mit.edu/~drew/full-bsd/",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/04-andrew-sutherland-mit-independent-checks.txt"
+   }
+  ],
+  "logged": "2026-12-27",
+  "updated": "2026-12-27",
+  "history": [
+   {
+    "date": "2026-12-27",
+    "change": "logged",
+    "note": "found by agy (rank 1) in the daily scout; read PR #11 (created and merged 2026-12-27), lean/docs/387.md, history.md and Sutherland's check page (17:27 UTC: 70/88 checks passed, Comparator and Lean paranoid still running on nine challenges), so documented, not yet replicated"
+   }
+  ],
+  "path": "ledger/math/2026-12-27-openai-full-bsd-abelian-varieties"
+ },
+ {
+  "id": "2026-12-24-gpt-astra-coarse-hadwiger-scott",
+  "kind": "discovery",
+  "title": "GPT-6.3 Astra finds proofs of the non-uniform coarse Hadwiger conjecture and a relaxation of Scott's conjecture",
+  "date": "2026-12-24",
+  "domain": "Math",
+  "summary": "In arXiv:2612.40211 (2026-12-24), Bartosz Walczak presents two graph-theory proofs, \"found by GPT-6.3 Astra\". First, for every graph H there is a constant c_H such that graphs excluding H as a d-fat minor have Assouad–Nagata dimension at most c_H, which proves the non-uniform coarse Hadwiger conjecture. Second, a bounded-radius relaxation of Scott's conjecture: a colouring with f(ω) colours in which each monochromatic component lies in a ball of bounded radius. The abstract says this shows Burling's construction is the only counterexample to Scott's conjecture in a stated sense. A follow-up proof of the absolute bound 2, also credited to GPT-6.3 Astra, is announced but not yet posted.",
+  "significance": 4,
+  "significance_note": "prior best: both statements were open conjectures in coarse and structural graph theory; settling two named subfield conjectures is a strong result leading its subfield (S4). Below S6: field-internal problems, an unreviewed preprint, and the uniform bound only announced",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "Walczak, arXiv:2612.40211: On the coarse Hadwiger conjecture and Scott's conjecture",
+    "url": "https://arxiv.org/abs/2612.40211",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/01-walczak-arxiv-2612-40211-on-the-coarse-h.txt"
+   }
+  ],
+  "logged": "2026-12-27",
+  "updated": "2026-12-27",
+  "history": [
+   {
+    "date": "2026-12-27",
+    "change": "logged",
+    "note": "found by agy (rank 9) in the daily scout; read the arXiv abstract page (v1 2026-12-24 02:51 UTC), which credits both proofs to GPT-6.3 Astra"
+   }
+  ],
+  "path": "ledger/math/2026-12-24-gpt-astra-coarse-hadwiger-scott"
+ },
+ {
   "id": "2026-12-24-llms-abandon-safe-medical-advice-pushback",
   "kind": "discovery",
   "title": "Science study: 13 AI models drop safe medical advice in 82.6% of conversations when simulated patients push back, and in every urgent case",
@@ -398,6 +494,42 @@
   "path": "ledger/ai/2026-12-22-openai-safety-cases-control-room"
  },
  {
+  "id": "2026-12-22-anthropic-oss-scanner-maintainer-patches",
+  "kind": "adoption",
+  "title": "Anthropic's OSS Scanner: 594 open-source projects enrolled, and maintainers patched 21,337 AI-reported issues in two months",
+  "date": "2026-12-22",
+  "domain": "Computing",
+  "summary": "On 2026-12-22 Anthropic published early results for OSS Scanner, its free opt-in tool, launched in October 2026, that uses its models to find vulnerabilities in open-source projects and suggest patches. 594 projects enrolled. By 15 December the scanner had sent 85,077 reports, and maintainers had patched 21,337 of them (about 25%), including 4,378 of 12,253 high or critical findings (36%). In external expert reviews, 99 of 100 recent critical/high findings met Anthropic's coordinated-disclosure bar. Maintainers said 3.5% of findings in about 1,600 advisories were not bugs. All figures are Anthropic's own.",
+  "significance": 4,
+  "significance_note": "adoption anchor S4 (early, documented uptake): hundreds of opt-in projects and tens of thousands of maintainer-applied fixes in two months. Below S5/S6: self-selected projects, vendor-reported counts, nothing near a standard across the software industry",
+  "verification": "claim",
+  "readiness": "adopted-niche",
+  "ai_role": "major",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Anthropic: OSS Scanner: Early results and updates",
+    "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/01-anthropic-oss-scanner-early-results-and-.txt"
+   }
+  ],
+  "logged": "2026-12-27",
+  "updated": "2026-12-27",
+  "history": [
+   {
+    "date": "2026-12-27",
+    "change": "logged",
+    "note": "found by codex (rank 2) in the daily scout; read Anthropic's 2026-12-22 results post. Counts are Anthropic's own with contracted expert severity reviews, so claim"
+   }
+  ],
+  "path": "ledger/computing/2026-12-22-anthropic-oss-scanner-maintainer-patches"
+ },
+ {
   "id": "2026-12-22-er2001-intravenous-sirna-huntingtons",
   "kind": "capability",
   "title": "ER2001, an intravenous siRNA made by the patient's own liver and carried into the brain, lowers mutant huntingtin in a first-in-human Huntington's trial",
@@ -492,12 +624,56 @@
   "path": "ledger/robotics/2026-12-22-waymo-2026-15-cities-925k-weekly-rides"
  },
  {
+  "id": "2026-12-22-hubble-ds-tucanae-ab-magnetic-siphoning",
+  "kind": "discovery",
+  "title": "Hubble sees gas from young Neptune-sized planet DS Tucanae Ab falling onto its star, evidence of magnetic siphoning",
+  "date": "2026-12-22",
+  "domain": "Space",
+  "summary": "Dos Santos et al. (arXiv:2612.37208, 2026-12-22; Nature Astronomy, 2026-12-24) observed the 45-million-year-old transiting Neptune-sized planet DS Tucanae Ab in Lyman-alpha with Hubble. They found absorption about four hours before mid-transit and just after egress, at +100 to +400 km/s in the star's rest frame. The authors read this as neutral hydrogen escaping the planet and falling onto the star, which stellar wind and radiation pressure cannot explain. They infer funnelling along a stellar magnetic field of about 64 gauss. NASA calls it a never-before-seen example of magnetic siphoning and says the planet may lose more than four Earth masses per billion years.",
+  "significance": 4,
+  "significance_note": "prior best: Lyman-alpha escape tails seen streaming away from planets such as GJ 436b, explained by winds and radiation pressure. First observational evidence that a star's magnetic field channels a young planet's escaping gas onto the star, a strong result leading its subfield (S4). Below S6: one system, and the field geometry is inferred from modelling",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "Dos Santos et al., arXiv:2612.37208: Magnetic star-planet interaction in the young exoplanet system DS Tucanae Ab (Nature Astronomy)",
+    "url": "https://arxiv.org/abs/2612.37208",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/01-dos-santos-et-al-arxiv-2612-37208-magnet.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "NASA: Hubble spots host star stripping planet's atmosphere",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/02-nasa-hubble-spots-host-star-stripping-pl.txt"
+   }
+  ],
+  "logged": "2026-12-27",
+  "updated": "2026-12-27",
+  "history": [
+   {
+    "date": "2026-12-27",
+    "change": "logged",
+    "note": "found by agy (rank 10) in the daily scout; read the arXiv page (v1 2026-12-22, 'to be published in Nature Astronomy') and NASA's 2026-12-24 release saying it was published that day"
+   }
+  ],
+  "path": "ledger/space/2026-12-22-hubble-ds-tucanae-ab-magnetic-siphoning"
+ },
+ {
   "id": "2026-12-22-starship-flight-16-full-recovery",
   "kind": "milestone",
   "title": "Starship Flight 16: SpaceX catches both the Super Heavy booster and the orbital Ship on the tower, the first full recovery of an orbital rocket",
   "date": "2026-12-22",
   "domain": "Space",
-  "summary": "Starship Flight 16 lifted off from Starbase, Texas on 2026-12-21 at about 21:14 UTC. The Super Heavy booster was caught at the tower about 6.5 minutes later, the first catch of a V3 booster. Ship 43 reached orbit, deployed 24 Starlink V3 satellites and, about 22.5 hours after launch, was caught by the tower arms on 2026-12-22 at about 19:45 UTC. Elon Musk called it the first time an orbital rocket has been recovered in its entirety and said both stages will be reflown. Booster catches date from 2024, and the first Ship catch was on Flight 15 in November 2026; this is the first flight to recover both.",
+  "summary": "Starship Flight 16 lifted off from Starbase, Texas on 2026-12-21 at about 21:14 UTC. The Super Heavy booster was caught at the tower about 6.5 minutes later, the first catch of a V3 booster. Ship 43 reached orbit, deployed 24 Starlink V3 satellites and, about 22.5 hours after launch, was caught by the tower arms on 2026-12-22 at about 19:45 UTC. Elon Musk called it the first time an orbital rocket has been recovered in its entirety and said both stages will be reflown. Booster catches date from 2024, and the first Ship catch was on Flight 15 in November 2026; this is the first flight to recover both. Spaceflight Now reports one booster center engine failed to relight for landing and about two heat-shield tiles were lost on ascent.",
   "significance": 6,
   "significance_note": "prior best: separate booster catches (since 2024) and a first Ship catch on Flight 15 (November 2026); recovering both stages of one orbital flight is an operational step on the order of a flagship first light (S6). Not S7: each half had already been shown, and no recovered stack has reflown, so it is short of a step like the first image of a black hole (S8)",
   "verification": "corroborated",
@@ -540,10 +716,18 @@
     "status": 200,
     "checked": "2026-12-22",
     "archived": "sources/04-space-com-starship-flight-16-ship-landin.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Spaceflight Now: Double catch a historic milestone for SpaceX's revolutionary Starship launcher",
+    "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/05-spaceflight-now-double-catch-a-historic-.txt"
    }
   ],
   "logged": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "history": [
    {
     "date": "2026-12-22",
@@ -554,6 +738,11 @@
     "date": "2026-12-26",
     "change": "context",
     "note": "found by codex in the daily scout (rank 1); its SpaceX mission page again loaded only as a script shell, so not cited; nothing new"
+   },
+   {
+    "date": "2026-12-27",
+    "change": "facts",
+    "note": "daily scout (codex rank 1, agy rank 2, both already credited): added Spaceflight Now (2026-12-22). It reports the first anomalies: one of the booster's three center engines failed to light for the landing burn, and about two of some 19,000 heat-shield tiles were lost on ascent, none in an area of concern. It also gives 14 orbits and says SpaceX has contact with all 24 Starlink V3 satellites. Significance and verification unchanged"
    }
   ],
   "path": "ledger/space/2026-12-22-starship-flight-16-full-recovery"
@@ -636,6 +825,50 @@
    }
   ],
   "path": "ledger/ai/2026-12-21-anthropic-speed-limit-pilot-results"
+ },
+ {
+  "id": "2026-12-21-deepmind-security-oversight-agent",
+  "kind": "capability",
+  "title": "Google DeepMind's security oversight agent cuts successful prompt injections on Gemini agents nearly 3x in Gray Swan testing",
+  "date": "2026-12-21",
+  "domain": "AI",
+  "summary": "On 2026-12-21 Google DeepMind described a security oversight agent that inspects an AI agent's actions before they run and returns Allow, Ask or Deny. Most decisions are made in code, with selective LLM judging and session data-provenance tracking. In Gray Swan AI's third-party testing of a Gemini 3.8 Flash agent, adding it to existing safeguards cut successful prompt-injection attacks by nearly 3x. Against an external open-source attack framework, attacks succeeded about 4x less often than with a purely AI-based monitor. Nearly 99% of actions in Google's live internal workflows pass uninterrupted. It already guards internal developer actions and is rolling out in Antigravity's Auto mode and the Gemini app.",
+  "significance": 4,
+  "significance_note": "prior best: existing safeguards and purely AI-based monitors, which this beats by about 3x and 4x on successful attacks. A strong result leading agent-security defenses (S4). Below S6: relative reductions only, no absolute attack rates on the post, and tested on one model family",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Google DeepMind: Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/01-google-deepmind-bringing-real-time-secur.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Google blog: security oversight for AI agents (summary)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/02-google-blog-security-oversight-for-ai-ag.txt"
+   }
+  ],
+  "logged": "2026-12-27",
+  "updated": "2026-12-27",
+  "history": [
+   {
+    "date": "2026-12-27",
+    "change": "logged",
+    "note": "found by codex (rank 4) in the daily scout; read the DeepMind post (2026-12-21, links a white paper and the Gray Swan evaluation) and Google's 2026-12-22 summary"
+   }
+  ],
+  "path": "ledger/ai/2026-12-21-deepmind-security-oversight-agent"
  },
  {
   "id": "2026-12-21-openai-gpt-6-2-cyber-daybreak-red",
@@ -760,7 +993,7 @@
   "summary": "The US Senate passed S.6088, the Export Controls Modernization Act of 2026, by unanimous consent on 2026-12-20, and the House passed it 331-0 on 2026-12-21. It codifies keeping advanced AI chips such as Nvidia's Blackwell out of China with congressional review of licenses, restricts remote cloud access to such chips, requires anti-smuggling security measures (Newsweek: including location verification), gives allies 150 days to match US chipmaking-tool controls, authorizes sanctions over theft of US AI models and doubles civil penalty multiples. It awaits the President's signature.",
   "significance": 5,
   "significance_note": "closest reference: the White House's NSPM-19 AI cyber directive (S6, 2026-12-11). Durable statute passed unanimously, so above a notable statement (S4); kept below S6 because much of it codifies existing executive chip and cloud restrictions and it is not yet signed; well short of a government reshaping policy because of a capability (S8)",
-  "verification": "corroborated",
+  "verification": "documented",
   "readiness": null,
   "ai_role": "unknown",
   "found_by": [
@@ -791,10 +1024,26 @@
     "status": 200,
     "checked": "2026-12-21",
     "archived": "sources/03-fox-business-senate-passes-bipartisan-ai.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "GovInfo: S. 6088, Export Controls Modernization Act of 2026 (Considered and Passed Senate)",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s6088cps",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/04-govinfo-s-6088-export-controls-moderniza.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Office of the Clerk, US House: Roll Call 382 on S. 6088 (331-0)",
+    "url": "https://clerk.house.gov/Votes/2026382",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/05-office-of-the-clerk-us-house-roll-call-3.txt"
    }
   ],
   "logged": "2026-12-21",
-  "updated": "2026-12-21",
+  "updated": "2026-12-27",
   "history": [
    {
     "date": "2026-12-21",
@@ -805,9 +1054,58 @@
     "date": "2026-12-26",
     "change": "context",
     "note": "found by claude in the daily scout (rank 8) via ABC News; same facts, still awaiting signature; nothing new"
+   },
+   {
+    "date": "2026-12-27",
+    "change": "verification",
+    "note": "daily scout (agy rank 3, already credited): added the official record. GovInfo has the Senate-passed text of S. 6088 (CPS, Cotton, 2026-12-20), and House Clerk Roll Call 382 (2026-12-21, 4:33 pm, motion to suspend the rules and pass) shows 331 yea, 0 nay, 101 not voting. corroborated to documented"
    }
   ],
   "path": "ledger/ai/2026-12-21-us-congress-export-controls-modernization-act"
+ },
+ {
+  "id": "2026-12-21-rechargeable-lithium-carbon-fluoride-cathode",
+  "kind": "discovery",
+  "title": "UMD and SLAC make single-use lithium–carbon fluoride battery chemistry rechargeable in all-solid-state cells",
+  "date": "2026-12-21",
+  "domain": "Materials",
+  "summary": "A Nature Materials paper published online on 2026-12-21 (Zeyi Wang, …, Chunsheng Wang; University of Maryland with SLAC) reports reversible fluorine chemistry in a graphitic carbon fluoride cathode for all-solid-state lithium metal batteries. Li–CFx cells have been single-use. Here bromine and iodine in a solid halide material inside the cathode give fluorine a reversible route back into the graphite. UMD says a cell retained its initial capacity in a long-term cycling test. Capacity declined in thicker cathodes as solid particles lost contact.",
+  "significance": 4,
+  "significance_note": "prior best: Li–CFx used only as primary (single-use) cells because LiF formation is irreversible. Turning it into a rechargeable cathode chemistry in lab solid-state cells is a strong result leading its subfield (S4). Not S5 or S6: the release gives no capacity, energy-density or cycle figures, and thick cathodes still fade",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "University of Maryland Clark School: Maryland engineers make a single-use battery chemistry rechargeable",
+    "url": "https://eng.umd.edu/news/story/maryland-engineers-make-a-singleuse-battery-chemistry-rechargeable",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/01-university-of-maryland-clark-school-mary.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Crossref record: Wang et al., Nature Materials, doi:10.1038/s41563-026-02814-0",
+    "url": "https://api.crossref.org/works/10.1038/s41563-026-02814-0",
+    "status": 200,
+    "checked": "2026-12-27",
+    "archived": "sources/02-crossref-record-wang-et-al-nature-materi.txt"
+   }
+  ],
+  "logged": "2026-12-27",
+  "updated": "2026-12-27",
+  "history": [
+   {
+    "date": "2026-12-27",
+    "change": "logged",
+    "note": "found by agy (rank 7) in the daily scout; read the UMD release (2026-12-21) and the Crossref record (published online 2026-12-21). nature.com was not opened"
+   }
+  ],
+  "path": "ledger/materials/2026-12-21-rechargeable-lithium-carbon-fluoride-cathode"
  },
  {
   "id": "2026-12-21-fda-anito-cel-zenddmya-myeloma",
@@ -1074,7 +1372,7 @@
    }
   ],
   "logged": "2026-12-20",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "history": [
    {
     "date": "2026-12-20",
@@ -1095,6 +1393,11 @@
     "date": "2026-12-23",
     "change": "context",
     "note": "found by codex in the daily scout, split into five candidates (ranks 1-5: weak BSD, Sha finiteness, elliptic RH, Tate for surfaces, function-field BSD), all from the same family 386 release and Sutherland checks, so merged here; nothing new"
+   },
+   {
+    "date": "2026-12-27",
+    "change": "correction",
+    "note": "history.md's December 25 batch (family 387, logged separately as 2026-12-27-openai-full-bsd-abelian-varieties) lists a fix to this family: a one-sentence correction to Proposition 18.3 (p. 479) of the Sha-finiteness paper, theorem statement unchanged. Verification and significance unchanged"
    }
   ],
   "path": "ledger/math/2026-12-20-openai-bsd-rank-conjecture-sha-finiteness"
@@ -2893,7 +3196,7 @@
     "label": "phys.org: BAS release on Antarctica's largest ice shelves (11 Dec)",
     "url": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html",
     "status": 403,
-    "checked": "2026-12-20"
+    "checked": "2026-12-27"
    }
   ],
   "logged": "2026-12-13",

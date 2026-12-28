@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-24-gpt-astra-coarse-hadwiger-scott",
+  "kind": "discovery",
+  "title": "GPT-6.3 Astra finds proofs of the non-uniform coarse Hadwiger conjecture and a relaxation of Scott's conjecture",
+  "date": "2026-12-24",
+  "domain": "Math",
+  "summary": "In arXiv:2612.40211 (2026-12-24), Bartosz Walczak presents two graph-theory proofs, \"found by GPT-6.3 Astra\". First, for every graph H there is a constant c_H such that graphs excluding H as a d-fat minor have Assouad–Nagata dimension at most c_H, which proves the non-uniform coarse Hadwiger conjecture. Second, a bounded-radius relaxation of Scott's conjecture: a colouring with f(ω) colours in which each monochromatic component lies in a ball of bounded radius. The abstract says this shows Burling's construction is the only counterexample to Scott's conjecture in a stated sense. A follow-up proof of the absolute bound 2, also credited to GPT-6.3 Astra, is announced but not yet posted.",
+  "significance": 4,
+  "significance_note": "prior best: both statements were open conjectures in coarse and structural graph theory; settling two named subfield conjectures is a strong result leading its subfield (S4). Below S6: field-internal problems, an unreviewed preprint, and the uniform bound only announced",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "label": "Walczak, arXiv:2612.40211: On the coarse Hadwiger conjecture and Scott's conjecture",
+      "url": "https://arxiv.org/abs/2612.40211",
+      "status": 200,
+      "checked": "2026-12-27",
+      "archived": "sources/01-walczak-arxiv-2612-40211-on-the-coarse-h.txt"
+    }
+  ],
+  "logged": "2026-12-27",
+  "updated": "2026-12-27",
+  "history": [
+    {
+      "date": "2026-12-27",
+      "change": "logged",
+      "note": "found by agy (rank 9) in the daily scout; read the arXiv abstract page (v1 2026-12-24 02:51 UTC), which credits both proofs to GPT-6.3 Astra"
+    }
+  ]
+}

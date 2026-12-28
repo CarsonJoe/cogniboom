@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-27-openai-full-bsd-abelian-varieties",
+  "kind": "discovery",
+  "title": "OpenAI model claims Lean-formalized proofs of the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
+  "date": "2026-12-27",
+  "domain": "Math",
+  "summary": "On 2026-12-27 OpenAI merged PR #11 into its openai/math repo. It adds family 387, labelled December 25: eight manuscripts and Lean formalizations claiming the full Birch and Swinnerton-Dyer conjecture for every abelian variety over every number field. The claim covers the order of vanishing equal to the rank and the leading Taylor coefficient given by the BSD formula. The batch also claims strong BSD for elliptic curves over Q, plus Sato–Tate for abelian varieties, independence of ℓ for monodromy and eleven Comparator challenges in all. Andrew Sutherland (MIT) is running independent checks on all eleven. At 17:27 UTC on 2026-12-27, 70 of 88 checks had passed. The independent kernels pass on every challenge, but Comparator and Lean paranoid checks are still running on nine, including the main BSD statement (18,097 modules, about 3.58 million lines, standard axioms only).",
+  "significance": 10,
+  "significance_note": "prior best: OpenAI's family 386 (S9, 2026-12-20), the BSD rank equality over Q with the leading coefficient left open, and before that Gross–Zagier–Kolyvagin for analytic rank ≤1. This claims the full Millennium Prize formulation, leading coefficient included, for all abelian varieties over all number fields: the S10 Millennium Prize anchor",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "openai/math PR #11: Add December 25 mathematics manuscripts and Lean formalizations",
+      "url": "https://github.com/openai/math/pull/11",
+      "status": 200,
+      "checked": "2026-12-27",
+      "archived": "sources/01-openai-math-pr-11-add-december-25-mathem.txt"
+    },
+    {
+      "kind": "code",
+      "label": "OpenAI Lean scope, family 387",
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/387.md",
+      "status": 200,
+      "checked": "2026-12-27",
+      "archived": "sources/02-openai-lean-scope-family-387.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "OpenAI math repo: history (December 25, 2026 batch, family 387)",
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "status": 200,
+      "checked": "2026-12-27",
+      "archived": "sources/03-openai-math-repo-history-december-25-202.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Andrew Sutherland (MIT): independent checks of OpenAI's Lean proofs for scope 387 (full BSD)",
+      "url": "https://math.mit.edu/~drew/full-bsd/",
+      "status": 200,
+      "checked": "2026-12-27",
+      "archived": "sources/04-andrew-sutherland-mit-independent-checks.txt"
+    }
+  ],
+  "logged": "2026-12-27",
+  "updated": "2026-12-27",
+  "history": [
+    {
+      "date": "2026-12-27",
+      "change": "logged",
+      "note": "found by agy (rank 1) in the daily scout; read PR #11 (created and merged 2026-12-27), lean/docs/387.md, history.md and Sutherland's check page (17:27 UTC: 70/88 checks passed, Comparator and Lean paranoid still running on nine challenges), so documented, not yet replicated"
+    }
+  ]
+}

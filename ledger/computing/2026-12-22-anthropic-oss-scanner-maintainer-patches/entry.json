@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-22-anthropic-oss-scanner-maintainer-patches",
+  "kind": "adoption",
+  "title": "Anthropic's OSS Scanner: 594 open-source projects enrolled, and maintainers patched 21,337 AI-reported issues in two months",
+  "date": "2026-12-22",
+  "domain": "Computing",
+  "summary": "On 2026-12-22 Anthropic published early results for OSS Scanner, its free opt-in tool, launched in October 2026, that uses its models to find vulnerabilities in open-source projects and suggest patches. 594 projects enrolled. By 15 December the scanner had sent 85,077 reports, and maintainers had patched 21,337 of them (about 25%), including 4,378 of 12,253 high or critical findings (36%). In external expert reviews, 99 of 100 recent critical/high findings met Anthropic's coordinated-disclosure bar. Maintainers said 3.5% of findings in about 1,600 advisories were not bugs. All figures are Anthropic's own.",
+  "significance": 4,
+  "significance_note": "adoption anchor S4 (early, documented uptake): hundreds of opt-in projects and tens of thousands of maintainer-applied fixes in two months. Below S5/S6: self-selected projects, vendor-reported counts, nothing near a standard across the software industry",
+  "verification": "claim",
+  "readiness": "adopted-niche",
+  "ai_role": "major",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Anthropic: OSS Scanner: Early results and updates",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "status": 200,
+      "checked": "2026-12-27",
+      "archived": "sources/01-anthropic-oss-scanner-early-results-and-.txt"
+    }
+  ],
+  "logged": "2026-12-27",
+  "updated": "2026-12-27",
+  "history": [
+    {
+      "date": "2026-12-27",
+      "change": "logged",
+      "note": "found by codex (rank 2) in the daily scout; read Anthropic's 2026-12-22 results post. Counts are Anthropic's own with contracted expert severity reviews, so claim"
+    }
+  ]
+}

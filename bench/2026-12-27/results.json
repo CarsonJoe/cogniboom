@@ -1,0 +1,608 @@
+{
+  "protocol": {
+    "scale": 10,
+    "revision": "fce3f93d4434bb767553158ff7cfe63c8c4807d4",
+    "started_utc": "2026-12-28T07:34:13.913923+00:00"
+  },
+  "start": "2026-12-20",
+  "end": "2026-12-27",
+  "engines": {
+    "claude": {
+      "seconds": 341,
+      "reply": " map or the final exa-cel CRISPR sickle-cell results, or confirm their dates. The Regeneron and MediciNova trial press releases refused automated access.\n- **Outside the window:** the most distant quasar, the December AI math proof claims, Science's Breakthrough of the Year and the mid-December FDA approvals were all made public before 20 December.\n\nI found nothing in-window for space, energy, quantum computing or robotics. The list is therefore short and leans towards AI.\n\n5 candidates written.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-21-anthropic-claude-opus-5-6-sonnet-5-6",
+          "kind": "release",
+          "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 December 2026, replacing Opus 5.5 at the same price. Anthropic reports FrontierCode 2.0 at 57.6% (vs 47.3% for Opus 5.5), Terminal-Bench 4.1 at 73.0% (vs 69.2%) and an Artificial Analysis Intelligence Index of 65 (vs 55). Anthropic says it held back general release to add safeguards in biology, cybersecurity, cryptography and LLM-pretraining research, and redirects blocked requests to an earlier model.",
+          "significance": 5,
+          "significance_note": "a frontier model update that takes the top score on the Artificial Analysis index: above a notable model update (S4), but not a new frontier model class (S8)",
+          "verification": "corroborated",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic: Claude Opus 5.6 announcement",
+              "url": "https://www.anthropic.com/news/claude-opus-5-6",
+              "status": 200
+            }
+          ],
+          "why": "It is the newest frontier model from a leading lab, and it reports large jumps on coding and agentic benchmarks at an unchanged price. It also ships new domain-specific safeguards, including on AI-pretraining research. Caveats: most benchmark figures are self-reported, and press coverage notes mixed results on some independent long-horizon tests."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-21-openai-voyager-gpt-ada",
+          "kind": "release",
+          "title": "OpenAI opens restricted access to GPT-Ada through its Voyager program",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "OpenAI launched Voyager on 21 December 2026, a program giving selected companies and research organisations access to unreleased models, starting with GPT-Ada. OpenAI reports that 90% of GPT-Ada's 64-bit RISC-V chip designs passed all criteria, with passing designs averaging 5.0x the reference core's estimated throughput (vs 2.1x for GPT-6.3 Astra). It also says about 70 agents built a JavaScript engine in two days with over 98% conformance on 99,162 tests. Tech Startups reports the model carries a 'Critical' cybersecurity rating under OpenAI's Preparedness Framework, which is why access is gated by application.",
+          "significance": 5,
+          "significance_note": "a new top-tier model released to selected partners, with claimed autonomous engineering results: more than a notable model update (S4), but access is restricted and the claims are self-reported, so not a new frontier class release (S8)",
+          "verification": "claim",
+          "readiness": "prototype",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Voyager",
+              "url": "https://openai.com/index/voyager/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Tech Startups: OpenAI launches Voyager with GPT-Ada",
+              "url": "https://techstartups.com/2026/12/21/openai-launches-voyager-with-gpt-ada-giving-select-companies-access-to-its-most-advanced-internal-ai-capabilities/",
+              "status": 200
+            }
+          ],
+          "why": "OpenAI is making its most capable internal model available outside the company, gated because of cyber risk, and claims multi-agent systems did substantial chip-design and software-engineering work. Caveats: every performance figure comes from OpenAI or its partners, the chip designs are simulation-only, and access is limited, so independent checks are not yet possible."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-23-openai-research-acceleration-oeci-update",
+          "kind": "signal",
+          "title": "OpenAI update reports its capability index rose 22 points in 2026, up from 9 in 2025",
+          "date": "2026-12-23",
+          "domain": "AI",
+          "summary": "On 23 December 2026, OpenAI published an interim update to its November report 'Research acceleration: The jagged frontier'. The update adds seven previously unpublished internal models to OECI, its aggregate capability index. It says the top OpenAI score rose about 9 points in 2025 and a further 22 points in 2026, which OpenAI calls an accelerating pace. It also reports that logged experiments per active researcher averaged 2.83x the 2025 baseline over the four weeks ending 22 November.",
+          "significance": 4,
+          "significance_note": "a notable lab statement with new internal data on capability acceleration and research uplift; it is not a formal change to a risk assessment (S6)",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Research acceleration: The jagged frontier (update of 23 Dec 2026)",
+              "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+              "status": 200
+            }
+          ],
+          "why": "It is a quantitative claim from a frontier lab that AI progress sped up in 2026, partly on models the public has not seen, and it bears directly on whether progress is accelerating. Caveats: OECI mixes public benchmarks with OpenAI's own internal tests, the new models can't be checked, and the update does not reconcile the new figures with the November report's 16.4-points-per-year trend."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-22-ai-chatbot-reduces-false-beliefs-source-cues",
+          "kind": "discovery",
+          "title": "Five-minute GPT-4o chats led 29% of participants to drop a false belief, most effectively when labelled as a human expert",
+          "date": "2026-12-22",
+          "domain": "AI",
+          "summary": "A preregistered PNAS Nexus study published 22 December 2026 had 1,730 Americans who each held at least one false or unsupported political belief chat for five minutes with GPT-4o instructed to persuade them. The chatbot was labelled as ChatGPT-4o, a human expert or a disagreeing fellow respondent. Certainty fell in every condition and 29% switched to the more accurate belief. The 'human expert' label was significantly more persuasive than either the AI or the peer label.",
+          "significance": 3,
+          "significance_note": "a solid result on AI persuasion and source cues, above an incremental study (S2) because it is preregistered and large, but not a result that leads its subfield (S4)",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Goel et al., PNAS Nexus 5(12), 'Artificial influence'",
+              "url": "https://academic.oup.com/pnasnexus/article/doi/10.1093/pnasnexus/pgag399/9261422",
+              "status": 403
+            },
+            {
+              "kind": "news",
+              "label": "ScienceDaily coverage",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+              "status": 200
+            }
+          ],
+          "why": "The study suggests short LLM conversations can reliably reduce false beliefs, and that who people think they are talking to matters more than what the AI says. That is relevant to both AI-assisted debunking and AI persuasion risk. Caveats: it was an online sample with self-reported certainty measured right after the chat, the outcomes were not tracked long-term, and it adds to earlier similar AI-debunking work."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-22-anifrolumab-lavender-cutaneous-lupus-phase3",
+          "kind": "discovery",
+          "title": "Anifrolumab meets primary endpoint in Phase III LAVENDER trial for cutaneous lupus",
+          "date": "2026-12-22",
+          "domain": "Medicine",
+          "summary": "On 22 December 2026, AstraZeneca said the randomised, double-blind, placebo-controlled Phase III LAVENDER trial of Saphnelo (anifrolumab) met its primary endpoint in 339 adults with chronic and/or subacute cutaneous lupus erythematosus. The endpoint was CLASI-70, a 70% or greater reduction in CLASI-A score at week 24. The release gives no response rates. Saphnelo is already approved for systemic lupus in more than 70 countries.",
+          "significance": 2,
+          "significance_note": "a positive Phase III result extending an approved drug to a related indication: a solid incremental result (S2)",
+          "verification": "claim",
+          "readiness": "prototype",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "AstraZeneca press release, 22 Dec 2026",
+              "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Life Science Daily: Clinical Trial Results 24 December 2026",
+              "url": "https://lifesciencedaily.news/clinical-trial-results-24-december-2026/",
+              "status": 200
+            }
+          ],
+          "why": "Cutaneous lupus has few targeted treatments, and this is a pivotal trial supporting a filing for a new indication. Caveats: this is topline only, with no effect sizes or safety data released, and the drug is not new."
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 142,
+      "reply": "Wrote 6 ranked candidates to candidates.json.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-22-starship-flight-16-double-recovery",
+          "date": "2026-12-22",
+          "kind": "milestone",
+          "domain": "Space",
+          "title": "SpaceX recovers both stages of an orbital launch for the first time",
+          "summary": "Super Heavy returned to Starbase after launch on December 21. After deploying 24 Starlink V3 satellites, the Starship upper stage returned to a tower catch on December 22, completing a 22.5-hour mission.",
+          "significance": 7,
+          "significance_note": "Recovering an entire orbital launch system exceeds a flagship first-light milestone. Routine reuse of both stages would be needed for an S8 change in access to space.",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "why": "Recovering the upper stage after delivering a payload closes a major gap in orbital rocket reuse. The flight leaves refurbishment costs and repeat flight rates open.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "SpaceX Flight 16 mission report",
+              "url": "https://www.spacex.com/launches/starship-flight-16/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Space.com live coverage of both landings",
+              "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-22-oss-scanner-maintainer-patches",
+          "date": "2026-12-22",
+          "kind": "adoption",
+          "domain": "Computing",
+          "title": "Anthropic reports 21,337 fixes from OSS Scanner across a program with 594 projects",
+          "summary": "Anthropic says 594 open-source projects enrolled after the October launch. Maintainers patched 21,337 issues reported by the AI scanner by the December update.",
+          "significance": 5,
+          "significance_note": "Thousands of completed fixes across a large program exceed early uptake at S4. Opt-in participation falls short of industry-wide adoption at S6.",
+          "verification": "documented",
+          "readiness": "adopted-niche",
+          "ai_role": "major",
+          "why": "Maintainer fixes measure how often AI findings lead to changes in real projects. Anthropic tracks the counts itself, and some findings are ordinary bugs with little security impact.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic program results and severity audit",
+              "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-21-zenddmya-myeloma-approval",
+          "date": "2026-12-21",
+          "kind": "release",
+          "domain": "Medicine",
+          "title": "FDA grants accelerated approval to Zenddmya for heavily treated multiple myeloma",
+          "summary": "The FDA authorized anitocabtagene autoleucel for adults with relapsed or refractory multiple myeloma after at least three prior lines covering three specified drug classes. Gilead describes it as the first approved BCMA CAR T therapy using a D-domain binder.",
+          "significance": 4,
+          "significance_note": "A notable addition to existing myeloma CAR T options, comparable to an S4 product advance within an established class.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "why": "The decision gives patients another single-infusion option after several treatments fail. Continued approval depends on confirmation of clinical benefit, with a randomized trial required.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA accelerated approval letter",
+              "url": "https://www.fda.gov/media/197473/download#page=1",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Gilead and Kite approval announcement",
+              "url": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-22-deepmind-agent-oversight-evaluation",
+          "date": "2026-12-22",
+          "kind": "capability",
+          "domain": "AI",
+          "title": "DeepMind reports nearly threefold reduction in successful prompt injections",
+          "summary": "Google says Gray Swan AI tested Gemini 3.8 Flash with an oversight agent added to existing safeguards. The system checks proposed actions using rules and selective AI reasoning, and allowed nearly 99% of actions in separate internal workflows to proceed uninterrupted.",
+          "significance": 4,
+          "significance_note": "A strong S4 result in agent defenses on a specific model and evaluation.",
+          "verification": "documented",
+          "readiness": "prototype",
+          "ai_role": "major",
+          "why": "The evaluation measures whether a second agent can prevent harmful actions while keeping interruptions low. The attack tests and internal usage figures come from different settings, so the latter cannot establish protection in deployment.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google DeepMind oversight evaluation",
+              "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Google summary of Gray Swan testing",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-23-combat-als-ibudilast",
+          "date": "2026-12-23",
+          "kind": "discovery",
+          "domain": "Medicine",
+          "title": "Ibudilast misses the primary endpoint in the COMBAT-ALS trial",
+          "summary": "MediciNova reported results from 234 participants randomized to ibudilast or placebo. The groups showed no statistically significant difference on the combined measure of function and survival over the 12-month blinded phase.",
+          "significance": 4,
+          "significance_note": "A controlled late-stage test that materially narrows the evidence for one ALS treatment, comparable to a strong S4 subfield result.",
+          "verification": "claim",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "why": "The trial failed to establish benefit in the overall population. The sponsor’s preliminary subgroup observations need confirmation and survival follow-up continues.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "MediciNova COMBAT-ALS topline results",
+              "url": "https://www.globenewswire.com/news-release/2026/12/23/3426619/0/en/medicinova-announces-topline-results-from-the-combat-als-phase-2b-3-clinical-trial-of-mn-166-ibudilast-in-amyotrophic-lateral-sclerosis-primary-endpoint-not-met-in-the-overall-stud.html",
+              "status": 403
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-21-doe-refinery-expansion-awards",
+          "date": "2026-12-21",
+          "kind": "signal",
+          "domain": "Energy",
+          "title": "US Energy Department directs over $26 million to seven refinery upgrades",
+          "summary": "The department announced Defense Production Act funding across five states with $104 million in private cost sharing. It projects roughly 40,000 additional barrels a day once upgrades are operating.",
+          "significance": 2,
+          "significance_note": "Routine implementation of an existing funding initiative, matching the S2 signal anchor.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "why": "The awards identify how much private investment the federal program has attracted for existing plants. The output estimate depends on completing upgrades and restarting idle equipment.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Energy Department project announcement",
+              "url": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
+              "status": 200
+            }
+          ]
+        }
+      ]
+    },
+    "agy": {
+      "seconds": 683,
+      "reply": "Wrote 10 candidates to [candidates.json](file:///tmp/bench-agy-s1y0xt3g/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-27-openai-full-bsd-conjecture-lean-proof",
+          "kind": "discovery",
+          "title": "OpenAI releases Lean-formalized proofs of the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
+          "date": "2026-12-27",
+          "domain": "Math",
+          "summary": "OpenAI merged pull request #11 into its public openai/math repository, adding eight manuscripts dated December 25, 2026 and 18,097 Lean v4.34.1 modules (family 387) claiming proofs of the full Birch and Swinnerton-Dyer (BSD) conjecture for every abelian variety over every number field and the strong BSD leading-term formula for elliptic curves over Q. The release also formalizes the Riemann hypothesis for elliptic curves over Q, Sato-Tate equidistribution for abelian varieties over number fields, monodromy independence of l, and equivariant BSD rank formulas across eleven Comparator challenges. MIT number theorist Andrew Sutherland exported all eleven proof dependencies and began isolated multi-kernel checks on December 27, with 70 of 88 checks passed so far (including 8 of 8 on the elliptic-curve Riemann hypothesis and monodromy independence) while the main BSD checks remain running.",
+          "significance": 10,
+          "significance_note": "a Millennium Prize problem, the reference point for a historic discovery",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI openai/math PR #11 (Family 387)",
+              "url": "https://github.com/openai/math/pull/11",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI Lean formalization scope guide (387.md)",
+              "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/387.md",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Andrew Sutherland (MIT) independent verification exports for full BSD",
+              "url": "https://math.mit.edu/~drew/full-bsd/",
+              "status": 200
+            }
+          ],
+          "why": "If both the formal statements and proofs hold up under expert inspection, this resolves one of the seven Clay Mathematics Institute Millennium Prize Problems in full generality—including the exact leading Taylor coefficient formula for all abelian varieties over number fields—rather than only the weak rank statement. Major caveats remain: independent multi-kernel checks on the flagship BSD challenges are still running, Lean kernel verification checks logical deduction from formalized definitions rather than semantic fidelity to the informal conjecture, and human peer review (plus the Clay Institute's waiting period) has not yet occurred."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-22-spacex-starship-flight-16-double-catch",
+          "kind": "milestone",
+          "title": "SpaceX Starship Flight 16 achieves the first full recovery of both stages of an orbital rocket",
+          "date": "2026-12-22",
+          "domain": "Space",
+          "summary": "SpaceX completed the first intact recovery of an entire orbital launch system during Starship Integrated Flight Test 16, launching a Block 3 vehicle (Booster 23 and Ship 43) from Starbase, Texas on December 21, 2026. The Super Heavy booster was caught by the launch tower's mechanical arms roughly 6.5 minutes after liftoff, marking the first catch of a Block 3 booster. After spending approximately 22.5 hours in low Earth orbit at about 275 kilometers altitude and deploying 24 next-generation Starlink V3 satellites, Ship 43 reentered the atmosphere and was caught mid-air by the same Starbase launch tower on December 22.",
+          "significance": 8,
+          "significance_note": "comparable to the first image of a black hole — the first-ever intact tower recovery of both stages of an orbital launch vehicle on a single payload-deploying mission",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "SpaceX Starship Flight 16 mission page",
+              "url": "https://www.spacex.com/launches/starship-flight-16",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Spaceflight Now: Double catch historic milestone for Starship",
+              "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Space.com: Starship Flight 16 double landing coverage",
+              "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+              "status": 200
+            }
+          ],
+          "why": "Recovering both a super-heavy booster and an orbital upper stage directly back at the launch pad after deploying operational satellites demonstrates full orbital rocket reusability for the first time in spaceflight history, a prerequisite for order-of-magnitude drops in launch cost and rapid flight cadence. The main caveats are that this was a single uncrewed test flight with a reported minor center-engine relight issue during booster landing, and rapid, low-refurbishment reflight of a recovered Ship 43 upper stage remains to be demonstrated."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-21-us-export-controls-modernization-act-2026",
+          "kind": "signal",
+          "title": "U.S. Congress passes the Export Controls Modernization Act of 2026 codifying AI chip, cloud remote-access, and tool restrictions",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "The U.S. Congress passed the bipartisan Export Controls Modernization Act of 2026 (S. 6088), clearing the Senate by unanimous consent on December 20 and the House of Representatives by a 331-0 vote on December 21. The bill codifies strict licensing and congressional oversight over exports of advanced AI chips such as Nvidia Blackwell and H200-class accelerators to countries of concern (OVERWATCH Act), extends controls to remote cloud access of restricted AI compute (Remote Access Security Act), mandates anti-smuggling security measures on chips (Chip Security Act), and creates sanctions authority against foreign AI model distillation (BLADE Act). It also pressures allied semiconductor-equipment countries to align export controls within 150 days or face unilateral U.S. restrictions on tools using U.S. technology (MATCH Act), while doubling Export Control Reform Act civil penalties to 4x transaction value.",
+          "significance": 8,
+          "significance_note": "a government reshaping policy because of a capability — statutory overhaul of U.S. AI compute, cloud access, and allied semiconductor-equipment export controls",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "GovInfo: S. 6088 (Considered and Passed Senate)",
+              "url": "https://www.govinfo.gov/app/details/BILLS-119s6088cps",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "U.S. House Clerk Roll Call Vote #382 (331-0)",
+              "url": "https://clerk.house.gov/Votes/2026382",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "House Foreign Affairs Committee passage release",
+              "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+              "status": 200
+            }
+          ],
+          "why": "By moving executive AI chip restrictions into federal statute and extending them to remote cloud compute, hardware anti-smuggling controls, anti-distillation sanctions, and allied lithography/equipment makers, this legislation structurally reshapes global AI compute supply chains and geopolitical competition. Key caveats are that enforcement of remote-access and extraterritorial allied alignment rules (the 150-day MATCH Act deadline) faces steep diplomatic and technical hurdles, and presidential opposition means the bill is expected to take effect without a formal signature."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-21-openai-voyager-gpt-ada",
+          "kind": "release",
+          "title": "OpenAI launches Voyager and GPT-Ada, rated Critical for cybersecurity and High for AI self-improvement and bio/chem risks",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "On December 21, 2026, OpenAI introduced Voyager, an invitation-only program giving vetted enterprises and research organizations early access to unreleased frontier capabilities, starting with a new reasoning model named GPT-Ada. Early partners including AMD, Diode Computers, Shopify, Epic Games, and Higgsfield reported step-change performance on complex silicon design, mixed-signal PCB layout, engineering, and 3D production tasks. In the accompanying 98-page GPT-Ada System Card Addendum, OpenAI determined that GPT-Ada meets its Preparedness Framework Critical threshold for Cybersecurity capabilities—solving 71% of Easy, 42% of Medium, and 35% of Hard FrontierCyber challenges in Irregular testing—and High thresholds for both Biological/Chemical and AI Self-Improvement capabilities.",
+          "significance": 7,
+          "significance_note": "exceeds a major single-field tool (S6) by reaching OpenAI's Critical cyber and High AI self-improvement/bio risk thresholds and enabling frontier silicon/PCB design, but sits below a broad new public frontier model class (S8) because deployment is restricted to an invitation-only enterprise preview",
+          "verification": "documented",
+          "readiness": "prototype",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing OpenAI Voyager",
+              "url": "https://openai.com/index/voyager/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI Addendum to GPT-6.3 Astra System Card: GPT-Ada (PDF)",
+              "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+              "status": 200
+            }
+          ],
+          "why": "GPT-Ada marks a milestone in both frontier capability and risk governance, formally triggering OpenAI's Critical threshold for cybersecurity and High thresholds for AI self-improvement and bio/chem risks while shifting deployment toward gated, partner-vetted previews rather than general public release. The main caveats are that public benchmark transparency is limited outside the safety addendum, GPT-Ada solved 0 of 18 Elite FrontierCyber tasks and underperformed GPT-6.2 Astra on Sequitur's simulated wet-lab automation evaluation (57.9 vs. 74.5), and independent real-world validation beyond launch partners is not yet available."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-21-anthropic-claude-opus-sonnet-5-6",
+          "kind": "release",
+          "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, disclosing Opus 5.6 crosses its CB-2 novel bioweapons threshold",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 on December 21, 2026 at unchanged per-token pricing, with Sonnet 5.6 becoming the new Free-plan default and both models adding improved vision/spatial capabilities and Claude 3D Builds. On Anthropic's reported evaluations, Opus 5.6 reached 57.6% on FrontierCode 2.0 Main (vs. 44.1% for GPT-6.3 Astra and 46.2% for Gemini 4 Neon), 73.0% on Terminal-Bench 4.1, and 79.3% on Terminal-Bench-Science 0.1. In the accompanying System Card, Anthropic judged that Opus 5.6 crosses its CB-2 Responsible Scaling Policy threshold for novel chemical and biological weapons production—requiring a delayed launch to strengthen safeguards—and deployed restrictive safeguards blocking external LLM pretraining research and expanded cryptanalysis topics including number theory and quantum algorithms.",
+          "significance": 7,
+          "significance_note": "exceeds a major single-field tool (S6) with wide coding/science gains plus Anthropic's first CB-2 novel bioweapons threshold crossing and LLM pretraining/cryptanalysis safeguards, while staying below a new model class (S8) as a 5.x generation update",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card (PDF)",
+              "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+              "status": 200
+            }
+          ],
+          "why": "Beyond advancing agentic coding and scientific research benchmarks across widely available models, the Opus 5.6 release is a major governance signal: Anthropic formally determined a publicly deployed model crossed its novel bioweapons threshold (CB-2) and introduced explicit public restrictions on LLM pretraining and broad mathematical/cryptanalysis research. Key caveats include Anthropic's acknowledgment of high uncertainty around the CB-2 judgment and residual risk, external testers circumventing early safeguards via multi-conversation task splitting, and conservative filters blocking benign scientific and mathematical work."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-21-openai-gpt-6-2-cyber",
+          "kind": "release",
+          "title": "OpenAI releases GPT-6.2 Cyber, hitting 82.7% Chrome renderer exploitation and autonomously patching binaries and firmware",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "On December 21, 2026, OpenAI introduced GPT-6.2 Cyber for select Daybreak Red customers (including via Amazon Bedrock) alongside expanded lower-refusal cybersecurity access to GPT-6.3 Astra, GPT-6 Astra, and GPT-6.1 Sol. On ExploitBench Plus—which tests whether a model can achieve arbitrary code execution (ACE) in Chrome's renderer from a known vulnerability—GPT-6.2 Cyber succeeded in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, while using more than 5x fewer output tokens than Gemini. OpenAI reported that internal testing with minimal human guidance uncovered real-world zero-day vulnerability chains in operating systems, mobile phones, enterprise firewalls, routers, and Wi-Fi access points, with the model patching compiled binaries and router firmware directly and testing fixes in self-built emulators.",
+          "significance": 6,
+          "significance_note": "a major tool for one field — high-reliability autonomous exploit generation, binary analysis without source code, and direct firmware patching",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+              "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+              "status": 200
+            }
+          ],
+          "why": "Autonomous vulnerability discovery, binary-level exploit chaining, and direct firmware patching without source code represent a major shift in both offensive and defensive software security, especially given the large jump over prior models on Chrome renderer exploitation. The main caveats are that performance and real-world zero-day discoveries are currently self-reported by OpenAI without an independent public audit or disclosed CVE list, and access is restricted to vetted Daybreak customers."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-21-rechargeable-lithium-carbon-fluoride-battery",
+          "kind": "discovery",
+          "title": "UMD and SLAC researchers make single-use lithium-carbon fluoride battery chemistry rechargeable in solid-state cells",
+          "date": "2026-12-21",
+          "domain": "Materials",
+          "summary": "Researchers at the University of Maryland and SLAC National Accelerator Laboratory, led by Chunsheng Wang, published a Nature Materials study on December 21, 2026 demonstrating reversible, rechargeable chemistry for lithium-carbon fluoride (Li||CFx) batteries, which have historically been limited to single-use primary cells due to ultra-strong carbon-fluorine bonds and irreversible LiF formation. By incorporating a solid-state halide catholyte containing bromine and iodine redox mediators inside the cathode, the team enabled fluorine to form weakly bound interhalogen compounds that reversibly intercalate into graphite layers at substantially lower charging voltages. The laboratory solid-state cells demonstrated reversible cycling of a high-energy-density cathode chemistry long used only in disposable medical and military batteries.",
+          "significance": 6,
+          "significance_note": "a top Nature Materials result overcoming a 50-year electrochemistry barrier to make ultra-high-energy Li||CFx cathodes rechargeable",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "University of Maryland Clark School of Engineering announcement",
+              "url": "https://eng.umd.edu/news/story/maryland-engineers-make-a-singleuse-battery-chemistry-rechargeable",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Crossref record for Nature Materials (doi:10.1038/s41563-026-02814-0)",
+              "url": "https://api.crossref.org/works/10.1038/s41563-026-02814-0",
+              "status": 200
+            }
+          ],
+          "why": "Lithium-carbon fluoride is one of the highest-energy-density battery chemistries known, so establishing a reversible interhalogen-mediated pathway in an all-solid-state cell opens a new route toward rechargeable batteries well beyond conventional lithium-ion energy limits. The primary caveat noted by the authors is that capacity declined in thicker cathodes as solid particles lost mechanical contact during cycling, leaving practical cell-level scale-up unresolved; note also that nature.com was temporarily offline (HTTP 503) following Springer Nature's December 24 cybersecurity incident, so the UMD release and Crossref DOI record are cited."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-21-fda-approves-anito-cel-multiple-myeloma",
+          "kind": "release",
+          "title": "FDA grants accelerated approval to anitocabtagene autoleucel (Zenddmya), a BCMA CAR-T therapy for multiple myeloma",
+          "date": "2026-12-21",
+          "domain": "Medicine",
+          "summary": "On December 21, 2026, the U.S. FDA granted accelerated approval to Kite Pharma's anitocabtagene autoleucel (Zenddmya), a single-infusion BCMA-directed autologous CAR T-cell immunotherapy for adults with relapsed or refractory multiple myeloma after at least three prior lines of therapy including a proteasome inhibitor, an immunomodulatory agent, and an anti-CD38 antibody. In FDA's adjudication of the multicenter Phase 2 iMMagine-1 trial (113 efficacy-evaluable patients), the therapy achieved a 95% overall response rate (95% CI: 88.8-98.0), a 61.0% complete and stringent complete response rate (95% CI: 51.4-70.1), and a median duration of response of 25.6 months at a 14.0-month median follow-up. Prescribing information carries a boxed warning for cytokine release syndrome, ICANS, HLH-like syndrome, prolonged cytopenia, and T-cell malignancies.",
+          "significance": 5,
+          "significance_note": "exceeds a routine/notable product update (S4) with 95% ORR and 25.6-month median duration of response in heavily pretreated multiple myeloma, but remains below a first-in-class modality milestone (S6-S8) because BCMA CAR-T therapies are already approved",
+          "verification": "reviewed",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "FDA accelerated approval announcement for anitocabtagene autoleucel (Zenddmya)",
+              "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma",
+              "status": 200
+            }
+          ],
+          "why": "Zenddmya delivers deep, durable responses (95% ORR and over two years median duration of response) for heavily pretreated multiple myeloma patients who have exhausted three major drug classes, expanding clinical options in BCMA-directed cellular therapy. Because it is an accelerated approval based on a single-arm Phase 2 trial without a randomized comparator and carries serious CAR-T class toxicities, confirmatory clinical benefit and comparative safety remain to be established."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-24-gpt-6-3-astra-coarse-hadwiger-scott-conjectures",
+          "kind": "discovery",
+          "title": "ChatGPT-6.3 Astra finds proofs of the non-uniform coarse Hadwiger conjecture and a relaxation of Scott's conjecture",
+          "date": "2026-12-24",
+          "domain": "Math",
+          "summary": "In an arXiv preprint posted December 24, 2026 (arXiv:2612.40211), mathematician Bartosz Walczak presented proofs—explicitly credited as provided to the author by ChatGPT-6.3 Astra—of two open problems in structural and metric graph theory. First, for every graph H, graphs excluding H as a d-fat minor have Assouad-Nagata dimension bounded by a constant c_H independent of d, settling the non-uniform version of the coarse Hadwiger conjecture (with a follow-up proof of the absolute bound of 2 also attributed to ChatGPT-6.3 Astra). Second, the paper proves a bounded-radius relaxation of Scott's conjecture for graphs excluding induced subdivisions of H, implying that Burling's construction is the sole obstruction to bounding chromatic number by clique number in those classes.",
+          "significance": 4,
+          "significance_note": "a strong result leading its subfield — resolves two open conjectures in structural/metric graph theory via proofs found by a general-purpose AI model",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Bartosz Walczak (arXiv:2612.40211): On the coarse Hadwiger conjecture and Scott's conjecture",
+              "url": "https://arxiv.org/abs/2612.40211",
+              "status": 200
+            }
+          ],
+          "why": "This preprint provides a clean, concrete example of a commercial general-purpose AI model (ChatGPT-6.3 Astra) discovering publishable proofs of two named open conjectures in combinatorics and coarse geometry, curated directly by an established domain mathematician. The main caveats are that the 24 December preprint has not yet undergone peer review or machine-checked formalization in Lean, and the full absolute-bound-of-2 follow-up proof has not yet been released."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-22-hubble-magnetic-siphoning-ds-tucanae-ab",
+          "kind": "discovery",
+          "title": "Hubble directly observes stellar magnetic siphoning stripping the atmosphere of young sub-Neptune exoplanet DS Tucanae Ab",
+          "date": "2026-12-22",
+          "domain": "Space",
+          "summary": "Using Hubble Space Telescope ultraviolet Lyman-alpha spectroscopy, an international team led by Leonardo A. Dos Santos (STScI) reported direct observational evidence of magnetic star-planet interaction stripping the atmosphere of the 45-million-year-old, Neptune-sized exoplanet DS Tucanae Ab (arXiv:2612.37208 on December 22; published in Nature Astronomy on December 24). Hubble detected neutral hydrogen absorption roughly four hours before mid-transit and immediately after egress at redshifted Doppler velocities of +100 to +400 km/s in the stellar rest frame, indicating planetary gas infalling rapidly onto the host star. The authors show stellar wind and radiation pressure alone cannot explain the redshifted inflow, pointing to magnetic funneling along the host star's ~64-Gauss magnetic field.",
+          "significance": 4,
+          "significance_note": "a strong result leading its subfield — first direct observational evidence of stellar magnetic siphoning shaping atmospheric mass loss on a young sub-Neptune",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Dos Santos et al. (arXiv:2612.37208 / Nature Astronomy): Magnetic star-planet interaction in DS Tucanae Ab",
+              "url": "https://arxiv.org/abs/2612.37208",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "NASA Hubble release: Host star stripping planet's atmosphere",
+              "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+              "status": 200
+            }
+          ],
+          "why": "Sub-Neptunes are the most common known class of exoplanets, and observing a young system actively losing atmosphere via magnetic siphoning provides direct empirical evidence that stellar magnetic fields—not just photoevaporation and stellar winds—sculpt planetary atmospheres early in life. The main caveats are that the finding rests on a single young system (DS Tucanae Ab) and inferring the magnetic geometry and 64-Gauss field strength relies on modeling the Lyman-alpha absorption profile rather than direct magnetic field mapping."
+        }
+      ]
+    }
+  }
+}

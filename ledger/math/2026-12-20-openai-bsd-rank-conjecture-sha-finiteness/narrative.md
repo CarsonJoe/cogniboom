@@ -100,3 +100,7 @@ latest in OpenAI's December run of AI-generated claims on famous conjectures (Sc
 - 2026-12-22: daily scout, claude rank 1 (already credited). Added Quanta (2026-12-21): manuscript length and the first
   named expert reactions (Dasgupta, Naskręcki), both positive but neither a review of the proof. Verification and
   significance unchanged.
+- 2026-12-27: OpenAI's next batch, family 387 (the full BSD formula for abelian varieties over number fields), is
+  logged as its own story, `2026-12-27-openai-full-bsd-abelian-varieties`, because it is a stronger claim. Its
+  history.md "Fixes" entry and PR #11 add a one-sentence correction to Proposition 18.3 (p. 479) of this family's
+  Sha-finiteness paper. They say the theorem statement is unchanged. Verification and significance are unchanged.

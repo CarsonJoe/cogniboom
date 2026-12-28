@@ -7,7 +7,7 @@
   "summary": "The US Senate passed S.6088, the Export Controls Modernization Act of 2026, by unanimous consent on 2026-12-20, and the House passed it 331-0 on 2026-12-21. It codifies keeping advanced AI chips such as Nvidia's Blackwell out of China with congressional review of licenses, restricts remote cloud access to such chips, requires anti-smuggling security measures (Newsweek: including location verification), gives allies 150 days to match US chipmaking-tool controls, authorizes sanctions over theft of US AI models and doubles civil penalty multiples. It awaits the President's signature.",
   "significance": 5,
   "significance_note": "closest reference: the White House's NSPM-19 AI cyber directive (S6, 2026-12-11). Durable statute passed unanimously, so above a notable statement (S4); kept below S6 because much of it codifies existing executive chip and cloud restrictions and it is not yet signed; well short of a government reshaping policy because of a capability (S8)",
-  "verification": "corroborated",
+  "verification": "documented",
   "readiness": null,
   "ai_role": "unknown",
   "found_by": [
@@ -38,10 +38,26 @@
       "status": 200,
       "checked": "2026-12-21",
       "archived": "sources/03-fox-business-senate-passes-bipartisan-ai.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "GovInfo: S. 6088, Export Controls Modernization Act of 2026 (Considered and Passed Senate)",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088cps",
+      "status": 200,
+      "checked": "2026-12-27",
+      "archived": "sources/04-govinfo-s-6088-export-controls-moderniza.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Office of the Clerk, US House: Roll Call 382 on S. 6088 (331-0)",
+      "url": "https://clerk.house.gov/Votes/2026382",
+      "status": 200,
+      "checked": "2026-12-27",
+      "archived": "sources/05-office-of-the-clerk-us-house-roll-call-3.txt"
     }
   ],
   "logged": "2026-12-21",
-  "updated": "2026-12-21",
+  "updated": "2026-12-27",
   "history": [
     {
       "date": "2026-12-21",
@@ -52,6 +68,11 @@
       "date": "2026-12-26",
       "change": "context",
       "note": "found by claude in the daily scout (rank 8) via ABC News; same facts, still awaiting signature; nothing new"
+    },
+    {
+      "date": "2026-12-27",
+      "change": "verification",
+      "note": "daily scout (agy rank 3, already credited): added the official record. GovInfo has the Senate-passed text of S. 6088 (CPS, Cotton, 2026-12-20), and House Clerk Roll Call 382 (2026-12-21, 4:33 pm, motion to suspend the rules and pass) shows 331 yea, 0 nay, 101 not voting. corroborated to documented"
     }
   ]
 }

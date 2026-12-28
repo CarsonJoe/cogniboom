@@ -66,7 +66,7 @@
     }
   ],
   "logged": "2026-12-20",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "history": [
     {
       "date": "2026-12-20",
@@ -87,6 +87,11 @@
       "date": "2026-12-23",
       "change": "context",
       "note": "found by codex in the daily scout, split into five candidates (ranks 1-5: weak BSD, Sha finiteness, elliptic RH, Tate for surfaces, function-field BSD), all from the same family 386 release and Sutherland checks, so merged here; nothing new"
+    },
+    {
+      "date": "2026-12-27",
+      "change": "correction",
+      "note": "history.md's December 25 batch (family 387, logged separately as 2026-12-27-openai-full-bsd-abelian-varieties) lists a fix to this family: a one-sentence correction to Proposition 18.3 (p. 479) of the Sha-finiteness paper, theorem statement unchanged. Verification and significance unchanged"
     }
   ]
 }
