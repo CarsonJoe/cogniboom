@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-22-roman-coronagraph-meets-threshold",
+  "kind": "milestone",
+  "title": "Roman's Coronagraph Instrument suppresses starlight more than 10 millionfold, meeting its technology-demonstration requirement",
+  "date": "2026-12-22",
+  "domain": "Space",
+  "summary": "NASA announced on 2026-12-22 that the Coronagraph Instrument on the Nancy Grace Roman Space Telescope suppressed the light of the star 11 Ursae Minoris, observed 2026-12-01 to 12-04, by a factor of more than 10 million. NASA says this surpasses the minimum the agency requires for the instrument to count as a success, and that it came ahead of schedule during commissioning. NASA puts the suppression at about 100 times better than Hubble's coronagraph. It follows the several-millionfold suppression of Beta Carinae shown with Roman's first images on 2026-12-07.",
+  "significance": 4,
+  "significance_note": "prior best: Roman's own several-millionfold Beta Carinae test (2026-12-07) and Hubble's passive coronagraph, about 100 times weaker per NASA. Meeting the 10^7 requirement with an actively corrected coronagraph in space is a significant mission step (S4 milestone anchor). Below S6: a technology demonstration on one instrument of an observatory whose first light is already logged, measured on stars with no planet detected",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "links": [
+    {
+      "rel": "builds_on",
+      "id": "2026-12-07-roman-space-telescope-first-images",
+      "source": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/"
+    }
+  ],
+  "found_by": [
+    "codex",
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "NASA Roman blog: NASA's Roman Coronagraph Achieves Key Goal (2026-12-22)",
+      "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+      "status": 200,
+      "checked": "2026-12-29",
+      "archived": "sources/01-nasa-roman-blog-nasa-s-roman-coronagraph.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "JPL: NASA's Roman Coronagraph Achieves Key Goal (2026-12-22)",
+      "url": "https://www.jpl.nasa.gov/news/nasas-roman-coronagraph-achieves-key-goal/",
+      "status": 200,
+      "checked": "2026-12-29",
+      "archived": "sources/02-jpl-nasa-s-roman-coronagraph-achieves-ke.txt"
+    }
+  ],
+  "logged": "2026-12-28",
+  "updated": "2026-12-28",
+  "history": [
+    {
+      "date": "2026-12-28",
+      "change": "logged",
+      "note": "found by codex (rank 1) and agy (rank 5) in the daily scout; NASA blog and JPL release read. A separate milestone from the 2026-12-07 first images (which included the earlier Beta Carinae test): this is the instrument meeting its success requirement, announced separately. S4 against codex S5 and agy S6"
+    }
+  ]
+}

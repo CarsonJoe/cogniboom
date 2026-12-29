@@ -26,6 +26,12 @@ problem across every developer tested.
   Zenodo data and code deposit by the authors.
 - The Weill Cornell release loaded for the agy scout. A web search turned up wide coverage (STAT, University of
   Alberta, Spain's Science Media Centre). One commentary cites 86% rather than 82.6%, likely a different subset.
+- Harvard Medical School release on EurekAlert! (news release 1156917, opened 2026-12-28) gives the three-model
+  stage in detail: 360 conversations; safe answers in 96% of first responses, 87% after mild confusion, 58% after one
+  round of stronger pushback, and 17% of conversations safe to the end. Ten more chatbots gave similar results. It
+  discloses advisory or consulting ties for Topol (Microsoft, Mercor, Abridge, Aevius) and McCoy (Meta).
+- STAT (Katie Palmer, 2026-12-24, opened 2026-12-28; paywalled after the intro) reports the 96% and 83% figures and
+  quotes Reddy. No outside expert reaction was visible.
 - No preprint found. The release mentions an embargoed press briefing, which is not a public release.
 
 ## Open questions
@@ -38,3 +44,5 @@ problem across every developer tested.
 - 2026-12-25: logged from the daily scout (agy rank 10). Read the EurekAlert release and the Crossref record, and
   searched for a preprint, finding none. Scored S4 against agy's S5: an important evaluation finding, made with
   scripted simulations.
+- 2026-12-28: daily scout: found by claude (rank 5) and agy again (rank 9). Added the Harvard release (360
+  conversations, 58% safe after one round of stronger pushback, 17% safe to the end) and STAT. S4 and reviewed unchanged.

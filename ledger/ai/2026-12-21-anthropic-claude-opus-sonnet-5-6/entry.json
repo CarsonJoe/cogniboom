@@ -37,6 +37,11 @@
       "date": "2026-12-23",
       "change": "context",
       "note": "found by claude (rank 3) in the daily scout, citing anthropic.com/news/claude-opus-5-6; same figures and CB-2 statement as the launch page; nothing new"
+    },
+    {
+      "date": "2026-12-28",
+      "change": "context",
+      "note": "found again by claude (rank 8) and agy (rank 8) in the daily scout, both already credited; same launch page (agy also the constitution update, a separate announcement); nothing new"
     }
   ]
 }

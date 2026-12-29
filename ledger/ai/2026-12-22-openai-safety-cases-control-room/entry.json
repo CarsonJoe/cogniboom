@@ -11,7 +11,8 @@
   "readiness": null,
   "ai_role": "unknown",
   "found_by": [
-    "codex"
+    "codex",
+    "agy"
   ],
   "sources": [
     {
@@ -21,15 +22,28 @@
       "status": 200,
       "checked": "2026-12-26",
       "archived": "sources/01-openai-an-update-on-openai-s-approach-to.txt"
+    },
+    {
+      "kind": "data",
+      "label": "OpenAI: Internal Model 2 Reinforcement Learning Safety Case (redacted PDF)",
+      "url": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+      "status": 200,
+      "checked": "2026-12-29",
+      "archived": "sources/02-openai-internal-model-2-reinforcement-le.txt"
     }
   ],
   "logged": "2026-12-26",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "history": [
     {
       "date": "2026-12-26",
       "change": "logged",
       "note": "found by codex (rank 8) in the daily scout; OpenAI post read. claude cited the same post as a second source for the EIM-1 incident, but the post does not mention EIM-1, so it is its own story. S4 matching codex"
+    },
+    {
+      "date": "2026-12-28",
+      "change": "facts",
+      "note": "found by agy (rank 7) in the daily scout. Added the redacted IM2 safety case PDF (scope, run-blocking harms, SAG and board SSC review, models finding possible bypasses in several stack layers) and the post's agent-fleet pause details (~10,000-agent fleets paused 10 Sep to 20 Oct, resumed with a 64-agent cap, 2,048 from 28 Oct). S4 kept against agy's S6"
     }
   ]
 }

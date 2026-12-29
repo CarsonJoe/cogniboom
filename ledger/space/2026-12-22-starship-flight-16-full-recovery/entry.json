@@ -74,6 +74,11 @@
       "date": "2026-12-27",
       "change": "facts",
       "note": "daily scout (codex rank 1, agy rank 2, both already credited): added Spaceflight Now (2026-12-22). It reports the first anomalies: one of the booster's three center engines failed to light for the landing burn, and about two of some 19,000 heat-shield tiles were lost on ascent, none in an area of concern. It also gives 14 orbits and says SpaceX has contact with all 24 Starlink V3 satellites. Significance and verification unchanged"
+    },
+    {
+      "date": "2026-12-28",
+      "change": "context",
+      "note": "found again by agy (rank 2, already credited) in the daily scout; SpaceX mission page and Spaceflight Now, both already considered; nothing new"
     }
   ]
 }

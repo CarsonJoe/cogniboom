@@ -4,7 +4,7 @@
   "title": "US Congress passes the Export Controls Modernization Act, writing AI-chip, cloud-access and chip-tool controls into law",
   "date": "2026-12-21",
   "domain": "AI",
-  "summary": "The US Senate passed S.6088, the Export Controls Modernization Act of 2026, by unanimous consent on 2026-12-20, and the House passed it 331-0 on 2026-12-21. It codifies keeping advanced AI chips such as Nvidia's Blackwell out of China with congressional review of licenses, restricts remote cloud access to such chips, requires anti-smuggling security measures (Newsweek: including location verification), gives allies 150 days to match US chipmaking-tool controls, authorizes sanctions over theft of US AI models and doubles civil penalty multiples. It awaits the President's signature.",
+  "summary": "The US Senate passed S.6088, the Export Controls Modernization Act of 2026, by unanimous consent on 2026-12-20, and the House passed it 331-0 on 2026-12-21. It codifies keeping advanced AI chips such as Nvidia's Blackwell out of China with congressional review of licenses, restricts remote cloud access to such chips, requires anti-smuggling security measures (Newsweek: including location verification), gives allies 150 days to match US chipmaking-tool controls, authorizes sanctions over theft of US AI models and doubles civil penalty multiples. It awaits the President's action: on 2026-12-24 he criticized it as likely to cause a trade war, and later reports conflict on whether he will sign it.",
   "significance": 5,
   "significance_note": "closest reference: the White House's NSPM-19 AI cyber directive (S6, 2026-12-11). Durable statute passed unanimously, so above a notable statement (S4); kept below S6 because much of it codifies existing executive chip and cloud restrictions and it is not yet signed; well short of a government reshaping policy because of a capability (S8)",
   "verification": "documented",
@@ -54,10 +54,18 @@
       "status": 200,
       "checked": "2026-12-27",
       "archived": "sources/05-office-of-the-clerk-us-house-roll-call-3.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Baker McKenzie: The Export Controls Modernization Act passes Congress (2026-12-24)",
+      "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
+      "status": 200,
+      "checked": "2026-12-29",
+      "archived": "sources/06-baker-mckenzie-the-export-controls-moder.txt"
     }
   ],
   "logged": "2026-12-21",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "history": [
     {
       "date": "2026-12-21",
@@ -73,6 +81,11 @@
       "date": "2026-12-27",
       "change": "verification",
       "note": "daily scout (agy rank 3, already credited): added the official record. GovInfo has the Senate-passed text of S. 6088 (CPS, Cotton, 2026-12-20), and House Clerk Roll Call 382 (2026-12-21, 4:33 pm, motion to suspend the rules and pass) shows 331 yea, 0 nay, 101 not voting. corroborated to documented"
+    },
+    {
+      "date": "2026-12-28",
+      "change": "facts",
+      "note": "daily scout (agy rank 3, already credited): added Baker McKenzie's 2026-12-24 alert (60-day remote-access rulemaking, 90-day license decisions, no mandated kill switches; the President criticized the bill that day). agy's report that he will let it become law unsigned (Guardian, unfetchable) is unconfirmed and conflicts with a report that he would sign, so it is not recorded as fact"
     }
   ]
 }

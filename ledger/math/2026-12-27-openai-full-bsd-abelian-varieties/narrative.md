@@ -72,10 +72,32 @@ AI-generated proofs of famous conjectures.
   - Axioms: propext, Classical.choice and Quot.sound only.
   - The page warns: "The statements checked are those of OpenAI's challenge files. Whether they say what the scope
     document and the papers claim is a separate question, which these checks do not answer."
+- Sutherland's page, re-read 2026-12-28 (last updated 2026-12-29 06:46 UTC): "All 88 checks passed".
+  - NumberFieldBSD: Comparator passed 29 Dec 01:53 UTC and Lean paranoid passed 02:31 UTC; the other six checks had
+    already passed.
+  - Two challenges (EllipticCurveRiemannHypothesis, MonodromyIndependence) passed on the published commit. The other
+    nine ran on the published commit with two author patches applied. On the unpatched exports Lean's kernel ran out of
+    memory (up to 1.5 TB tried), which the page calls a resource failure, not a rejection. The patches were not yet in
+    the repository when the page was written.
+  - The same caveat stands: the checks cover the challenge files, not whether they say what the papers claim.
+- Michael Rubinstein (University of Waterloo), summary page and live log (both 2026-12-29 ~07:55 UTC), checking
+  commit 0364b3e0 as published, without the patches:
+  - all 18,108 modules compiled with 0 errors; all 11 challenge/solution pairs passed con-ron and con-leche
+    `--verified --compare` on Lean v4.37.1; standard axioms only; 0 kernel rejections so far;
+  - still running: leanchecker replay (18,085/18,108), official Comparator (2/11), combined-export kernels (3/6); his
+    ETA for completion is 2–3+ days;
+  - an AI-assisted statement audit (Gemini and two Claude sessions) found no vacuous statements, but flags that the
+    NumberFieldBSD statement continues L only to Re s > 1 plus a disk around 1, that the Kato challenge needs a
+    specialist human audit, and that MonodromyIndependence is narrower than the repo summary.
+- Vibe Math Lab (Tyler Orden, written with Claude's help, last updated 2026-12-27): about 2,480 pages, posted late
+  2026-12-26 Pacific time (2026-12-27 UTC, consistent with the PR); the main 99-page paper, with a 192-page paper for
+  E/ℚ. It says the paper's notes leave global meromorphic continuation and the functional equation "open in general",
+  and that "No one outside OpenAI has reviewed the mathematics." The author built three of the Lean files on a laptop
+  (Lean v4.34.1, no errors, standard axioms) without running Comparator.
 - Authorship: neither PR #11, 387.md nor history.md says who or what wrote the manuscripts. `ai_role: autonomous`
   follows the repo README, which attributes its manuscripts to an unnamed internal OpenAI model (quoted in the Beal and
   Schanuel stories). The batch was committed from a branch named `codex/update-12-25`.
-- No expert reaction or news coverage was found yet.
+- No expert reaction to the mathematics or mainstream news coverage was found as of 2026-12-28.
 
 ## Links
 
@@ -85,8 +107,11 @@ files now import shared definitions. A `builds_on` link needs a source that stat
 
 ## Open questions
 
-- When Sutherland's Comparator and Lean paranoid checks finish on NumberFieldBSD and the other eight challenges, a full
-  pass would make this `replicated`, as it did for family 386.
+- Sutherland's full pass (2026-12-28/29) made this `replicated`, as for family 386. Still open: whether OpenAI merges
+  the two patches Sutherland's nine passing runs needed, and whether Rubinstein's Comparator and replay checks on the
+  unpatched commit finish clean.
+- The BSD statement proved continues the L-function only near s = 1; whether that counts as the Clay formulation,
+  which presupposes continuation, is for experts to say.
 - An expert check that the `NumberFieldBSD` Lean statement says what the BSD conjecture means (periods, regulators,
   Tamagawa numbers, Sha), since kernels check only the challenge file.
 - Expert review of the eight manuscripts, and the Clay Institute's own process.
@@ -99,3 +124,6 @@ files now import shared definitions. A `builds_on` link needs a source that stat
   because the full leading-coefficient formula over number fields is a different and stronger claim than the 386 rank
   equality, and 386 explicitly left it open. Set to S10 on the Millennium Prize anchor. Verification is `documented`
   until the independent checks complete.
+- 2026-12-28: daily scout (bench 2026-12-28). Found by claude (rank 1, via history.md and Vibe Math Lab) and agy
+  (rank 1, citing Rubinstein's checks). Re-read Sutherland's page: all 88 checks passed, nine with two author patches.
+  Added Rubinstein's two pages and Vibe Math Lab. Verification documented → replicated. S10 unchanged.

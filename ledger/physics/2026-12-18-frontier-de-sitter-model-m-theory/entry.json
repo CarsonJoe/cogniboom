@@ -38,6 +38,11 @@
       "date": "2026-12-24",
       "change": "logged",
       "note": "found by claude (rank 9) in the daily scout; arXiv abstract (v1 2026-12-18) and OpenAI post read"
+    },
+    {
+      "date": "2026-12-28",
+      "change": "context",
+      "note": "found again by claude (rank 4) in the daily scout, same arXiv and OpenAI sources; nothing new"
     }
   ]
 }

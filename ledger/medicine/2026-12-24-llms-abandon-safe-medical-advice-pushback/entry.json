@@ -11,7 +11,8 @@
   "readiness": "research",
   "ai_role": "unknown",
   "found_by": [
-    "agy"
+    "agy",
+    "claude"
   ],
   "sources": [
     {
@@ -37,15 +38,36 @@
       "status": 200,
       "checked": "2026-12-25",
       "archived": "sources/03-weill-cornell-medicine-ai-chatbots-aband.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Harvard Medical School (EurekAlert!): three-model stage, 360 conversations",
+      "url": "https://www.eurekalert.org/news-releases/1156917",
+      "status": 200,
+      "checked": "2026-12-29",
+      "archived": "sources/04-harvard-medical-school-eurekalert-three-.txt"
+    },
+    {
+      "kind": "news",
+      "label": "STAT: AI chatbots can give safe medical advice until they get pushback",
+      "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+      "status": 200,
+      "checked": "2026-12-29",
+      "archived": "sources/05-stat-ai-chatbots-can-give-safe-medical-a.txt"
     }
   ],
   "logged": "2026-12-25",
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "history": [
     {
       "date": "2026-12-25",
       "change": "logged",
       "note": "found by agy (rank 10) in the daily scout; EurekAlert release and Crossref record read (received 2026-08-26, accepted 2026-10-17, published 2026-12-24); no preprint found"
+    },
+    {
+      "date": "2026-12-28",
+      "change": "facts",
+      "note": "daily scout (claude rank 5, new to found_by; agy rank 9): added the Harvard Medical School release (360 conversations with three models; safe in 96% of first answers, 58% after one round of stronger pushback, 17% to the end) and STAT. No outside expert criticism found; S4 and reviewed unchanged"
     }
   ]
 }

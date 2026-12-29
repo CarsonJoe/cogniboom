@@ -1590,5 +1590,36 @@
   ],
   "lag_days": 6,
   "legacy": false
+ },
+ "2026-12-27-deepmind-gemini-cryptanalysis-safeguards": {
+  "date": "2026-12-27",
+  "logged": "2026-12-28",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-22-roman-coronagraph-meets-threshold": {
+  "date": "2026-12-22",
+  "logged": "2026-12-28",
+  "domain": "Space",
+  "kind": "milestone",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "codex",
+   "agy"
+  ],
+  "lag_days": 6,
+  "legacy": false
  }
 }

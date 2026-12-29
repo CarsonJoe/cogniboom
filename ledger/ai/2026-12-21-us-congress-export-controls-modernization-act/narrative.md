@@ -40,6 +40,15 @@ pressures allied toolmakers, with unanimous support in both chambers.
 - House Clerk Roll Call 382 (read 2026-12-27) records the 2026-12-21 4:33 pm vote on a motion to suspend the rules and
   pass, which needs a two-thirds majority. It passed 331-0, with 0 present and 101 not voting: Republicans 166-0 (52 not
   voting) and Democrats 165-0 (48 not voting).
+- Baker McKenzie client alert (2026-12-24, read 2026-12-28): Commerce must issue remote-access rules within 60 days of
+  enactment, chip-security mechanisms are required but kill switches are not mandated, license decisions are due within
+  90 days, and an AI model-extraction attackers list is created. The civil cap goes from $300,000 to $1.2 million per
+  violation and the transaction-based cap from twice to four times the value. It says the President "has today
+  criticized the legislation as 'likely to cause a large-scale trade war, and worse'", which "may signal an intent to
+  veto".
+- The President's action is unconfirmed. agy (2026-12-28) cites a 2026-12-27 Guardian report that he would neither
+  sign nor veto it, but the Guardian can't be fetched here. A search result from TechTimes (2026-12-25, not opened)
+  says he told NBC he would sign it. Neither is recorded as fact.
 - agy also cited a Guardian explainer on EU reaction; the fetch was refused, so it is not cited and no foreign
   reactions are recorded here.
 
@@ -56,3 +65,6 @@ pressures allied toolmakers, with unanimous support in both chambers.
 - 2026-12-27: daily scout, agy rank 3 again. Added the GovInfo bill record and the House roll call, so the passage is now
   documented in official records: corroborated to documented. Significance unchanged at S5. No sign the bill has been
   signed yet.
+- 2026-12-28: daily scout, agy rank 3 again (already credited). Added Baker McKenzie's alert (implementation deadlines,
+  and the President's 2026-12-24 criticism). agy's claim that he will let the bill become law without signature could
+  not be confirmed, and reports conflict, so the status stays "awaiting the President". S5 unchanged.

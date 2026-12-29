@@ -3,7 +3,8 @@
 One line per story: path | date | kind | significance | verification | readiness | title.
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
-- ledger/math/2026-12-27-openai-full-bsd-abelian-varieties | 2026-12-27 | discovery | S10 | documented | research | OpenAI model claims Lean-formalized proofs of the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields
+- ledger/ai/2026-12-27-deepmind-gemini-cryptanalysis-safeguards | 2026-12-27 | signal | S4 | documented | - | Google DeepMind adds safeguards and a policy ban on using Gemini to break widely used cryptography
+- ledger/math/2026-12-27-openai-full-bsd-abelian-varieties | 2026-12-27 | discovery | S10 | replicated | research | OpenAI model claims Lean-formalized proofs of the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields
 - ledger/math/2026-12-24-gpt-astra-coarse-hadwiger-scott | 2026-12-24 | discovery | S4 | documented | research | GPT-6.3 Astra finds proofs of the non-uniform coarse Hadwiger conjecture and a relaxation of Scott's conjecture
 - ledger/medicine/2026-12-24-llms-abandon-safe-medical-advice-pushback | 2026-12-24 | discovery | S4 | reviewed | research | Science study: 13 AI models drop safe medical advice in 82.6% of conversations when simulated patients push back, and in every urgent case
 - ledger/physics/2026-12-24-j-parc-e42-h-dibaryon-observation | 2026-12-24 | discovery | S6 | documented | research | J-PARC E42 reports a narrow ΛΛ structure it interprets as the H-dibaryon, a six-quark state predicted in 1977
@@ -18,6 +19,8 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/medicine/2026-12-22-er2001-intravenous-sirna-huntingtons | 2026-12-22 | capability | S5 | reviewed | research | ER2001, an intravenous siRNA made by the patient's own liver and carried into the brain, lowers mutant huntingtin in a first-in-human Huntington's trial
 - ledger/robotics/2026-12-22-waymo-2026-15-cities-925k-weekly-rides | 2026-12-22 | adoption | S4 | claim | adopted-niche | Waymo grows commercial driverless service from 5 to 15 US cities in 2026, with over 925,000 rides a week and 420 million autonomous miles
 - ledger/space/2026-12-22-hubble-ds-tucanae-ab-magnetic-siphoning | 2026-12-22 | discovery | S4 | reviewed | research | Hubble sees gas from young Neptune-sized planet DS Tucanae Ab falling onto its star, evidence of magnetic siphoning
+- ledger/space/2026-12-22-roman-coronagraph-meets-threshold | 2026-12-22 | milestone | S4 | documented | - | Roman's Coronagraph Instrument suppresses starlight more than 10 millionfold, meeting its technology-demonstration requirement
+  → builds on 2026-12-07-roman-space-telescope-first-images
 - ledger/space/2026-12-22-starship-flight-16-full-recovery | 2026-12-22 | milestone | S6 | corroborated | - | Starship Flight 16: SpaceX catches both the Super Heavy booster and the orbital Ship on the tower, the first full recovery of an orbital rocket
 - ledger/ai/2026-12-21-anthropic-claude-opus-sonnet-5-6 | 2026-12-21 | release | S5 | claim | available | Anthropic releases Claude Opus 5.6 and Sonnet 5.6, and says Opus 5.6 meets its CB-2 biology threshold without safeguards
 - ledger/ai/2026-12-21-anthropic-speed-limit-pilot-results | 2026-12-21 | signal | S4 | claim | - | Anthropic reports its 14-day 'speed limit' pilot cut a new frontier model's capabilities-research use by about 98%
@@ -97,6 +100,7 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/neuroscience/2026-12-07-engineered-t-cells-populate-healthy-brain | 2026-12-07 | discovery | S4 | reviewed | research | Engineered T cells populate the healthy mouse brain and clear Alzheimer's plaques
 - ledger/physics/2026-12-07-atlas-higgs-dimuon-evidence | 2026-12-07 | discovery | S4 | documented | research | ATLAS reaches 4.3σ evidence for the Higgs boson decaying to two muons with full Run 2 and Run 3 data
 - ledger/space/2026-12-07-roman-space-telescope-first-images | 2026-12-07 | milestone | S6 | documented | - | NASA releases first images from the Nancy Grace Roman Space Telescope
+  ← led to 2026-12-22-roman-coronagraph-meets-threshold
 - ledger/math/2026-12-06-anonymous-lean-resolution-of-singularities | 2026-12-06 | discovery | S8 | documented | research | Anonymous 4.5-million-line Lean proof claims resolution of singularities in positive and mixed characteristic
 - ledger/math/2026-12-04-ai-exotic-four-spheres-smooth-poincare | 2026-12-04 | discovery | S8 | replicated | research | AI models from OpenAI and Anthropic independently disprove the smooth 4D Poincaré conjecture
 - ledger/medicine/2026-12-03-fda-tirabrutinib-pcnsl | 2026-12-03 | release | S4 | reviewed | available | FDA approves tirabrutinib, the first therapy specifically indicated for primary CNS lymphoma

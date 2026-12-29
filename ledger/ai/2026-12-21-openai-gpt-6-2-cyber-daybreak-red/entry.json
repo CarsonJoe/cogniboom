@@ -44,6 +44,11 @@
       "date": "2026-12-26",
       "change": "context",
       "note": "found by claude in the daily scout (rank 9), same OpenAI post plus a Hacker News roundup; nothing new"
+    },
+    {
+      "date": "2026-12-28",
+      "change": "context",
+      "note": "found again by claude (rank 7) and agy (rank 6) in the daily scout, both already credited; same OpenAI post; nothing new"
     }
   ]
 }

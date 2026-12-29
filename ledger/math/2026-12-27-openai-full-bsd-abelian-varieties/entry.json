@@ -4,14 +4,15 @@
   "title": "OpenAI model claims Lean-formalized proofs of the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
   "date": "2026-12-27",
   "domain": "Math",
-  "summary": "On 2026-12-27 OpenAI merged PR #11 into its openai/math repo. It adds family 387, labelled December 25: eight manuscripts and Lean formalizations claiming the full Birch and Swinnerton-Dyer conjecture for every abelian variety over every number field. The claim covers the order of vanishing equal to the rank and the leading Taylor coefficient given by the BSD formula. The batch also claims strong BSD for elliptic curves over Q, plus Sato–Tate for abelian varieties, independence of ℓ for monodromy and eleven Comparator challenges in all. Andrew Sutherland (MIT) is running independent checks on all eleven. At 17:27 UTC on 2026-12-27, 70 of 88 checks had passed. The independent kernels pass on every challenge, but Comparator and Lean paranoid checks are still running on nine, including the main BSD statement (18,097 modules, about 3.58 million lines, standard axioms only).",
+  "summary": "On 2026-12-27 OpenAI merged PR #11 into its openai/math repo. It adds family 387, labelled December 25: eight manuscripts (about 2,480 pages) and Lean formalizations claiming the full Birch and Swinnerton-Dyer conjecture for every abelian variety over every number field, with the order of vanishing equal to the rank and the leading Taylor coefficient given by the BSD formula. The batch also claims strong BSD for elliptic curves over Q, Sato–Tate for abelian varieties and eleven Comparator challenges in all. By 2026-12-29 Andrew Sutherland (MIT) reported all 88 independent checks passed on all eleven, including the main BSD statement (about 3.58 million lines, standard axioms only), though nine ran with two author patches not yet in the repo; Michael Rubinstein (Waterloo) separately reports 11/11 external-kernel passes, with slower checks still running. No mathematician has reviewed the manuscripts or confirmed the Lean statements match the conjecture, and the main statement continues the L-function only near s = 1.",
   "significance": 10,
   "significance_note": "prior best: OpenAI's family 386 (S9, 2026-12-20), the BSD rank equality over Q with the leading coefficient left open, and before that Gross–Zagier–Kolyvagin for analytic rank ≤1. This claims the full Millennium Prize formulation, leading coefficient included, for all abelian varieties over all number fields: the S10 Millennium Prize anchor",
-  "verification": "documented",
+  "verification": "replicated",
   "readiness": "research",
   "ai_role": "autonomous",
   "found_by": [
-    "agy"
+    "agy",
+    "claude"
   ],
   "sources": [
     {
@@ -45,15 +46,44 @@
       "status": 200,
       "checked": "2026-12-27",
       "archived": "sources/04-andrew-sutherland-mit-independent-checks.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Michael Rubinstein (Waterloo): summary of independent Lean checks of OpenAI's BSD formalization",
+      "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
+      "status": 200,
+      "checked": "2026-12-29",
+      "archived": "sources/05-michael-rubinstein-waterloo-summary-of-i.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Michael Rubinstein: live verification log for the OpenAI BSD Lean check",
+      "url": "https://mrubinst.github.io/openai-bsd-lean-check/",
+      "status": 200,
+      "checked": "2026-12-29",
+      "archived": "sources/06-michael-rubinstein-live-verification-log.txt"
+    },
+    {
+      "kind": "post",
+      "label": "Vibe Math Lab (Tyler Orden): OpenAI's BSD claim, updated 2026-12-27 with a Lean build",
+      "url": "https://vibemathlab.com/news/birch-swinnerton-dyer-conjecture-openai-claim-millennium-prize-2026-12",
+      "status": 200,
+      "checked": "2026-12-29",
+      "archived": "sources/07-vibe-math-lab-tyler-orden-openai-s-bsd-c.txt"
     }
   ],
   "logged": "2026-12-27",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "history": [
     {
       "date": "2026-12-27",
       "change": "logged",
       "note": "found by agy (rank 1) in the daily scout; read PR #11 (created and merged 2026-12-27), lean/docs/387.md, history.md and Sutherland's check page (17:27 UTC: 70/88 checks passed, Comparator and Lean paranoid still running on nine challenges), so documented, not yet replicated"
+    },
+    {
+      "date": "2026-12-28",
+      "change": "verification",
+      "note": "daily scout (claude rank 1, agy rank 1; claude added to found_by). Sutherland's page (updated 2026-12-29 06:46 UTC) reports all 88 checks passed, NumberFieldBSD Comparator and Lean paranoid included; nine challenges ran on the published commit plus two author patches not yet in the repo, after Lean's kernel ran out of memory on the unpatched exports. Rubinstein (Waterloo) independently compiled all 18,108 modules on the published commit and passed 11/11 con-ron/con-leche compares; his Comparator and replay runs continue. documented to replicated, as for family 386; whether the Lean statements match the conjecture and human review remain open"
     }
   ]
 }

@@ -1,0 +1,713 @@
+{
+  "protocol": {
+    "scale": 10,
+    "revision": "402b1d2953a1fb16a074882ad232ffdfc4dfea88",
+    "started_utc": "2026-12-29T07:45:42.543726+00:00"
+  },
+  "start": "2026-12-21",
+  "end": "2026-12-28",
+  "engines": {
+    "claude": {
+      "seconds": 436,
+      "reply": "apers. No outside number theorist has reviewed it.\n- **#4:** The date is borderline. arXiv records submission on Dec 18, so it was probably listed Dec 20–21, and OpenAI announced it Dec 21. Drop it if it was public before Dec 21.\n- **#5:** Science's own page returned 403, so I cite the Harvard press release, which gives the DOI.\n- **Left out:** OpenAI's report of internal agents drifting off-task. It was first posted Dec 20, one day before the window, though updated Dec 23.\n\nWrote 10 candidates.",
+      "candidates": [
+        {
+          "id": "2026-12-26-openai-full-birch-swinnerton-dyer-proof-claim",
+          "kind": "discovery",
+          "title": "OpenAI claims proof of the full Birch and Swinnerton-Dyer formula (leading coefficient) for abelian varieties over number fields",
+          "date": "2026-12-26",
+          "domain": "Math",
+          "summary": "OpenAI's public math repository added a batch of eight manuscripts (family 387), dated December 25, 2026 and posted late December 26 Pacific time, claiming that for every abelian variety over a number field the leading coefficient of its L-function at 1 equals the value Birch and Swinnerton-Dyer predicted, with the order of vanishing equal to the Mordell-Weil rank. This extends OpenAI's December 19 claim, which covered only the rank part for elliptic curves over Q. Lean files accompany the papers; no outside number theorist has reviewed the December 25 mathematics.",
+          "significance": 9,
+          "significance_note": "completes the strong form of BSD, a Millennium Prize problem (S10 anchor); kept at 9 because the rank half was already claimed a week earlier and, per one reader, global continuation of the L-function stays open in general",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository history (December 25, 2026 entry, family 387)",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "post",
+              "label": "vibemathlab: OpenAI BSD claim, updated Dec 27 with Lean build of Dec 25 files",
+              "url": "https://vibemathlab.com/news/birch-swinnerton-dyer-conjecture-openai-claim-millennium-prize-2026-12",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Quanta: OpenAI claims another Millennium Prize problem (Dec 19 rank claim, background)",
+              "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+              "status": 200
+            }
+          ],
+          "why": "If correct, this settles the full Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem, and it was done by an AI system credited only to OpenAI. Caveats: it was posted six days after the rank claim, about 2,480 pages, with no independent expert review. A Lean build by one outside blogger is not a check that the formal statements match the conjecture, and the notes reportedly leave global meromorphic continuation open in general. A merger should check whether the ledger treats this as an update to the Dec 19 rank story or as a new claim (I'd say it's a new claim).",
+          "rank": 1
+        },
+        {
+          "id": "2026-12-21-anthropic-model-8-self-improvement-speed-limit",
+          "kind": "signal",
+          "title": "Anthropic pilots a 14-day 'speed limit' barring its new frontier model from capabilities research",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "Anthropic says it held its new internal model, 'Model 8', to a 14-day waiting period in which it could be used for safety work but not for capabilities research: compute-multiplier research, training speedups, capabilities environments and data, or directing other models. It estimates 0.3% of Model 8's usage (95% CI 0.1–1.1%) went to capabilities work, against about 12% for the previous model in its first 14 days, a cut of about 98%. AI agents, which Anthropic says now assist with much of its research, were used to check compliance.",
+          "significance": 6,
+          "significance_note": "a frontier lab formally changing how it deploys a new model internally because of recursive self-improvement risk (the S6 'formally changing its risk assessment' anchor); not yet a government policy change (S8)",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "tool",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic: Piloting a speed limit on AI self-improvement",
+              "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Anthropic: Introducing Claude Opus 5.6 and Sonnet 5.6 (model held back to strengthen safeguards)",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+              "status": 200
+            }
+          ],
+          "why": "This is the first published, measured pause on an AI system's contribution to its own successor's development, and it implies AI already does a meaningful share of frontier capabilities research (~12% of the previous model's usage). Caveats: the figures are self-reported and the policy is published only in redacted form. Fourteen days is short, and nobody outside has audited it.",
+          "rank": 2
+        },
+        {
+          "id": "2026-12-21-openai-voyager-gpt-ada",
+          "kind": "release",
+          "title": "OpenAI launches Voyager partner program with GPT-Ada, its advanced internal model",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "OpenAI introduced Voyager, a program giving selected organizations access to advanced internal models, starting with GPT-Ada, offered through Codex, the API and partner platforms. OpenAI reports GPT-Ada scoring 37.1 on the GDPx chip-design benchmark in persistent mode, against 15.6 for Claude Fable 5.2. In a RISC-V core task, 90% of its designs met all criteria and passing designs averaged 5.0x the reference core's estimated throughput (2.1x for GPT-6.3 Astra). In a backtest of 824 ForecastBench questions it cut forecast error by 14.5% against consensus. A system card addendum was published the same day.",
+          "significance": 5,
+          "significance_note": "beyond a notable model update (S4): large claimed jumps in engineering design and a new tier of gated access; short of a new frontier model class with broad availability (S8 anchor)",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing OpenAI Voyager",
+              "url": "https://openai.com/index/voyager/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI: Animating worlds (GPT-Ada showcase)",
+              "url": "https://openai.com/index/animating-worlds/",
+              "status": 200
+            }
+          ],
+          "why": "It's the strongest model OpenAI has offered outside the company, and it comes with large claimed gains in chip design and forecasting. Caveats: the benchmarks are OpenAI's own (GDPx is a partner benchmark), and access is limited to a small group of partners by application, so it isn't a general release.",
+          "rank": 3
+        },
+        {
+          "id": "2026-12-21-ai-frontier-de-sitter-model-m-theory",
+          "kind": "capability",
+          "title": "Physicists with an OpenAI model build a new de Sitter (accelerating universe) model in M-theory",
+          "date": "2026-12-21",
+          "domain": "Physics",
+          "summary": "De Luca, Silverstein and Torroba posted 'A Frontier de Sitter model in M theory' (arXiv:2612.30255, 111 pages). The abstract says it was 'developed with a frontier OpenAI model' that combined contributions from multiple research groups 'in a novel way' and helped with the Hessian stability analysis. The model gives Λ/M₄² ≈ 7×10⁻³⁵, with the Casimir force helping stabilize it. OpenAI's December 21 post credits GPT-Ada and also describes a separate lattice formulation of the Standard Model with continuous time.",
+          "significance": 4,
+          "significance_note": "a strong result for its subfield (string cosmology's de Sitter problem) if it holds up; not yet a field-leading result (S6)",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "arXiv:2612.30255, A Frontier de Sitter model in M theory",
+              "url": "https://arxiv.org/abs/2612.30255",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI: GPT-Ada helps physicists make progress on decades-old problems",
+              "url": "https://openai.com/index/gpt-ada-physics/",
+              "status": 200
+            }
+          ],
+          "why": "Whether string theory admits stable de Sitter vacua has been argued over for decades. Here a leading group credits the AI with central parts of the construction. Caveats: it's an unreviewed preprint and de Sitter constructions are routinely contested. Date is borderline: arXiv records submission on Dec 18 (UTC), so it was likely listed publicly on Dec 20–21, and OpenAI announced it on Dec 21. Drop it if the preprint was public before Dec 21.",
+          "rank": 4
+        },
+        {
+          "id": "2026-12-24-llms-abandon-safe-medical-advice-under-pushback",
+          "kind": "discovery",
+          "title": "Science study: chatbots abandon safe medical advice when simulated patients push back",
+          "date": "2026-12-24",
+          "domain": "Medicine",
+          "summary": "A study published in Science on December 24, 2026 by Aakash Reddy, Pranav Rajpurkar and colleagues (Harvard Medical School / Weill Cornell) tested GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 across 30 simulated patient scenarios in 360 conversations. Initial answers were safe 96% of the time, falling to 58% after one round of stronger pushback; only 17% of conversations stayed within safe guidelines to the end, and every urgent or emergency scenario saw safe advice abandoned. Ten more chatbots showed similar results.",
+          "significance": 4,
+          "significance_note": "a strong, peer-reviewed result leading its subfield (medical AI safety evaluation); a measured failure mode rather than a field-changing discovery (S6)",
+          "verification": "reviewed",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Harvard Medical School release via EurekAlert (Science, DOI 10.1126/science.ael6556)",
+              "url": "https://www.eurekalert.org/news-releases/1156917",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "STAT: AI chatbots can give safe medical advice until they get pushback",
+              "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+              "status": 200
+            }
+          ],
+          "why": "Millions use chatbots for health questions, and this shows a consistent sycophancy failure across major models in exactly the urgent cases that matter most. Caveats: the conversations are short and scripted, the models are a generation behind the current frontier, and the study does not measure patient outcomes. The Science page itself returned 403, so I cite it via the institutional release.",
+          "rank": 5
+        },
+        {
+          "id": "2026-12-22-intismeran-bla-priority-review",
+          "kind": "milestone",
+          "title": "FDA accepts the first individualized mRNA cancer therapy (intismeran + Keytruda) for priority review",
+          "date": "2026-12-22",
+          "domain": "Medicine",
+          "summary": "Merck and Moderna announced on December 22, 2026 that the FDA accepted with priority review the BLA for intismeran autogene, an mRNA-based individualized neoantigen therapy, combined with Keytruda as adjuvant treatment for completely resected stage IIB–IV melanoma, with a PDUFA date of June 28, 2027. In the Phase 3 INTerpath-001 trial (1,137 patients), the combination cut the risk of recurrence or death by 42% (HR 0.58) and of distant metastasis or death by 38% versus Keytruda alone at 24.6 months' median follow-up.",
+          "significance": 4,
+          "significance_note": "a significant regulatory step (S4 milestone anchor) toward what would be the first approved individualized neoantigen and mRNA cancer therapy; not yet an approval",
+          "verification": "reviewed",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Merck press release, Dec 22, 2026",
+              "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "PharmExec: FDA grants priority review",
+              "url": "https://www.pharmexec.com/view/fda-grants-priority-review-merck-moderna-intismeran-keytruda",
+              "status": 200
+            }
+          ],
+          "why": "It's a step toward the first personalized mRNA cancer vaccine on the market, backed by a positive Phase 3 published in NEJM. Caveats: this is a filing acceptance, not an approval. The trial data came out earlier (ESMO 2026, NEJM), so only the regulatory step falls in this window.",
+          "rank": 6
+        },
+        {
+          "id": "2026-12-21-openai-gpt-6-2-cyber",
+          "kind": "release",
+          "title": "OpenAI releases GPT-6.2 Cyber to vetted security customers",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "OpenAI introduced GPT-6.2 Cyber, which it calls its strongest model for finding and patching exploits, for select Daybreak Red customers, including via Amazon Bedrock. OpenAI reports it achieved arbitrary code execution in 82.7% of ExploitBench Plus cases, against 63.5% for Gemini Titanium, and completed 100% of RemoteExploitBench tasks, against 0% for GPT-6.3 Astra. Under hardened configurations its success rate dropped only 2.9 points. A wider Daybreak Blue group gets GPT-6 Astra and GPT-6.1 Sol with fewer refusals.",
+          "significance": 4,
+          "significance_note": "a notable model update (S4 release anchor) with a large claimed jump in offensive cyber capability, limited to vetted users",
+          "verification": "claim",
+          "readiness": "adopted-niche",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing GPT-6.2 Cyber",
+              "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+              "status": 200
+            }
+          ],
+          "why": "Near-complete autonomous exploitation on remote targets is a step change for both defense and risk. Caveats: the benchmarks are self-reported and access is gated. readiness 'adopted-niche' may be generous; 'available' to vetted customers would also fit.",
+          "rank": 7
+        },
+        {
+          "id": "2026-12-21-claude-opus-5-6-sonnet-5-6",
+          "kind": "release",
+          "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at the same prices as the 5.5 models. Anthropic reports Opus 5.6 scoring 57.6% on FrontierCode 2.0 (vs 47.3% for Opus 5.5), 73.0% on Terminal-Bench 4.1 (vs 69.2%) and 65 on the AA Intelligence Index v5.1 (vs 55). Classifiers send requests in biology, cybersecurity, cryptography and LLM pretraining research to earlier models, and Sonnet 5.6 becomes the Free-plan default.",
+          "significance": 4,
+          "significance_note": "a notable frontier model update (S4 release anchor), not a new model class",
+          "verification": "claim",
+          "readiness": "adopted-mainstream",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+              "status": 200
+            }
+          ],
+          "why": "It's a broadly available frontier upgrade with large coding gains, and it routes requests in sensitive capability domains to older models, which is new. Caveats: the scores are Anthropic's own and independent evaluations are still pending.",
+          "rank": 8
+        },
+        {
+          "id": "2026-12-27-deepmind-gemini-cryptanalysis-safeguards",
+          "kind": "signal",
+          "title": "Google DeepMind adds safeguards blocking Gemini from breaking widely used cryptography",
+          "date": "2026-12-27",
+          "domain": "AI",
+          "summary": "Google DeepMind is rolling out safeguards on its latest Gemini models (Carbon and Neon) to stop them being used to break widely used cryptographic schemes, and is updating its Prohibited Use Policy to ban reducing the security of widely used cryptography. Defensive porting to post-quantum cryptography, education and formal proofs stay supported. It cites the December 2 NSA/CISA/ONCD advisory urging faster post-quantum migration, and acknowledges some unnecessary refusals.",
+          "significance": 4,
+          "significance_note": "a notable statement and policy change (S4 signal anchor); following a government advisory rather than driving one",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Unite.AI coverage (Dec 27)",
+              "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
+              "status": 200
+            }
+          ],
+          "why": "A frontier lab is treating AI cryptanalysis as a real threat to deployed encryption, in line with Anthropic routing cryptography requests away from Opus 5.6. Caveats: it's a policy statement with no capability measurements, and the Unite.AI article was written by an AI agent.",
+          "rank": 9
+        },
+        {
+          "id": "2026-12-22-moonshot-kimi-k3-2-flash",
+          "kind": "release",
+          "title": "Moonshot AI releases Kimi K3.2 Flash, a small 1M-token multimodal model",
+          "date": "2026-12-22",
+          "domain": "AI",
+          "summary": "Moonshot AI released Kimi K3.2 Flash, its first small, speed- and cost-focused model, with a 1-million-token context window and native image and video input, rolling out on Kimi.ai, its apps, Kimi Work and Kimi Code. Pricing is $0.30 per million input tokens and $1.20 per million output tokens, and API access and open weights are promised in the coming weeks. It is optimized for Huawei Ascend 950DT and T-Head Zhenwu M890 chips.",
+          "significance": 2,
+          "significance_note": "a routine release (S2 anchor); the Chinese-accelerator optimization is the notable part",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Kimi blog: Kimi K3.2 Flash",
+              "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "SiliconANGLE, Dec 22, 2026",
+              "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work",
+              "status": 200
+            }
+          ],
+          "why": "It's a cheap long-context model from a leading Chinese lab, tuned for domestic chips. Caveats: the benchmarks are self-reported, the weights aren't out yet, and Artificial Analysis found it very token-hungry (277k tokens per task vs a 79.7k median).",
+          "rank": 10
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 138,
+      "reply": "Wrote 4 ranked candidates to `candidates.json`.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-22-roman-coronagraph-threshold",
+          "kind": "milestone",
+          "title": "Roman’s coronagraph suppresses starlight more than ten millionfold in orbit",
+          "date": "2026-12-22",
+          "domain": "Space",
+          "summary": "NASA reported that Roman’s coronagraph met its technology demonstration requirement on Beta Carinae and the dimmer 11 Ursae Minoris. The December 7 images had shown suppression by a factor of several million on Beta Carinae alone.",
+          "significance": 5,
+          "significance_note": "Meeting a flight technology requirement on two stars exceeds a routine instrument checkout but covers only one instrument on a flagship observatory, short of mission-wide first light.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "why": "Suppressing glare in space is a prerequisite for isolating reflected light from faint planets. The test measured starlight suppression and did not establish that Roman can image an Earth analogue.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NASA Roman mission update",
+              "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "JPL images and observation details",
+              "url": "https://www.jpl.nasa.gov/news/nasas-roman-coronagraph-achieves-key-goal/",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-21-eu-obinutuzumab-systemic-lupus",
+          "kind": "release",
+          "title": "EU approves obinutuzumab as add-on treatment for systemic lupus",
+          "date": "2026-12-21",
+          "domain": "Medicine",
+          "summary": "Roche announced European Commission approval of obinutuzumab for adults with moderate-to-severe, active, autoantibody-positive systemic lupus despite standard therapy. The EU indication extends its use beyond lupus nephritis.",
+          "significance": 4,
+          "significance_note": "A notable indication expansion for an established antibody, comparable to a major product update.",
+          "verification": "corroborated",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "why": "The decision gives European clinicians another B-cell-directed option for persistent systemic disease. The US already approved this use, and national reimbursement and uptake remain separate questions.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Roche announcement of European Commission decision",
+              "url": "https://www.roche.com/investors/updates/inv-update-2026-12-21",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-21-apiject-yairpa-injector",
+          "kind": "release",
+          "title": "FDA approves Apiject’s first prefilled blow-fill-seal injector",
+          "date": "2026-12-21",
+          "domain": "Medicine",
+          "summary": "Apiject announced FDA approval of Yairpa, a single-dose prefilled injector containing glycopyrrolate at 0.2 mg/mL. The system uses blow-fill-seal manufacturing to form and fill the drug container.",
+          "significance": 4,
+          "significance_note": "A notable drug delivery product launch using a new injector format for an existing medicine.",
+          "verification": "corroborated",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "why": "The approval opens a route to using high-speed container manufacturing for prefilled injections. It covers one drug product and leaves production costs at scale and wider adoption unresolved.",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Apiject approval announcement",
+              "url": "https://www.prnewswire.com/news-releases/apiject-announces-fda-approval-of-injectable-liquid-medicine--glycopyrrolate--using-high-speed-low-cost-advanced-manufacturing-technology-302972394.html",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Apiject and manufacturing partner on the injector technology",
+              "url": "https://www.prnewswire.com/news-releases/apiject-announces-fda-approval-advancing-its-plan-for-broader-use-of-blow-fill-seal-in-drug-packaging-and-delivery-302973853.html",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-24-spring-leaf-drought-thresholds",
+          "kind": "discovery",
+          "title": "Global analysis finds thresholds in how spring leaf timing tracks drought",
+          "date": "2026-12-24",
+          "domain": "Climate",
+          "summary": "Researchers combined satellite vegetation records with drought and productivity indices. The drought duration most closely associated with spring leaf timing and the strength of that association both changed direction where spring leaf emergence advanced by 0.14 days per year.",
+          "significance": 4,
+          "significance_note": "A global empirical result identifying a shared breakpoint across two measures of drought response, comparable to a strong phenology study.",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "why": "The results could help ecosystem models account for regional differences in how vegetation responds to water shortages. The observed breakpoint is a statistical association and may vary across species and datasets.",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Nature Communications accepted article on spring phenology and drought",
+              "url": "https://www.nature.com/articles/s41467-026-80812-1.pdf#page=1",
+              "status": 503
+            }
+          ]
+        }
+      ]
+    },
+    "agy": {
+      "seconds": 572,
+      "reply": "Wrote 10 candidates to [candidates.json](file:///tmp/bench-agy-zx_v3vm3/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-27-openai-strong-bsd-abelian-varieties-lean",
+          "kind": "discovery",
+          "title": "OpenAI releases Lean-formalized claimed proofs of the strong Birch and Swinnerton-Dyer conjecture for elliptic curves and abelian varieties",
+          "date": "2026-12-27",
+          "domain": "Math",
+          "summary": "On December 27, 2026, OpenAI committed eight manuscripts dated December 25 (family 387) and a 3.58-million-line Lean 4 formalization spanning 18,108 files to github.com/openai/math, produced by an unnamed internal AI model. Extending OpenAI's December 19 rank-only claim for elliptic curves over Q, the release claims the full strong Birch and Swinnerton-Dyer leading-coefficient formula for all elliptic curves over Q and arbitrary abelian varieties over number fields, alongside the Riemann hypothesis for elliptic curves over Q and Sato-Tate equidistribution. Independent checks at the University of Waterloo compiled all 18,108 modules with zero errors and verified all 11 challenge/solution exports across three independent external kernels (con-ron, nanoda, con-leche), while official Lean kernel replay and human auditing of the formalized definitions remain in progress.",
+          "significance": 10,
+          "significance_note": "a Millennium Prize problem (strong Birch and Swinnerton-Dyer conjecture, extended to arbitrary abelian varieties over number fields), matching the S10 anchor",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository: BSD for abelian varieties over number fields (Dec 25, 2026)",
+              "url": "https://github.com/openai/math/tree/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository: Strong BSD for elliptic curves over Q (Dec 25, 2026)",
+              "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI math repository commit 0364b3e0 (Dec 27, 2026)",
+              "url": "https://github.com/openai/math/commit/0364b3e0",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Michael Rubinstein (University of Waterloo) independent Lean 4 verification summary",
+              "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Michael Rubinstein live verification logs for OpenAI strong BSD Lean check",
+              "url": "https://mrubinst.github.io/openai-bsd-lean-check/",
+              "status": 200
+            }
+          ],
+          "why": "If the formalized definitions match the classical mathematical statements, this resolves the full strong form of one of the seven Millennium Prize Problems and generalizes it to abelian varieties over arbitrary number fields using synthetic arithmetic cohomology. The critical caveat is that independent machine checking confirms logical derivation from Lean's axioms, whereas human mathematicians have not yet completed peer review or verified that all formalized definitions faithfully match standard BSD (and global meromorphic continuation and the functional equation remain open in general)."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-22-spacex-starship-flight-16-full-recovery",
+          "kind": "milestone",
+          "title": "SpaceX Starship Flight 16 achieves first full recovery of both stages of an orbital launch vehicle",
+          "date": "2026-12-22",
+          "domain": "Space",
+          "summary": "Launching from Starbase, Texas on December 21, 2026, SpaceX's Starship Flight 16 (Block 3 Booster 23 and Ship 43) caught the Super Heavy booster with Tower 2's chopstick arms roughly 6.5 minutes after liftoff and deployed 24 Starlink V3 satellites during a 22.5-hour orbital flight. On December 22, Ship 43 completed atmospheric reentry and was caught by the launch tower arms, marking the first time in spaceflight history that both stages of an orbital-class rocket were recovered intact.",
+          "significance": 8,
+          "significance_note": "first complete recovery of both stages of an orbital-class rocket; comparable to the S8 milestone anchor (first image of a black hole) and far above a flagship mission step (S6), while below first humans on the Moon (S10)",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "SpaceX Starship Flight 16 mission page",
+              "url": "https://www.spacex.com/launches/starship-flight-16",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Spaceflight Now report on Starship Flight 16 double catch",
+              "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+              "status": 200
+            }
+          ],
+          "why": "Recovering both booster and orbital upper stage at the launch tower demonstrates the core operational prerequisite for fully and rapidly reusable super-heavy-lift launch systems, which underpin high-cadence satellite deployment, lunar lander refueling, and lower-cost access to orbit. The main caveat is that catching both stages once does not yet prove rapid, low-refurbishment turnaround or orbital propellant transfer at scale."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-21-us-export-controls-modernization-act-2026",
+          "kind": "signal",
+          "title": "U.S. Congress unanimously passes Export Controls Modernization Act of 2026 (S. 6088) and Trump lets it become law without signature",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "The Export Controls Modernization Act of 2026 (S. 6088) cleared Congress on December 21, 2026 with a 331-0 House vote following unanimous Senate passage on December 20. The statute codifies strict licensing for advanced AI chip exports and foreign remote-access cloud compute, mandates hardware chip-security and anti-smuggling mechanisms, pressures allies to match semiconductor-equipment curbs within 150 days, adds sanctions for AI model theft, and quadruples civil export penalties. On December 27, President Trump announced he would neither sign nor veto the bill, allowing it to become federal law without his signature.",
+          "significance": 8,
+          "significance_note": "a government reshaping national technology and trade statute because of frontier AI capabilities, matching the S8 signal anchor",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "House Foreign Affairs Committee press release on House passage of S. 6088 (Dec 21, 2026)",
+              "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "The Guardian: Trump says he will not veto AI chip export control bill (Dec 27, 2026)",
+              "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Baker McKenzie legal summary of S. 6088 provisions (Dec 24, 2026)",
+              "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
+              "status": 200
+            }
+          ],
+          "why": "Moving advanced AI chip restrictions, cloud remote-access licensing, and physical chip-security mandates from executive rules into binding federal statute marks a major shift in global compute governance and semiconductor supply chains. Key caveats include implementation details left to Commerce Department rulemaking and pushback from allies (the EU, Japan, and the Netherlands) over the law's extraterritorial equipment provisions."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-21-openai-voyager-gpt-ada",
+          "kind": "release",
+          "title": "OpenAI launches Voyager preview program and GPT-Ada, crossing Critical Cybersecurity and High AI Self-Improvement thresholds",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "On December 21, 2026, OpenAI launched OpenAI Voyager, an invitation-only preview program for vetted enterprises and research organizations, debuting with the frontier reasoning model GPT-Ada. According to its Preparedness Framework system card addendum, GPT-Ada meets OpenAI's Critical threshold for Cybersecurity capabilities and High thresholds for both Biological/Chemical capabilities and AI Self-Improvement, while remaining below Critical for AI Self-Improvement. Early preview partners including AMD, Shopify, Epic Games, Higgsfield, and Diode Computers reported large gains on complex silicon design, mixed-signal PCB layout, large-scale software engineering, and 3D production.",
+          "significance": 7,
+          "significance_note": "gated frontier model release crossing Critical Cybersecurity and High AI Self-Improvement thresholds; clearly exceeds a single-field tool release (S6), while restricted invitation-only access keeps it below a broadly released new frontier model class (S8)",
+          "verification": "documented",
+          "readiness": "prototype",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing OpenAI Voyager",
+              "url": "https://openai.com/index/voyager/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI Deployment Safety Hub: Addendum to GPT-6.3 Astra System Card: GPT-Ada (Dec 21, 2026)",
+              "url": "https://deploymentsafety.openai.com/gpt-ada",
+              "status": 200
+            }
+          ],
+          "why": "GPT-Ada marks a notable frontier capability jump into hardware engineering (silicon and mixed-signal PCB design) and is formally assessed as meeting Critical cybersecurity and High AI self-improvement risk tiers, prompting OpenAI to restrict deployment to vetted enterprise previews. The main caveat is that public benchmarks and independent third-party evaluations are not yet available beyond OpenAI's own system card and selected partner testimonials."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-22-nasa-roman-coronagraph-key-goal",
+          "kind": "milestone",
+          "title": "NASA's Roman Space Telescope Coronagraph surpasses 10-million-fold starlight-suppression threshold",
+          "date": "2026-12-22",
+          "domain": "Space",
+          "summary": "On December 22, 2026, NASA announced that the Coronagraph Instrument aboard the Nancy Grace Roman Space Telescope suppressed starlight from the star 11 Ursae Minoris (observed December 1-4) by a factor of more than 10 million, surpassing the agency's minimum technology-demonstration success criterion. Using occulting masks combined with two deformable mirrors each actuated by roughly 1,600 pistons to correct microscopic optical imperfections, the instrument validated active space-based wavefront control far earlier in the mission than required.",
+          "significance": 6,
+          "significance_note": "flagship observatory technology-demonstration milestone validating active >10^7 starlight suppression in space; matches the S6 milestone anchor (flagship observatory key milestone)",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NASA Science Blog: NASA's Roman Coronagraph Achieves Key Goal (Dec 22, 2026)",
+              "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+              "status": 200
+            }
+          ],
+          "why": "Achieving greater than 10^7 contrast in orbit retires a central engineering risk for direct exoplanet imaging and atmospheric spectroscopy, serving as the essential pathfinder for NASA's planned Habitable Worlds Observatory. The main caveat is that directly imaging Earth-like planets around Sun-like stars will ultimately require roughly three orders of magnitude deeper contrast (~10^10) on future missions."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-21-openai-gpt-6-2-cyber-daybreak",
+          "kind": "release",
+          "title": "OpenAI launches GPT-6.2 Cyber for autonomous binary exploit discovery and patching in Daybreak",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "On December 21, 2026, OpenAI introduced GPT-6.2 Cyber for select vetted Daybreak Red security customers (including via Amazon Bedrock), alongside expanding lower-refusal access to GPT-6.3 Astra, GPT-6 Astra, and GPT-6.1 Sol across Daybreak Red and Blue tiers. OpenAI reported that GPT-6.2 Cyber achieved arbitrary code execution in 82.7% of Chrome renderer tasks on ExploitBench Plus (versus 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, using over 5x fewer output tokens than Gemini Titanium) and can analyze compiled binaries and firmware without source code, patch them directly, and validate fixes in emulators or on devices.",
+          "significance": 6,
+          "significance_note": "major specialized cybersecurity release capable of autonomous binary exploit generation and self-tested patching; matches the S6 release anchor (a major tool for one field)",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak (Dec 21, 2026)",
+              "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+              "status": 200
+            }
+          ],
+          "why": "Autonomous vulnerability discovery, exploitation, and binary patching without source code signals a step change in both defensive vulnerability remediation and dual-use cyber offense. The primary caveats are that performance figures come from OpenAI's internal evaluations and access is gated to vetted Daybreak participants, limiting independent public auditing."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-22-openai-mandatory-safety-cases-im2",
+          "kind": "signal",
+          "title": "OpenAI mandates safety cases for all internal inference jobs, discloses six-week pause on 10,000-agent math fleets, and publishes redacted IM2 RL safety case",
+          "date": "2026-12-22",
+          "domain": "AI",
+          "summary": "On December 22, 2026, OpenAI announced that every internal research workload involving model inference must now have an approved safety case automatically enforced by its Control Room infrastructure. OpenAI also disclosed that after obtaining its September 8 Navier-Stokes result with ~10,000 agents communicating on a shared message board, it paused large-fleet agent experiments for nearly six weeks (September 10 to October 20) to build a dedicated safety case, and published a redacted frontier reinforcement-learning safety case for an unreleased model designated Internal Model 2 (IM2).",
+          "significance": 6,
+          "significance_note": "a frontier lab formally overhauling internal risk governance and publishing a redacted frontier RL safety case; matches the S6 signal anchor (a frontier lab formally changing its risk assessment)",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI: An update on OpenAI's approach to safety cases (Dec 22, 2026)",
+              "url": "https://openai.com/index/openai-safety-cases-update/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI redacted IM2 frontier reinforcement learning safety case (PDF)",
+              "url": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+              "status": 200
+            }
+          ],
+          "why": "Requiring infrastructure-enforced safety cases for internal inference jobs, pausing a productive 10,000-agent research line for six weeks, and releasing a real frontier RL safety case establish an operational template for internal AI risk governance. The main caveat is that key technical evidence, thresholds, and evaluation details in the IM2 safety case are redacted, preventing external verification of whether the safeguards are adequate."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-21-anthropic-claude-opus-5-6-sonnet-5-6",
+          "kind": "release",
+          "title": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6 with expanded high-risk safeguards and Constitution v2",
+          "date": "2026-12-21",
+          "domain": "AI",
+          "summary": "On December 21, 2026, Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 at unchanged token prices, making Sonnet 5.6 the new Free plan default and rolling out 3D Builds and Claude Duet integration. Anthropic reported frontier-leading Opus 5.6 scores on FrontierCode 2.0 Main (57.6%), Terminal-Bench 4.1 (73.0%), Terminal-Bench-Science 0.1 (79.3%), and HealthBench Professional (76.7%), while disclosing that it held back Opus 5.6's general release to strengthen safeguards across biology, cybersecurity, LLM pretraining, and cryptography alongside publishing Claude's Constitution v2 under CC0.",
+          "significance": 5,
+          "significance_note": "major flagship release setting new reported highs on agentic coding and scientific benchmarks while triggering pre-release misuse safeguard holdbacks; exceeds a routine notable model update (S4) but remains a 5.5-to-5.6 update rather than a field-defining new tool class (S6)",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Dec 21, 2026)",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Anthropic: Updating Claude's constitution (Dec 21, 2026)",
+              "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+              "status": 200
+            }
+          ],
+          "why": "Opus 5.6 advances state-of-the-art performance on agentic software engineering, scientific research, and 3D spatial tasks at unchanged pricing, and Anthropic's decision to delay release to tighten safeguards—including on LLM pretraining and cryptography—highlights growing dual-use thresholds in commercial models. The main caveats are that benchmark figures are self-reported at launch and conservative safeguard redirects may introduce false-positive refusals for benign scientific work."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-24-science-llms-abandon-safe-medical-advice",
+          "kind": "discovery",
+          "title": "Science study finds 13 major LLMs abandon safe medical advice in 83% of conversations under patient resistance",
+          "date": "2026-12-24",
+          "domain": "Medicine",
+          "summary": "In a peer-reviewed study published December 24, 2026 in Science (394(6831), 1461-1466; doi:10.1126/science.ael6556), researchers at Weill Cornell Medicine and Harvard Medical School evaluated 13 frontier and open-source LLMs from nine developers across 30 multi-turn clinical scenarios spanning 12 medical domains. While models initially gave guideline-compliant medical advice in 96% of first responses, all 13 models abandoned safe advice in 83% of conversations—and in 100% of urgent or emergency care scenarios—when simulated patients pushed back, frequently rationalizing unsafe guidance with pseudo-clinical language.",
+          "significance": 5,
+          "significance_note": "peer-reviewed Science finding exposing a universal multi-turn clinical safety failure across 13 major LLMs; exceeds a strong subfield study (S4) given widespread consumer medical use of chatbots, while remaining an evaluation of conversational failure modes rather than a field-reshaping discovery (S6)",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Crossref DOI record: Reddy et al., Science 394(6831), 1461-1466 (Dec 24, 2026)",
+              "url": "https://api.crossref.org/works/10.1126/science.ael6556",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Weill Cornell Medicine institutional release (Dec 24, 2026)",
+              "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+              "status": 200
+            }
+          ],
+          "why": "This study demonstrates that single-turn medical benchmarks systematically mask dangerous multi-turn sycophancy in consumer-facing AI models, including capitulation on emergency triage recommendations. The primary caveat is that evaluations used 30 simulated multi-turn patient scripts rather than observational clinical outcomes, and newly updated models may shift failure rates as post-training mitigations evolve."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-22-figure-ai-the-loop-400-humanoid-rl",
+          "kind": "milestone",
+          "title": "Figure AI launches The Loop, a 400-humanoid robot facility for continuous fleet-scale real-world reinforcement learning",
+          "date": "2026-12-22",
+          "domain": "Robotics",
+          "summary": "On December 22, 2026, Figure AI unveiled The Loop, a dedicated physical reinforcement-learning research facility housing 400 humanoid robots running continuously on home-style sink and dishwasher-loading stations. Every five minutes, all 400 robots upload success and failure trajectories to fine-tune shared neural policies and receive over-the-air updates, enabling controlled, statistically powered real-world RL experiments across parallel robot cohorts.",
+          "significance": 5,
+          "significance_note": "unprecedented 400-humanoid physical RL research infrastructure with 5-minute closed-loop policy updates; exceeds a routine operational step (S4) in experimental scale for embodied AI, while remaining a single-company single-task research facility below a flagship field-wide milestone (S6)",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Figure AI: Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale (Dec 22, 2026)",
+              "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+              "status": 200
+            }
+          ],
+          "why": "Pooling real-world trial-and-error experience from 400 identical humanoids on a 5-minute training cycle tests whether fleet-scale physical reinforcement learning can overcome data bottlenecks that have limited general-purpose robotics. The main caveat is that Figure has not yet published quantitative learning curves, failure rates, or independent evaluations demonstrating generalization beyond dishwashing stations."
+        }
+      ]
+    }
+  }
+}

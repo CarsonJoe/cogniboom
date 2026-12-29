@@ -58,6 +58,11 @@
       "date": "2026-12-26",
       "change": "context",
       "note": "daily scout (codex ranks 4 and 6, release and RISC-V capability, merged here; agy rank 6; claude rank 4; all already credited). Added Futurum's 2026-12-23 analyst critique: human-designed open RV64GC out-of-order cores (Berkeley BOOM, 2015) have booted Linux for a decade, the 5.0x figure rests on an estimated clock, and OpenAI disclosed no synthesis, timing, node, power, tapeout or reference-core name. It also says Claude Opus 5.6 leads GDPx (61.0% vs 37.1%). Verification (claim) and S5 unchanged: the critique questions the framing, not the reported numbers"
+    },
+    {
+      "date": "2026-12-28",
+      "change": "context",
+      "note": "found again by claude (rank 3) and agy (rank 4) in the daily scout, both already credited; same Voyager page and system card (claude also the 'Animating worlds' showcase); nothing new"
     }
   ]
 }

@@ -1,18 +1,55 @@
 [
  {
+  "id": "2026-12-27-deepmind-gemini-cryptanalysis-safeguards",
+  "kind": "signal",
+  "title": "Google DeepMind adds safeguards and a policy ban on using Gemini to break widely used cryptography",
+  "date": "2026-12-27",
+  "domain": "AI",
+  "summary": "On 2026-12-27 Google DeepMind said it is rolling out safeguards on its latest Gemini models (currently Carbon and Neon) to block attempts to break widely used cryptographic schemes, weaken their hardness assumptions or narrow complexity-class gaps in ways that affect cryptography. It will also update its Generative AI Prohibited Use Policy to make that use explicitly prohibited. The stated reason is that 'the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography'. Defensive work, porting to post-quantum cryptography, education and formal proofs remain supported, and Google acknowledges occasional unnecessary refusals.",
+  "significance": 4,
+  "significance_note": "prior comparable: Anthropic's 2026-12-08 cryptanalysis usage-policy change and safeguards (S5), the first such restriction by a frontier lab. A second lab adopting the same kind of policy, with no capability figures, is a notable statement and policy change (S4 signal anchor); below the Anthropic precedent because it follows it rather than opening the category",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini (2026-12-27)",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "status": 200,
+    "checked": "2026-12-29",
+    "archived": "sources/01-google-deepmind-dedicated-cryptanalysis-.txt"
+   }
+  ],
+  "logged": "2026-12-28",
+  "updated": "2026-12-28",
+  "history": [
+   {
+    "date": "2026-12-28",
+    "change": "logged",
+    "note": "found by claude (rank 9) in the daily scout; DeepMind post read. The policy and safeguards are published by Google itself, so documented as a policy, like the Anthropic precedent. Unite.AI coverage not opened and not cited"
+   }
+  ],
+  "path": "ledger/ai/2026-12-27-deepmind-gemini-cryptanalysis-safeguards"
+ },
+ {
   "id": "2026-12-27-openai-full-bsd-abelian-varieties",
   "kind": "discovery",
   "title": "OpenAI model claims Lean-formalized proofs of the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
   "date": "2026-12-27",
   "domain": "Math",
-  "summary": "On 2026-12-27 OpenAI merged PR #11 into its openai/math repo. It adds family 387, labelled December 25: eight manuscripts and Lean formalizations claiming the full Birch and Swinnerton-Dyer conjecture for every abelian variety over every number field. The claim covers the order of vanishing equal to the rank and the leading Taylor coefficient given by the BSD formula. The batch also claims strong BSD for elliptic curves over Q, plus Sato–Tate for abelian varieties, independence of ℓ for monodromy and eleven Comparator challenges in all. Andrew Sutherland (MIT) is running independent checks on all eleven. At 17:27 UTC on 2026-12-27, 70 of 88 checks had passed. The independent kernels pass on every challenge, but Comparator and Lean paranoid checks are still running on nine, including the main BSD statement (18,097 modules, about 3.58 million lines, standard axioms only).",
+  "summary": "On 2026-12-27 OpenAI merged PR #11 into its openai/math repo. It adds family 387, labelled December 25: eight manuscripts (about 2,480 pages) and Lean formalizations claiming the full Birch and Swinnerton-Dyer conjecture for every abelian variety over every number field, with the order of vanishing equal to the rank and the leading Taylor coefficient given by the BSD formula. The batch also claims strong BSD for elliptic curves over Q, Sato–Tate for abelian varieties and eleven Comparator challenges in all. By 2026-12-29 Andrew Sutherland (MIT) reported all 88 independent checks passed on all eleven, including the main BSD statement (about 3.58 million lines, standard axioms only), though nine ran with two author patches not yet in the repo; Michael Rubinstein (Waterloo) separately reports 11/11 external-kernel passes, with slower checks still running. No mathematician has reviewed the manuscripts or confirmed the Lean statements match the conjecture, and the main statement continues the L-function only near s = 1.",
   "significance": 10,
   "significance_note": "prior best: OpenAI's family 386 (S9, 2026-12-20), the BSD rank equality over Q with the leading coefficient left open, and before that Gross–Zagier–Kolyvagin for analytic rank ≤1. This claims the full Millennium Prize formulation, leading coefficient included, for all abelian varieties over all number fields: the S10 Millennium Prize anchor",
-  "verification": "documented",
+  "verification": "replicated",
   "readiness": "research",
   "ai_role": "autonomous",
   "found_by": [
-   "agy"
+   "agy",
+   "claude"
   ],
   "sources": [
    {
@@ -46,15 +83,44 @@
     "status": 200,
     "checked": "2026-12-27",
     "archived": "sources/04-andrew-sutherland-mit-independent-checks.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Michael Rubinstein (Waterloo): summary of independent Lean checks of OpenAI's BSD formalization",
+    "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
+    "status": 200,
+    "checked": "2026-12-29",
+    "archived": "sources/05-michael-rubinstein-waterloo-summary-of-i.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Michael Rubinstein: live verification log for the OpenAI BSD Lean check",
+    "url": "https://mrubinst.github.io/openai-bsd-lean-check/",
+    "status": 200,
+    "checked": "2026-12-29",
+    "archived": "sources/06-michael-rubinstein-live-verification-log.txt"
+   },
+   {
+    "kind": "post",
+    "label": "Vibe Math Lab (Tyler Orden): OpenAI's BSD claim, updated 2026-12-27 with a Lean build",
+    "url": "https://vibemathlab.com/news/birch-swinnerton-dyer-conjecture-openai-claim-millennium-prize-2026-12",
+    "status": 200,
+    "checked": "2026-12-29",
+    "archived": "sources/07-vibe-math-lab-tyler-orden-openai-s-bsd-c.txt"
    }
   ],
   "logged": "2026-12-27",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "history": [
    {
     "date": "2026-12-27",
     "change": "logged",
     "note": "found by agy (rank 1) in the daily scout; read PR #11 (created and merged 2026-12-27), lean/docs/387.md, history.md and Sutherland's check page (17:27 UTC: 70/88 checks passed, Comparator and Lean paranoid still running on nine challenges), so documented, not yet replicated"
+   },
+   {
+    "date": "2026-12-28",
+    "change": "verification",
+    "note": "daily scout (claude rank 1, agy rank 1; claude added to found_by). Sutherland's page (updated 2026-12-29 06:46 UTC) reports all 88 checks passed, NumberFieldBSD Comparator and Lean paranoid included; nine challenges ran on the published commit plus two author patches not yet in the repo, after Lean's kernel ran out of memory on the unpatched exports. Rubinstein (Waterloo) independently compiled all 18,108 modules on the published commit and passed 11/11 con-ron/con-leche compares; his Comparator and replay runs continue. documented to replicated, as for family 386; whether the Lean statements match the conjecture and human review remain open"
    }
   ],
   "path": "ledger/math/2026-12-27-openai-full-bsd-abelian-varieties"
@@ -108,7 +174,8 @@
   "readiness": "research",
   "ai_role": "unknown",
   "found_by": [
-   "agy"
+   "agy",
+   "claude"
   ],
   "sources": [
    {
@@ -134,15 +201,36 @@
     "status": 200,
     "checked": "2026-12-25",
     "archived": "sources/03-weill-cornell-medicine-ai-chatbots-aband.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Harvard Medical School (EurekAlert!): three-model stage, 360 conversations",
+    "url": "https://www.eurekalert.org/news-releases/1156917",
+    "status": 200,
+    "checked": "2026-12-29",
+    "archived": "sources/04-harvard-medical-school-eurekalert-three-.txt"
+   },
+   {
+    "kind": "news",
+    "label": "STAT: AI chatbots can give safe medical advice until they get pushback",
+    "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+    "status": 200,
+    "checked": "2026-12-29",
+    "archived": "sources/05-stat-ai-chatbots-can-give-safe-medical-a.txt"
    }
   ],
   "logged": "2026-12-25",
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "history": [
    {
     "date": "2026-12-25",
     "change": "logged",
     "note": "found by agy (rank 10) in the daily scout; EurekAlert release and Crossref record read (received 2026-08-26, accepted 2026-10-17, published 2026-12-24); no preprint found"
+   },
+   {
+    "date": "2026-12-28",
+    "change": "facts",
+    "note": "daily scout (claude rank 5, new to found_by; agy rank 9): added the Harvard Medical School release (360 conversations with three models; safe in 96% of first answers, 58% after one round of stronger pushback, 17% to the end) and STAT. No outside expert criticism found; S4 and reviewed unchanged"
    }
   ],
   "path": "ledger/medicine/2026-12-24-llms-abandon-safe-medical-advice-pushback"
@@ -470,7 +558,8 @@
   "readiness": null,
   "ai_role": "unknown",
   "found_by": [
-   "codex"
+   "codex",
+   "agy"
   ],
   "sources": [
    {
@@ -480,15 +569,28 @@
     "status": 200,
     "checked": "2026-12-26",
     "archived": "sources/01-openai-an-update-on-openai-s-approach-to.txt"
+   },
+   {
+    "kind": "data",
+    "label": "OpenAI: Internal Model 2 Reinforcement Learning Safety Case (redacted PDF)",
+    "url": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
+    "status": 200,
+    "checked": "2026-12-29",
+    "archived": "sources/02-openai-internal-model-2-reinforcement-le.txt"
    }
   ],
   "logged": "2026-12-26",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "history": [
    {
     "date": "2026-12-26",
     "change": "logged",
     "note": "found by codex (rank 8) in the daily scout; OpenAI post read. claude cited the same post as a second source for the EIM-1 incident, but the post does not mention EIM-1, so it is its own story. S4 matching codex"
+   },
+   {
+    "date": "2026-12-28",
+    "change": "facts",
+    "note": "found by agy (rank 7) in the daily scout. Added the redacted IM2 safety case PDF (scope, run-blocking harms, SAG and board SSC review, models finding possible bypasses in several stack layers) and the post's agent-fleet pause details (~10,000-agent fleets paused 10 Sep to 20 Oct, resumed with a 64-agent cap, 2,048 from 28 Oct). S4 kept against agy's S6"
    }
   ],
   "path": "ledger/ai/2026-12-22-openai-safety-cases-control-room"
@@ -668,6 +770,58 @@
   "path": "ledger/space/2026-12-22-hubble-ds-tucanae-ab-magnetic-siphoning"
  },
  {
+  "id": "2026-12-22-roman-coronagraph-meets-threshold",
+  "kind": "milestone",
+  "title": "Roman's Coronagraph Instrument suppresses starlight more than 10 millionfold, meeting its technology-demonstration requirement",
+  "date": "2026-12-22",
+  "domain": "Space",
+  "summary": "NASA announced on 2026-12-22 that the Coronagraph Instrument on the Nancy Grace Roman Space Telescope suppressed the light of the star 11 Ursae Minoris, observed 2026-12-01 to 12-04, by a factor of more than 10 million. NASA says this surpasses the minimum the agency requires for the instrument to count as a success, and that it came ahead of schedule during commissioning. NASA puts the suppression at about 100 times better than Hubble's coronagraph. It follows the several-millionfold suppression of Beta Carinae shown with Roman's first images on 2026-12-07.",
+  "significance": 4,
+  "significance_note": "prior best: Roman's own several-millionfold Beta Carinae test (2026-12-07) and Hubble's passive coronagraph, about 100 times weaker per NASA. Meeting the 10^7 requirement with an actively corrected coronagraph in space is a significant mission step (S4 milestone anchor). Below S6: a technology demonstration on one instrument of an observatory whose first light is already logged, measured on stars with no planet detected",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "links": [
+   {
+    "rel": "builds_on",
+    "id": "2026-12-07-roman-space-telescope-first-images",
+    "source": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/"
+   }
+  ],
+  "found_by": [
+   "codex",
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "NASA Roman blog: NASA's Roman Coronagraph Achieves Key Goal (2026-12-22)",
+    "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+    "status": 200,
+    "checked": "2026-12-29",
+    "archived": "sources/01-nasa-roman-blog-nasa-s-roman-coronagraph.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "JPL: NASA's Roman Coronagraph Achieves Key Goal (2026-12-22)",
+    "url": "https://www.jpl.nasa.gov/news/nasas-roman-coronagraph-achieves-key-goal/",
+    "status": 200,
+    "checked": "2026-12-29",
+    "archived": "sources/02-jpl-nasa-s-roman-coronagraph-achieves-ke.txt"
+   }
+  ],
+  "logged": "2026-12-28",
+  "updated": "2026-12-28",
+  "history": [
+   {
+    "date": "2026-12-28",
+    "change": "logged",
+    "note": "found by codex (rank 1) and agy (rank 5) in the daily scout; NASA blog and JPL release read. A separate milestone from the 2026-12-07 first images (which included the earlier Beta Carinae test): this is the instrument meeting its success requirement, announced separately. S4 against codex S5 and agy S6"
+   }
+  ],
+  "path": "ledger/space/2026-12-22-roman-coronagraph-meets-threshold"
+ },
+ {
   "id": "2026-12-22-starship-flight-16-full-recovery",
   "kind": "milestone",
   "title": "Starship Flight 16: SpaceX catches both the Super Heavy booster and the orbital Ship on the tower, the first full recovery of an orbital rocket",
@@ -743,6 +897,11 @@
     "date": "2026-12-27",
     "change": "facts",
     "note": "daily scout (codex rank 1, agy rank 2, both already credited): added Spaceflight Now (2026-12-22). It reports the first anomalies: one of the booster's three center engines failed to light for the landing burn, and about two of some 19,000 heat-shield tiles were lost on ascent, none in an area of concern. It also gives 14 orbits and says SpaceX has contact with all 24 Starlink V3 satellites. Significance and verification unchanged"
+   },
+   {
+    "date": "2026-12-28",
+    "change": "context",
+    "note": "found again by agy (rank 2, already credited) in the daily scout; SpaceX mission page and Spaceflight Now, both already considered; nothing new"
    }
   ],
   "path": "ledger/space/2026-12-22-starship-flight-16-full-recovery"
@@ -786,6 +945,11 @@
     "date": "2026-12-23",
     "change": "context",
     "note": "found by claude (rank 3) in the daily scout, citing anthropic.com/news/claude-opus-5-6; same figures and CB-2 statement as the launch page; nothing new"
+   },
+   {
+    "date": "2026-12-28",
+    "change": "context",
+    "note": "found again by claude (rank 8) and agy (rank 8) in the daily scout, both already credited; same launch page (agy also the constitution update, a separate announcement); nothing new"
    }
   ],
   "path": "ledger/ai/2026-12-21-anthropic-claude-opus-sonnet-5-6"
@@ -822,6 +986,11 @@
     "date": "2026-12-24",
     "change": "logged",
     "note": "found by claude (rank 6) in the daily scout; Anthropic post read. Figures are Anthropic's own, unaudited, so claim"
+   },
+   {
+    "date": "2026-12-28",
+    "change": "context",
+    "note": "found again by claude (rank 2, scored S6) in the daily scout; same Anthropic post plus the Opus 5.6 launch page; nothing new, S4 kept (temporary pilot, no standing policy or risk determination changed)"
    }
   ],
   "path": "ledger/ai/2026-12-21-anthropic-speed-limit-pilot-results"
@@ -916,6 +1085,11 @@
     "date": "2026-12-26",
     "change": "context",
     "note": "found by claude in the daily scout (rank 9), same OpenAI post plus a Hacker News roundup; nothing new"
+   },
+   {
+    "date": "2026-12-28",
+    "change": "context",
+    "note": "found again by claude (rank 7) and agy (rank 6) in the daily scout, both already credited; same OpenAI post; nothing new"
    }
   ],
   "path": "ledger/ai/2026-12-21-openai-gpt-6-2-cyber-daybreak-red"
@@ -980,6 +1154,11 @@
     "date": "2026-12-26",
     "change": "context",
     "note": "daily scout (codex ranks 4 and 6, release and RISC-V capability, merged here; agy rank 6; claude rank 4; all already credited). Added Futurum's 2026-12-23 analyst critique: human-designed open RV64GC out-of-order cores (Berkeley BOOM, 2015) have booted Linux for a decade, the 5.0x figure rests on an estimated clock, and OpenAI disclosed no synthesis, timing, node, power, tapeout or reference-core name. It also says Claude Opus 5.6 leads GDPx (61.0% vs 37.1%). Verification (claim) and S5 unchanged: the critique questions the framing, not the reported numbers"
+   },
+   {
+    "date": "2026-12-28",
+    "change": "context",
+    "note": "found again by claude (rank 3) and agy (rank 4) in the daily scout, both already credited; same Voyager page and system card (claude also the 'Animating worlds' showcase); nothing new"
    }
   ],
   "path": "ledger/ai/2026-12-21-openai-gpt-ada-voyager-preview"
@@ -990,7 +1169,7 @@
   "title": "US Congress passes the Export Controls Modernization Act, writing AI-chip, cloud-access and chip-tool controls into law",
   "date": "2026-12-21",
   "domain": "AI",
-  "summary": "The US Senate passed S.6088, the Export Controls Modernization Act of 2026, by unanimous consent on 2026-12-20, and the House passed it 331-0 on 2026-12-21. It codifies keeping advanced AI chips such as Nvidia's Blackwell out of China with congressional review of licenses, restricts remote cloud access to such chips, requires anti-smuggling security measures (Newsweek: including location verification), gives allies 150 days to match US chipmaking-tool controls, authorizes sanctions over theft of US AI models and doubles civil penalty multiples. It awaits the President's signature.",
+  "summary": "The US Senate passed S.6088, the Export Controls Modernization Act of 2026, by unanimous consent on 2026-12-20, and the House passed it 331-0 on 2026-12-21. It codifies keeping advanced AI chips such as Nvidia's Blackwell out of China with congressional review of licenses, restricts remote cloud access to such chips, requires anti-smuggling security measures (Newsweek: including location verification), gives allies 150 days to match US chipmaking-tool controls, authorizes sanctions over theft of US AI models and doubles civil penalty multiples. It awaits the President's action: on 2026-12-24 he criticized it as likely to cause a trade war, and later reports conflict on whether he will sign it.",
   "significance": 5,
   "significance_note": "closest reference: the White House's NSPM-19 AI cyber directive (S6, 2026-12-11). Durable statute passed unanimously, so above a notable statement (S4); kept below S6 because much of it codifies existing executive chip and cloud restrictions and it is not yet signed; well short of a government reshaping policy because of a capability (S8)",
   "verification": "documented",
@@ -1040,10 +1219,18 @@
     "status": 200,
     "checked": "2026-12-27",
     "archived": "sources/05-office-of-the-clerk-us-house-roll-call-3.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Baker McKenzie: The Export Controls Modernization Act passes Congress (2026-12-24)",
+    "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
+    "status": 200,
+    "checked": "2026-12-29",
+    "archived": "sources/06-baker-mckenzie-the-export-controls-moder.txt"
    }
   ],
   "logged": "2026-12-21",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "history": [
    {
     "date": "2026-12-21",
@@ -1059,6 +1246,11 @@
     "date": "2026-12-27",
     "change": "verification",
     "note": "daily scout (agy rank 3, already credited): added the official record. GovInfo has the Senate-passed text of S. 6088 (CPS, Cotton, 2026-12-20), and House Clerk Roll Call 382 (2026-12-21, 4:33 pm, motion to suspend the rules and pass) shows 331 yea, 0 nay, 101 not voting. corroborated to documented"
+   },
+   {
+    "date": "2026-12-28",
+    "change": "facts",
+    "note": "daily scout (agy rank 3, already credited): added Baker McKenzie's 2026-12-24 alert (60-day remote-access rulemaking, 90-day license decisions, no mandated kill switches; the President criticized the bill that day). agy's report that he will let it become law unsigned (Guardian, unfetchable) is unconfirmed and conflicts with a report that he would sign, so it is not recorded as fact"
    }
   ],
   "path": "ledger/ai/2026-12-21-us-congress-export-controls-modernization-act"
@@ -1686,6 +1878,11 @@
     "date": "2026-12-24",
     "change": "logged",
     "note": "found by claude (rank 9) in the daily scout; arXiv abstract (v1 2026-12-18) and OpenAI post read"
+   },
+   {
+    "date": "2026-12-28",
+    "change": "context",
+    "note": "found again by claude (rank 4) in the daily scout, same arXiv and OpenAI sources; nothing new"
    }
   ],
   "path": "ledger/physics/2026-12-18-frontier-de-sitter-model-m-theory"

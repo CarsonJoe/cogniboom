@@ -30,6 +30,11 @@
       "date": "2026-12-24",
       "change": "logged",
       "note": "found by claude (rank 6) in the daily scout; Anthropic post read. Figures are Anthropic's own, unaudited, so claim"
+    },
+    {
+      "date": "2026-12-28",
+      "change": "context",
+      "note": "found again by claude (rank 2, scored S6) in the daily scout; same Anthropic post plus the Opus 5.6 launch page; nothing new, S4 kept (temporary pilot, no standing policy or risk determination changed)"
     }
   ]
 }
