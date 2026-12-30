@@ -36,6 +36,11 @@
       "date": "2026-12-26",
       "change": "context",
       "note": "found by codex (rank 5) and again by agy (rank 8) in the daily scout; same Waymo post; nothing new"
+    },
+    {
+      "date": "2026-12-29",
+      "change": "context",
+      "note": "found again by agy (rank 6, already credited) in the daily scout; its cited URL returns 404, and the working Waymo post is already a source; nothing new. S4 kept against agy's S5"
     }
   ]
 }

@@ -1,0 +1,69 @@
+# Anonymous Lean library claims Langlands reciprocity for GL_n and the grand Riemann hypothesis
+
+## What happened
+
+On 2026-12-29 the GitHub account `constantterm` published the repository `gln` (created 06:10 UTC, pushed 06:49 UTC,
+Apache-2.0, two commits). The whole README is 389 characters. It is dated "12/25/66–12/25/26", signed "anonymous", and
+says these "may be found in Challenge.lean":
+- Langlands reciprocity, Ramanujan, Selberg, etc. for GL_n over number fields;
+- algebraicity of λ = 1/4 Maass forms;
+- grand Riemann;
+- Riemann and automorphy for motives;
+- Fontaine–Mazur for abelian varieties.
+
+Andrew Sutherland (MIT) counts 129,496 Lean files and 18,164,373 lines at commit `2e2c0bfdd88e`. The challenge file has
+29 named theorems in the namespace `Results`, five of which are named like definitions, and 3,858 theorems in all with
+the auxiliary ones. The names include `galois_to_automorphic`, `automorphic_to_galois`, `ramanujan_selberg`,
+`grandRiemann`, `functoriality_all_representations`, `section_conjecture_theorem` and `p_curvature_theorem`.
+
+## Why it matters
+
+Reciprocity between Galois representations and automorphic forms is the core of the Langlands program, which dates from
+1966–67. It was known for GL_n only in special cases. A proof for all GL_n over number fields, with the grand Riemann
+hypothesis and Ramanujan–Selberg, would go well beyond the GRH for Dirichlet L-functions logged on 2026-11-20. It would
+still cover only general linear groups, not the whole program.
+
+## Evidence
+
+- **Sutherland's page** (math.mit.edu/~drew/gln, last updated 2026-12-29 15:31 UTC): "5 of 8 checks passed; 1 still
+  running (comparator); 2 gave no verdict (the export is too large for con-ron). Nothing has been rejected."
+  - Passed: challenge export, con-leche, con-leche --compare, nanoda, Lean paranoid.
+  - con-ron stopped at its own size limit after accepting the first 69% of the declarations. The page calls this "a size
+    limit of the checker and not a verdict on the proofs."
+  - Lean and Mathlib v4.34.1. Permitted axioms: propext, Classical.choice, Quot.sound.
+  - The challenge defines its own terms on top of Mathlib "in 37,779 lines". Whether the statements "say what their names
+    suggest is a separate question, which these checks do not answer."
+  - The checks were run with Claude Code. They began on 2026-12-28, before the repository was public. Startup Fortune
+    notes that the page doesn't say how he received the files.
+- **Scientific American** (Joseph Howlett, 2026-12-29, marked breaking news): Sutherland's audit "had found no errors in
+  the proof, but that assessment is ongoing." Héctor Pastén (PUC Chile): "This is something that people saw as being
+  really far in the future." No expert is quoted as having checked the statements.
+- **Authorship** is unconfirmed. Scientific American says the poster used AI and likely has access to an internal
+  OpenAI or Anthropic model, because every proof of this scale has come from one. It reports social-media speculation
+  about Levent Alpöge (Anthropic), based on the README's style. Let's Data Science says he hasn't claimed the work. It
+  relays reports of a code comment naming Alpöge and Claude, and an analysis finding that about 4% of the files match an
+  earlier public release. That code was already public, so the overlap doesn't identify the poster.
+- **`ai_role: unknown`.** The repository says nothing about AI, and the press statements are inference from scale.
+- **Statement review so far** (GitHub issues opened 2026-12-30, both prepared with AI help, no replies seen):
+  - #137 says `toGL` can silently replace a singular matrix with an unrelated invertible one, which feeds into `PsiJ`.
+  - #155 says this doesn't bite in the range where `PsiJ` is used. It alleges no error, but notes that the file never
+    connects its two local-correspondence notions, or its zeta function to Mathlib's `riemannZeta`.
+
+## Links
+
+None. No source read says which earlier result this builds on. The code overlap is reported second-hand, without a
+clear statement of dependence.
+
+## Open questions
+
+- Does comparator finish cleanly? With independent full passes this would move to `replicated`, as for the November GRH
+  proof and OpenAI's BSD families.
+- Do the definitions of automorphic representation, L-function and the reciprocity bijection match the literature?
+  This is the main risk.
+- Who made it, and how?
+
+## Log
+
+- 2026-12-29: daily scout (bench 2026-12-29), found by agy (rank 1). Read the repository page, README, API record,
+  Sutherland's page, Scientific American, news coverage and two issues. Challenge.lean itself was not read. S10 for the
+  claim as stated; `documented` until the checks finish.

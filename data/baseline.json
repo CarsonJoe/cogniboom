@@ -1621,5 +1621,95 @@
   ],
   "lag_days": 6,
   "legacy": false
+ },
+ "2026-12-29-anonymous-lean-langlands-reciprocity-gln": {
+  "date": "2026-12-29",
+  "logged": "2026-12-29",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 10,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 0,
+  "legacy": false
+ },
+ "2026-12-24-bouchet-six-flow-conjecture-proof": {
+  "date": "2026-12-24",
+  "logged": "2026-12-29",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 5,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 5,
+  "legacy": false
+ },
+ "2026-12-24-polya-szego-capacity-area-conjecture-proof": {
+  "date": "2026-12-24",
+  "logged": "2026-12-29",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 5,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 5,
+  "legacy": false
+ },
+ "2026-12-23-strong-littlewood-conjecture-every-n": {
+  "date": "2026-12-23",
+  "logged": "2026-12-29",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 6,
+  "legacy": false
+ },
+ "2026-12-22-super-intelligence-force-enforcement-memo": {
+  "date": "2026-12-22",
+  "logged": "2026-12-29",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 7,
+  "legacy": false
+ },
+ "2026-12-22-roman-edfs-z10-bright-galaxy-candidate": {
+  "date": "2026-12-22",
+  "logged": "2026-12-29",
+  "domain": "Space",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "lag_days": 7,
+  "legacy": false
  }
 }

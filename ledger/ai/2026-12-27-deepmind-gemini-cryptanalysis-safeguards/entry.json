@@ -30,6 +30,11 @@
       "date": "2026-12-28",
       "change": "logged",
       "note": "found by claude (rank 9) in the daily scout; DeepMind post read. The policy and safeguards are published by Google itself, so documented as a policy, like the Anthropic precedent. Unite.AI coverage not opened and not cited"
+    },
+    {
+      "date": "2026-12-29",
+      "change": "context",
+      "note": "found again by claude (rank 4, already credited) in the daily scout; same DeepMind post; nothing new. S4 kept against claude's S5"
     }
   ]
 }

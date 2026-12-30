@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-22-roman-edfs-z10-bright-galaxy-candidate",
+  "kind": "discovery",
+  "title": "Roman and Euclid images reveal a galaxy candidate at redshift 10, about one magnitude brighter than GN-z11",
+  "date": "2026-12-22",
+  "domain": "Space",
+  "summary": "In arXiv:2612.37734 (2026-12-22), Thomas Harvey (Max Planck Institute for Astronomy) and colleagues report Roman-EDFS-z10, a galaxy candidate found in 0.66 square degrees of Roman commissioning images and also detected in two Euclid bands. They estimate a photometric redshift of 9.97 ± 0.16 and an ultraviolet magnitude of −22.5, about one magnitude brighter than GN-z11. If real, it is more luminous than expected: models without changes to early star formation predict fewer than 0.1 such galaxies. No spectrum has been reported, so the distance is unconfirmed. The paper is submitted to Astronomy & Astrophysics.",
+  "significance": 4,
+  "significance_note": "prior best: GN-z11 (z = 10.60, M_UV = −21.5, spectroscopically confirmed). A candidate about one magnitude brighter at a similar epoch, from early Roman wide-field data, is a strong early-galaxy result (S4). Below S6: a single object, and it extends the known excess of bright early galaxies rather than revealing it",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "label": "Harvey et al., arXiv:2612.37734: An Even Brighter Cosmic Dawn Revealed by Roman and Euclid",
+      "url": "https://arxiv.org/abs/2612.37734",
+      "status": 200,
+      "checked": "2026-12-30",
+      "archived": "sources/01-harvey-et-al-arxiv-2612-37734-an-even-br.txt"
+    }
+  ],
+  "logged": "2026-12-29",
+  "updated": "2026-12-29",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "change": "logged",
+      "note": "found by codex (rank 5) in the daily scout; arXiv page and the main text's results read. Photometric candidate only, submitted but not reviewed, so documented"
+    }
+  ]
+}

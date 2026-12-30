@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-22-super-intelligence-force-enforcement-memo",
+  "kind": "signal",
+  "title": "White House Super Intelligence Force tells US agencies to enforce existing law against AI harms, agentic systems included",
+  "date": "2026-12-22",
+  "domain": "AI",
+  "summary": "On 2026-12-22 the White House's Super Intelligence Force released an 18-page memo telling the heads of federal agencies to \"vigorously enforce existing federal law\" against AI-related harms in four areas: children and families, fraud and financial crime, cyberattacks on critical infrastructure, and national security. It says existing statutes can reach unlawful acts \"involving agentic SI systems\" and that both developers and users remain responsible for unlawful conduct. It creates no new legal obligations, but asks agencies to consider updating or adding regulations where needed.",
+  "significance": 4,
+  "significance_note": "prior comparable: White House NSPM-19 (S6, 2026-12-11), which ordered a federal cybersecurity overhaul. This memo coordinates enforcement of laws already in force and states a position on liability for agentic AI, a notable policy statement (S4 signal anchor); below S6 because it creates no new authority or obligation",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Super Intelligence Force memo: Coordinating the Enforcement of Federal Law to Protect America and the American People (PDF)",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+      "status": 200,
+      "checked": "2026-12-30",
+      "archived": "sources/01-super-intelligence-force-memo-coordinati.txt"
+    },
+    {
+      "kind": "news",
+      "label": "DLA Piper: White House Super Intelligence Force memo on AI risks (2026-12-23)",
+      "url": "https://www.dlapiper.com/en/insights/publications/2026/12/white-house-super-intelligence-force-memo-ai-risks",
+      "status": 429,
+      "checked": "2026-12-30"
+    },
+    {
+      "kind": "news",
+      "label": "FedScoop: Trump AI force tells agencies to address risks with existing law (2026-12-23)",
+      "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+      "status": 200,
+      "checked": "2026-12-30",
+      "archived": "sources/03-fedscoop-trump-ai-force-tells-agencies-t.txt"
+    }
+  ],
+  "logged": "2026-12-29",
+  "updated": "2026-12-29",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "change": "logged",
+      "note": "found by agy (rank 5) in the daily scout; memo pages 1–4 read, with DLA Piper and FedScoop. S4 against agy's S6: it relies on existing authorities and creates no new obligation"
+    }
+  ]
+}

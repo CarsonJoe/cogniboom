@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-23-strong-littlewood-conjecture-every-n",
+  "kind": "discovery",
+  "title": "GPT-6.3 Astra proof extends the strong Littlewood conjecture to sets of every size",
+  "date": "2026-12-23",
+  "domain": "Math",
+  "summary": "In arXiv:2612.39753 (2026-12-23), Abdulaziz Alsalem (University of Warwick) reports that among sets of N integers, arithmetic progressions minimize the L¹ norm of the exponential sum for every N, and that any other set exceeds the minimum by at least 1/32000. His 2026-12-02 preprint had proved the strong conjecture only for large N. The paper also gives a shorter proof of a stronger inverse theorem. It says \"The proofs are due to GPT 6.3 Astra\", with Claude Opus 5.6 used for writing and simplifying. The argument is partly computer-assisted, and the author reports a full Lean formalization; no independent check of it was found.",
+  "significance": 4,
+  "significance_note": "prior best: the author's own proof for sufficiently large N (arXiv:2612.03970, 2026-12-02). Removing the size restriction gives the exact extremal statement for every N, a strong result in harmonic analysis and additive combinatorics (S4). Not higher because the large-N theorem was the main step and predates this paper",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "label": "Alsalem, arXiv:2612.39753: The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem",
+      "url": "https://arxiv.org/abs/2612.39753",
+      "status": 200,
+      "checked": "2026-12-30",
+      "archived": "sources/01-alsalem-arxiv-2612-39753-the-strong-litt.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "Full text (PDF; AI disclosure on p. 8)",
+      "url": "https://arxiv.org/pdf/2612.39753",
+      "status": 200,
+      "checked": "2026-12-30",
+      "archived": "sources/02-full-text-pdf-ai-disclosure-on-p-8.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "Alsalem, arXiv:2612.03970: A Proof of the Inverse and Strong Littlewood Conjectures (large N)",
+      "url": "https://arxiv.org/abs/2612.03970",
+      "status": 200,
+      "checked": "2026-12-30",
+      "archived": "sources/03-alsalem-arxiv-2612-03970-a-proof-of-the-.txt"
+    }
+  ],
+  "logged": "2026-12-29",
+  "updated": "2026-12-29",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "change": "logged",
+      "note": "found by codex (rank 3) in the daily scout; both arXiv records opened and the new paper's text read. The large-N theorem (2026-12-02) predates the window and isn't in the ledger; the every-N theorem first appeared 2026-12-23 and is a separate claim"
+    }
+  ]
+}

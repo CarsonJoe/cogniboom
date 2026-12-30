@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-24-polya-szego-capacity-area-conjecture-proof",
+  "kind": "discovery",
+  "title": "Preprint claims a proof of the 1951 Pólya–Szegő conjecture: a flat disk has the least capacity for its surface area",
+  "date": "2026-12-24",
+  "domain": "Math",
+  "summary": "In arXiv:2612.43894 (2026-12-24), Daguang Chen and Hao Liu (Tsinghua University) claim that among compact convex sets in three-dimensional space with a given surface area, a flat circular disk, and only a disk, has the smallest electrostatic capacity: C²/S ≥ 2/π³. Pólya and Szegő conjectured this in 1951. The paper also gives a stronger bound with an added term that depends on the body's volume. Earlier work had proved only special and local cases, and another group's July 2026 claim of a resolution was withdrawn. No peer review or formalization was found.",
+  "significance": 5,
+  "significance_note": "prior best: the inequality for planar plates (Pólya–Szegő), existence of a minimizer (2005), local minimality of the disk (2011), and a weaker general constant 9/(64π) from Xiao (2017). A sharp proof for all convex bodies settles a well-known 75-year-old problem in shape optimization, clearly above a strong subfield result (S4). Below S6: one inequality in geometric potential theory, with no wider consequences shown yet",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "label": "Chen, Liu, arXiv:2612.43894: Proof of the Pólya–Szegő Capacity-Area Conjecture",
+      "url": "https://arxiv.org/abs/2612.43894",
+      "status": 200,
+      "checked": "2026-12-30",
+      "archived": "sources/01-chen-liu-arxiv-2612-43894-proof-of-the-p.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "Full text (PDF; AI acknowledgment on p. 25)",
+      "url": "https://arxiv.org/pdf/2612.43894",
+      "status": 200,
+      "checked": "2026-12-30",
+      "archived": "sources/02-full-text-pdf-ai-acknowledgment-on-p-25.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "Withdrawn July 2026 claim (Liu, Xiao, Zhang, Zhang, Zhu), arXiv:2607.02273",
+      "url": "https://arxiv.org/abs/2607.02273",
+      "status": 200,
+      "checked": "2026-12-30",
+      "archived": "sources/03-withdrawn-july-2026-claim-liu-xiao-zhang.txt"
+    }
+  ],
+  "logged": "2026-12-29",
+  "updated": "2026-12-29",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "change": "logged",
+      "note": "found by codex (rank 2) in the daily scout; read the arXiv page and the PDF's introduction, main proof section and acknowledgments. An earlier July 2026 claim by others is withdrawn, so this is not a repeat. The authors acknowledge AI for editing and 'preliminary exploration of mathematical proofs', so tool. S5 against codex's S6"
+    }
+  ]
+}

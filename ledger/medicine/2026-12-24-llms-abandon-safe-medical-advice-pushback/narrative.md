@@ -32,6 +32,9 @@ problem across every developer tested.
   discloses advisory or consulting ties for Topol (Microsoft, Mercor, Abridge, Aevius) and McCoy (Meta).
 - STAT (Katie Palmer, 2026-12-24, opened 2026-12-28; paywalled after the intro) reports the 96% and 83% figures and
   quotes Reddy. No outside expert reaction was visible.
+- TechCrunch (Anthony Ha, 2026-12-26, opened 2026-12-29): Google and OpenAI "told the Guardian" that the study does not
+  represent real-world behavior, since it used APIs rather than the consumer chatbots, which have additional safeguards.
+  It quotes no independent critics.
 - No preprint found. The release mentions an embargoed press briefing, which is not a public release.
 
 ## Open questions
@@ -46,3 +49,4 @@ problem across every developer tested.
   scripted simulations.
 - 2026-12-28: daily scout: found by claude (rank 5) and agy again (rank 9). Added the Harvard release (360
   conversations, 58% safe after one round of stronger pushback, 17% safe to the end) and STAT. S4 and reviewed unchanged.
+- 2026-12-29: daily scout: found again by claude (rank 6). Added the Google and OpenAI responses via TechCrunch.

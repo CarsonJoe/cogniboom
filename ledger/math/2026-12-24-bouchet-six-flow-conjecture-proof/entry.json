@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-24-bouchet-six-flow-conjecture-proof",
+  "kind": "discovery",
+  "title": "Preprint claims a proof of Bouchet's 6-flow conjecture for signed graphs, open since 1983",
+  "date": "2026-12-24",
+  "domain": "Math",
+  "summary": "In arXiv:2612.40142 (2026-12-24), Miaomiao Han, Jiaao Li, You Lu and Rong Luo claim that every flow-admissible signed graph has a nowhere-zero 6-flow, meaning an integer flow using only values of size 1 to 5. Bouchet conjectured this in 1983, extending Seymour's 6-flow theorem to signed graphs. The best general bound before it was 8, from another December 2026 preprint; a 2021 journal paper had 11. The proof runs 212 pages, and no peer review or formalization was found. The authors say ChatGPT and Codex helped explore strategies and develop and check parts of the arguments.",
+  "significance": 5,
+  "significance_note": "prior best: a nowhere-zero 8-flow for all flow-admissible signed graphs (Echeverría–Henderschedt, arXiv:2612.06685), after 11 (2021) and 9 (2026). Reaching the conjectured 6 settles the central problem of signed-graph flows after 43 years, clearly above a strong subfield result (S4). Below S6: it closes the last step of a fast-moving bound within one area of graph theory",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+    "codex"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "label": "Han, Li, Lu, Luo, arXiv:2612.40142: A proof of Bouchet's 6-flow conjecture",
+      "url": "https://arxiv.org/abs/2612.40142",
+      "status": 200,
+      "checked": "2026-12-30",
+      "archived": "sources/01-han-li-lu-luo-arxiv-2612-40142-a-proof-o.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "Full text (PDF; declaration of AI use on p. 212)",
+      "url": "https://arxiv.org/pdf/2612.40142v1",
+      "status": 200,
+      "checked": "2026-12-30",
+      "archived": "sources/02-full-text-pdf-declaration-of-ai-use-on-p.txt"
+    },
+    {
+      "kind": "data",
+      "label": "MathWorld: Bouchet's 6-Flow Conjecture",
+      "url": "https://mathworld.wolfram.com/Bouchets6-FlowConjecture.html",
+      "status": 200,
+      "checked": "2026-12-30",
+      "archived": "sources/03-mathworld-bouchet-s-6-flow-conjecture.txt"
+    }
+  ],
+  "logged": "2026-12-29",
+  "updated": "2026-12-29",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "change": "logged",
+      "note": "found by codex (rank 1) in the daily scout; read the arXiv page and the PDF's introduction, final proof page and AI declaration. codex had ai_role unknown; the paper declares ChatGPT and Codex use, so tool. S5 against codex's S6"
+    }
+  ]
+}

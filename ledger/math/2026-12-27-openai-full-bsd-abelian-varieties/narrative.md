@@ -127,3 +127,10 @@ files now import shared definitions. A `builds_on` link needs a source that stat
 - 2026-12-28: daily scout (bench 2026-12-28). Found by claude (rank 1, via history.md and Vibe Math Lab) and agy
   (rank 1, citing Rubinstein's checks). Re-read Sutherland's page: all 88 checks passed, nine with two author patches.
   Added Rubinstein's two pages and Vibe Math Lab. Verification documented → replicated. S10 unchanged.
+- 2026-12-29: daily scout (bench 2026-12-29). Found again by claude (rank 1) and agy (rank 2). Re-read Rubinstein's log
+  (last updated 2026-12-30 04:00 UTC):
+  - with the two patches: Comparator passed on the 10 patched challenges plus the unchanged MonodromyIndependence,
+    replay 18,108/18,108, combined kernels 6/6. The patches change six proof files and no challenge files;
+  - on the published commit: Comparator 2/11 and replay 18,085/18,108, both still running; combined kernels 3/6, with
+    lean4lean stopped by a memory guard at 1.08 TiB, without errors;
+  - no rejections. Sutherland's page is unchanged and still says the patches were not in the repository.

@@ -38,6 +38,11 @@
       "date": "2026-12-24",
       "change": "logged",
       "note": "found by claude (rank 5) in the daily scout; both OpenAI pages read (the retrospective only partly verbatim). All facts are OpenAI's own, so claim"
+    },
+    {
+      "date": "2026-12-29",
+      "change": "context",
+      "note": "found again by claude (rank 3, already credited) in the daily scout via the 2026-12-23 retrospective, already a source; nothing new. S4 kept against claude's S5"
     }
   ]
 }

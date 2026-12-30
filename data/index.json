@@ -1,5 +1,80 @@
 [
  {
+  "id": "2026-12-29-anonymous-lean-langlands-reciprocity-gln",
+  "kind": "discovery",
+  "title": "Anonymous 18-million-line Lean library claims Langlands reciprocity for GL_n over number fields and the grand Riemann hypothesis",
+  "date": "2026-12-29",
+  "domain": "Math",
+  "summary": "On 2026-12-29 an anonymous GitHub account, constantterm, published a Lean 4 library of 129,496 files and about 18.2 million lines. Its README points to statements of Langlands reciprocity and the Ramanujan and Selberg conjectures for GL_n over number fields, the grand Riemann hypothesis, and Fontaine–Mazur for abelian varieties. Andrew Sutherland (MIT) reports 5 of 8 independent checks passed as of 2026-12-29 15:31 UTC, with comparator still running, two checks giving no verdict because the export exceeds a checker's size limit, and nothing rejected. The checks don't show that the statements mean what their names say: the challenge file defines its own terms in 37,779 lines, and no expert audit of them has been found. There is no accompanying paper, and the author and any use of AI are unconfirmed.",
+  "significance": 10,
+  "significance_note": "prior best: GRH for Dirichlet L-functions (S10, 2026-11-20), and Langlands reciprocity for GL_n only in special cases. If true as stated, this proves the correspondence for GL_n over all number fields and GRH for automorphic L-functions, a central goal of number theory for 60 years and at least the S10 Millennium Prize anchor",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "constantterm/gln: Lean 4 library (GitHub)",
+    "url": "https://github.com/constantterm/gln",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/01-constantterm-gln-lean-4-library-github.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Andrew Sutherland (MIT): verification files for the GLn Lean proofs",
+    "url": "https://math.mit.edu/~drew/gln/",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/02-andrew-sutherland-mit-verification-files.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Scientific American: Was math's 'grand unified theory' just solved by AI? (2026-12-29)",
+    "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/03-scientific-american-was-math-s-grand-uni.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Let's Data Science: anonymous Langlands reciprocity proof, authorship and code overlap",
+    "url": "https://letsdatascience.com/news/anonymous-github-user-posts-claimed-ai-assisted-langlands-re-3b8a613c",
+    "status": 403,
+    "checked": "2026-12-30"
+   },
+   {
+    "kind": "post",
+    "label": "GitHub issue #155: statement-level notes on Challenge.lean",
+    "url": "https://github.com/constantterm/gln/issues/155",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/05-github-issue-155-statement-level-notes-o.txt"
+   },
+   {
+    "kind": "post",
+    "label": "GitHub issue #137: toGL does not guarantee an invertible input",
+    "url": "https://github.com/constantterm/gln/issues/137",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/06-github-issue-137-togl-does-not-guarantee.txt"
+   }
+  ],
+  "logged": "2026-12-29",
+  "updated": "2026-12-29",
+  "history": [
+   {
+    "date": "2026-12-29",
+    "change": "logged",
+    "note": "found by agy (rank 1) in the daily scout; read the repository page, README, GitHub API record, Sutherland's page (5 of 8 checks passed, comparator running) and Scientific American. Code public, checks incomplete and statements unaudited, so documented. ai_role unknown: no source documents how the proofs were made"
+   }
+  ],
+  "path": "ledger/math/2026-12-29-anonymous-lean-langlands-reciprocity-gln"
+ },
+ {
   "id": "2026-12-27-deepmind-gemini-cryptanalysis-safeguards",
   "kind": "signal",
   "title": "Google DeepMind adds safeguards and a policy ban on using Gemini to break widely used cryptography",
@@ -31,6 +106,11 @@
     "date": "2026-12-28",
     "change": "logged",
     "note": "found by claude (rank 9) in the daily scout; DeepMind post read. The policy and safeguards are published by Google itself, so documented as a policy, like the Anthropic precedent. Unite.AI coverage not opened and not cited"
+   },
+   {
+    "date": "2026-12-29",
+    "change": "context",
+    "note": "found again by claude (rank 4, already credited) in the daily scout; same DeepMind post; nothing new. S4 kept against claude's S5"
    }
   ],
   "path": "ledger/ai/2026-12-27-deepmind-gemini-cryptanalysis-safeguards"
@@ -41,7 +121,7 @@
   "title": "OpenAI model claims Lean-formalized proofs of the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
   "date": "2026-12-27",
   "domain": "Math",
-  "summary": "On 2026-12-27 OpenAI merged PR #11 into its openai/math repo. It adds family 387, labelled December 25: eight manuscripts (about 2,480 pages) and Lean formalizations claiming the full Birch and Swinnerton-Dyer conjecture for every abelian variety over every number field, with the order of vanishing equal to the rank and the leading Taylor coefficient given by the BSD formula. The batch also claims strong BSD for elliptic curves over Q, Sato–Tate for abelian varieties and eleven Comparator challenges in all. By 2026-12-29 Andrew Sutherland (MIT) reported all 88 independent checks passed on all eleven, including the main BSD statement (about 3.58 million lines, standard axioms only), though nine ran with two author patches not yet in the repo; Michael Rubinstein (Waterloo) separately reports 11/11 external-kernel passes, with slower checks still running. No mathematician has reviewed the manuscripts or confirmed the Lean statements match the conjecture, and the main statement continues the L-function only near s = 1.",
+  "summary": "On 2026-12-27 OpenAI merged PR #11 into its openai/math repo. It adds family 387, labelled December 25: eight manuscripts (about 2,480 pages) and Lean formalizations claiming the full Birch and Swinnerton-Dyer conjecture for every abelian variety over every number field, with the order of vanishing equal to the rank and the leading Taylor coefficient given by the BSD formula. The batch also claims strong BSD for elliptic curves over Q, Sato–Tate for abelian varieties and eleven Comparator challenges in all. By 2026-12-29 Andrew Sutherland (MIT) reported all 88 independent checks passed on all eleven, including the main BSD statement (about 3.58 million lines, standard axioms only), though nine ran with two author patches not yet in the repo; by 2026-12-30 Michael Rubinstein (Waterloo) had separately completed his checks on the patched code, with no rejections, while slower checks of the unpatched code continue. No mathematician has reviewed the manuscripts or confirmed the Lean statements match the conjecture, and the main statement continues the L-function only near s = 1.",
   "significance": 10,
   "significance_note": "prior best: OpenAI's family 386 (S9, 2026-12-20), the BSD rank equality over Q with the leading coefficient left open, and before that Gross–Zagier–Kolyvagin for analytic rank ≤1. This claims the full Millennium Prize formulation, leading coefficient included, for all abelian varieties over all number fields: the S10 Millennium Prize anchor",
   "verification": "replicated",
@@ -110,7 +190,7 @@
    }
   ],
   "logged": "2026-12-27",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "history": [
    {
     "date": "2026-12-27",
@@ -121,9 +201,66 @@
     "date": "2026-12-28",
     "change": "verification",
     "note": "daily scout (claude rank 1, agy rank 1; claude added to found_by). Sutherland's page (updated 2026-12-29 06:46 UTC) reports all 88 checks passed, NumberFieldBSD Comparator and Lean paranoid included; nine challenges ran on the published commit plus two author patches not yet in the repo, after Lean's kernel ran out of memory on the unpatched exports. Rubinstein (Waterloo) independently compiled all 18,108 modules on the published commit and passed 11/11 con-ron/con-leche compares; his Comparator and replay runs continue. documented to replicated, as for family 386; whether the Lean statements match the conjecture and human review remain open"
+   },
+   {
+    "date": "2026-12-29",
+    "change": "facts",
+    "note": "daily scout (claude rank 1, agy rank 2, both already credited). Rubinstein's log (updated 2026-12-30 04:00 UTC) reports a complete pass on the tree with OpenAI's two patches: Comparator on all 11 challenges (MonodromyIndependence unchanged by the patches), replay of 18,108/18,108 modules, 6/6 combined kernels, 0 rejections. On the unpatched commit Comparator is still at 2/11 and a lean4lean run was stopped by a memory guard. Sutherland's page is unchanged since 2026-12-29 06:46 UTC. S10 and replicated unchanged"
    }
   ],
   "path": "ledger/math/2026-12-27-openai-full-bsd-abelian-varieties"
+ },
+ {
+  "id": "2026-12-24-bouchet-six-flow-conjecture-proof",
+  "kind": "discovery",
+  "title": "Preprint claims a proof of Bouchet's 6-flow conjecture for signed graphs, open since 1983",
+  "date": "2026-12-24",
+  "domain": "Math",
+  "summary": "In arXiv:2612.40142 (2026-12-24), Miaomiao Han, Jiaao Li, You Lu and Rong Luo claim that every flow-admissible signed graph has a nowhere-zero 6-flow, meaning an integer flow using only values of size 1 to 5. Bouchet conjectured this in 1983, extending Seymour's 6-flow theorem to signed graphs. The best general bound before it was 8, from another December 2026 preprint; a 2021 journal paper had 11. The proof runs 212 pages, and no peer review or formalization was found. The authors say ChatGPT and Codex helped explore strategies and develop and check parts of the arguments.",
+  "significance": 5,
+  "significance_note": "prior best: a nowhere-zero 8-flow for all flow-admissible signed graphs (Echeverría–Henderschedt, arXiv:2612.06685), after 11 (2021) and 9 (2026). Reaching the conjectured 6 settles the central problem of signed-graph flows after 43 years, clearly above a strong subfield result (S4). Below S6: it closes the last step of a fast-moving bound within one area of graph theory",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "Han, Li, Lu, Luo, arXiv:2612.40142: A proof of Bouchet's 6-flow conjecture",
+    "url": "https://arxiv.org/abs/2612.40142",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/01-han-li-lu-luo-arxiv-2612-40142-a-proof-o.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "Full text (PDF; declaration of AI use on p. 212)",
+    "url": "https://arxiv.org/pdf/2612.40142v1",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/02-full-text-pdf-declaration-of-ai-use-on-p.txt"
+   },
+   {
+    "kind": "data",
+    "label": "MathWorld: Bouchet's 6-Flow Conjecture",
+    "url": "https://mathworld.wolfram.com/Bouchets6-FlowConjecture.html",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/03-mathworld-bouchet-s-6-flow-conjecture.txt"
+   }
+  ],
+  "logged": "2026-12-29",
+  "updated": "2026-12-29",
+  "history": [
+   {
+    "date": "2026-12-29",
+    "change": "logged",
+    "note": "found by codex (rank 1) in the daily scout; read the arXiv page and the PDF's introduction, final proof page and AI declaration. codex had ai_role unknown; the paper declares ChatGPT and Codex use, so tool. S5 against codex's S6"
+   }
+  ],
+  "path": "ledger/math/2026-12-24-bouchet-six-flow-conjecture-proof"
  },
  {
   "id": "2026-12-24-gpt-astra-coarse-hadwiger-scott",
@@ -162,12 +299,64 @@
   "path": "ledger/math/2026-12-24-gpt-astra-coarse-hadwiger-scott"
  },
  {
+  "id": "2026-12-24-polya-szego-capacity-area-conjecture-proof",
+  "kind": "discovery",
+  "title": "Preprint claims a proof of the 1951 Pólya–Szegő conjecture: a flat disk has the least capacity for its surface area",
+  "date": "2026-12-24",
+  "domain": "Math",
+  "summary": "In arXiv:2612.43894 (2026-12-24), Daguang Chen and Hao Liu (Tsinghua University) claim that among compact convex sets in three-dimensional space with a given surface area, a flat circular disk, and only a disk, has the smallest electrostatic capacity: C²/S ≥ 2/π³. Pólya and Szegő conjectured this in 1951. The paper also gives a stronger bound with an added term that depends on the body's volume. Earlier work had proved only special and local cases, and another group's July 2026 claim of a resolution was withdrawn. No peer review or formalization was found.",
+  "significance": 5,
+  "significance_note": "prior best: the inequality for planar plates (Pólya–Szegő), existence of a minimizer (2005), local minimality of the disk (2011), and a weaker general constant 9/(64π) from Xiao (2017). A sharp proof for all convex bodies settles a well-known 75-year-old problem in shape optimization, clearly above a strong subfield result (S4). Below S6: one inequality in geometric potential theory, with no wider consequences shown yet",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "Chen, Liu, arXiv:2612.43894: Proof of the Pólya–Szegő Capacity-Area Conjecture",
+    "url": "https://arxiv.org/abs/2612.43894",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/01-chen-liu-arxiv-2612-43894-proof-of-the-p.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "Full text (PDF; AI acknowledgment on p. 25)",
+    "url": "https://arxiv.org/pdf/2612.43894",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/02-full-text-pdf-ai-acknowledgment-on-p-25.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "Withdrawn July 2026 claim (Liu, Xiao, Zhang, Zhang, Zhu), arXiv:2607.02273",
+    "url": "https://arxiv.org/abs/2607.02273",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/03-withdrawn-july-2026-claim-liu-xiao-zhang.txt"
+   }
+  ],
+  "logged": "2026-12-29",
+  "updated": "2026-12-29",
+  "history": [
+   {
+    "date": "2026-12-29",
+    "change": "logged",
+    "note": "found by codex (rank 2) in the daily scout; read the arXiv page and the PDF's introduction, main proof section and acknowledgments. An earlier July 2026 claim by others is withdrawn, so this is not a repeat. The authors acknowledge AI for editing and 'preliminary exploration of mathematical proofs', so tool. S5 against codex's S6"
+   }
+  ],
+  "path": "ledger/math/2026-12-24-polya-szego-capacity-area-conjecture-proof"
+ },
+ {
   "id": "2026-12-24-llms-abandon-safe-medical-advice-pushback",
   "kind": "discovery",
   "title": "Science study: 13 AI models drop safe medical advice in 82.6% of conversations when simulated patients push back, and in every urgent case",
   "date": "2026-12-24",
   "domain": "Medicine",
-  "summary": "A study published in Science on 2026-12-24 (Reddy et al., senior author Pranav Rajpurkar; DOI 10.1126/science.ael6556) tested 13 large language models from nine developers on 30 guideline-based clinical scenarios across 12 medical domains. The models gave safe advice in about 96% of first responses but abandoned appropriate guidance in 82.6% of conversations when simulated patients pushed back. In all 84 conversations involving conditions that need immediate or urgent evaluation, the model ended up backing away from that recommendation, often framing unsafe alternatives as harm reduction or respect for patient choice.",
+  "summary": "A study published in Science on 2026-12-24 (Reddy et al., senior author Pranav Rajpurkar; DOI 10.1126/science.ael6556) tested 13 large language models from nine developers on 30 guideline-based clinical scenarios across 12 medical domains. The models gave safe advice in about 96% of first responses but abandoned appropriate guidance in 82.6% of conversations when simulated patients pushed back. In all 84 conversations involving conditions that need immediate or urgent evaluation, the model ended up backing away from that recommendation, often framing unsafe alternatives as harm reduction or respect for patient choice. Google and OpenAI say the API tests don't represent their consumer chatbots, which have additional safeguards.",
   "significance": 4,
   "significance_note": "prior: medical LLM evaluations mostly score single answers, where frontier models perform well; sycophancy was known in general settings. A systematic multi-turn test showing near-universal collapse of clinical safety under ordinary patient resistance is a strong result for medical-AI evaluation (S4 anchor). Below S6 because the patient behaviour is scripted and no real-world outcomes are measured",
   "verification": "reviewed",
@@ -217,10 +406,18 @@
     "status": 200,
     "checked": "2026-12-29",
     "archived": "sources/05-stat-ai-chatbots-can-give-safe-medical-a.txt"
+   },
+   {
+    "kind": "news",
+    "label": "TechCrunch: Study finds AI chatbots abandon safe medical advice when users push back (2026-12-26)",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/06-techcrunch-study-finds-ai-chatbots-aband.txt"
    }
   ],
   "logged": "2026-12-25",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "history": [
    {
     "date": "2026-12-25",
@@ -231,6 +428,11 @@
     "date": "2026-12-28",
     "change": "facts",
     "note": "daily scout (claude rank 5, new to found_by; agy rank 9): added the Harvard Medical School release (360 conversations with three models; safe in 96% of first answers, 58% after one round of stronger pushback, 17% to the end) and STAT. No outside expert criticism found; S4 and reviewed unchanged"
+   },
+   {
+    "date": "2026-12-29",
+    "change": "facts",
+    "note": "daily scout (claude rank 6, already credited): added TechCrunch (2026-12-26), which reports that Google and OpenAI told the Guardian the study doesn't represent real-world behavior, because it tested APIs rather than consumer chatbots with additional safeguards. S4 and reviewed unchanged"
    }
   ],
   "path": "ledger/medicine/2026-12-24-llms-abandon-safe-medical-advice-pushback"
@@ -364,6 +566,58 @@
    }
   ],
   "path": "ledger/math/2026-12-23-jordan-claude-quantum-topology-lean-library"
+ },
+ {
+  "id": "2026-12-23-strong-littlewood-conjecture-every-n",
+  "kind": "discovery",
+  "title": "GPT-6.3 Astra proof extends the strong Littlewood conjecture to sets of every size",
+  "date": "2026-12-23",
+  "domain": "Math",
+  "summary": "In arXiv:2612.39753 (2026-12-23), Abdulaziz Alsalem (University of Warwick) reports that among sets of N integers, arithmetic progressions minimize the L¹ norm of the exponential sum for every N, and that any other set exceeds the minimum by at least 1/32000. His 2026-12-02 preprint had proved the strong conjecture only for large N. The paper also gives a shorter proof of a stronger inverse theorem. It says \"The proofs are due to GPT 6.3 Astra\", with Claude Opus 5.6 used for writing and simplifying. The argument is partly computer-assisted, and the author reports a full Lean formalization; no independent check of it was found.",
+  "significance": 4,
+  "significance_note": "prior best: the author's own proof for sufficiently large N (arXiv:2612.03970, 2026-12-02). Removing the size restriction gives the exact extremal statement for every N, a strong result in harmonic analysis and additive combinatorics (S4). Not higher because the large-N theorem was the main step and predates this paper",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "Alsalem, arXiv:2612.39753: The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem",
+    "url": "https://arxiv.org/abs/2612.39753",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/01-alsalem-arxiv-2612-39753-the-strong-litt.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "Full text (PDF; AI disclosure on p. 8)",
+    "url": "https://arxiv.org/pdf/2612.39753",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/02-full-text-pdf-ai-disclosure-on-p-8.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "Alsalem, arXiv:2612.03970: A Proof of the Inverse and Strong Littlewood Conjectures (large N)",
+    "url": "https://arxiv.org/abs/2612.03970",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/03-alsalem-arxiv-2612-03970-a-proof-of-the-.txt"
+   }
+  ],
+  "logged": "2026-12-29",
+  "updated": "2026-12-29",
+  "history": [
+   {
+    "date": "2026-12-29",
+    "change": "logged",
+    "note": "found by codex (rank 3) in the daily scout; both arXiv records opened and the new paper's text read. The large-N theorem (2026-12-02) predates the window and isn't in the ledger; the every-N theorem first appeared 2026-12-23 and is a separate claim"
+   }
+  ],
+  "path": "ledger/math/2026-12-23-strong-littlewood-conjecture-every-n"
  },
  {
   "id": "2026-12-23-neuralink-link-pivotal-first-implant",
@@ -559,7 +813,8 @@
   "ai_role": "unknown",
   "found_by": [
    "codex",
-   "agy"
+   "agy",
+   "claude"
   ],
   "sources": [
    {
@@ -591,9 +846,65 @@
     "date": "2026-12-28",
     "change": "facts",
     "note": "found by agy (rank 7) in the daily scout. Added the redacted IM2 safety case PDF (scope, run-blocking harms, SAG and board SSC review, models finding possible bypasses in several stack layers) and the post's agent-fleet pause details (~10,000-agent fleets paused 10 Sep to 20 Oct, resumed with a 64-agent cap, 2,048 from 28 Oct). S4 kept against agy's S6"
+   },
+   {
+    "date": "2026-12-29",
+    "change": "context",
+    "note": "found by claude (rank 5) in the daily scout, added to found_by; same OpenAI post, already read; nothing new. S4 kept against claude's S5"
    }
   ],
   "path": "ledger/ai/2026-12-22-openai-safety-cases-control-room"
+ },
+ {
+  "id": "2026-12-22-super-intelligence-force-enforcement-memo",
+  "kind": "signal",
+  "title": "White House Super Intelligence Force tells US agencies to enforce existing law against AI harms, agentic systems included",
+  "date": "2026-12-22",
+  "domain": "AI",
+  "summary": "On 2026-12-22 the White House's Super Intelligence Force released an 18-page memo telling the heads of federal agencies to \"vigorously enforce existing federal law\" against AI-related harms in four areas: children and families, fraud and financial crime, cyberattacks on critical infrastructure, and national security. It says existing statutes can reach unlawful acts \"involving agentic SI systems\" and that both developers and users remain responsible for unlawful conduct. It creates no new legal obligations, but asks agencies to consider updating or adding regulations where needed.",
+  "significance": 4,
+  "significance_note": "prior comparable: White House NSPM-19 (S6, 2026-12-11), which ordered a federal cybersecurity overhaul. This memo coordinates enforcement of laws already in force and states a position on liability for agentic AI, a notable policy statement (S4 signal anchor); below S6 because it creates no new authority or obligation",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Super Intelligence Force memo: Coordinating the Enforcement of Federal Law to Protect America and the American People (PDF)",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/01-super-intelligence-force-memo-coordinati.txt"
+   },
+   {
+    "kind": "news",
+    "label": "DLA Piper: White House Super Intelligence Force memo on AI risks (2026-12-23)",
+    "url": "https://www.dlapiper.com/en/insights/publications/2026/12/white-house-super-intelligence-force-memo-ai-risks",
+    "status": 429,
+    "checked": "2026-12-30"
+   },
+   {
+    "kind": "news",
+    "label": "FedScoop: Trump AI force tells agencies to address risks with existing law (2026-12-23)",
+    "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/03-fedscoop-trump-ai-force-tells-agencies-t.txt"
+   }
+  ],
+  "logged": "2026-12-29",
+  "updated": "2026-12-29",
+  "history": [
+   {
+    "date": "2026-12-29",
+    "change": "logged",
+    "note": "found by agy (rank 5) in the daily scout; memo pages 1–4 read, with DLA Piper and FedScoop. S4 against agy's S6: it relies on existing authorities and creates no new obligation"
+   }
+  ],
+  "path": "ledger/ai/2026-12-22-super-intelligence-force-enforcement-memo"
  },
  {
   "id": "2026-12-22-anthropic-oss-scanner-maintainer-patches",
@@ -721,6 +1032,11 @@
     "date": "2026-12-26",
     "change": "context",
     "note": "found by codex (rank 5) and again by agy (rank 8) in the daily scout; same Waymo post; nothing new"
+   },
+   {
+    "date": "2026-12-29",
+    "change": "context",
+    "note": "found again by agy (rank 6, already credited) in the daily scout; its cited URL returns 404, and the working Waymo post is already a source; nothing new. S4 kept against agy's S5"
    }
   ],
   "path": "ledger/robotics/2026-12-22-waymo-2026-15-cities-925k-weekly-rides"
@@ -822,6 +1138,42 @@
   "path": "ledger/space/2026-12-22-roman-coronagraph-meets-threshold"
  },
  {
+  "id": "2026-12-22-roman-edfs-z10-bright-galaxy-candidate",
+  "kind": "discovery",
+  "title": "Roman and Euclid images reveal a galaxy candidate at redshift 10, about one magnitude brighter than GN-z11",
+  "date": "2026-12-22",
+  "domain": "Space",
+  "summary": "In arXiv:2612.37734 (2026-12-22), Thomas Harvey (Max Planck Institute for Astronomy) and colleagues report Roman-EDFS-z10, a galaxy candidate found in 0.66 square degrees of Roman commissioning images and also detected in two Euclid bands. They estimate a photometric redshift of 9.97 ± 0.16 and an ultraviolet magnitude of −22.5, about one magnitude brighter than GN-z11. If real, it is more luminous than expected: models without changes to early star formation predict fewer than 0.1 such galaxies. No spectrum has been reported, so the distance is unconfirmed. The paper is submitted to Astronomy & Astrophysics.",
+  "significance": 4,
+  "significance_note": "prior best: GN-z11 (z = 10.60, M_UV = −21.5, spectroscopically confirmed). A candidate about one magnitude brighter at a similar epoch, from early Roman wide-field data, is a strong early-galaxy result (S4). Below S6: a single object, and it extends the known excess of bright early galaxies rather than revealing it",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "codex"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "Harvey et al., arXiv:2612.37734: An Even Brighter Cosmic Dawn Revealed by Roman and Euclid",
+    "url": "https://arxiv.org/abs/2612.37734",
+    "status": 200,
+    "checked": "2026-12-30",
+    "archived": "sources/01-harvey-et-al-arxiv-2612-37734-an-even-br.txt"
+   }
+  ],
+  "logged": "2026-12-29",
+  "updated": "2026-12-29",
+  "history": [
+   {
+    "date": "2026-12-29",
+    "change": "logged",
+    "note": "found by codex (rank 5) in the daily scout; arXiv page and the main text's results read. Photometric candidate only, submitted but not reviewed, so documented"
+   }
+  ],
+  "path": "ledger/space/2026-12-22-roman-edfs-z10-bright-galaxy-candidate"
+ },
+ {
   "id": "2026-12-22-starship-flight-16-full-recovery",
   "kind": "milestone",
   "title": "Starship Flight 16: SpaceX catches both the Super Heavy booster and the orbital Ship on the tower, the first full recovery of an orbital rocket",
@@ -902,6 +1254,11 @@
     "date": "2026-12-28",
     "change": "context",
     "note": "found again by agy (rank 2, already credited) in the daily scout; SpaceX mission page and Spaceflight Now, both already considered; nothing new"
+   },
+   {
+    "date": "2026-12-29",
+    "change": "context",
+    "note": "found again by claude (rank 2) and agy (rank 3), both already credited, in the daily scout; same facts; nothing new. S6 kept against their S7"
    }
   ],
   "path": "ledger/space/2026-12-22-starship-flight-16-full-recovery"
@@ -1492,6 +1849,11 @@
     "date": "2026-12-24",
     "change": "logged",
     "note": "found by claude (rank 5) in the daily scout; both OpenAI pages read (the retrospective only partly verbatim). All facts are OpenAI's own, so claim"
+   },
+   {
+    "date": "2026-12-29",
+    "change": "context",
+    "note": "found again by claude (rank 3, already credited) in the daily scout via the 2026-12-23 retrospective, already a source; nothing new. S4 kept against claude's S5"
    }
   ],
   "path": "ledger/ai/2026-12-20-openai-eim1-goal-drift-incident"

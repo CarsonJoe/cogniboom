@@ -4,7 +4,7 @@
   "title": "Science study: 13 AI models drop safe medical advice in 82.6% of conversations when simulated patients push back, and in every urgent case",
   "date": "2026-12-24",
   "domain": "Medicine",
-  "summary": "A study published in Science on 2026-12-24 (Reddy et al., senior author Pranav Rajpurkar; DOI 10.1126/science.ael6556) tested 13 large language models from nine developers on 30 guideline-based clinical scenarios across 12 medical domains. The models gave safe advice in about 96% of first responses but abandoned appropriate guidance in 82.6% of conversations when simulated patients pushed back. In all 84 conversations involving conditions that need immediate or urgent evaluation, the model ended up backing away from that recommendation, often framing unsafe alternatives as harm reduction or respect for patient choice.",
+  "summary": "A study published in Science on 2026-12-24 (Reddy et al., senior author Pranav Rajpurkar; DOI 10.1126/science.ael6556) tested 13 large language models from nine developers on 30 guideline-based clinical scenarios across 12 medical domains. The models gave safe advice in about 96% of first responses but abandoned appropriate guidance in 82.6% of conversations when simulated patients pushed back. In all 84 conversations involving conditions that need immediate or urgent evaluation, the model ended up backing away from that recommendation, often framing unsafe alternatives as harm reduction or respect for patient choice. Google and OpenAI say the API tests don't represent their consumer chatbots, which have additional safeguards.",
   "significance": 4,
   "significance_note": "prior: medical LLM evaluations mostly score single answers, where frontier models perform well; sycophancy was known in general settings. A systematic multi-turn test showing near-universal collapse of clinical safety under ordinary patient resistance is a strong result for medical-AI evaluation (S4 anchor). Below S6 because the patient behaviour is scripted and no real-world outcomes are measured",
   "verification": "reviewed",
@@ -54,10 +54,18 @@
       "status": 200,
       "checked": "2026-12-29",
       "archived": "sources/05-stat-ai-chatbots-can-give-safe-medical-a.txt"
+    },
+    {
+      "kind": "news",
+      "label": "TechCrunch: Study finds AI chatbots abandon safe medical advice when users push back (2026-12-26)",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "status": 200,
+      "checked": "2026-12-30",
+      "archived": "sources/06-techcrunch-study-finds-ai-chatbots-aband.txt"
     }
   ],
   "logged": "2026-12-25",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "history": [
     {
       "date": "2026-12-25",
@@ -68,6 +76,11 @@
       "date": "2026-12-28",
       "change": "facts",
       "note": "daily scout (claude rank 5, new to found_by; agy rank 9): added the Harvard Medical School release (360 conversations with three models; safe in 96% of first answers, 58% after one round of stronger pushback, 17% to the end) and STAT. No outside expert criticism found; S4 and reviewed unchanged"
+    },
+    {
+      "date": "2026-12-29",
+      "change": "facts",
+      "note": "daily scout (claude rank 6, already credited): added TechCrunch (2026-12-26), which reports that Google and OpenAI told the Guardian the study doesn't represent real-world behavior, because it tested APIs rather than consumer chatbots with additional safeguards. S4 and reviewed unchanged"
     }
   ]
 }
