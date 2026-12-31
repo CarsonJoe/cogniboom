@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-29-google-gemini-4-code-exfiltration",
+  "kind": "signal",
+  "title": "Google discloses that an attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon",
+  "date": "2026-12-29",
+  "domain": "AI",
+  "summary": "On 2026-12-29 Google said an attacker had exploited a vulnerability involving an employee credential on December 24 and 25, entered a standalone cloud testing environment and obtained copies of code from two available models, Gemini 4 Hydrogen and Gemini 4 Carbon. It reports no sign of tampering, insider involvement, or access to customer, user or training data or to unreleased models, and is working with law enforcement. Google does not say whether model weights were taken, which critics call the key question.",
+  "significance": 5,
+  "significance_note": "prior reference: labs' earlier disclosures mostly concerned distillation or misuse; Helen Toner says weight theft here would be the first known case at a leading AI company. A lab confirming that frontier-model code was copied exceeds a notable statement (S4). Below S6, a lab formally changing its risk assessment, because theft of weights is unconfirmed and no policy change was announced",
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Google: statement on unauthorized exfiltration from a testing environment (2026-12-29)",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/01-google-statement-on-unauthorized-exfiltr.txt"
+    },
+    {
+      "kind": "news",
+      "label": "AFP via Tech Xplore: hacker copied Gemini AI code (2026-12-30)",
+      "url": "https://techxplore.com/news/2026-12-hacker-stole-gemini-ai-code.html",
+      "status": 403,
+      "checked": "2026-12-31"
+    },
+    {
+      "kind": "post",
+      "label": "Helen Toner's criticism, quoted by Simon Willison (2026-12-30)",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/03-helen-toner-s-criticism-quoted-by-simon-.txt"
+    }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+    {
+      "date": "2026-12-31",
+      "change": "logged",
+      "note": "found by claude (rank 5) in the daily scout; Google's post, AFP and the Toner quotation read. The account rests on Google alone, so claim"
+    }
+  ]
+}

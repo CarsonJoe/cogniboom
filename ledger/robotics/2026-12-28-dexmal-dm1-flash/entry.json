@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-28-dexmal-dm1-flash",
+  "kind": "release",
+  "title": "Dexmal releases DM1-Flash, an open 5B robot model that completes 63% of 178 real tasks without task-specific training",
+  "date": "2026-12-28",
+  "domain": "Robotics",
+  "summary": "Dexmal released DM1-Flash, a 5-billion-parameter robot control model with Apache 2.0 weights, and posted its technical report on 2026-12-28. The company reports 62.92% zero-shot success across 178 real-world manipulation tasks, against 24.16% for its earlier DM0.5, and runs it on a single RTX 4090. GPT-6.3 Astra scored higher at 74.16% but took about 16 times longer per success. All results are self-reported.",
+  "significance": 4,
+  "significance_note": "prior best: Dexmal's DM0.5 at 24.16% on the same tasks, and GPT-6.3 Astra at 74.16% but about 1,028 s per success. An open model with 2.6 times its predecessor's success rate on consumer hardware is a notable model update (S4). Not higher because a closed model succeeds more often and nothing is independently tested",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Dexmal/DM1-Flash model card (Hugging Face)",
+      "url": "https://huggingface.co/Dexmal/DM1-Flash",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/01-dexmal-dm1-flash-model-card-hugging-face.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "arXiv:2612.44337, DM1-Flash: Towards Dexterous Intelligence",
+      "url": "https://arxiv.org/abs/2612.44337",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/02-arxiv-2612-44337-dm1-flash-towards-dexte.txt"
+    }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+    {
+      "date": "2026-12-31",
+      "change": "logged",
+      "note": "found by agy (rank 8) in the daily scout; model card and arXiv abstract page read. Dated to arXiv v1 (2026-12-28): the model repository was created on 2026-12-25, but its commits then were release preparation and don't show when it became public"
+    }
+  ]
+}

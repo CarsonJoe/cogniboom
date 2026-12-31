@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-30-nist-accelerates-pqc-deprecates-p256-ed25519",
+  "kind": "signal",
+  "title": "NIST deprecates P-256 and Ed25519 immediately and pulls RSA's phase-out forward, citing AI labs' cryptanalysis",
+  "date": "2026-12-30",
+  "domain": "Computing",
+  "summary": "On 2026-12-30 NIST replaced its cryptographic transition schedule and five US agencies (ODNI, ONCD, NSA, CISA, NIST) issued a follow-up joint statement. Elliptic curves under 384 bits, including P-256 and Ed25519, are deprecated now and disallowed for new signatures and keys after 2027. RSA and larger curves are deprecated after 2028, with quantum-vulnerable public-key algorithms generally disallowed after 2032. The agencies cite quantum-computing progress and mathematical findings by US frontier AI labs; the findings themselves remain unpublished.",
+  "significance": 8,
+  "significance_note": "prior schedule: NIST IR 8547 (October 2026) deprecated these algorithms after 2030 and disallowed them after 2035. The new one deprecates the internet's most used curves at once and disallows them about eight years sooner, partly because of AI-lab cryptanalysis: the S8 anchor, a government reshaping policy because of a capability. Below S9 because the page states no explicit mandate beyond NIST's own approval status",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "links": [
+    {
+      "rel": "builds_on",
+      "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
+      "source": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+    }
+  ],
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "NIST: USG follow-up joint statement on post-quantum cryptography (2026-12-30)",
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/01-nist-usg-follow-up-joint-statement-on-po.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "NIST CSRC: Accelerating cryptographic algorithm transition timelines (2026-12-30)",
+      "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/02-nist-csrc-accelerating-cryptographic-alg.txt"
+    },
+    {
+      "kind": "data",
+      "label": "NIST: Cryptographic algorithm transitions, timelines",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/03-nist-cryptographic-algorithm-transitions.txt"
+    },
+    {
+      "kind": "news",
+      "label": "PostQuantum.com (Marin Ivezic): NIST IR 8547 final, with a 2026-12-31 update on the superseding dates",
+      "url": "https://postquantum.com/security-pqc/nist-ir-8547-final/",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/04-postquantum-com-marin-ivezic-nist-ir-854.txt"
+    }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+    {
+      "date": "2026-12-31",
+      "change": "logged",
+      "note": "found by agy (rank 3) in the daily scout; joint statement, CSRC notice and part of the timelines page read. Logged separately from the 2026-12-02 disclosure because the schedule is a new government decision"
+    }
+  ]
+}

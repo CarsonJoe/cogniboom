@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-24-red-mud-rare-earth-selective-extraction",
+  "kind": "discovery",
+  "title": "Mapping where red mud holds its rare earths lets a bench process recover over 70% of them",
+  "date": "2026-12-24",
+  "domain": "Materials",
+  "summary": "A Science paper published on 2026-12-24, led by Pacific Northwest National Laboratory, shows how alumina refining redistributes rare earths in red mud among carbonates, iron oxides and titanium-rich perovskite. A stepwise bench-scale extraction built on that map recovered more than 70% of the rare earths in three oxide streams, each above 96% purity, and about 68% of the scandium as 99%-pure oxide. The material came from one Louisiana refinery, and commercial figures are modeled.",
+  "significance": 4,
+  "significance_note": "prior work: rare-earth recovery from red mud has been studied and patented for decades, and the sources give no numeric record to compare. Identifying the mineral hosts and using them for selective, high-purity recovery is a strong subfield result (S4). Not higher because it is bench-scale on one refinery's residue",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "AAAS / Science (EurekAlert!): rare earths from red mud (2026-12-24)",
+      "url": "https://www.eurekalert.org/news-releases/1156740",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/01-aaas-science-eurekalert-rare-earths-from.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "Crossref record with abstract: Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction (Science 394:1454–1460)",
+      "url": "https://api.crossref.org/works/10.1126/science.aeh3926",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/02-crossref-record-with-abstract-bayer-proc.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Interesting Engineering: rare earths extracted from aluminum waste (2026-12-25)",
+      "url": "https://interestingengineering.com/science/rare-earths-extracted-from-aluminum-waste-red-mud",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/03-interesting-engineering-rare-earths-extr.txt"
+    }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+    {
+      "date": "2026-12-31",
+      "change": "logged",
+      "note": "found by agy (rank 5) in the daily scout; AAAS release and Crossref abstract read (received 2026-03-21, accepted 2026-10-07, published 2026-12-24). A search for a preprint found none"
+    }
+  ]
+}

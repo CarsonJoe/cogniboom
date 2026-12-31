@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-29-khovanov-torsion-detects-unknot",
+  "kind": "discovery",
+  "title": "Preprint claims a proof of Shumakovitch's conjecture: 2-torsion in Khovanov homology detects the unknot",
+  "date": "2026-12-29",
+  "domain": "Math",
+  "summary": "On 2026-12-29 Zhechi Cheng (Wuhan University) posted a proof that the integral Khovanov homology of every nontrivial knot contains a Z/2 summand, as Shumakovitch conjectured. It follows that a knot is trivial exactly when its reduced Khovanov homology sits in a single quantum grading modulo four. The author credits ChatGPT with proposing the key proposition and the argument that proves it, and reports checking that argument line by line. The preprint is unreviewed.",
+  "significance": 4,
+  "significance_note": "prior best: the conjecture was proved for alternating knots, semi-adequate knots and knots of unknotting number one, and Kronheimer and Mrowka had shown that reduced Khovanov homology detects the unknot. The general case is a strong result leading its subfield (S4); unknot detection itself was already known",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "arXiv:2612.46750, Zhechi Cheng: preprint proving Shumakovitch's conjecture",
+      "url": "https://arxiv.org/abs/2612.46750",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/01-arxiv-2612-46750-zhechi-cheng-preprint-p.txt"
+    }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+    {
+      "date": "2026-12-31",
+      "change": "logged",
+      "note": "found by claude (rank 8) in the daily scout; introduction and acknowledgements read. ai_role major, not tool: ChatGPT proposed Proposition 2.3, on which the main theorems rest, and its proof"
+    }
+  ]
+}

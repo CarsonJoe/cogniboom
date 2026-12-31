@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-24-electric-field-sam-perovskite-modules",
+  "kind": "capability",
+  "title": "Electric-field coating step gives ambient blade-coated perovskite modules a certified 25.4% efficiency",
+  "date": "2026-12-24",
+  "domain": "Energy",
+  "summary": "A Science paper published on 2026-12-24 by Yangyang Liu, Shangshang Chen and colleagues uses an electric field to even out the self-assembled molecular layer beneath a perovskite film during blade coating in ambient air. The abstract reports stabilized efficiencies of 27.4% for cells and a certified 25.4% for modules larger than 20 cm². Efficiency held at 93.7% of its initial value after 2,300 hours of operation at 85°C and 50% relative humidity.",
+  "significance": 4,
+  "significance_note": "prior best found: certified 24.0% for a perovskite minimodule (NREL and CubicPV, 2025) and for an 810 cm² module (August 2026). A 1.4-point gain with a scalable ambient process and long hot operation is a strong subfield result (S4). Not higher because the area is far below commercial size and the search for prior records was not exhaustive",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "label": "Crossref record with abstract: Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules (Science)",
+      "url": "https://api.crossref.org/works/10.1126/science.aei7982",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/01-crossref-record-with-abstract-electric-f.txt"
+    },
+    {
+      "kind": "news",
+      "label": "pv magazine: certified 24.0% on an 810 cm² perovskite module (prior result, 2026-08-17)",
+      "url": "https://www.pv-magazine.com/2026/08/17/chinese-scientists-achieve-record-breaking-24-0-efficieny-for-meter-scale-perovskite-solar-modules/",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/02-pv-magazine-certified-24-0-on-an-810-cm-.txt"
+    },
+    {
+      "kind": "news",
+      "label": "CleanTechnica / NREL: certified 24.0% perovskite minimodule (prior result, 2025-07-09)",
+      "url": "https://cleantechnica.com/2025/07/09/nrel-cubicpv-push-perovskite-minimodule-performance-to-new-heights/",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/03-cleantechnica-nrel-certified-24-0-perovs.txt"
+    }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+    {
+      "date": "2026-12-31",
+      "change": "logged",
+      "note": "found by agy (rank 4) in the daily scout; Crossref abstract and dates read (received 2026-05-12, accepted 2026-10-19, published 2026-12-24). Full text not accessible; no preprint seen in the records"
+    }
+  ]
+}

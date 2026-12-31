@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-30-lin-mip-star-re-perfect-completeness",
+  "kind": "discovery",
+  "title": "Two AI-assisted preprints prove LIN-MIP* = RE with perfect completeness: linear games with entanglement are as hard as the halting problem",
+  "date": "2026-12-30",
+  "domain": "Math",
+  "summary": "Two concurrent preprints posted on 2026-12-30 prove that deciding whether entangled players can win a linear-system game perfectly, or only with probability below a fixed constant, is as hard as the halting problem. Fu, Yu, Zhang and Zhao use three variables per equation with soundness at most 0.9135 and obtain a finitely presented non-hyperlinear group; Haochen Xu uses at most four variables with near-optimal question length. Both credit GPT-6-series models with much of the proof work and publish Lean 4 formalizations, which have not been independently checked.",
+  "significance": 5,
+  "significance_note": "prior best: Taller and Vidick's LIN-MIP* = RE with completeness 1−ε, and Alekseev, Liu and Thom's proof (September 2026) that non-hyperlinear groups exist. Reaching perfect completeness settles an explicit open question, and exceeds a strong subfield result (S4) by linking complexity, entanglement and group theory. Below S6 because MIP* = RE and the first non-hyperlinear group came earlier",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "arXiv:2612.47621, Fu, Yu, Zhang and Zhao: LIN-MIP* = RE",
+      "url": "https://arxiv.org/abs/2612.47621",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/01-arxiv-2612-47621-fu-yu-zhang-and-zhao-li.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "arXiv:2612.47756, Xu: LIN-MIP* = RE with Perfect Completeness and Optimal Communication",
+      "url": "https://arxiv.org/abs/2612.47756",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/02-arxiv-2612-47756-xu-lin-mip-re-with-perf.txt"
+    },
+    {
+      "kind": "code",
+      "label": "Lean 4.36.0 formalization accompanying arXiv:2612.47621",
+      "url": "https://github.com/trzstony/BCS_Halting_Lean_4.36.0",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/03-lean-4-36-0-formalization-accompanying-a.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "arXiv:2609.37761, Alekseev, Liu and Thom: prior proof that a non-hyperlinear group exists",
+      "url": "https://arxiv.org/abs/2609.37761",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/04-arxiv-2609-37761-alekseev-liu-and-thom-p.txt"
+    }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+    {
+      "date": "2026-12-31",
+      "change": "logged",
+      "note": "found by claude (rank 4) in the daily scout; introductions and AI disclosures of both PDFs read, plus the Lean README. One story because both papers prove the same claim. ai_role major from both disclosures"
+    }
+  ]
+}

@@ -134,3 +134,7 @@ files now import shared definitions. A `builds_on` link needs a source that stat
   - on the published commit: Comparator 2/11 and replay 18,085/18,108, both still running; combined kernels 3/6, with
     lean4lean stopped by a memory guard at 1.08 TiB, without errors;
   - no rejections. Sutherland's page is unchanged and still says the patches were not in the repository.
+- 2026-12-31: daily scout (bench 2026-12-31). Found again by claude and agy (both rank 2). Rubinstein's log (last updated
+  2026-12-30 22:34 UTC) now labels the unpatched run "Partial": Comparator 2/11, the other nine hitting "unpatched
+  kernel-unfolding memory limits", and replay 18,085/18,108, the last 23 modules stopped by memory limits. No rejections.
+  Sutherland's page is unchanged.

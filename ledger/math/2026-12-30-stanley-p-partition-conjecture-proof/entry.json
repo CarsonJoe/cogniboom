@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-30-stanley-p-partition-conjecture-proof",
+  "kind": "discovery",
+  "title": "Preprint claims a proof of Stanley's 1972 P-partition conjecture",
+  "date": "2026-12-30",
+  "domain": "Math",
+  "summary": "On 2026-12-30 Teresa Xueshan Li, Yong Liao and Houyi Yu (Southwest University) posted a proof that every finite labeled poset with a symmetric P-partition generating function comes from a skew Young diagram. The symmetric generating functions of this kind are then exactly the skew Schur functions. The paper also proves Malvenuto's conjecture on convex subposets and answers questions of McNamara and Ward. It is an unreviewed preprint.",
+  "significance": 4,
+  "significance_note": "prior best: Stanley's natural-labeling case, computer checks through eight elements and Malvenuto's special case. A full proof closes a 54-year-old conjecture in algebraic combinatorics: a strong result leading its subfield (S4), with little shown reach beyond it",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "arXiv:2612.49002, Li, Liao and Yu: A Proof of Stanley's P-Partition Conjecture",
+      "url": "https://arxiv.org/abs/2612.49002",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/01-arxiv-2612-49002-li-liao-and-yu-a-proof-.txt"
+    }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+    {
+      "date": "2026-12-31",
+      "change": "logged",
+      "note": "found by claude (rank 7) in the daily scout; abstract and introduction read. The end of the paper was not read, so any AI disclosure there is unknown"
+    }
+  ]
+}

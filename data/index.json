@@ -1,18 +1,277 @@
 [
  {
+  "id": "2026-12-30-nist-accelerates-pqc-deprecates-p256-ed25519",
+  "kind": "signal",
+  "title": "NIST deprecates P-256 and Ed25519 immediately and pulls RSA's phase-out forward, citing AI labs' cryptanalysis",
+  "date": "2026-12-30",
+  "domain": "Computing",
+  "summary": "On 2026-12-30 NIST replaced its cryptographic transition schedule and five US agencies (ODNI, ONCD, NSA, CISA, NIST) issued a follow-up joint statement. Elliptic curves under 384 bits, including P-256 and Ed25519, are deprecated now and disallowed for new signatures and keys after 2027. RSA and larger curves are deprecated after 2028, with quantum-vulnerable public-key algorithms generally disallowed after 2032. The agencies cite quantum-computing progress and mathematical findings by US frontier AI labs; the findings themselves remain unpublished.",
+  "significance": 8,
+  "significance_note": "prior schedule: NIST IR 8547 (October 2026) deprecated these algorithms after 2030 and disallowed them after 2035. The new one deprecates the internet's most used curves at once and disallows them about eight years sooner, partly because of AI-lab cryptanalysis: the S8 anchor, a government reshaping policy because of a capability. Below S9 because the page states no explicit mandate beyond NIST's own approval status",
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "links": [
+   {
+    "rel": "builds_on",
+    "id": "2026-12-02-ai-classical-cryptography-weaknesses-pqc",
+    "source": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+   }
+  ],
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "NIST: USG follow-up joint statement on post-quantum cryptography (2026-12-30)",
+    "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/01-nist-usg-follow-up-joint-statement-on-po.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "NIST CSRC: Accelerating cryptographic algorithm transition timelines (2026-12-30)",
+    "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/02-nist-csrc-accelerating-cryptographic-alg.txt"
+   },
+   {
+    "kind": "data",
+    "label": "NIST: Cryptographic algorithm transitions, timelines",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/03-nist-cryptographic-algorithm-transitions.txt"
+   },
+   {
+    "kind": "news",
+    "label": "PostQuantum.com (Marin Ivezic): NIST IR 8547 final, with a 2026-12-31 update on the superseding dates",
+    "url": "https://postquantum.com/security-pqc/nist-ir-8547-final/",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/04-postquantum-com-marin-ivezic-nist-ir-854.txt"
+   }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+   {
+    "date": "2026-12-31",
+    "change": "logged",
+    "note": "found by agy (rank 3) in the daily scout; joint statement, CSRC notice and part of the timelines page read. Logged separately from the 2026-12-02 disclosure because the schedule is a new government decision"
+   }
+  ],
+  "path": "ledger/computing/2026-12-30-nist-accelerates-pqc-deprecates-p256-ed25519"
+ },
+ {
+  "id": "2026-12-30-lin-mip-star-re-perfect-completeness",
+  "kind": "discovery",
+  "title": "Two AI-assisted preprints prove LIN-MIP* = RE with perfect completeness: linear games with entanglement are as hard as the halting problem",
+  "date": "2026-12-30",
+  "domain": "Math",
+  "summary": "Two concurrent preprints posted on 2026-12-30 prove that deciding whether entangled players can win a linear-system game perfectly, or only with probability below a fixed constant, is as hard as the halting problem. Fu, Yu, Zhang and Zhao use three variables per equation with soundness at most 0.9135 and obtain a finitely presented non-hyperlinear group; Haochen Xu uses at most four variables with near-optimal question length. Both credit GPT-6-series models with much of the proof work and publish Lean 4 formalizations, which have not been independently checked.",
+  "significance": 5,
+  "significance_note": "prior best: Taller and Vidick's LIN-MIP* = RE with completeness 1−ε, and Alekseev, Liu and Thom's proof (September 2026) that non-hyperlinear groups exist. Reaching perfect completeness settles an explicit open question, and exceeds a strong subfield result (S4) by linking complexity, entanglement and group theory. Below S6 because MIP* = RE and the first non-hyperlinear group came earlier",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "arXiv:2612.47621, Fu, Yu, Zhang and Zhao: LIN-MIP* = RE",
+    "url": "https://arxiv.org/abs/2612.47621",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/01-arxiv-2612-47621-fu-yu-zhang-and-zhao-li.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "arXiv:2612.47756, Xu: LIN-MIP* = RE with Perfect Completeness and Optimal Communication",
+    "url": "https://arxiv.org/abs/2612.47756",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/02-arxiv-2612-47756-xu-lin-mip-re-with-perf.txt"
+   },
+   {
+    "kind": "code",
+    "label": "Lean 4.36.0 formalization accompanying arXiv:2612.47621",
+    "url": "https://github.com/trzstony/BCS_Halting_Lean_4.36.0",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/03-lean-4-36-0-formalization-accompanying-a.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "arXiv:2609.37761, Alekseev, Liu and Thom: prior proof that a non-hyperlinear group exists",
+    "url": "https://arxiv.org/abs/2609.37761",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/04-arxiv-2609-37761-alekseev-liu-and-thom-p.txt"
+   }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+   {
+    "date": "2026-12-31",
+    "change": "logged",
+    "note": "found by claude (rank 4) in the daily scout; introductions and AI disclosures of both PDFs read, plus the Lean README. One story because both papers prove the same claim. ai_role major from both disclosures"
+   }
+  ],
+  "path": "ledger/math/2026-12-30-lin-mip-star-re-perfect-completeness"
+ },
+ {
+  "id": "2026-12-30-stanley-p-partition-conjecture-proof",
+  "kind": "discovery",
+  "title": "Preprint claims a proof of Stanley's 1972 P-partition conjecture",
+  "date": "2026-12-30",
+  "domain": "Math",
+  "summary": "On 2026-12-30 Teresa Xueshan Li, Yong Liao and Houyi Yu (Southwest University) posted a proof that every finite labeled poset with a symmetric P-partition generating function comes from a skew Young diagram. The symmetric generating functions of this kind are then exactly the skew Schur functions. The paper also proves Malvenuto's conjecture on convex subposets and answers questions of McNamara and Ward. It is an unreviewed preprint.",
+  "significance": 4,
+  "significance_note": "prior best: Stanley's natural-labeling case, computer checks through eight elements and Malvenuto's special case. A full proof closes a 54-year-old conjecture in algebraic combinatorics: a strong result leading its subfield (S4), with little shown reach beyond it",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "arXiv:2612.49002, Li, Liao and Yu: A Proof of Stanley's P-Partition Conjecture",
+    "url": "https://arxiv.org/abs/2612.49002",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/01-arxiv-2612-49002-li-liao-and-yu-a-proof-.txt"
+   }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+   {
+    "date": "2026-12-31",
+    "change": "logged",
+    "note": "found by claude (rank 7) in the daily scout; abstract and introduction read. The end of the paper was not read, so any AI disclosure there is unknown"
+   }
+  ],
+  "path": "ledger/math/2026-12-30-stanley-p-partition-conjecture-proof"
+ },
+ {
+  "id": "2026-12-29-google-gemini-4-code-exfiltration",
+  "kind": "signal",
+  "title": "Google discloses that an attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon",
+  "date": "2026-12-29",
+  "domain": "AI",
+  "summary": "On 2026-12-29 Google said an attacker had exploited a vulnerability involving an employee credential on December 24 and 25, entered a standalone cloud testing environment and obtained copies of code from two available models, Gemini 4 Hydrogen and Gemini 4 Carbon. It reports no sign of tampering, insider involvement, or access to customer, user or training data or to unreleased models, and is working with law enforcement. Google does not say whether model weights were taken, which critics call the key question.",
+  "significance": 5,
+  "significance_note": "prior reference: labs' earlier disclosures mostly concerned distillation or misuse; Helen Toner says weight theft here would be the first known case at a leading AI company. A lab confirming that frontier-model code was copied exceeds a notable statement (S4). Below S6, a lab formally changing its risk assessment, because theft of weights is unconfirmed and no policy change was announced",
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Google: statement on unauthorized exfiltration from a testing environment (2026-12-29)",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/01-google-statement-on-unauthorized-exfiltr.txt"
+   },
+   {
+    "kind": "news",
+    "label": "AFP via Tech Xplore: hacker copied Gemini AI code (2026-12-30)",
+    "url": "https://techxplore.com/news/2026-12-hacker-stole-gemini-ai-code.html",
+    "status": 403,
+    "checked": "2026-12-31"
+   },
+   {
+    "kind": "post",
+    "label": "Helen Toner's criticism, quoted by Simon Willison (2026-12-30)",
+    "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/03-helen-toner-s-criticism-quoted-by-simon-.txt"
+   }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+   {
+    "date": "2026-12-31",
+    "change": "logged",
+    "note": "found by claude (rank 5) in the daily scout; Google's post, AFP and the Toner quotation read. The account rests on Google alone, so claim"
+   }
+  ],
+  "path": "ledger/ai/2026-12-29-google-gemini-4-code-exfiltration"
+ },
+ {
+  "id": "2026-12-29-russian-brazilian-draughts-solved",
+  "kind": "discovery",
+  "title": "Russian and Brazilian draughts are solved as draws, with certificates checked in Lean and all programs written by AI",
+  "date": "2026-12-29",
+  "domain": "Computing",
+  "summary": "On 2026-12-29 Victor and Vasily Naumik, independent researchers, reported that Russian and Brazilian draughts are draws with perfect play. For Russian draughts, a 14.3-hour laptop search linked the opening to endgame tables covering 613 billion positions, leaving 1.35 billion small claims that several programs checked, including a Lean verifier proven to accept only a draw. AI systems wrote all the programs under Victor Naumik's direction. The data is public, but nobody outside the project has repeated the check.",
+  "significance": 4,
+  "significance_note": "prior best: checkers, solved as a draw in 2007 by Schaeffer et al. with a search about 600 times larger and no fully checkable proof, and Italian draughts, announced shortly before this. Solving two widely played games with public, formally checked certificates is a strong subfield result (S4); it follows the checkers precedent, so not higher",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "arXiv:2612.47009, Naumik and Naumik: Russian and Brazilian draughts are solved",
+    "url": "https://arxiv.org/abs/2612.47009",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/01-arxiv-2612-47009-naumik-and-naumik-russi.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Zenodo: Russian draughts certificates, endgame tables and verifiers",
+    "url": "https://zenodo.org/records/25689544",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/02-zenodo-russian-draughts-certificates-end.txt"
+   }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+   {
+    "date": "2026-12-31",
+    "change": "logged",
+    "note": "found by claude (rank 6) in the daily scout; main text of the PDF and the Zenodo record read. ai_role major: the paper says all programs were written by AI systems"
+   }
+  ],
+  "path": "ledger/computing/2026-12-29-russian-brazilian-draughts-solved"
+ },
+ {
   "id": "2026-12-29-anonymous-lean-langlands-reciprocity-gln",
   "kind": "discovery",
   "title": "Anonymous 18-million-line Lean library claims Langlands reciprocity for GL_n over number fields and the grand Riemann hypothesis",
   "date": "2026-12-29",
   "domain": "Math",
-  "summary": "On 2026-12-29 an anonymous GitHub account, constantterm, published a Lean 4 library of 129,496 files and about 18.2 million lines. Its README points to statements of Langlands reciprocity and the Ramanujan and Selberg conjectures for GL_n over number fields, the grand Riemann hypothesis, and Fontaine–Mazur for abelian varieties. Andrew Sutherland (MIT) reports 5 of 8 independent checks passed as of 2026-12-29 15:31 UTC, with comparator still running, two checks giving no verdict because the export exceeds a checker's size limit, and nothing rejected. The checks don't show that the statements mean what their names say: the challenge file defines its own terms in 37,779 lines, and no expert audit of them has been found. There is no accompanying paper, and the author and any use of AI are unconfirmed.",
+  "summary": "On 2026-12-29 an anonymous GitHub account, constantterm, published a Lean 4 library of 129,496 files and about 18.2 million lines. Its README points to statements of Langlands reciprocity and the Ramanujan and Selberg conjectures for GL_n over number fields, the grand Riemann hypothesis, and Fontaine–Mazur for abelian varieties. By 2026-12-30 Andrew Sutherland (MIT) reported 6 of 8 independent checks passed, comparator included; the other two gave no verdict because the export exceeds a checker's size limit, and nothing was rejected. The checks don't show that the statements mean what their names say: the challenge file defines its own terms in 37,779 lines, and no expert audit of them has been found. There is no accompanying paper, and the author and any use of AI are unconfirmed.",
   "significance": 10,
   "significance_note": "prior best: GRH for Dirichlet L-functions (S10, 2026-11-20), and Langlands reciprocity for GL_n only in special cases. If true as stated, this proves the correspondence for GL_n over all number fields and GRH for automorphic L-functions, a central goal of number theory for 60 years and at least the S10 Millennium Prize anchor",
-  "verification": "documented",
+  "verification": "replicated",
   "readiness": "research",
   "ai_role": "unknown",
   "found_by": [
-   "agy"
+   "agy",
+   "claude"
   ],
   "sources": [
    {
@@ -61,18 +320,147 @@
     "status": 200,
     "checked": "2026-12-30",
     "archived": "sources/06-github-issue-137-togl-does-not-guarantee.txt"
+   },
+   {
+    "kind": "news",
+    "label": "The Next Web: anonymous Langlands proof on GitHub (2026-12-30)",
+    "url": "https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/07-the-next-web-anonymous-langlands-proof-o.txt"
    }
   ],
   "logged": "2026-12-29",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "history": [
    {
     "date": "2026-12-29",
     "change": "logged",
     "note": "found by agy (rank 1) in the daily scout; read the repository page, README, GitHub API record, Sutherland's page (5 of 8 checks passed, comparator running) and Scientific American. Code public, checks incomplete and statements unaudited, so documented. ai_role unknown: no source documents how the proofs were made"
+   },
+   {
+    "date": "2026-12-31",
+    "change": "verification",
+    "note": "daily scout (claude rank 1, new to found_by; agy rank 1). Sutherland's page (updated 2026-12-30 15:40 UTC) reports 6 of 8 checks passed: comparator passed 2026-12-30 13:01 UTC after a rerun with a different memory setting. The two con-ron checks gave no verdict (size limit); nothing rejected. documented to replicated, the ladder's step for a formal check by others, as for the BSD families. This covers the formal proofs only: the statements remain unaudited"
    }
   ],
   "path": "ledger/math/2026-12-29-anonymous-lean-langlands-reciprocity-gln"
+ },
+ {
+  "id": "2026-12-29-khovanov-torsion-detects-unknot",
+  "kind": "discovery",
+  "title": "Preprint claims a proof of Shumakovitch's conjecture: 2-torsion in Khovanov homology detects the unknot",
+  "date": "2026-12-29",
+  "domain": "Math",
+  "summary": "On 2026-12-29 Zhechi Cheng (Wuhan University) posted a proof that the integral Khovanov homology of every nontrivial knot contains a Z/2 summand, as Shumakovitch conjectured. It follows that a knot is trivial exactly when its reduced Khovanov homology sits in a single quantum grading modulo four. The author credits ChatGPT with proposing the key proposition and the argument that proves it, and reports checking that argument line by line. The preprint is unreviewed.",
+  "significance": 4,
+  "significance_note": "prior best: the conjecture was proved for alternating knots, semi-adequate knots and knots of unknotting number one, and Kronheimer and Mrowka had shown that reduced Khovanov homology detects the unknot. The general case is a strong result leading its subfield (S4); unknot detection itself was already known",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "arXiv:2612.46750, Zhechi Cheng: preprint proving Shumakovitch's conjecture",
+    "url": "https://arxiv.org/abs/2612.46750",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/01-arxiv-2612-46750-zhechi-cheng-preprint-p.txt"
+   }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+   {
+    "date": "2026-12-31",
+    "change": "logged",
+    "note": "found by claude (rank 8) in the daily scout; introduction and acknowledgements read. ai_role major, not tool: ChatGPT proposed Proposition 2.3, on which the main theorems rest, and its proof"
+   }
+  ],
+  "path": "ledger/math/2026-12-29-khovanov-torsion-detects-unknot"
+ },
+ {
+  "id": "2026-12-28-dexmal-dm1-flash",
+  "kind": "release",
+  "title": "Dexmal releases DM1-Flash, an open 5B robot model that completes 63% of 178 real tasks without task-specific training",
+  "date": "2026-12-28",
+  "domain": "Robotics",
+  "summary": "Dexmal released DM1-Flash, a 5-billion-parameter robot control model with Apache 2.0 weights, and posted its technical report on 2026-12-28. The company reports 62.92% zero-shot success across 178 real-world manipulation tasks, against 24.16% for its earlier DM0.5, and runs it on a single RTX 4090. GPT-6.3 Astra scored higher at 74.16% but took about 16 times longer per success. All results are self-reported.",
+  "significance": 4,
+  "significance_note": "prior best: Dexmal's DM0.5 at 24.16% on the same tasks, and GPT-6.3 Astra at 74.16% but about 1,028 s per success. An open model with 2.6 times its predecessor's success rate on consumer hardware is a notable model update (S4). Not higher because a closed model succeeds more often and nothing is independently tested",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Dexmal/DM1-Flash model card (Hugging Face)",
+    "url": "https://huggingface.co/Dexmal/DM1-Flash",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/01-dexmal-dm1-flash-model-card-hugging-face.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "arXiv:2612.44337, DM1-Flash: Towards Dexterous Intelligence",
+    "url": "https://arxiv.org/abs/2612.44337",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/02-arxiv-2612-44337-dm1-flash-towards-dexte.txt"
+   }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+   {
+    "date": "2026-12-31",
+    "change": "logged",
+    "note": "found by agy (rank 8) in the daily scout; model card and arXiv abstract page read. Dated to arXiv v1 (2026-12-28): the model repository was created on 2026-12-25, but its commits then were release preparation and don't show when it became public"
+   }
+  ],
+  "path": "ledger/robotics/2026-12-28-dexmal-dm1-flash"
+ },
+ {
+  "id": "2026-12-28-sn-2026afyl-type-ia-z3",
+  "kind": "discovery",
+  "title": "JWST finds the most distant spectroscopically confirmed Type Ia supernova, at redshift 3.057",
+  "date": "2026-12-28",
+  "domain": "Space",
+  "summary": "On 2026-12-28 Ming-Yang Zhuang and colleagues reported SN 2026afyl, an unlensed Type Ia supernova at redshift 3.057, about two billion years after the Big Bang. Its JWST spectrum shows normal silicon and calcium features, and its distance modulus differs from flat ΛCDM by −0.01 ± 0.18 magnitudes. The authors call it the most distant spectroscopically confirmed Type Ia supernova to date. The preprint is unreviewed and covers one object.",
+  "significance": 4,
+  "significance_note": "prior best: SN 2023adsy at redshift 2.903, which was unusually red. The redshift gain is small, but a normal-looking standard candle at this distance is a strong subfield result (S4). Not higher because one object with a 0.18 mag error barely constrains cosmology",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "arXiv:2612.45302, Zhuang et al.: A standard candle two billion years after the Big Bang",
+    "url": "https://arxiv.org/abs/2612.45302",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/01-arxiv-2612-45302-zhuang-et-al-a-standard.txt"
+   }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+   {
+    "date": "2026-12-31",
+    "change": "logged",
+    "note": "found by claude (rank 9) in the daily scout; main text, methods and AI statement read. The transient was reported earlier to the Transient Name Server as AT 2026afyl; the Type Ia confirmation and distance are dated to the preprint"
+   }
+  ],
+  "path": "ledger/space/2026-12-28-sn-2026afyl-type-ia-z3"
  },
  {
   "id": "2026-12-27-deepmind-gemini-cryptanalysis-safeguards",
@@ -121,7 +509,7 @@
   "title": "OpenAI model claims Lean-formalized proofs of the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
   "date": "2026-12-27",
   "domain": "Math",
-  "summary": "On 2026-12-27 OpenAI merged PR #11 into its openai/math repo. It adds family 387, labelled December 25: eight manuscripts (about 2,480 pages) and Lean formalizations claiming the full Birch and Swinnerton-Dyer conjecture for every abelian variety over every number field, with the order of vanishing equal to the rank and the leading Taylor coefficient given by the BSD formula. The batch also claims strong BSD for elliptic curves over Q, Sato–Tate for abelian varieties and eleven Comparator challenges in all. By 2026-12-29 Andrew Sutherland (MIT) reported all 88 independent checks passed on all eleven, including the main BSD statement (about 3.58 million lines, standard axioms only), though nine ran with two author patches not yet in the repo; by 2026-12-30 Michael Rubinstein (Waterloo) had separately completed his checks on the patched code, with no rejections, while slower checks of the unpatched code continue. No mathematician has reviewed the manuscripts or confirmed the Lean statements match the conjecture, and the main statement continues the L-function only near s = 1.",
+  "summary": "On 2026-12-27 OpenAI merged PR #11 into its openai/math repo. It adds family 387, labelled December 25: eight manuscripts (about 2,480 pages) and Lean formalizations claiming the full Birch and Swinnerton-Dyer conjecture for every abelian variety over every number field, with the order of vanishing equal to the rank and the leading Taylor coefficient given by the BSD formula. The batch also claims strong BSD for elliptic curves over Q, Sato–Tate for abelian varieties and eleven Comparator challenges in all. By 2026-12-29 Andrew Sutherland (MIT) reported all 88 independent checks passed on all eleven, including the main BSD statement (about 3.58 million lines, standard axioms only), though nine ran with two author patches not yet in the repo; by 2026-12-30 Michael Rubinstein (Waterloo) had separately completed his checks on the patched code, with no rejections, while nine of the eleven comparator checks on the unpatched code hit memory limits. No mathematician has reviewed the manuscripts or confirmed the Lean statements match the conjecture, and the main statement continues the L-function only near s = 1.",
   "significance": 10,
   "significance_note": "prior best: OpenAI's family 386 (S9, 2026-12-20), the BSD rank equality over Q with the leading coefficient left open, and before that Gross–Zagier–Kolyvagin for analytic rank ≤1. This claims the full Millennium Prize formulation, leading coefficient included, for all abelian varieties over all number fields: the S10 Millennium Prize anchor",
   "verification": "replicated",
@@ -190,7 +578,7 @@
    }
   ],
   "logged": "2026-12-27",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "history": [
    {
     "date": "2026-12-27",
@@ -206,9 +594,118 @@
     "date": "2026-12-29",
     "change": "facts",
     "note": "daily scout (claude rank 1, agy rank 2, both already credited). Rubinstein's log (updated 2026-12-30 04:00 UTC) reports a complete pass on the tree with OpenAI's two patches: Comparator on all 11 challenges (MonodromyIndependence unchanged by the patches), replay of 18,108/18,108 modules, 6/6 combined kernels, 0 rejections. On the unpatched commit Comparator is still at 2/11 and a lean4lean run was stopped by a memory guard. Sutherland's page is unchanged since 2026-12-29 06:46 UTC. S10 and replicated unchanged"
+   },
+   {
+    "date": "2026-12-31",
+    "change": "facts",
+    "note": "daily scout (claude rank 2, agy rank 2, both already credited). Rubinstein's log (updated 2026-12-30 22:34 UTC) now labels the unpatched run partial: Comparator 2/11, with the other nine hitting memory limits, and replay 18,085/18,108, with 23 modules hitting memory limits; 0 rejections. The patched pass stands. S10 and replicated unchanged"
    }
   ],
   "path": "ledger/math/2026-12-27-openai-full-bsd-abelian-varieties"
+ },
+ {
+  "id": "2026-12-24-electric-field-sam-perovskite-modules",
+  "kind": "capability",
+  "title": "Electric-field coating step gives ambient blade-coated perovskite modules a certified 25.4% efficiency",
+  "date": "2026-12-24",
+  "domain": "Energy",
+  "summary": "A Science paper published on 2026-12-24 by Yangyang Liu, Shangshang Chen and colleagues uses an electric field to even out the self-assembled molecular layer beneath a perovskite film during blade coating in ambient air. The abstract reports stabilized efficiencies of 27.4% for cells and a certified 25.4% for modules larger than 20 cm². Efficiency held at 93.7% of its initial value after 2,300 hours of operation at 85°C and 50% relative humidity.",
+  "significance": 4,
+  "significance_note": "prior best found: certified 24.0% for a perovskite minimodule (NREL and CubicPV, 2025) and for an 810 cm² module (August 2026). A 1.4-point gain with a scalable ambient process and long hot operation is a strong subfield result (S4). Not higher because the area is far below commercial size and the search for prior records was not exhaustive",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "paper",
+    "label": "Crossref record with abstract: Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules (Science)",
+    "url": "https://api.crossref.org/works/10.1126/science.aei7982",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/01-crossref-record-with-abstract-electric-f.txt"
+   },
+   {
+    "kind": "news",
+    "label": "pv magazine: certified 24.0% on an 810 cm² perovskite module (prior result, 2026-08-17)",
+    "url": "https://www.pv-magazine.com/2026/08/17/chinese-scientists-achieve-record-breaking-24-0-efficieny-for-meter-scale-perovskite-solar-modules/",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/02-pv-magazine-certified-24-0-on-an-810-cm-.txt"
+   },
+   {
+    "kind": "news",
+    "label": "CleanTechnica / NREL: certified 24.0% perovskite minimodule (prior result, 2025-07-09)",
+    "url": "https://cleantechnica.com/2025/07/09/nrel-cubicpv-push-perovskite-minimodule-performance-to-new-heights/",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/03-cleantechnica-nrel-certified-24-0-perovs.txt"
+   }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+   {
+    "date": "2026-12-31",
+    "change": "logged",
+    "note": "found by agy (rank 4) in the daily scout; Crossref abstract and dates read (received 2026-05-12, accepted 2026-10-19, published 2026-12-24). Full text not accessible; no preprint seen in the records"
+   }
+  ],
+  "path": "ledger/energy/2026-12-24-electric-field-sam-perovskite-modules"
+ },
+ {
+  "id": "2026-12-24-red-mud-rare-earth-selective-extraction",
+  "kind": "discovery",
+  "title": "Mapping where red mud holds its rare earths lets a bench process recover over 70% of them",
+  "date": "2026-12-24",
+  "domain": "Materials",
+  "summary": "A Science paper published on 2026-12-24, led by Pacific Northwest National Laboratory, shows how alumina refining redistributes rare earths in red mud among carbonates, iron oxides and titanium-rich perovskite. A stepwise bench-scale extraction built on that map recovered more than 70% of the rare earths in three oxide streams, each above 96% purity, and about 68% of the scandium as 99%-pure oxide. The material came from one Louisiana refinery, and commercial figures are modeled.",
+  "significance": 4,
+  "significance_note": "prior work: rare-earth recovery from red mud has been studied and patented for decades, and the sources give no numeric record to compare. Identifying the mineral hosts and using them for selective, high-purity recovery is a strong subfield result (S4). Not higher because it is bench-scale on one refinery's residue",
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "AAAS / Science (EurekAlert!): rare earths from red mud (2026-12-24)",
+    "url": "https://www.eurekalert.org/news-releases/1156740",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/01-aaas-science-eurekalert-rare-earths-from.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "Crossref record with abstract: Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction (Science 394:1454–1460)",
+    "url": "https://api.crossref.org/works/10.1126/science.aeh3926",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/02-crossref-record-with-abstract-bayer-proc.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Interesting Engineering: rare earths extracted from aluminum waste (2026-12-25)",
+    "url": "https://interestingengineering.com/science/rare-earths-extracted-from-aluminum-waste-red-mud",
+    "status": 200,
+    "checked": "2026-12-31",
+    "archived": "sources/03-interesting-engineering-rare-earths-extr.txt"
+   }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+   {
+    "date": "2026-12-31",
+    "change": "logged",
+    "note": "found by agy (rank 5) in the daily scout; AAAS release and Crossref abstract read (received 2026-03-21, accepted 2026-10-07, published 2026-12-24). A search for a preprint found none"
+   }
+  ],
+  "path": "ledger/materials/2026-12-24-red-mud-rare-earth-selective-extraction"
  },
  {
   "id": "2026-12-24-bouchet-six-flow-conjecture-proof",
@@ -443,12 +940,12 @@
   "title": "J-PARC E42 reports a narrow ΛΛ structure it interprets as the H-dibaryon, a six-quark state predicted in 1977",
   "date": "2026-12-24",
   "domain": "Physics",
-  "summary": "On 2026-12-24 the J-PARC E42 collaboration (34 authors) posted arXiv:2612.40369, reporting a narrow resonance-like structure in the ΛΛ invariant-mass spectrum from kaon-induced reactions on carbon at 1.8 GeV/c, between the ΛΛ and Ξ⁻p thresholds. A Breit-Wigner fit gives a mass of 2250.6 ± 1.5 (stat.) MeV/c² and a width of 9.4 ± 4.3 (stat.) MeV, with 6.1σ local and 5.6σ global significance. The collaboration titles it the first observation of an H-dibaryon state; it is a single unreviewed preprint.",
+  "summary": "On 2026-12-24 the J-PARC E42 collaboration (34 authors) posted arXiv:2612.40369, reporting a narrow resonance-like structure in the ΛΛ invariant-mass spectrum from kaon-induced reactions on carbon at 1.8 GeV/c, between the ΛΛ and Ξ⁻p thresholds. A Breit-Wigner fit gives a mass of 2250.6 ± 1.5 (stat.) +0.2/−0.3 (sys.) MeV/c² and a width of 9.4 ± 4.3 (stat.) +1.6/−1.0 (sys.) MeV, from about 103 signal events, with 6.1σ local and an estimated 5.6σ global significance. The collaboration titles it the first observation of an H-dibaryon state; it is a single unreviewed preprint.",
   "significance": 6,
   "significance_note": "prior best: decades of H-dibaryon searches since Jaffe's 1977 prediction found no confirmed state, only limits. If true, a first observed six-quark baryon-number-2 state with strangeness is comparable to the 2015 LHCb pentaquark observation, a result leading hadron physics for years (S6). Below S8: a near-threshold structure in one experiment whose interpretation as a genuine H-dibaryon rather than a threshold effect is not settled",
   "verification": "documented",
   "readiness": "research",
-  "ai_role": "unknown",
+  "ai_role": "tool",
   "found_by": [
    "claude"
   ],
@@ -463,12 +960,17 @@
    }
   ],
   "logged": "2026-12-24",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "history": [
    {
     "date": "2026-12-24",
     "change": "logged",
     "note": "found by claude (rank 3) in the daily scout; arXiv abstract page read (v1 submitted 2026-12-24)"
+   },
+   {
+    "date": "2026-12-31",
+    "change": "facts",
+    "note": "daily scout (claude rank 3, already credited). Full text read: systematic errors, 103 ± 20 signal events and the extrapolated-tail method behind the global significance added. ai_role unknown to tool: the paper declares OpenAI Codex use for manuscript preparation and code. S6 and documented unchanged"
    }
   ],
   "path": "ledger/physics/2026-12-24-j-parc-e42-h-dibaryon-observation"
@@ -5294,7 +5796,7 @@
     "label": "Phys.org",
     "url": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html",
     "status": 403,
-    "checked": "2026-12-24"
+    "checked": "2026-12-31"
    },
    {
     "kind": "primary",
@@ -5643,7 +6145,7 @@
     "label": "CISA / NSA / ONCD joint statement (Dec 2)",
     "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
     "status": 403,
-    "checked": "2026-12-24"
+    "checked": "2026-12-31"
    },
    {
     "kind": "primary",
@@ -6187,7 +6689,7 @@
     "label": "Phys.org / The Conversation",
     "url": "https://phys.org/news/2026-12-mathematicians-proof-ai-disrupting-centuriesold.html",
     "status": 403,
-    "checked": "2026-12-24"
+    "checked": "2026-12-31"
    }
   ],
   "logged": "2026-12-10",

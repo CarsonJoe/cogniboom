@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-28-sn-2026afyl-type-ia-z3",
+  "kind": "discovery",
+  "title": "JWST finds the most distant spectroscopically confirmed Type Ia supernova, at redshift 3.057",
+  "date": "2026-12-28",
+  "domain": "Space",
+  "summary": "On 2026-12-28 Ming-Yang Zhuang and colleagues reported SN 2026afyl, an unlensed Type Ia supernova at redshift 3.057, about two billion years after the Big Bang. Its JWST spectrum shows normal silicon and calcium features, and its distance modulus differs from flat ΛCDM by −0.01 ± 0.18 magnitudes. The authors call it the most distant spectroscopically confirmed Type Ia supernova to date. The preprint is unreviewed and covers one object.",
+  "significance": 4,
+  "significance_note": "prior best: SN 2023adsy at redshift 2.903, which was unusually red. The redshift gain is small, but a normal-looking standard candle at this distance is a strong subfield result (S4). Not higher because one object with a 0.18 mag error barely constrains cosmology",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "arXiv:2612.45302, Zhuang et al.: A standard candle two billion years after the Big Bang",
+      "url": "https://arxiv.org/abs/2612.45302",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/01-arxiv-2612-45302-zhuang-et-al-a-standard.txt"
+    }
+  ],
+  "logged": "2026-12-31",
+  "updated": "2026-12-31",
+  "history": [
+    {
+      "date": "2026-12-31",
+      "change": "logged",
+      "note": "found by claude (rank 9) in the daily scout; main text, methods and AI statement read. The transient was reported earlier to the Transient Name Server as AT 2026afyl; the Type Ia confirmation and distance are dated to the preprint"
+    }
+  ]
+}

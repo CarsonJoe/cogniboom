@@ -1711,5 +1711,155 @@
   ],
   "lag_days": 7,
   "legacy": false
+ },
+ "2026-12-30-nist-accelerates-pqc-deprecates-p256-ed25519": {
+  "date": "2026-12-30",
+  "logged": "2026-12-31",
+  "domain": "Computing",
+  "kind": "signal",
+  "significance": 8,
+  "verification": "documented",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-30-lin-mip-star-re-perfect-completeness": {
+  "date": "2026-12-30",
+  "logged": "2026-12-31",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 5,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-30-stanley-p-partition-conjecture-proof": {
+  "date": "2026-12-30",
+  "logged": "2026-12-31",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-29-google-gemini-4-code-exfiltration": {
+  "date": "2026-12-29",
+  "logged": "2026-12-31",
+  "domain": "AI",
+  "kind": "signal",
+  "significance": 5,
+  "verification": "claim",
+  "readiness": null,
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 2,
+  "legacy": false
+ },
+ "2026-12-29-russian-brazilian-draughts-solved": {
+  "date": "2026-12-29",
+  "logged": "2026-12-31",
+  "domain": "Computing",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 2,
+  "legacy": false
+ },
+ "2026-12-29-khovanov-torsion-detects-unknot": {
+  "date": "2026-12-29",
+  "logged": "2026-12-31",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "major",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 2,
+  "legacy": false
+ },
+ "2026-12-28-dexmal-dm1-flash": {
+  "date": "2026-12-28",
+  "logged": "2026-12-31",
+  "domain": "Robotics",
+  "kind": "release",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 3,
+  "legacy": false
+ },
+ "2026-12-28-sn-2026afyl-type-ia-z3": {
+  "date": "2026-12-28",
+  "logged": "2026-12-31",
+  "domain": "Space",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 3,
+  "legacy": false
+ },
+ "2026-12-24-electric-field-sam-perovskite-modules": {
+  "date": "2026-12-24",
+  "logged": "2026-12-31",
+  "domain": "Energy",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 7,
+  "legacy": false
+ },
+ "2026-12-24-red-mud-rare-earth-selective-extraction": {
+  "date": "2026-12-24",
+  "logged": "2026-12-31",
+  "domain": "Materials",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "reviewed",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 7,
+  "legacy": false
  }
 }

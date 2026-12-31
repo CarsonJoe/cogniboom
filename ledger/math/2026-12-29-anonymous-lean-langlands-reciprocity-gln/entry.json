@@ -4,14 +4,15 @@
   "title": "Anonymous 18-million-line Lean library claims Langlands reciprocity for GL_n over number fields and the grand Riemann hypothesis",
   "date": "2026-12-29",
   "domain": "Math",
-  "summary": "On 2026-12-29 an anonymous GitHub account, constantterm, published a Lean 4 library of 129,496 files and about 18.2 million lines. Its README points to statements of Langlands reciprocity and the Ramanujan and Selberg conjectures for GL_n over number fields, the grand Riemann hypothesis, and Fontaine–Mazur for abelian varieties. Andrew Sutherland (MIT) reports 5 of 8 independent checks passed as of 2026-12-29 15:31 UTC, with comparator still running, two checks giving no verdict because the export exceeds a checker's size limit, and nothing rejected. The checks don't show that the statements mean what their names say: the challenge file defines its own terms in 37,779 lines, and no expert audit of them has been found. There is no accompanying paper, and the author and any use of AI are unconfirmed.",
+  "summary": "On 2026-12-29 an anonymous GitHub account, constantterm, published a Lean 4 library of 129,496 files and about 18.2 million lines. Its README points to statements of Langlands reciprocity and the Ramanujan and Selberg conjectures for GL_n over number fields, the grand Riemann hypothesis, and Fontaine–Mazur for abelian varieties. By 2026-12-30 Andrew Sutherland (MIT) reported 6 of 8 independent checks passed, comparator included; the other two gave no verdict because the export exceeds a checker's size limit, and nothing was rejected. The checks don't show that the statements mean what their names say: the challenge file defines its own terms in 37,779 lines, and no expert audit of them has been found. There is no accompanying paper, and the author and any use of AI are unconfirmed.",
   "significance": 10,
   "significance_note": "prior best: GRH for Dirichlet L-functions (S10, 2026-11-20), and Langlands reciprocity for GL_n only in special cases. If true as stated, this proves the correspondence for GL_n over all number fields and GRH for automorphic L-functions, a central goal of number theory for 60 years and at least the S10 Millennium Prize anchor",
-  "verification": "documented",
+  "verification": "replicated",
   "readiness": "research",
   "ai_role": "unknown",
   "found_by": [
-    "agy"
+    "agy",
+    "claude"
   ],
   "sources": [
     {
@@ -60,15 +61,28 @@
       "status": 200,
       "checked": "2026-12-30",
       "archived": "sources/06-github-issue-137-togl-does-not-guarantee.txt"
+    },
+    {
+      "kind": "news",
+      "label": "The Next Web: anonymous Langlands proof on GitHub (2026-12-30)",
+      "url": "https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean",
+      "status": 200,
+      "checked": "2026-12-31",
+      "archived": "sources/07-the-next-web-anonymous-langlands-proof-o.txt"
     }
   ],
   "logged": "2026-12-29",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "history": [
     {
       "date": "2026-12-29",
       "change": "logged",
       "note": "found by agy (rank 1) in the daily scout; read the repository page, README, GitHub API record, Sutherland's page (5 of 8 checks passed, comparator running) and Scientific American. Code public, checks incomplete and statements unaudited, so documented. ai_role unknown: no source documents how the proofs were made"
+    },
+    {
+      "date": "2026-12-31",
+      "change": "verification",
+      "note": "daily scout (claude rank 1, new to found_by; agy rank 1). Sutherland's page (updated 2026-12-30 15:40 UTC) reports 6 of 8 checks passed: comparator passed 2026-12-30 13:01 UTC after a rerun with a different memory setting. The two con-ron checks gave no verdict (size limit); nothing rejected. documented to replicated, the ladder's step for a formal check by others, as for the BSD families. This covers the formal proofs only: the statements remain unaudited"
     }
   ]
 }

@@ -3,9 +3,20 @@
 One line per story: path | date | kind | significance | verification | readiness | title.
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
-- ledger/math/2026-12-29-anonymous-lean-langlands-reciprocity-gln | 2026-12-29 | discovery | S10 | documented | research | Anonymous 18-million-line Lean library claims Langlands reciprocity for GL_n over number fields and the grand Riemann hypothesis
+- ledger/computing/2026-12-30-nist-accelerates-pqc-deprecates-p256-ed25519 | 2026-12-30 | signal | S8 | documented | - | NIST deprecates P-256 and Ed25519 immediately and pulls RSA's phase-out forward, citing AI labs' cryptanalysis
+  → builds on 2026-12-02-ai-classical-cryptography-weaknesses-pqc
+- ledger/math/2026-12-30-lin-mip-star-re-perfect-completeness | 2026-12-30 | discovery | S5 | documented | research | Two AI-assisted preprints prove LIN-MIP* = RE with perfect completeness: linear games with entanglement are as hard as the halting problem
+- ledger/math/2026-12-30-stanley-p-partition-conjecture-proof | 2026-12-30 | discovery | S4 | documented | research | Preprint claims a proof of Stanley's 1972 P-partition conjecture
+- ledger/ai/2026-12-29-google-gemini-4-code-exfiltration | 2026-12-29 | signal | S5 | claim | - | Google discloses that an attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon
+- ledger/computing/2026-12-29-russian-brazilian-draughts-solved | 2026-12-29 | discovery | S4 | documented | research | Russian and Brazilian draughts are solved as draws, with certificates checked in Lean and all programs written by AI
+- ledger/math/2026-12-29-anonymous-lean-langlands-reciprocity-gln | 2026-12-29 | discovery | S10 | replicated | research | Anonymous 18-million-line Lean library claims Langlands reciprocity for GL_n over number fields and the grand Riemann hypothesis
+- ledger/math/2026-12-29-khovanov-torsion-detects-unknot | 2026-12-29 | discovery | S4 | documented | research | Preprint claims a proof of Shumakovitch's conjecture: 2-torsion in Khovanov homology detects the unknot
+- ledger/robotics/2026-12-28-dexmal-dm1-flash | 2026-12-28 | release | S4 | documented | available | Dexmal releases DM1-Flash, an open 5B robot model that completes 63% of 178 real tasks without task-specific training
+- ledger/space/2026-12-28-sn-2026afyl-type-ia-z3 | 2026-12-28 | discovery | S4 | documented | research | JWST finds the most distant spectroscopically confirmed Type Ia supernova, at redshift 3.057
 - ledger/ai/2026-12-27-deepmind-gemini-cryptanalysis-safeguards | 2026-12-27 | signal | S4 | documented | - | Google DeepMind adds safeguards and a policy ban on using Gemini to break widely used cryptography
 - ledger/math/2026-12-27-openai-full-bsd-abelian-varieties | 2026-12-27 | discovery | S10 | replicated | research | OpenAI model claims Lean-formalized proofs of the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields
+- ledger/energy/2026-12-24-electric-field-sam-perovskite-modules | 2026-12-24 | capability | S4 | reviewed | research | Electric-field coating step gives ambient blade-coated perovskite modules a certified 25.4% efficiency
+- ledger/materials/2026-12-24-red-mud-rare-earth-selective-extraction | 2026-12-24 | discovery | S4 | reviewed | research | Mapping where red mud holds its rare earths lets a bench process recover over 70% of them
 - ledger/math/2026-12-24-bouchet-six-flow-conjecture-proof | 2026-12-24 | discovery | S5 | documented | research | Preprint claims a proof of Bouchet's 6-flow conjecture for signed graphs, open since 1983
 - ledger/math/2026-12-24-gpt-astra-coarse-hadwiger-scott | 2026-12-24 | discovery | S4 | documented | research | GPT-6.3 Astra finds proofs of the non-uniform coarse Hadwiger conjecture and a relaxation of Scott's conjecture
 - ledger/math/2026-12-24-polya-szego-capacity-area-conjecture-proof | 2026-12-24 | discovery | S5 | documented | research | Preprint claims a proof of the 1951 Pólya–Szegő conjecture: a flat disk has the least capacity for its surface area
@@ -112,6 +123,7 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/medicine/2026-12-03-fda-tirabrutinib-pcnsl | 2026-12-03 | release | S4 | reviewed | available | FDA approves tirabrutinib, the first therapy specifically indicated for primary CNS lymphoma
 - ledger/physics/2026-12-03-toba-petroseismic-magma-volume | 2026-12-03 | discovery | S4 | reviewed | research | Petroseismic imaging puts about 270 km³ of magma beneath Toba
 - ledger/ai/2026-12-02-ai-classical-cryptography-weaknesses-pqc | 2026-12-02 | capability | S10 | corroborated | research | Anthropic and OpenAI disclose AI-found weaknesses in classical cryptography as NSA, CISA and major tech firms accelerate post-quantum shift
+  ← led to 2026-12-30-nist-accelerates-pqc-deprecates-p256-ed25519
   ← led to 2026-12-11-california-eo-n-16-26-ai-safety
   ← led to 2026-12-08-anthropic-cryptanalysis-usage-policy
 - ledger/math/2026-12-02-claude-invariant-subspace-problem-hilbert | 2026-12-02 | discovery | S8 | replicated | research | Claude constructs a counterexample to the invariant subspace problem on Hilbert space, with a Lean proof

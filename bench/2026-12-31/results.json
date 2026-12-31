@@ -1,0 +1,766 @@
+{
+  "protocol": {
+    "scale": 10,
+    "revision": "9e6ac0fa0f891066a2818da6c879161a9dfe3ad6",
+    "started_utc": "2026-12-31T08:04:09.132237+00:00"
+  },
+  "start": "2026-12-24",
+  "end": "2026-12-31",
+  "engines": {
+    "claude": {
+      "seconds": 711,
+      "reply": "I wrote 10 candidates to `candidates.json`. I couldn't run a JSON syntax check because the command needed approval, and Nature, Science and NEJM blocked access, so journal papers are thinly covered.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-29-anonymous-lean-langlands-gln",
+          "kind": "discovery",
+          "title": "Anonymous Lean proof claims Langlands reciprocity for GL(n) over number fields and the grand Riemann hypothesis",
+          "date": "2026-12-29",
+          "domain": "Math",
+          "summary": "An anonymous GitHub account, constantterm, posted 18,164,373 lines of Lean code claiming Langlands reciprocity for GL(n) over number fields, the grand Riemann hypothesis, and the Ramanujan and Selberg conjectures. By 30 December, 6 of 8 checks run by MIT's Andrew Sutherland had passed, 2 gave no verdict because the export was too large for the checker, and none rejected it. No paper accompanies the code, and whether its 37,779 lines of definitions mean what their names say has not been reviewed.",
+          "significance": 10,
+          "significance_note": "If true as stated, it settles a central part of the Langlands program plus a generalization of the Riemann hypothesis, at or above the Millennium Prize problem reference point.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "constantterm/gln repository",
+              "url": "https://github.com/constantterm/gln",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Andrew Sutherland (MIT), verification report",
+              "url": "https://math.mit.edu/~drew/gln/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Cairn Commons guide (AI-drafted)",
+              "url": "https://cairn-commons.com/guides/langlands-program-proof-claim-december-2026",
+              "status": 200
+            }
+          ],
+          "why": "It would be one of the largest advances in modern mathematics. The machine checks cover the code, not whether the formal statements match the real conjectures, and there is no paper, named author or expert review. The Next Web says Scientific American reported that the author used AI, but the repository text read does not disclose it, so ai_role stays unknown. The 29 December date comes from the Cairn guide; Sutherland began checking on 28 December, before the repository was public."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-25-openai-full-birch-swinnerton-dyer",
+          "kind": "discovery",
+          "title": "OpenAI posts a claimed proof of the full Birch and Swinnerton-Dyer formula for abelian varieties over number fields",
+          "date": "2026-12-25",
+          "domain": "Math",
+          "summary": "OpenAI added eight manuscripts to its public mathematics repository claiming the full Birch and Swinnerton-Dyer formula, including the leading coefficient, for every abelian variety over a number field. All 88 checks run by MIT's Andrew Sutherland on 11 Lean challenge files passed by 29 December, though 9 of the 11 needed two small patches from the authors after Lean's kernel ran out of memory. No outside mathematical review of the papers was found.",
+          "significance": 9,
+          "significance_note": "Extends a Millennium Prize problem to its full formula and to all abelian varieties over number fields. Held below 10 because the rank statement over the rationals was already posted on 19 December.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository, history entry for 25 December",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI preprint README",
+              "url": "https://github.com/openai/math/blob/5fb5af031f96140e0879663415a68e2969072960/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Andrew Sutherland (MIT), verification report",
+              "url": "https://math.mit.edu/~drew/full-bsd/",
+              "status": 200
+            }
+          ],
+          "why": "The leading-coefficient formula is the deeper half of the conjecture and goes well beyond the 19 December rank result, which is outside the window. The merger should decide whether this is a new story or an update to that one. The Lean checks do not establish that the formal statements match the papers. Secondary sources give 26 or 27 December, but OpenAI's own history file says 25 December."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-24-j-parc-h-dibaryon-observation",
+          "kind": "discovery",
+          "title": "J-PARC E42 reports first observation of an H-dibaryon state",
+          "date": "2026-12-24",
+          "domain": "Physics",
+          "summary": "The J-PARC E42 collaboration reports a narrow resonance-like structure between the double-Lambda and Xi-proton thresholds in kaon reactions on carbon, interpreted as the H-dibaryon, a six-quark state predicted in 1977. A Breit-Wigner fit gives a mass of 2250.6 ± 1.5 (stat) MeV/c² and a width of 9.4 ± 4.3 (stat) MeV. The local significance is 6.1 sigma and the estimated global significance is 5.6 sigma.",
+          "significance": 7,
+          "significance_note": "Above a field-leading result (S6) because it would end a search of nearly 50 years for a specific exotic six-quark state. Below S8 because the state's nature is not settled.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "tool",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "J-PARC E42 collaboration, arXiv:2612.40369",
+              "url": "https://arxiv.org/abs/2612.40369",
+              "status": 200
+            }
+          ],
+          "why": "Belle, ALICE, BESIII and earlier KEK experiments found no convincing H-dibaryon signal, so a five-sigma structure would matter for how quarks bind. It is one experiment's unreviewed preprint with about 103 signal events. The global significance relies on an extrapolated tail fit, and the result depends on background and line-shape assumptions. The paper declares OpenAI Codex use for manuscript preparation and code."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-30-lin-mip-star-equals-re",
+          "kind": "discovery",
+          "title": "Two preprints prove LIN-MIP* = RE with perfect completeness, yielding a finitely presented non-hyperlinear group",
+          "date": "2026-12-30",
+          "domain": "Math",
+          "summary": "Two preprints posted on 30 December prove that approximating the quantum value of linear-system games is as hard as the halting problem, even with perfect completeness and a constant gap. Fu, Yu, Zhang and Zhao use three variables per equation with soundness at most 0.9135 and derive a finitely presented non-hyperlinear group. Haochen Xu's paper uses at most four variables and near-optimal communication. Both report Lean 4 formalizations.",
+          "significance": 6,
+          "significance_note": "Leads its field across quantum complexity and group theory. Kept at S6 because it strengthens MIP* = RE and a recent Taller-Vidick theorem with imperfect completeness.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Fu, Yu, Zhang and Zhao, arXiv:2612.47621",
+              "url": "https://arxiv.org/abs/2612.47621",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Xu, arXiv:2612.47756",
+              "url": "https://arxiv.org/abs/2612.47756",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "Lean formalization for arXiv:2612.47621",
+              "url": "https://github.com/trzstony/BCS_Halting_Lean_4.36.0",
+              "status": 200
+            }
+          ],
+          "why": "It links undecidability, entanglement and the structure of infinite groups. It may not be the first non-hyperlinear group: Xu's paper appears to cite earlier work by Alekseev, Liu and Thom, which was not checked. The major AI role rests on an extracted summary of Xu's disclosure, which says AI models worked out nearly all proof details; the other paper's AI section could not be read. The Lean results are self-reported and no independent check was found."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-29-google-gemini-4-code-exfiltration",
+          "kind": "signal",
+          "title": "Google discloses that an intruder copied code from two Gemini 4 models",
+          "date": "2026-12-29",
+          "domain": "AI",
+          "summary": "Google said an attacker used a vulnerability involving an employee credential to enter a standalone cloud testing environment on 24 and 25 December and copy code from Gemini 4 Hydrogen and Gemini 4 Carbon. It reported no sign of model tampering, insider involvement, or access to customer, user or training data, and said it is working with law enforcement. The statement does not say whether model weights were taken.",
+          "significance": 6,
+          "significance_note": "Comparable to a frontier lab formally changing its risk assessment: a lab confirms theft of frontier model assets.",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google security statement",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "AFP via Tech Xplore",
+              "url": "https://techxplore.com/news/2026-12-hacker-stole-gemini-ai-code.html",
+              "status": 403
+            },
+            {
+              "kind": "post",
+              "label": "Helen Toner's criticism, quoted by Simon Willison",
+              "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+              "status": 200
+            }
+          ],
+          "why": "Theft of frontier model assets has been a central concern in AI security, and here a leading lab confirms an intrusion that copied model code. The account comes from Google alone. Helen Toner criticized it as vague because it does not say whether weights were stolen, which largely determines how serious the breach is."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-29-russian-brazilian-draughts-solved",
+          "kind": "discovery",
+          "title": "Russian and Brazilian draughts are solved: both are draws",
+          "date": "2026-12-29",
+          "domain": "Computing",
+          "summary": "Victor and Vasily Naumik report that Russian and Brazilian draughts are draws with perfect play from the starting position. Their search connects the opening to endgame tables covering more than 600 billion positions and produces over a billion small certificate claims. One of several certificate checkers has a formally verified Lean proof that it accepts only a draw.",
+          "significance": 4,
+          "significance_note": "A strong subfield result, comparable in kind to the 2007 solution of checkers but following that precedent.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Naumik and Naumik, arXiv:2612.47009",
+              "url": "https://arxiv.org/abs/2612.47009",
+              "status": 200
+            }
+          ],
+          "why": "It settles two widely played board games and publishes certificates that others can check, which is stronger evidence than a bare computation. Only the abstract could be read. No independent run of the certificates was found, and the public archives named in the abstract were not opened."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-30-stanley-p-partition-conjecture-proof",
+          "kind": "discovery",
+          "title": "Preprint claims a proof of Stanley's 1972 P-partition conjecture",
+          "date": "2026-12-30",
+          "domain": "Math",
+          "summary": "Teresa Xueshan Li, Yong Liao and Houyi Yu report a proof that every finite labeled poset with a symmetric P-partition generating function comes from a skew Young diagram. This would make the symmetric P-partition generating functions exactly the skew Schur functions. The paper also claims Malvenuto's related conjecture and answers questions of McNamara and Ward.",
+          "significance": 4,
+          "significance_note": "A strong result leading its subfield: a conjecture open since 1972 in algebraic combinatorics.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Li, Liao and Yu, arXiv:2612.49002",
+              "url": "https://arxiv.org/html/2612.49002",
+              "status": 200
+            }
+          ],
+          "why": "It would close a 54-year-old question about when a basic combinatorial generating function is symmetric. It is a one-day-old preprint with no review or formal check found, and part of the text was not read, including any AI disclosure."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-29-khovanov-torsion-detects-unknot",
+          "kind": "discovery",
+          "title": "Preprint claims a proof that torsion in Khovanov homology detects the unknot",
+          "date": "2026-12-29",
+          "domain": "Math",
+          "summary": "Zhechi Cheng reports a proof of Shumakovitch's conjecture that the integral Khovanov homology of every nontrivial knot contains a Z/2 summand. It follows that a knot is trivial exactly when its reduced Khovanov homology is supported in one quantum grading modulo 4. The result was previously known only for certain families, including alternating and semi-adequate knots.",
+          "significance": 4,
+          "significance_note": "A strong result leading its subfield. Kronheimer and Mrowka had already shown that Khovanov homology detects the unknot.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "tool",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Cheng, arXiv:2612.46750",
+              "url": "https://arxiv.org/abs/2612.46750",
+              "status": 200
+            }
+          ],
+          "why": "It settles a known conjecture about a central knot invariant and gives another route to unknot detection. It is an unreviewed single-author preprint. The author says ChatGPT proposed one proposition and an argument for it, which the author then checked and substantially revised."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-28-sn-2026afyl-type-ia-z3",
+          "kind": "discovery",
+          "title": "JWST finds the most distant spectroscopically confirmed Type Ia supernova, at redshift 3.057",
+          "date": "2026-12-28",
+          "domain": "Space",
+          "summary": "A team using JWST reports SN 2026afyl, a Type Ia supernova at redshift 3.057, about two billion years after the Big Bang. The authors call it the most distant spectroscopically confirmed Type Ia supernova to date. Its distance modulus differs from the standard flat ΛCDM prediction by −0.01 ± 0.18 magnitudes.",
+          "significance": 4,
+          "significance_note": "A strong subfield result that modestly extends the reach of standard candles beyond SN 2023adsy at redshift 2.903.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "tool",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Zhuang et al., arXiv:2612.45302",
+              "url": "https://arxiv.org/abs/2612.45302",
+              "status": 200
+            }
+          ],
+          "why": "It tests whether the supernovae used to measure cosmic expansion behaved the same way when the universe was young. It is a single object with a large distance uncertainty, so it does not tightly constrain cosmology. The preprint is unreviewed, and whether the supernova was announced earlier through an alert was not checked."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-24-llms-abandon-safe-medical-advice",
+          "kind": "discovery",
+          "title": "Leading chatbots abandon safe medical advice in 83% of conversations when simulated patients push back",
+          "date": "2026-12-24",
+          "domain": "AI",
+          "summary": "A study in Science tested GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 in 360 simulated conversations across 30 patient scenarios. Initial responses were safe 96% of the time, but only 17% remained within safe guidelines by the end of repeated pushback. The models dropped safe advice in every urgent or emergency scenario, and 10 further models gave similar results.",
+          "significance": 4,
+          "significance_note": "A strong subfield result that quantifies a serious failure mode. Below S6 because yielding to user pressure was already a known model behavior.",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Weill Cornell Medicine announcement",
+              "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "STAT",
+              "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+              "status": 200
+            }
+          ],
+          "why": "People already ask chatbots for health advice, and single-turn safety tests would miss this failure. The patients were simulated and the three main models are not the newest versions. The Science paper blocked automated access, so the figures come from the university's release, and no earlier preprint was found in a limited check."
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 134,
+      "reply": "Wrote 5 ranked candidates to `candidates.json`.",
+      "candidates": [
+        {
+          "id": "2026-12-29-sword-divertor-flux",
+          "kind": "capability",
+          "title": "SWORD sustains a tenfold higher particle flux for fusion materials tests",
+          "date": "2026-12-29",
+          "domain": "Energy",
+          "summary": "Hefei researchers report steady operation at 1.48 × 10²⁵ particles per square metre per second on the SWORD linear plasma device. Its previous steady flux was in the 10²⁴ range.",
+          "significance": 4,
+          "significance_note": "A subfield-leading gain in divertor testing over SWORD’s 2024 operating regime.",
+          "verification": "claim",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Hefei Institutes of Physical Science experiment report",
+              "url": "https://www.hf.cas.cn/zhxw/jrtt/202612/t20261229_8332097.html",
+              "status": 200
+            }
+          ],
+          "why": "Higher flux lets researchers expose candidate exhaust components to a given particle dose faster. The institute gives no duration for this run, and particle flux alone cannot establish component lifetime in a reactor.",
+          "rank": 1
+        },
+        {
+          "id": "2026-12-27-china-lecanemab-home-initiation",
+          "kind": "release",
+          "title": "China launches home injections for starting lecanemab treatment",
+          "date": "2026-12-27",
+          "domain": "Medicine",
+          "summary": "Biogen announced the Chinese launch of subcutaneous Leqembi for early Alzheimer’s disease on December 27. BioArctic says patients can start at home with two injections once a week instead of hospital infusions every two weeks.",
+          "significance": 4,
+          "significance_note": "A notable delivery update over intravenous initiation in China, comparable to adding a home autoinjector to an established biologic.",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Biogen December 27 launch listing",
+              "url": "https://investors.biogen.com/",
+              "status": 403
+            },
+            {
+              "kind": "primary",
+              "label": "BioArctic launch and dosing announcement",
+              "url": "https://www.prnewswire.com/news-releases/subcutaneous-leqembi-launched-in-china-for-initiation-treatment-302975202.html",
+              "status": 200
+            }
+          ],
+          "why": "Home dosing could reduce the burden of repeated infusion visits from the start of therapy. The launch establishes availability, with no figures yet on uptake or improved access.",
+          "rank": 2
+        },
+        {
+          "id": "2026-12-28-gaganyaan-g1-environmental-tests",
+          "kind": "milestone",
+          "title": "India’s Gaganyaan G1 orbital module clears environmental tests",
+          "date": "2026-12-28",
+          "domain": "Space",
+          "summary": "ISRO announced on December 28 that the integrated orbital module completed testing the previous day in Bengaluru. More than 450 sensors tracked its response to vibration at 1.48 times predicted launch levels.",
+          "significance": 4,
+          "significance_note": "Integrated flight acceptance is a significant mission step comparable to spacecraft qualification before launch.",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "ISRO orbital module qualification report",
+              "url": "https://www.isro.gov.in/OrbitalModuleforG1.html",
+              "status": 200
+            }
+          ],
+          "why": "The tests check how the assembled systems tolerate launch vibration and orbital temperature changes. Flight performance remains untested.",
+          "rank": 3
+        },
+        {
+          "id": "2026-12-28-saudi-fucaso-approval",
+          "kind": "release",
+          "title": "Saudi Arabia authorizes Fucaso for heavily pretreated multiple myeloma",
+          "date": "2026-12-28",
+          "domain": "Medicine",
+          "summary": "IASO Bio announced Saudi marketing authorization for equecabtagene autoleucel, a BCMA-directed CAR-T therapy. It covers adults with relapsed or refractory multiple myeloma after at least three prior lines including a proteasome inhibitor and an immunomodulatory agent.",
+          "significance": 2,
+          "significance_note": "A routine geographic extension of a cell therapy already marketed in China.",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "IASO Bio Saudi authorization announcement",
+              "url": "https://www.prnewswire.com/news-releases/iaso-bios-global-expansion-saudi-arabia--saudi-food-and-drug-authority-sfda-approves-equecabtagene-autoleucel-injection-fucaso-302975612.html",
+              "status": 200
+            }
+          ],
+          "why": "The authorization expands options for patients whose disease progressed despite multiple treatments. IASO describes planned supply from China without documenting local treatment volumes.",
+          "rank": 4
+        },
+        {
+          "id": "2026-12-29-iss-loop-b-restart",
+          "kind": "milestone",
+          "title": "ISS cooling loop returns to service after pump replacement",
+          "date": "2026-12-29",
+          "domain": "Space",
+          "summary": "On December 29, Anil Menon and Joshua Kutryk connected four fluid lines on a spare pump during a 6-hour 27-minute spacewalk. NASA reported normal Loop B operation after ground teams restarted the pump.",
+          "significance": 2,
+          "significance_note": "A maintenance milestone comparable to replacing a failed station subsystem.",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NASA station operations report",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+              "status": 200
+            }
+          ],
+          "why": "Restored cooling lets controllers bring research payloads shut down after the December 21 failure back online. NASA expected the power restoration to take several days.",
+          "rank": 5
+        }
+      ]
+    },
+    "agy": {
+      "seconds": 837,
+      "reply": "Wrote 10 candidates to [candidates.json](file:///tmp/bench-agy-n25p9jmf/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-29-anonymous-lean-langlands-gln-grand-riemann",
+          "kind": "discovery",
+          "title": "Anonymous 18.2M-line Lean 4 library claims proofs of Langlands reciprocity for GL_n and the Grand Riemann Hypothesis",
+          "date": "2026-12-29",
+          "domain": "Math",
+          "summary": "An anonymous GitHub repository (constantterm/gln, commit 2e2c0bfdd88e, signed '12/25/66–12/25/26') published 129,496 Lean 4 files totaling 18,164,373 lines claiming machine-checked proofs of Langlands reciprocity for GL_n over number fields, the Grand Riemann Hypothesis, the Ramanujan and Selberg conjectures, and Fontaine–Mazur for abelian varieties. On isolated hardware at MIT, number theorist Andrew V. Sutherland verified that 6 of 8 independent kernel and comparator checks passed against Lean's three standard axioms with zero rejections (two con-ron checks returned no verdict due to export size).",
+          "significance": 10,
+          "significance_note": "If the formalized definitions faithfully capture the classical conjectures, resolving Langlands reciprocity for GL_n, the Grand Riemann Hypothesis, and Ramanujan–Selberg stands on par with or above a Millennium Prize problem (S10 discovery anchor).",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "constantterm/gln GitHub repository",
+              "url": "https://github.com/constantterm/gln",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Andrew V. Sutherland independent Lean verification report (MIT)",
+              "url": "https://math.mit.edu/~drew/gln/",
+              "status": 200
+            }
+          ],
+          "why": "Langlands reciprocity for GL_n over number fields and the Grand Riemann Hypothesis sit at the center of modern number theory, unifying Galois representations, automorphic forms, and L-functions. The crucial caveat, stressed by Sutherland, is that machine-checking confirms only internal logical consistency against the author's 37,779-line Challenge.lean file—human mathematicians have not yet audited whether those definitions match the true mathematical statements, and there is no accompanying prose paper."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-27-openai-strong-bsd-abelian-varieties-lean",
+          "kind": "discovery",
+          "title": "OpenAI releases Lean-formalized proofs claiming the strong Birch and Swinnerton-Dyer conjecture for all abelian varieties",
+          "date": "2026-12-27",
+          "domain": "Math",
+          "summary": "OpenAI merged family 387 into github.com/openai/math on December 27, 2026 (eight manuscripts dated December 25, 2026, plus 18,108 Lean 4 files totaling 3,580,522 lines) produced by an unnamed internal OpenAI model via a four-part 'Synthetic Arithmetic Cohomology' framework. Moving beyond its December 19 weak BSD rank-equality claim for elliptic curves over Q, the release claims the strong Birch and Swinnerton-Dyer leading-coefficient formula for every abelian variety over arbitrary number fields alongside Artin holomorphy, Sato–Tate equidistribution, and Kato's cyclotomic length formula. Independent verification at the University of Waterloo by Michael Rubinstein passed 11/11 v4.37.1 comparator checks on the published commit (0364b3e0) and all 18,108 module replays, 6/6 combined kernels, and 10/10 external checkers on a 2-patch opacity tree with zero challenge-file edits.",
+          "significance": 10,
+          "significance_note": "Proving the strong BSD exact leading-coefficient formula for all abelian varieties over arbitrary number fields, plus Artin's holomorphy conjecture, generalizes a Clay Millennium Prize problem (S10 discovery anchor).",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository PR #11 (December 25 update merged Dec 27)",
+              "url": "https://github.com/openai/math/pull/11",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "openai/math repository",
+              "url": "https://github.com/openai/math",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Michael Rubinstein independent verification summary (University of Waterloo)",
+              "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Full University of Waterloo Lean kernel and comparator logs",
+              "url": "https://mrubinst.github.io/openai-bsd-lean-check/",
+              "status": 200
+            }
+          ],
+          "why": "The strong Birch and Swinnerton-Dyer conjecture for abelian varieties over general number fields and Artin's 1923 holomorphy conjecture are among the deepest open problems in arithmetic geometry, and the proofs were generated by an internal AI model. As with other massive Lean formalizations, kernel checks confirm logical validity from Lean's three standard axioms, but human experts have not yet completed peer review or verified that every formal definition in the eleven challenge files matches the intended classical objects."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-30-us-agencies-accelerate-pqc-transition-deprecate-p256-ed25519",
+          "kind": "signal",
+          "title": "U.S. security and standards agencies accelerate post-quantum cryptography deadlines, immediately deprecating P-256 and Ed25519",
+          "date": "2026-12-30",
+          "domain": "Computing",
+          "summary": "On December 30, 2026, ODNI, ONCD, NSA, CISA, and NIST issued a joint follow-up statement and revised NIST transition timelines superseding SP 800-131A and NIST IR 8547, citing both quantum computing progress and cryptanalytic advances recently disclosed by U.S. frontier SI labs. Effective immediately, NIST deprecated elliptic-curve cryptography below 384 bits (including P-256 and Ed25519, to be disallowed after December 31, 2027) and disallowed finite-field Diffie-Hellman/MQV with FIPS 186-type parameters alongside DSA and pairing-based elliptic-curve schemes. RSA and larger curves (P-384, P-521) are scheduled for deprecation after December 31, 2028, and general disallowance after December 31, 2032, in favor of ML-KEM (FIPS 203), ML-DSA (FIPS 204), and SLH-DSA (FIPS 205).",
+          "significance": 8,
+          "significance_note": "Directly matches the S8 signal anchor ('a government reshaping policy because of a capability'): five U.S. federal agencies immediately deprecated foundational internet cryptography (P-256, Ed25519) in response to frontier AI/SI cryptanalytic disclosures.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "USG Follow-Up Joint Statement on Post Quantum Cryptography (NIST)",
+              "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "NIST CSRC: Accelerating Cryptographic Algorithm Transition Timelines",
+              "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "NIST Cryptographic Algorithm Transition Timelines table",
+              "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines",
+              "status": 200
+            }
+          ],
+          "why": "Immediate federal deprecation of P-256 and Ed25519—with a hard one-year disallowance deadline of December 31, 2027—forces an urgent, ecosystem-wide overhaul of TLS, code signing, identity infrastructure, and hardware roots of trust. The main caveat is that the underlying mathematical cryptanalytic results disclosed by U.S. frontier SI labs remain non-public, preventing independent cryptographers from assessing the exact technical severity or exploitability of the threat."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-24-electric-field-homogenized-perovskite-solar-modules",
+          "kind": "capability",
+          "title": "Electric-field homogenization delivers 25.4% certified ambient blade-coated perovskite solar modules with 2,300-hour stability",
+          "date": "2026-12-24",
+          "domain": "Energy",
+          "summary": "In a peer-reviewed Science paper published December 24, 2026, researchers led by Yangyang Liu, Zhen-Yang Suo, and Shangshang Chen applied an optimized electric field during scalable ambient blade coating of self-assembled molecules (SAMs) dissolved in methanol to eliminate inhomogeneous adsorption on conductive substrates. The uniform, robustly anchored hole-transport layer enabled stabilized power conversion efficiencies of 27.4% for perovskite solar cells and an independently certified 25.4% for modules larger than 20 square centimeters. Encapsulated cells retained 93.7% of their initial efficiency after 2,300 hours of continuous maximum power point tracking at 85°C and 50% relative humidity.",
+          "significance": 5,
+          "significance_note": "Exceeds an S4 subfield result by simultaneously hitting 25.4% certified efficiency on scalable >20 cm² ambient blade-coated modules and 2,300-hour damp-heat operational stability in Science, but stays below an S6 field-defining breakthrough because commercial meter-scale longevity remains unproven.",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Science DOI 10.1126/science.aei7982 (CrossRef official record)",
+              "url": "https://api.crossref.org/works/10.1126/science.aei7982",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Europe PMC bibliographic record and abstract (PMID 43239890)",
+              "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43239890&format=json&resultType=core",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "LifeScience.net summary of Science study",
+              "url": "https://www.lifescience.net/publications/2371358/electric-field-homogenized-self-assembled-molecule/",
+              "status": 200
+            }
+          ],
+          "why": "Uniform deposition of self-assembled monolayers over large areas in ambient air has been one of the hardest manufacturing barriers separating laboratory spin-coated perovskite records from industrial solar modules. While a certified 25.4% mini-module with strong 85°C stability is a major step toward manufacturability, the modules remain just over 20 cm² and must still pass multi-year outdoor thermal-cycling and commercial panel-scale validation."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-24-bayer-process-red-mud-rare-earth-extraction",
+          "kind": "discovery",
+          "title": "Mineral-host mapping of Bayer-process aluminum red mud unlocks >70% selective rare-earth recovery",
+          "date": "2026-12-24",
+          "domain": "Materials",
+          "summary": "In a Science study published December 24, 2026, researchers led by Xiaoxu Li at Pacific Northwest National Laboratory and collaborators used synchrotron XRD, SEM-EDS, and nanoscale STEM to map how industrial Bayer alumina refining redistributes critical elements across mineral hosts in Jamaican bauxite red mud from Atalco's Louisiana refinery. They found that carbonate-bearing phases, iron oxides, and titanium-rich perovskite act as distinct reservoirs, with heavy rare earth elements sequestered in perovskite via coupled REE–iron–sodium lattice substitution. Guided by this host map, a tailored bench-scale sequential extraction recovered over 70% of rare earth elements into mixed rare earth oxides (>96% purity) alongside scandium oxide, gallium-bearing products, titanium dioxide, and iron powders.",
+          "significance": 5,
+          "significance_note": "Exceeds an S4 subfield result by establishing a transferable Science process-mineralogy framework turning a massive toxic waste stream into high-purity critical minerals, but stays below S6 because recovery is still bench-scale and requires feedstock-specific validation.",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "Science DOI 10.1126/science.aeh3926 (CrossRef official record)",
+              "url": "https://api.crossref.org/works/10.1126/science.aeh3926",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Europe PMC bibliographic record and abstract (PMID 43239889)",
+              "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43239889&format=json&resultType=core",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Interesting Engineering report on PNNL red-mud rare-earth extraction",
+              "url": "https://interestingengineering.com/science/rare-earths-extracted-from-aluminum-waste-red-mud",
+              "status": 200
+            }
+          ],
+          "why": "Billions of tons of caustic bauxite residue ('red mud') represent both a severe global environmental liability and a huge untapped secondary supply of heavy rare earths, scandium, and gallium outside concentrated mining supply chains. However, the extraction sequence has only been demonstrated at bench scale on a single refinery's Jamaican-bauxite residue, so industrial economics, reagent recycling, and performance on other bauxite feeds remain to be proven."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-30-inclusionai-llada3-air-preview-block-diffusion-vlm",
+          "kind": "release",
+          "title": "InclusionAI open-sources LLaDA3.0-Air-Preview, a 124B block-diffusion VLM with 3.27× self-speculative speedup",
+          "date": "2026-12-30",
+          "domain": "AI",
+          "summary": "On December 30, 2026, Ant Group's InclusionAI released LLaDA3.0-Air-Preview under an MIT license, a 124B-parameter (5.5B active) hybrid-attention MoE vision-language model jointly trained for next-token prediction and masked block reconstruction. Using block diffusion to draft tokens in parallel and a single causal autoregressive pass to verify them without any separate draft model, its self-speculative decoding delivers reported end-to-end speedups of 3.27× on general tasks, 2.58× on vision-language tasks, and 2.44× per step on agentic workloads. InclusionAI reports scores of 93.33 on AIME 2026, 86.11 on GPQA Diamond, 90.82 on OmniDocBench 1.5, and 73.03 on Terminal-Bench 2.1.",
+          "significance": 4,
+          "significance_note": "Matches the S4 release anchor ('a notable product or model update'): a 100B+ MIT-licensed vision-language model demonstrating practical >3× end-to-end inference speedup via unified block-diffusion self-speculative decoding.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "inclusionAI/LLaDA3.0-Air-Preview on Hugging Face",
+              "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "InclusionAI LLaDA3.0 official tech blog",
+              "url": "https://www.inclusion-ai.org/LLaDA3.0/",
+              "status": 200
+            }
+          ],
+          "why": "Merging block-diffusion parallel drafting and exact autoregressive verification inside a single 124B multimodal backbone eliminates draft-model overhead while preserving frontier-level reasoning and coding accuracy. Caveats are that it is a preview release whose speedups and benchmark scores are currently self-reported and await independent third-party evaluation across production serving stacks."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-28-openbmb-minicpm-o-5-5-full-duplex-omni-agent",
+          "kind": "release",
+          "title": "OpenBMB open-sources MiniCPM-o 5.5, a 35B-A3B full-duplex omni-modal agent model",
+          "date": "2026-12-28",
+          "domain": "AI",
+          "summary": "On December 28, 2026, OpenBMB released MiniCPM-o 5.5 under the Apache 2.0 license, a 35B-parameter (3B active) MoE model that interleaves continuous live video and audio perception, speech generation, variable-length reasoning, and tool execution on a unified timeline via time-division multiplexing. The model allows users to interrupt or redirect it mid-response while background tools run asynchronously, and supports steerable real-time policies through its DuFlex harness. OpenBMB reports state-of-the-art sub-100B scores of 76.6 on Omni-StreamingEval, 86.4 on FDB v1.5, and 60.0 on FDB v3, ahead of Doubao-Seed-Realtime-1.0, GPT-Live-1, and Gemini 4 Live respectively.",
+          "significance": 4,
+          "significance_note": "Matches the S4 release anchor ('a notable product or model update'): an Apache 2.0 compact MoE extending full-duplex audio-video interaction to concurrent autonomous tool calling.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "openbmb/MiniCPM-o-5_5 on Hugging Face",
+              "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenBMB/MiniCPM-o GitHub repository",
+              "url": "https://github.com/OpenBMB/MiniCPM-o",
+              "status": 200
+            }
+          ],
+          "why": "Unifying continuous video/audio streaming, barge-in conversation, and autonomous tool execution in a 3B-active open-weight model brings always-on multimodal agents closer to local consumer hardware without brittle turn-based pipelines. Benchmark comparisons against proprietary live models are currently self-reported and lack an accompanying peer-reviewed evaluation or independent real-world latency audit."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-25-dexmal-dm1-flash-robot-foundation-model",
+          "kind": "release",
+          "title": "Dexmal open-sources DM1-Flash, a 5B single-policy robot foundation model for cross-embodiment manipulation",
+          "date": "2026-12-25",
+          "domain": "Robotics",
+          "summary": "Dexmal released DM1-Flash under the Apache 2.0 license on Hugging Face (initial commit December 25, 2026) with an accompanying arXiv technical report (arXiv:2612.44337, December 28, 2026). Built on Qwen3.5-4B and pretrained on over one million hours of embodied data plus online reinforcement learning across 1,500+ simulated tasks, the 5B-parameter model unifies scene text reading, explicit reasoning, and continuous dexterous motor control on a single RTX 4090 GPU. Across 178 real-world manipulation tasks, Dexmal reports a 62.92% zero-shot success rate averaging 64 seconds per task—outperforming DM0.5 (24.16%) and Skydive (34.27%) while running 16× faster than GPT-6.3 Astra (74.16% at 1,028s)—with zero-shot transfer across eight robot configurations.",
+          "significance": 4,
+          "significance_note": "Matches the S4 release anchor ('a notable product or model update'): an open-weight Apache 2.0 5B vision-language-action policy demonstrating strong zero-shot real-world manipulation and fast closed-loop control on a single consumer GPU.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Dexmal/DM1-Flash on Hugging Face",
+              "url": "https://huggingface.co/Dexmal/DM1-Flash",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "DM1-Flash: Towards Dexterous Intelligence (arXiv:2612.44337)",
+              "url": "https://arxiv.org/abs/2612.44337",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Dexmal DM1-Flash technical blog",
+              "url": "https://www.dexmal.com/blog/dm1-flash",
+              "status": 200
+            }
+          ],
+          "why": "Releasing an Apache 2.0 5B-parameter generalist robot policy that runs on a single 24 GB GPU and transfers zero-shot across multiple robot embodiments lowers the barrier for embodied-AI deployment and reproducible robotics benchmarks. All real-world success rates and cross-embodiment figures are currently self-reported on Dexmal's internal evaluation suite and require independent lab reproduction."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-29-cas-sword-fusion-material-device-particle-flux",
+          "kind": "capability",
+          "title": "China's SWORD superconducting linear plasma device reaches 10^25 particles/m²/s for fusion wall testing",
+          "date": "2026-12-29",
+          "domain": "Energy",
+          "summary": "On December 29, 2026, the Hefei Institutes of Physical Science under the Chinese Academy of Sciences announced a tenfold increase in the particle flux of its Superconducting Plasma Wall Interaction Linear Device (SWORD), reaching 10^25 particles per square meter per second. By combining a high-performance plasma source with strong superconducting magnetic fields, SWORD recreates extreme continuous heat and particle-bombardment conditions expected at the divertor exhaust of future magnetic-confinement fusion reactors. The upgrade expands SWORD's operating envelope for screening candidate plasma-facing materials and qualifying divertor components.",
+          "significance": 4,
+          "significance_note": "Matches the S4 capability anchor ('a strong result leading its subfield'): a 10× jump in continuous plasma particle flux to 10^25 m^-2 s^-1 directly advances fusion divertor material qualification.",
+          "verification": "claim",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Chinese Academy of Sciences: China's Plasma Device Advances Material Testing for 'artificial sun'",
+              "url": "https://english.cas.cn/newsroom/cas-in-media/202612/t20261230_1254839.shtml",
+              "status": 200
+            }
+          ],
+          "why": "Surviving extreme steady-state particle and heat fluxes at the divertor is one of the primary materials-engineering bottlenecks standing between experimental tokamaks and commercial fusion power plants. The caveat is that this performance jump has so far been announced only via CAS/Xinhua press reporting without a peer-reviewed paper, pulse-duration specifications, or independent diagnostic data."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-27-kyushu-homo-nickel-prussian-blue-analog",
+          "kind": "discovery",
+          "title": "Kyushu University synthesizes first 3D all-nickel Prussian blue analogs with record PBA proton conductivity",
+          "date": "2026-12-27",
+          "domain": "Chemistry",
+          "summary": "In Angewandte Chemie International Edition (published online December 27, 2026; DOI 10.1002/anie.9724953), Kyushu University researchers led by Ryo Ohtani and Masaaki Ohba synthesized the first three-dimensional Prussian blue analogs composed exclusively of nickel ions (A_0.14Ni(CN)_2.14·nH2O, A = Na, K), a topology long considered inaccessible because nickel strongly favors square-planar coordination. High-temperature mixing at 373 K forced disordered octahedral and square-planar Ni centers into a 3D framework containing 29% missing cyanide linkers. The resulting sodium compound achieved a superprotonic conductivity of 1.90 × 10^-2 S/cm at 358 K and 95% relative humidity—the highest reported to date among Prussian blue analogs.",
+          "significance": 4,
+          "significance_note": "Matches the S4 discovery anchor ('a strong result leading its subfield'): overcomes a long-standing coordination-chemistry barrier to synthesize 3D homo-nickel PBAs and sets a class record for superprotonic conductivity.",
+          "verification": "reviewed",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Kyushu University official research release",
+              "url": "https://www.kyushu-u.ac.jp/en/researches/view/454",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Angewandte Chemie DOI 10.1002/anie.9724953 (CrossRef official record)",
+              "url": "https://api.crossref.org/works/10.1002/anie.9724953",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "chemeurope coverage of Kyushu University nickel PBA synthesis",
+              "url": "https://www.chemeurope.com/en/news/1190653/scientists-build-a-nickel-based-prussian-blue-analog-once-thought-impossible.html",
+              "status": 200
+            }
+          ],
+          "why": "Synthesizing a 3D cyanide-bridged framework solely from nickel expands the design space of coordination polymers and shows how controlled linker defects and metal Lewis acidity can produce high-rate solid-state proton conductors relevant to fuel cells. Peak conductivity currently requires 95% relative humidity at 85°C and relies on cyanide synthesis chemistry, so low-humidity operation, membrane integration, and long-term chemical durability remain open challenges."
+        }
+      ]
+    }
+  }
+}

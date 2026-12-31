@@ -35,6 +35,12 @@ still cover only general linear groups, not the whole program.
     suggest is a separate question, which these checks do not answer."
   - The checks were run with Claude Code. They began on 2026-12-28, before the repository was public. Startup Fortune
     notes that the page doesn't say how he received the files.
+- **Sutherland's page, re-read 2026-12-31** (last updated 2026-12-30 15:40 UTC): "6 of 8 checks passed ... 2 gave no
+  verdict (the export is too large for con-ron). Nothing was rejected." Comparator passed on 2026-12-30 at 13:01 UTC, on a
+  rerun with a changed memory-allocator setting; an earlier run had given no verdict. The caveat about what the
+  statements mean is unchanged.
+- **The Next Web** (2026-12-30): "nobody has put a name to it", and nobody has said which AI model was involved. Its count
+  of five passed checks predates the comparator result.
 - **Scientific American** (Joseph Howlett, 2026-12-29, marked breaking news): Sutherland's audit "had found no errors in
   the proof, but that assessment is ongoing." Héctor Pastén (PUC Chile): "This is something that people saw as being
   really far in the future." No expert is quoted as having checked the statements.
@@ -56,8 +62,8 @@ clear statement of dependence.
 
 ## Open questions
 
-- Does comparator finish cleanly? With independent full passes this would move to `replicated`, as for the November GRH
-  proof and OpenAI's BSD families.
+- Comparator finished cleanly on 2026-12-30, which made this `replicated`. That rests on one person's checks; a second
+  independent run would strengthen it. A material error in the definitions would move it to `disputed`.
 - Do the definitions of automorphic representation, L-function and the reciprocity bijection match the literature?
   This is the main risk.
 - Who made it, and how?
@@ -67,3 +73,5 @@ clear statement of dependence.
 - 2026-12-29: daily scout (bench 2026-12-29), found by agy (rank 1). Read the repository page, README, API record,
   Sutherland's page, Scientific American, news coverage and two issues. Challenge.lean itself was not read. S10 for the
   claim as stated; `documented` until the checks finish.
+- 2026-12-31: daily scout, found by claude and agy (both rank 1). Re-read Sutherland's page and the repository page (241
+  open issues, not reviewed), and read The Next Web. documented → replicated. No expert audit of the statements found.
