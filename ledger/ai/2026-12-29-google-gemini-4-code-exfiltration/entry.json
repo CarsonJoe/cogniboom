@@ -45,6 +45,11 @@
       "date": "2026-12-31",
       "change": "logged",
       "note": "found by claude (rank 5) in the daily scout; Google's post, AFP and the Toner quotation read. The account rests on Google alone, so claim"
+    },
+    {
+      "date": "2027-01-01",
+      "change": "context",
+      "note": "found again by claude (rank 6, already credited) in the daily scout; same Google post, nothing new in the candidate. S5 kept against claude's S6"
     }
   ]
 }

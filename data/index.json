@@ -1,5 +1,341 @@
 [
  {
+  "id": "2026-12-31-grok-5-beta",
+  "kind": "release",
+  "title": "SpaceX releases Grok 5 in limited beta, close to the leading models on an independent index",
+  "date": "2026-12-31",
+  "domain": "AI",
+  "summary": "On 2026-12-31 SpaceX opened a request-only beta of Grok 5, which it describes as a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens with 220,000 NVIDIA GPUs in 11 days. Artificial Analysis scores it 60 on its Intelligence Index, eighth of 77 models. SpaceX's own table gives Claude Opus 5.6 65, GPT-6.3 Astra 61 and the earlier Grok 4.7 34. It costs $2 per million input tokens and $6 per million output.",
+  "significance": 4,
+  "significance_note": "prior best: Grok 4.7 at 34 on the same index, with Claude Opus 5.6 leading at 65. A large jump for one lab that doesn't pass the leaders, in a request-only beta: a notable model update (S4), like GPT-6.3 Astra. S5 would need a clear lead or wider access",
+  "verification": "corroborated",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "SpaceX: Grok 5 (2026-12-31)",
+    "url": "https://spacexsi.com/news/grok-5",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/01-spacex-grok-5-2026-12-31.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Artificial Analysis: Grok 5",
+    "url": "https://artificialanalysis.ai/models/grok-5",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/02-artificial-analysis-grok-5.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Latent Space: Grok 5 roundup (2026-12-31)",
+    "url": "https://latent.space/p/ainews-grok-5/",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/03-latent-space-grok-5-roundup-2026-12-31.txt"
+   }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "change": "logged",
+    "note": "found by claude (rank 8, S5) in the daily scout; announcement, Artificial Analysis page and part of Latent Space read. Artificial Analysis's score supports the company's headline number, so corroborated"
+   }
+  ],
+  "path": "ledger/ai/2026-12-31-grok-5-beta"
+ },
+ {
+  "id": "2026-12-31-river-1-base-open-weights",
+  "kind": "release",
+  "title": "River AI releases River-1-Base, a 2.66-trillion-parameter open-weight base model it says four people trained for about $7.5 million",
+  "date": "2026-12-31",
+  "domain": "AI",
+  "summary": "On 2026-12-31 River AI released the weights of River-1-Base, a mixture-of-experts base model with 2.66 trillion parameters, 52.8 billion of them active per token, and a 1-million-token context. It says a four-person team trained it on 15.42 trillion tokens in roughly 60 days for about $7.5 million at an assumed GPU price. It reports beating DeepSeek-V4-Pro-Base on coding, maths and reasoning tests and trailing it on factual recall. All results are self-reported.",
+  "significance": 4,
+  "significance_note": "prior best: DeepSeek-V4-Pro-Base, which it reports beating on SWE-bench Verified Func (59.9% to 44.4%) and MATH (82.2% to 71.2%) while trailing on SimpleQA and TriviaQA. A strong open base model at low stated cost is a notable release (S4). Not higher because it isn't the largest open model by its own table and nothing is independently tested",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "River AI: River-1-Base (2026-12-31)",
+    "url": "https://river.ai/river-1-base",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/01-river-ai-river-1-base-2026-12-31.txt"
+   },
+   {
+    "kind": "data",
+    "label": "riverai-org/River-1-Base weights (Hugging Face)",
+    "url": "https://huggingface.co/riverai-org/River-1-Base",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/02-riverai-org-river-1-base-weights-hugging.txt"
+   }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "change": "logged",
+    "note": "found by claude (rank 9) in the daily scout; announcement and model page read. Weights first committed 2026-12-31, so documented"
+   }
+  ],
+  "path": "ledger/ai/2026-12-31-river-1-base-open-weights"
+ },
+ {
+  "id": "2026-12-31-openai-simon-conjecture-newtonian-explosions",
+  "kind": "discovery",
+  "title": "OpenAI model claims to disprove Simon's conjecture: six or more gravitating bodies can fly apart in finite time with positive probability",
+  "date": "2026-12-31",
+  "domain": "Math",
+  "summary": "An OpenAI paper posted on 2026-12-31 claims that for six or more bodies under Newtonian gravity, with any masses, a set of starting conditions of positive volume escapes to infinity in finite time without collisions. That would disprove Barry Simon's conjecture that almost every initial condition gives motion for all time. The paper says the conjecture holds for up to five bodies. The proof relies on two companion papers and four computer checks, and no outside check has been found.",
+  "significance": 6,
+  "significance_note": "prior best: Xia's five-body and Xue's four-body examples show that such escapes exist, and Saari proved almost-everywhere global motion for four bodies; whether the escapes can fill positive volume was open. A sharp threshold at six bodies would settle a listed problem of mathematical physics and lead its field for years (S6). Below S8 because the problem is less central than the smooth 4D Poincaré conjecture",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI: Sharp phase-volume thresholds for Newtonian explosion and superhyperbolic escape (PDF)",
+    "url": "https://github.com/openai/math/raw/main/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/paper.pdf",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/01-openai-sharp-phase-volume-thresholds-for.txt"
+   },
+   {
+    "kind": "code",
+    "label": "OpenAI Lean scope, family 391",
+    "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/391.md",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/02-openai-lean-scope-family-391.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "OpenAI math repo: history (December 31, 2026 batch)",
+    "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/03-openai-math-repo-history-december-31-202.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "OpenAI math repo: README (how the manuscripts were produced)",
+    "url": "https://raw.githubusercontent.com/openai/math/main/README.md",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/04-openai-math-repo-readme-how-the-manuscri.txt"
+   }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "change": "logged",
+    "note": "found by claude (rank 7) in the daily scout; pages 1-8 of the paper, the Lean scope note and the changelog read. Paper and Lean statements public, no outside check found, so documented"
+   }
+  ],
+  "path": "ledger/math/2026-12-31-openai-simon-conjecture-newtonian-explosions"
+ },
+ {
+  "id": "2026-12-31-openai-stable-blowup-unforced-navier-stokes",
+  "kind": "discovery",
+  "title": "OpenAI model claims stable finite-time blowup for the unforced 3D Navier-Stokes equations",
+  "date": "2026-12-31",
+  "domain": "Math",
+  "summary": "On 2026-12-31 OpenAI posted five papers claiming that 3D Navier-Stokes flow with no external force can break down in finite time at every positive viscosity, and that this persists for open balls of initial velocities around a smooth, compactly supported one. The paper says this implies the breakdown statement of the Clay problem with zero force, and makes no priority claim. OpenAI's scope note lists matching Lean statements. The work is unreviewed, and no outside check has been found.",
+  "significance": 8,
+  "significance_note": "prior best: OpenAI's forced blowup (September 2026) and Alpöge and Buckmaster's route to unforced blowup (November 2026), whose computational certificate was announced separately. The advance is a construction independent of theirs and stability under small changes, against the expectation that such singularities are unstable: comparable to a famous open problem of a field (S8). Below S10 because unforced breakdown, the Clay question itself, had already been claimed",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI: Robust blowup in unforced 3D Navier-Stokes IV, Stability of a self-sustaining cascade (PDF)",
+    "url": "https://github.com/openai/math/raw/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/paper.pdf",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/01-openai-robust-blowup-in-unforced-3d-navi.txt"
+   },
+   {
+    "kind": "code",
+    "label": "OpenAI Lean scope, family 388",
+    "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/388.md",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/02-openai-lean-scope-family-388.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "OpenAI math repo: history (December 31, 2026 batch)",
+    "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/03-openai-math-repo-history-december-31-202.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "OpenAI math repo: README (how the manuscripts were produced)",
+    "url": "https://raw.githubusercontent.com/openai/math/main/README.md",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/04-openai-math-repo-readme-how-the-manuscri.txt"
+   },
+   {
+    "kind": "news",
+    "label": "OfficeChai: OpenAI's year-end claims (2027-01-01)",
+    "url": "https://officechai.com/ai/openai-ends-2026-with-claims-on-navier-stokes-blowup-cosmic-censorship-and-the-grand-riemann-hypothesis/",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/05-officechai-openai-s-year-end-claims-2027.txt"
+   }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "change": "logged",
+    "note": "found by claude (rank 4) in the daily scout; pages 1-5 of Paper IV, the Lean scope note, the changelog and OfficeChai read. Papers and Lean statements public, no outside check found, so documented"
+   }
+  ],
+  "path": "ledger/math/2026-12-31-openai-stable-blowup-unforced-navier-stokes"
+ },
+ {
+  "id": "2026-12-31-openai-cosmic-censorship-failure-vacuum",
+  "kind": "discovery",
+  "title": "OpenAI model claims weak and strong cosmic censorship both fail for an open set of vacuum spacetimes",
+  "date": "2026-12-31",
+  "domain": "Physics",
+  "summary": "On 2026-12-31 OpenAI posted six papers on gravitational collapse. The first claims an open set of smooth vacuum initial data in four spacetime dimensions for which weak and strong cosmic censorship both fail: no black hole forms, and light from regions of arbitrarily large curvature reaches every direction at infinity. OpenAI's scope note says Lean proves the main statement. No outside check has been found. John Preskill said that, if correct, it seems to settle his and Kip Thorne's 1997 bet with Stephen Hawking in their favor.",
+  "significance": 8,
+  "significance_note": "prior best: Christodoulou's naked singularities with a scalar field, shown unstable in a class of rough perturbations, and vacuum examples by Rodnianski and Shlapentokh-Rothman with limited regularity. Smooth vacuum data with an open set of counterexamples would answer a famous open problem of general relativity in the negative: the S8 anchor. Below S9 because openness is in a high-order topology and the paper leaves some formulations unsettled",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "OpenAI: Vacuum gravitational collapse I, Failure of weak and strong cosmic censorship in vacuum (PDF)",
+    "url": "https://github.com/openai/math/raw/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/01-openai-vacuum-gravitational-collapse-i-f.txt"
+   },
+   {
+    "kind": "code",
+    "label": "OpenAI Lean scope, family 390",
+    "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/390.md",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/02-openai-lean-scope-family-390.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "OpenAI math repo: history (December 31, 2026 batch)",
+    "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/03-openai-math-repo-history-december-31-202.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "OpenAI math repo: README (how the manuscripts were produced)",
+    "url": "https://raw.githubusercontent.com/openai/math/main/README.md",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/04-openai-math-repo-readme-how-the-manuscri.txt"
+   },
+   {
+    "kind": "news",
+    "label": "OfficeChai: the result and John Preskill's reaction (2027-01-01)",
+    "url": "https://officechai.com/ai/an-openai-model-may-have-settled-a-30-year-old-bet-between-stephen-hawking-john-preskill-and-kip-thorne/",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/05-officechai-the-result-and-john-preskill-.txt"
+   }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "change": "logged",
+    "note": "found by claude (rank 3) in the daily scout; pages 1-7 of Paper I, the Lean scope note, the changelog and OfficeChai read. Papers and Lean statements public, no outside check found, so documented"
+   }
+  ],
+  "path": "ledger/physics/2026-12-31-openai-cosmic-censorship-failure-vacuum"
+ },
+ {
+  "id": "2026-12-31-tesla-optimus-gen-3-demonstration",
+  "kind": "capability",
+  "title": "Tesla shows Optimus Gen 3 for the first time, playing soccer and carrying a sofa in a video it says is fully autonomous",
+  "date": "2026-12-31",
+  "domain": "Robotics",
+  "summary": "On 2026-12-31 Tesla posted a video of its Optimus Gen 3 humanoid robots playing one-on-one soccer outdoors, carrying a sofa together, sorting items into trays and picking up a dropped apple. Tesla says everything shown is autonomous, without teleoperation, using only onboard cameras and computing. The video is edited, gives no success rates or specifications, and has not been independently verified.",
+  "significance": 4,
+  "significance_note": "prior reference: earlier Optimus generations, whose demonstrations raised questions about remote operation. Outdoor play and two-robot lifting on onboard computing would be a notable step for the product if true (S4). Not higher because no measurements, attempts or comparison with other humanoids are given",
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Tesla on X: Optimus Gen 3 (2026-12-31)",
+    "url": "https://x.com/Tesla/status/2138675713834365309",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/01-tesla-on-x-optimus-gen-3-2026-12-31.txt"
+   },
+   {
+    "kind": "news",
+    "label": "Humanoids Daily: Tesla reveals Optimus Gen 3 (2026-12-31)",
+    "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/02-humanoids-daily-tesla-reveals-optimus-ge.txt"
+   }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "change": "logged",
+    "note": "found by agy (rank 7, S5) in the daily scout; Tesla's post read through fxtwitter, and Humanoids Daily. Company video only, so claim"
+   }
+  ],
+  "path": "ledger/robotics/2026-12-31-tesla-optimus-gen-3-demonstration"
+ },
+ {
   "id": "2026-12-30-nist-accelerates-pqc-deprecates-p256-ed25519",
   "kind": "signal",
   "title": "NIST deprecates P-256 and Ed25519 immediately and pulls RSA's phase-out forward, citing AI labs' cryptanalysis",
@@ -19,7 +355,8 @@
    }
   ],
   "found_by": [
-   "agy"
+   "agy",
+   "claude"
   ],
   "sources": [
    {
@@ -62,6 +399,11 @@
     "date": "2026-12-31",
     "change": "logged",
     "note": "found by agy (rank 3) in the daily scout; joint statement, CSRC notice and part of the timelines page read. Logged separately from the 2026-12-02 disclosure because the schedule is a new government decision"
+   },
+   {
+    "date": "2027-01-01",
+    "change": "context",
+    "note": "found again in the daily scout by claude (rank 5, new to found_by) and agy (rank 2); same facts, nothing new. S8 unchanged"
    }
   ],
   "path": "ledger/computing/2026-12-30-nist-accelerates-pqc-deprecates-p256-ed25519"
@@ -163,6 +505,50 @@
   "path": "ledger/math/2026-12-30-stanley-p-partition-conjecture-proof"
  },
  {
+  "id": "2026-12-29-bytedance-seedworld-programmable-world-model",
+  "kind": "capability",
+  "title": "ByteDance previews SeedWorld 1.0, an interactive world model with drawn motion paths, free camera and sound",
+  "date": "2026-12-29",
+  "domain": "AI",
+  "summary": "On 2026-12-29 ByteDance's Seed team announced SeedWorld 1.0 Preview, a world model that responds to keyboard, mouse and text in real time. Users can lay out 3D scenes, draw object paths, freeze time while moving the camera and time events, and it generates matching sound, dialogue and music. ByteDance says it beats the best published results on five public benchmarks, and that robot policies trained inside it improved on physical robots. Access is limited to invited enterprise partners, and nothing has been independently tested.",
+  "significance": 4,
+  "significance_note": "prior best: earlier published world models on the same five benchmarks, which ByteDance says it surpasses on all. Combining scene, motion and camera control with sound, plus reported gains on real robots, is a strong step within its subfield (S4). Below agy's S5 because the margins could not be read and the evidence is the company's own",
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "ByteDance Seed: SeedWorld launch post (2026-12-29)",
+    "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/01-bytedance-seed-seedworld-launch-post-202.txt"
+   },
+   {
+    "kind": "news",
+    "label": "TechNode: SeedWorld lets users draw motion paths (2026-12-30)",
+    "url": "https://technode.com/2026/12/30/bytedances-seedworld-lets-users-draw-motion-paths-to-control-ai-generated-worlds/",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/02-technode-seedworld-lets-users-draw-motio.txt"
+   }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "change": "logged",
+    "note": "found by agy (rank 6, S5) in the daily scout; launch post and TechNode read. No paper, weights or outside test found, so claim"
+   }
+  ],
+  "path": "ledger/ai/2026-12-29-bytedance-seedworld-programmable-world-model"
+ },
+ {
   "id": "2026-12-29-google-gemini-4-code-exfiltration",
   "kind": "signal",
   "title": "Google discloses that an attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon",
@@ -209,6 +595,11 @@
     "date": "2026-12-31",
     "change": "logged",
     "note": "found by claude (rank 5) in the daily scout; Google's post, AFP and the Toner quotation read. The account rests on Google alone, so claim"
+   },
+   {
+    "date": "2027-01-01",
+    "change": "context",
+    "note": "found again by claude (rank 6, already credited) in the daily scout; same Google post, nothing new in the candidate. S5 kept against claude's S6"
    }
   ],
   "path": "ledger/ai/2026-12-29-google-gemini-4-code-exfiltration"
@@ -263,7 +654,7 @@
   "title": "Anonymous 18-million-line Lean library claims Langlands reciprocity for GL_n over number fields and the grand Riemann hypothesis",
   "date": "2026-12-29",
   "domain": "Math",
-  "summary": "On 2026-12-29 an anonymous GitHub account, constantterm, published a Lean 4 library of 129,496 files and about 18.2 million lines. Its README points to statements of Langlands reciprocity and the Ramanujan and Selberg conjectures for GL_n over number fields, the grand Riemann hypothesis, and Fontaine–Mazur for abelian varieties. By 2026-12-30 Andrew Sutherland (MIT) reported 6 of 8 independent checks passed, comparator included; the other two gave no verdict because the export exceeds a checker's size limit, and nothing was rejected. The checks don't show that the statements mean what their names say: the challenge file defines its own terms in 37,779 lines, and no expert audit of them has been found. There is no accompanying paper, and the author and any use of AI are unconfirmed.",
+  "summary": "On 2026-12-29 an anonymous GitHub account, constantterm, published a Lean 4 library of 129,496 files and about 18.2 million lines. Its README points to statements of Langlands reciprocity and the Ramanujan and Selberg conjectures for GL_n over number fields, the grand Riemann hypothesis, and Fontaine–Mazur for abelian varieties. By 2026-12-30 Andrew Sutherland (MIT) reported 6 of 8 independent checks passed, comparator included; the other two gave no verdict because the export exceeds a checker's size limit, and nothing was rejected. The checks don't show that the statements mean what their names say: the challenge file defines its own terms in 37,779 lines, and no expert audit of them has been found. There is no accompanying paper, and the author and any use of AI are unconfirmed. On 2026-12-31 OpenAI posted its own series claiming overlapping results, including the grand Riemann hypothesis and the Ramanujan conjecture for GL_n.",
   "significance": 10,
   "significance_note": "prior best: GRH for Dirichlet L-functions (S10, 2026-11-20), and Langlands reciprocity for GL_n only in special cases. If true as stated, this proves the correspondence for GL_n over all number fields and GRH for automorphic L-functions, a central goal of number theory for 60 years and at least the S10 Millennium Prize anchor",
   "verification": "replicated",
@@ -328,10 +719,34 @@
     "status": 200,
     "checked": "2026-12-31",
     "archived": "sources/07-the-next-web-anonymous-langlands-proof-o.txt"
+   },
+   {
+    "kind": "data",
+    "label": "Michael Rubinstein (Waterloo): overview of constantterm/gln",
+    "url": "https://www.math.uwaterloo.ca/~mrubinst/langlands_gln/",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/08-michael-rubinstein-waterloo-overview-of-.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "OpenAI math repo: history (December 31, 2026 batch, family 389)",
+    "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/09-openai-math-repo-history-december-31-202.txt"
+   },
+   {
+    "kind": "code",
+    "label": "OpenAI Lean scope, family 389",
+    "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/389.md",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/10-openai-lean-scope-family-389.txt"
    }
   ],
   "logged": "2026-12-29",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "history": [
    {
     "date": "2026-12-29",
@@ -342,6 +757,11 @@
     "date": "2026-12-31",
     "change": "verification",
     "note": "daily scout (claude rank 1, new to found_by; agy rank 1). Sutherland's page (updated 2026-12-30 15:40 UTC) reports 6 of 8 checks passed: comparator passed 2026-12-30 13:01 UTC after a rerun with a different memory setting. The two con-ron checks gave no verdict (size limit); nothing rejected. documented to replicated, the ladder's step for a formal check by others, as for the BSD families. This covers the formal proofs only: the statements remain unaudited"
+   },
+   {
+    "date": "2027-01-01",
+    "change": "facts",
+    "note": "daily scout (claude rank 1, agy rank 1, both already credited). OpenAI's family 389 (2026-12-31) claims overlapping results, including GRH and generalized Ramanujan for GL_n, with no priority claim for results established elsewhere; its pages don't mention this repository, and no outside check of it was found. Rubinstein's overview (AI-written summaries, no checks run) added. Sutherland's page (updated 2026-12-31 23:42 UTC) still shows 6 of 8 passed. S10 and replicated unchanged"
    }
   ],
   "path": "ledger/math/2026-12-29-anonymous-lean-langlands-reciprocity-gln"
@@ -475,7 +895,8 @@
   "readiness": null,
   "ai_role": "unknown",
   "found_by": [
-   "claude"
+   "claude",
+   "agy"
   ],
   "sources": [
    {
@@ -499,6 +920,11 @@
     "date": "2026-12-29",
     "change": "context",
     "note": "found again by claude (rank 4, already credited) in the daily scout; same DeepMind post; nothing new. S4 kept against claude's S5"
+   },
+   {
+    "date": "2027-01-01",
+    "change": "context",
+    "note": "found by agy (rank 4, new to found_by) in the daily scout; same DeepMind post; nothing new. S4 kept against agy's S6"
    }
   ],
   "path": "ledger/ai/2026-12-27-deepmind-gemini-cryptanalysis-safeguards"
@@ -509,7 +935,7 @@
   "title": "OpenAI model claims Lean-formalized proofs of the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
   "date": "2026-12-27",
   "domain": "Math",
-  "summary": "On 2026-12-27 OpenAI merged PR #11 into its openai/math repo. It adds family 387, labelled December 25: eight manuscripts (about 2,480 pages) and Lean formalizations claiming the full Birch and Swinnerton-Dyer conjecture for every abelian variety over every number field, with the order of vanishing equal to the rank and the leading Taylor coefficient given by the BSD formula. The batch also claims strong BSD for elliptic curves over Q, Sato–Tate for abelian varieties and eleven Comparator challenges in all. By 2026-12-29 Andrew Sutherland (MIT) reported all 88 independent checks passed on all eleven, including the main BSD statement (about 3.58 million lines, standard axioms only), though nine ran with two author patches not yet in the repo; by 2026-12-30 Michael Rubinstein (Waterloo) had separately completed his checks on the patched code, with no rejections, while nine of the eleven comparator checks on the unpatched code hit memory limits. No mathematician has reviewed the manuscripts or confirmed the Lean statements match the conjecture, and the main statement continues the L-function only near s = 1.",
+  "summary": "On 2026-12-27 OpenAI merged PR #11 into its openai/math repo. It adds family 387, labelled December 25: eight manuscripts (about 2,480 pages) and Lean formalizations claiming the full Birch and Swinnerton-Dyer conjecture for every abelian variety over every number field, with the order of vanishing equal to the rank and the leading Taylor coefficient given by the BSD formula. The batch also claims strong BSD for elliptic curves over Q, Sato–Tate for abelian varieties and eleven Comparator challenges in all. By 2026-12-29 Andrew Sutherland (MIT) reported all 88 independent checks passed on all eleven, including the main BSD statement (about 3.58 million lines, standard axioms only), though nine ran with two author patches, which OpenAI added to the repo on 2026-12-31; by 2026-12-30 Michael Rubinstein (Waterloo) had separately completed his checks on the patched code, with no rejections, while nine of the eleven comparator checks on the unpatched code hit memory limits. No mathematician has reviewed the manuscripts or confirmed the Lean statements match the conjecture, and the main statement continues the L-function only near s = 1.",
   "significance": 10,
   "significance_note": "prior best: OpenAI's family 386 (S9, 2026-12-20), the BSD rank equality over Q with the leading coefficient left open, and before that Gross–Zagier–Kolyvagin for analytic rank ≤1. This claims the full Millennium Prize formulation, leading coefficient included, for all abelian varieties over all number fields: the S10 Millennium Prize anchor",
   "verification": "replicated",
@@ -578,7 +1004,7 @@
    }
   ],
   "logged": "2026-12-27",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "history": [
    {
     "date": "2026-12-27",
@@ -599,9 +1025,102 @@
     "date": "2026-12-31",
     "change": "facts",
     "note": "daily scout (claude rank 2, agy rank 2, both already credited). Rubinstein's log (updated 2026-12-30 22:34 UTC) now labels the unpatched run partial: Comparator 2/11, with the other nine hitting memory limits, and replay 18,085/18,108, with 23 modules hitting memory limits; 0 rejections. The patched pass stands. S10 and replicated unchanged"
+   },
+   {
+    "date": "2027-01-01",
+    "change": "facts",
+    "note": "daily scout (claude rank 2, already credited). Sutherland's page (updated 2027-01-01 01:46 UTC) says the two author patches are now upstream, in commit a2bbc6fd79ca of 2026-12-31, so the checked code matches published code. All 88 checks still passed. S10 kept against claude's S9"
    }
   ],
   "path": "ledger/math/2026-12-27-openai-full-bsd-abelian-varieties"
+ },
+ {
+  "id": "2026-12-25-cas12a-doublesex-gene-drive-anopheles-gambiae",
+  "kind": "capability",
+  "title": "First Cas12a gene drive for suppressing the malaria mosquito Anopheles gambiae",
+  "date": "2026-12-25",
+  "domain": "Biology",
+  "summary": "A bioRxiv preprint from an Imperial College London team, posted on 2026-12-25, reports the first population-suppression gene drive in the malaria mosquito Anopheles gambiae that uses Cas12a instead of Cas9. It targets a conserved site in the female form of the doublesex gene. The drive is inherited more often than normal, by an amount that depends on temperature, and females carrying one copy showed no significant loss of eggs, larvae or hatching. The work is not peer reviewed.",
+  "significance": 4,
+  "significance_note": "prior best: Cas9-based drives, which the authors call the established approach in this mosquito. A second nuclease opens other target sites, a strong result within its subfield (S4). Not higher because inheritance depends on temperature and no population-suppression result appears in the abstract",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "bioRxiv 2026.12.23.776533: Cas12a-mediated gene drive targeting doublesex for population suppression of Anopheles gambiae",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/01-biorxiv-2026-12-23-776533-cas12a-mediate.txt"
+   }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "change": "logged",
+    "note": "found by agy (rank 9) in the daily scout; abstract read. The full text could not be fetched, so inheritance rates, cage results and any AI statement are unknown"
+   }
+  ],
+  "path": "ledger/biology/2026-12-25-cas12a-doublesex-gene-drive-anopheles-gambiae"
+ },
+ {
+  "id": "2026-12-25-sha-512-38-step-practical-collision",
+  "kind": "discovery",
+  "title": "First practical collisions for 37 and 38 of SHA-512's 80 steps",
+  "date": "2026-12-25",
+  "domain": "Computing",
+  "summary": "Sitong Yuan and Hongbo Yu (Tsinghua University) report the first practical collisions, with colliding message pairs, for SHA-512 reduced to 37 and 38 of its 80 steps. The 38-step cost falls to about 2^53.58 compressions, from a theoretical 2^99. They also lower the theoretical 39-step cost from about 2^101 to 2^93.01. Full SHA-512 is not broken, and the preprint is not peer reviewed.",
+  "significance": 4,
+  "significance_note": "prior best: practical 36-step collisions (2026), with 37 and 38 steps only theoretical at 2^75.2 and 2^99. Two more steps made practical is a strong result leading its subfield (S4). Not higher because 42 steps of margin remain and deployed use is unaffected",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+   "claude"
+  ],
+  "sources": [
+   {
+    "kind": "primary",
+    "label": "Yuan and Yu: New Collision Attacks on SHA-512, ePrint 2026/3595 (PDF, Open Cryptology mirror)",
+    "url": "https://opencryptology.org/2026/3595.pdf",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/01-yuan-and-yu-new-collision-attacks-on-sha.txt"
+   },
+   {
+    "kind": "paper",
+    "label": "Open Cryptology listing of ePrint 2026/3595",
+    "url": "https://opencryptology.org/2026/3595",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/02-open-cryptology-listing-of-eprint-2026-3.txt"
+   },
+   {
+    "kind": "news",
+    "label": "DEV Community (Alan West): what the 38-step result means (2026-12-28)",
+    "url": "https://dev.to/alanwest/is-sha-512-broken-38-of-80-steps-now-collide-your-ed25519-keys-are-fine-4j3i",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/03-dev-community-alan-west-what-the-38-step.txt"
+   }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "change": "logged",
+    "note": "found by claude (rank 10) in the daily scout; pages 1-5 of the paper, the listing and the DEV post read. Dated to 2026-12-25, when DEV says ePrint approved it for posting; it was submitted on 2026-12-23. ePrint itself refused the fetch"
+   }
+  ],
+  "path": "ledger/computing/2026-12-25-sha-512-38-step-practical-collision"
  },
  {
   "id": "2026-12-24-electric-field-sam-perovskite-modules",
@@ -2028,9 +2547,9 @@
   "title": "US Congress passes the Export Controls Modernization Act, writing AI-chip, cloud-access and chip-tool controls into law",
   "date": "2026-12-21",
   "domain": "AI",
-  "summary": "The US Senate passed S.6088, the Export Controls Modernization Act of 2026, by unanimous consent on 2026-12-20, and the House passed it 331-0 on 2026-12-21. It codifies keeping advanced AI chips such as Nvidia's Blackwell out of China with congressional review of licenses, restricts remote cloud access to such chips, requires anti-smuggling security measures (Newsweek: including location verification), gives allies 150 days to match US chipmaking-tool controls, authorizes sanctions over theft of US AI models and doubles civil penalty multiples. It awaits the President's action: on 2026-12-24 he criticized it as likely to cause a trade war, and later reports conflict on whether he will sign it.",
+  "summary": "The US Senate passed S.6088, the Export Controls Modernization Act of 2026, by unanimous consent on 2026-12-20, and the House passed it 331-0 on 2026-12-21. It codifies keeping advanced AI chips such as Nvidia's Blackwell out of China with congressional review of licenses, restricts remote cloud access to such chips, requires anti-smuggling security measures (Newsweek: including location verification), gives allies 150 days to match US chipmaking-tool controls, authorizes sanctions over theft of US AI models and doubles civil penalty multiples. On 2026-12-27 the President said he won't sign it but will let it move forward, so it was due to become law unsigned on about 2027-01-01; official confirmation has not been found yet.",
   "significance": 5,
-  "significance_note": "closest reference: the White House's NSPM-19 AI cyber directive (S6, 2026-12-11). Durable statute passed unanimously, so above a notable statement (S4); kept below S6 because much of it codifies existing executive chip and cloud restrictions and it is not yet signed; well short of a government reshaping policy because of a capability (S8)",
+  "significance_note": "closest reference: the White House's NSPM-19 AI cyber directive (S6, 2026-12-11). Durable statute passed unanimously, so above a notable statement (S4); kept below S6 because much of it codifies existing executive chip and cloud restrictions and its effect depends on rules still to be written; well short of a government reshaping policy because of a capability (S8)",
   "verification": "documented",
   "readiness": null,
   "ai_role": "unknown",
@@ -2086,10 +2605,34 @@
     "status": 200,
     "checked": "2026-12-29",
     "archived": "sources/06-baker-mckenzie-the-export-controls-moder.txt"
+   },
+   {
+    "kind": "news",
+    "label": "CBS News: What's in the chip bill that Trump says he won't sign? (updated 2026-12-31)",
+    "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/07-cbs-news-what-s-in-the-chip-bill-that-tr.txt"
+   },
+   {
+    "kind": "primary",
+    "label": "GovInfo: S. 6088, enrolled bill",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/08-govinfo-s-6088-enrolled-bill.txt"
+   },
+   {
+    "kind": "news",
+    "label": "TechBag: when the bill becomes law without a signature (2026-12-28)",
+    "url": "https://www.thetechbag.com/blog/chip-bill-becomes-law-without-trump-signature",
+    "status": 200,
+    "checked": "2027-01-01",
+    "archived": "sources/09-techbag-when-the-bill-becomes-law-withou.txt"
    }
   ],
   "logged": "2026-12-21",
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "history": [
    {
     "date": "2026-12-21",
@@ -2110,6 +2653,11 @@
     "date": "2026-12-28",
     "change": "facts",
     "note": "daily scout (agy rank 3, already credited): added Baker McKenzie's 2026-12-24 alert (60-day remote-access rulemaking, 90-day license decisions, no mandated kill switches; the President criticized the bill that day). agy's report that he will let it become law unsigned (Guardian, unfetchable) is unconfirmed and conflicts with a report that he would sign, so it is not recorded as fact"
+   },
+   {
+    "date": "2027-01-01",
+    "change": "facts",
+    "note": "daily scout (agy rank 3, already credited). CBS (2026-12-31) confirms the President's 2026-12-27 statement that he won't sign but will let the bill move forward, and says it becomes law on 2027-01-01. agy reports it as enacted, but every source read predates that, and TechBag counts 2027-01-02, so enactment is not recorded yet. S5 kept against agy's S8"
    }
   ],
   "path": "ledger/ai/2026-12-21-us-congress-export-controls-modernization-act"

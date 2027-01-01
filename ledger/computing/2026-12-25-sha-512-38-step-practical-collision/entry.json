@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-25-sha-512-38-step-practical-collision",
+  "kind": "discovery",
+  "title": "First practical collisions for 37 and 38 of SHA-512's 80 steps",
+  "date": "2026-12-25",
+  "domain": "Computing",
+  "summary": "Sitong Yuan and Hongbo Yu (Tsinghua University) report the first practical collisions, with colliding message pairs, for SHA-512 reduced to 37 and 38 of its 80 steps. The 38-step cost falls to about 2^53.58 compressions, from a theoretical 2^99. They also lower the theoretical 39-step cost from about 2^101 to 2^93.01. Full SHA-512 is not broken, and the preprint is not peer reviewed.",
+  "significance": 4,
+  "significance_note": "prior best: practical 36-step collisions (2026), with 37 and 38 steps only theoretical at 2^75.2 and 2^99. Two more steps made practical is a strong result leading its subfield (S4). Not higher because 42 steps of margin remain and deployed use is unaffected",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "Yuan and Yu: New Collision Attacks on SHA-512, ePrint 2026/3595 (PDF, Open Cryptology mirror)",
+      "url": "https://opencryptology.org/2026/3595.pdf",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/01-yuan-and-yu-new-collision-attacks-on-sha.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "Open Cryptology listing of ePrint 2026/3595",
+      "url": "https://opencryptology.org/2026/3595",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/02-open-cryptology-listing-of-eprint-2026-3.txt"
+    },
+    {
+      "kind": "news",
+      "label": "DEV Community (Alan West): what the 38-step result means (2026-12-28)",
+      "url": "https://dev.to/alanwest/is-sha-512-broken-38-of-80-steps-now-collide-your-ed25519-keys-are-fine-4j3i",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/03-dev-community-alan-west-what-the-38-step.txt"
+    }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+    {
+      "date": "2027-01-01",
+      "change": "logged",
+      "note": "found by claude (rank 10) in the daily scout; pages 1-5 of the paper, the listing and the DEV post read. Dated to 2026-12-25, when DEV says ePrint approved it for posting; it was submitted on 2026-12-23. ePrint itself refused the fetch"
+    }
+  ]
+}

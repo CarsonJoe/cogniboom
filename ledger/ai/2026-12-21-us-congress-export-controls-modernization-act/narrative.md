@@ -46,15 +46,22 @@ pressures allied toolmakers, with unanimous support in both chambers.
   violation and the transaction-based cap from twice to four times the value. It says the President "has today
   criticized the legislation as 'likely to cause a large-scale trade war, and worse'", which "may signal an intent to
   veto".
-- The President's action is unconfirmed. agy (2026-12-28) cites a 2026-12-27 Guardian report that he would neither
+- **The President's position, confirmed 2027-01-01:** CBS News (updated 2026-12-31) quotes his 2026-12-27 post. He won't
+  sign, but will "allow this misguided Legislation to move forward"; he says it "does serious damage to our relationship
+  with China". CBS says it "will become law on Friday" (2027-01-01). TechBag says it was presented on 2026-12-21, which
+  makes January 1 the tenth day without Sundays, and dates the law to January 2. No official record of enactment was
+  found.
+- CBS on the contents: a mechanism to verify that exported data-center chips haven't been diverted is required within a
+  year, and some less advanced chips, such as Nvidia's H200, stay eligible for licences.
+- Earlier state of this question: agy (2026-12-28) cites a 2026-12-27 Guardian report that he would neither
   sign nor veto it, but the Guardian can't be fetched here. A search result from TechTimes (2026-12-25, not opened)
-  says he told NBC he would sign it. Neither is recorded as fact.
+  says he told NBC he would sign it. Neither was recorded as fact then.
 - agy also cited a Guardian explainer on EU reaction; the fetch was refused, so it is not cited and no foreign
   reactions are recorded here.
 
 ## Open questions
 
-- Will the President sign it? A signature would warrant a facts update.
+- Official confirmation that it became law, with a public law number. That would warrant a facts update.
 - How will location verification and remote-access licensing be implemented and enforced?
 - How do the EU, Netherlands, Japan and China respond to the 150-day alignment clock?
 
@@ -68,3 +75,5 @@ pressures allied toolmakers, with unanimous support in both chambers.
 - 2026-12-28: daily scout, agy rank 3 again (already credited). Added Baker McKenzie's alert (implementation deadlines,
   and the President's 2026-12-24 criticism). agy's claim that he will let the bill become law without signature could
   not be confirmed, and reports conflict, so the status stays "awaiting the President". S5 unchanged.
+- 2027-01-01: daily scout, agy rank 3 again. Read CBS, the GovInfo enrolled-bill page and TechBag. The unsigned route is
+  confirmed; enactment itself isn't yet. S5 unchanged.

@@ -4,7 +4,7 @@
   "title": "Anonymous 18-million-line Lean library claims Langlands reciprocity for GL_n over number fields and the grand Riemann hypothesis",
   "date": "2026-12-29",
   "domain": "Math",
-  "summary": "On 2026-12-29 an anonymous GitHub account, constantterm, published a Lean 4 library of 129,496 files and about 18.2 million lines. Its README points to statements of Langlands reciprocity and the Ramanujan and Selberg conjectures for GL_n over number fields, the grand Riemann hypothesis, and Fontaine–Mazur for abelian varieties. By 2026-12-30 Andrew Sutherland (MIT) reported 6 of 8 independent checks passed, comparator included; the other two gave no verdict because the export exceeds a checker's size limit, and nothing was rejected. The checks don't show that the statements mean what their names say: the challenge file defines its own terms in 37,779 lines, and no expert audit of them has been found. There is no accompanying paper, and the author and any use of AI are unconfirmed.",
+  "summary": "On 2026-12-29 an anonymous GitHub account, constantterm, published a Lean 4 library of 129,496 files and about 18.2 million lines. Its README points to statements of Langlands reciprocity and the Ramanujan and Selberg conjectures for GL_n over number fields, the grand Riemann hypothesis, and Fontaine–Mazur for abelian varieties. By 2026-12-30 Andrew Sutherland (MIT) reported 6 of 8 independent checks passed, comparator included; the other two gave no verdict because the export exceeds a checker's size limit, and nothing was rejected. The checks don't show that the statements mean what their names say: the challenge file defines its own terms in 37,779 lines, and no expert audit of them has been found. There is no accompanying paper, and the author and any use of AI are unconfirmed. On 2026-12-31 OpenAI posted its own series claiming overlapping results, including the grand Riemann hypothesis and the Ramanujan conjecture for GL_n.",
   "significance": 10,
   "significance_note": "prior best: GRH for Dirichlet L-functions (S10, 2026-11-20), and Langlands reciprocity for GL_n only in special cases. If true as stated, this proves the correspondence for GL_n over all number fields and GRH for automorphic L-functions, a central goal of number theory for 60 years and at least the S10 Millennium Prize anchor",
   "verification": "replicated",
@@ -69,10 +69,34 @@
       "status": 200,
       "checked": "2026-12-31",
       "archived": "sources/07-the-next-web-anonymous-langlands-proof-o.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Michael Rubinstein (Waterloo): overview of constantterm/gln",
+      "url": "https://www.math.uwaterloo.ca/~mrubinst/langlands_gln/",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/08-michael-rubinstein-waterloo-overview-of-.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "OpenAI math repo: history (December 31, 2026 batch, family 389)",
+      "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/09-openai-math-repo-history-december-31-202.txt"
+    },
+    {
+      "kind": "code",
+      "label": "OpenAI Lean scope, family 389",
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/389.md",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/10-openai-lean-scope-family-389.txt"
     }
   ],
   "logged": "2026-12-29",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "history": [
     {
       "date": "2026-12-29",
@@ -83,6 +107,11 @@
       "date": "2026-12-31",
       "change": "verification",
       "note": "daily scout (claude rank 1, new to found_by; agy rank 1). Sutherland's page (updated 2026-12-30 15:40 UTC) reports 6 of 8 checks passed: comparator passed 2026-12-30 13:01 UTC after a rerun with a different memory setting. The two con-ron checks gave no verdict (size limit); nothing rejected. documented to replicated, the ladder's step for a formal check by others, as for the BSD families. This covers the formal proofs only: the statements remain unaudited"
+    },
+    {
+      "date": "2027-01-01",
+      "change": "facts",
+      "note": "daily scout (claude rank 1, agy rank 1, both already credited). OpenAI's family 389 (2026-12-31) claims overlapping results, including GRH and generalized Ramanujan for GL_n, with no priority claim for results established elsewhere; its pages don't mention this repository, and no outside check of it was found. Rubinstein's overview (AI-written summaries, no checks run) added. Sutherland's page (updated 2026-12-31 23:42 UTC) still shows 6 of 8 passed. S10 and replicated unchanged"
     }
   ]
 }

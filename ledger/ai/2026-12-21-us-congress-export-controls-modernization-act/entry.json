@@ -4,9 +4,9 @@
   "title": "US Congress passes the Export Controls Modernization Act, writing AI-chip, cloud-access and chip-tool controls into law",
   "date": "2026-12-21",
   "domain": "AI",
-  "summary": "The US Senate passed S.6088, the Export Controls Modernization Act of 2026, by unanimous consent on 2026-12-20, and the House passed it 331-0 on 2026-12-21. It codifies keeping advanced AI chips such as Nvidia's Blackwell out of China with congressional review of licenses, restricts remote cloud access to such chips, requires anti-smuggling security measures (Newsweek: including location verification), gives allies 150 days to match US chipmaking-tool controls, authorizes sanctions over theft of US AI models and doubles civil penalty multiples. It awaits the President's action: on 2026-12-24 he criticized it as likely to cause a trade war, and later reports conflict on whether he will sign it.",
+  "summary": "The US Senate passed S.6088, the Export Controls Modernization Act of 2026, by unanimous consent on 2026-12-20, and the House passed it 331-0 on 2026-12-21. It codifies keeping advanced AI chips such as Nvidia's Blackwell out of China with congressional review of licenses, restricts remote cloud access to such chips, requires anti-smuggling security measures (Newsweek: including location verification), gives allies 150 days to match US chipmaking-tool controls, authorizes sanctions over theft of US AI models and doubles civil penalty multiples. On 2026-12-27 the President said he won't sign it but will let it move forward, so it was due to become law unsigned on about 2027-01-01; official confirmation has not been found yet.",
   "significance": 5,
-  "significance_note": "closest reference: the White House's NSPM-19 AI cyber directive (S6, 2026-12-11). Durable statute passed unanimously, so above a notable statement (S4); kept below S6 because much of it codifies existing executive chip and cloud restrictions and it is not yet signed; well short of a government reshaping policy because of a capability (S8)",
+  "significance_note": "closest reference: the White House's NSPM-19 AI cyber directive (S6, 2026-12-11). Durable statute passed unanimously, so above a notable statement (S4); kept below S6 because much of it codifies existing executive chip and cloud restrictions and its effect depends on rules still to be written; well short of a government reshaping policy because of a capability (S8)",
   "verification": "documented",
   "readiness": null,
   "ai_role": "unknown",
@@ -62,10 +62,34 @@
       "status": 200,
       "checked": "2026-12-29",
       "archived": "sources/06-baker-mckenzie-the-export-controls-moder.txt"
+    },
+    {
+      "kind": "news",
+      "label": "CBS News: What's in the chip bill that Trump says he won't sign? (updated 2026-12-31)",
+      "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/07-cbs-news-what-s-in-the-chip-bill-that-tr.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "GovInfo: S. 6088, enrolled bill",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/08-govinfo-s-6088-enrolled-bill.txt"
+    },
+    {
+      "kind": "news",
+      "label": "TechBag: when the bill becomes law without a signature (2026-12-28)",
+      "url": "https://www.thetechbag.com/blog/chip-bill-becomes-law-without-trump-signature",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/09-techbag-when-the-bill-becomes-law-withou.txt"
     }
   ],
   "logged": "2026-12-21",
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "history": [
     {
       "date": "2026-12-21",
@@ -86,6 +110,11 @@
       "date": "2026-12-28",
       "change": "facts",
       "note": "daily scout (agy rank 3, already credited): added Baker McKenzie's 2026-12-24 alert (60-day remote-access rulemaking, 90-day license decisions, no mandated kill switches; the President criticized the bill that day). agy's report that he will let it become law unsigned (Guardian, unfetchable) is unconfirmed and conflicts with a report that he would sign, so it is not recorded as fact"
+    },
+    {
+      "date": "2027-01-01",
+      "change": "facts",
+      "note": "daily scout (agy rank 3, already credited). CBS (2026-12-31) confirms the President's 2026-12-27 statement that he won't sign but will let the bill move forward, and says it becomes law on 2027-01-01. agy reports it as enacted, but every source read predates that, and TechBag counts 2027-01-02, so enactment is not recorded yet. S5 kept against agy's S8"
     }
   ]
 }

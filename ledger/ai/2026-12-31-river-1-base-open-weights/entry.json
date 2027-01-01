@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-31-river-1-base-open-weights",
+  "kind": "release",
+  "title": "River AI releases River-1-Base, a 2.66-trillion-parameter open-weight base model it says four people trained for about $7.5 million",
+  "date": "2026-12-31",
+  "domain": "AI",
+  "summary": "On 2026-12-31 River AI released the weights of River-1-Base, a mixture-of-experts base model with 2.66 trillion parameters, 52.8 billion of them active per token, and a 1-million-token context. It says a four-person team trained it on 15.42 trillion tokens in roughly 60 days for about $7.5 million at an assumed GPU price. It reports beating DeepSeek-V4-Pro-Base on coding, maths and reasoning tests and trailing it on factual recall. All results are self-reported.",
+  "significance": 4,
+  "significance_note": "prior best: DeepSeek-V4-Pro-Base, which it reports beating on SWE-bench Verified Func (59.9% to 44.4%) and MATH (82.2% to 71.2%) while trailing on SimpleQA and TriviaQA. A strong open base model at low stated cost is a notable release (S4). Not higher because it isn't the largest open model by its own table and nothing is independently tested",
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "River AI: River-1-Base (2026-12-31)",
+      "url": "https://river.ai/river-1-base",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/01-river-ai-river-1-base-2026-12-31.txt"
+    },
+    {
+      "kind": "data",
+      "label": "riverai-org/River-1-Base weights (Hugging Face)",
+      "url": "https://huggingface.co/riverai-org/River-1-Base",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/02-riverai-org-river-1-base-weights-hugging.txt"
+    }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+    {
+      "date": "2027-01-01",
+      "change": "logged",
+      "note": "found by claude (rank 9) in the daily scout; announcement and model page read. Weights first committed 2026-12-31, so documented"
+    }
+  ]
+}

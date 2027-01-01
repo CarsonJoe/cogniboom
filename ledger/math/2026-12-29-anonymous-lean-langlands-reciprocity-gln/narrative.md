@@ -55,6 +55,16 @@ still cover only general linear groups, not the whole program.
   - #155 says this doesn't bite in the range where `PsiJ` is used. It alleges no error, but notes that the file never
     connects its two local-correspondence notions, or its zeta function to Mathlib's `riemannZeta`.
 
+- **OpenAI's overlapping claim** (2026-12-31): family 389, "The arithmetic tensor curve", says it "proves the Grand
+  Riemann Hypothesis and the Generalized Ramanujan Conjecture" for unitary cuspidal GL_n representations over number
+  fields. It adds a global Langlands group and parts of Fontaine–Mazur and Bloch–Kato. The changelog says: "Proofs of some
+  of the results have also been established elsewhere. We make no priority claim for those results." Its Lean scope note
+  (389.md) doesn't mention `constantterm/gln`. No outside check of it was found, so it is recorded as context and not as
+  a replication.
+- **Michael Rubinstein (Waterloo)** hosts an overview and a 279-page account of the proofs, both dated 2026-12-31 and
+  written by AI models at his request. He ran no checks. His page repeats that checks "confirm that the proofs are valid,
+  not that the statements mean what their names suggest."
+
 ## Links
 
 None. No source read says which earlier result this builds on. The code overlap is reported second-hand, without a
@@ -75,3 +85,5 @@ clear statement of dependence.
   claim as stated; `documented` until the checks finish.
 - 2026-12-31: daily scout, found by claude and agy (both rank 1). Re-read Sutherland's page and the repository page (241
   open issues, not reviewed), and read The Next Web. documented → replicated. No expert audit of the statements found.
+- 2027-01-01: daily scout, found again by claude and agy (both rank 1). Added OpenAI's family 389 and Rubinstein's
+  overview. Sutherland's page (updated 2026-12-31 23:42 UTC) has the same result, 6 of 8 passed.

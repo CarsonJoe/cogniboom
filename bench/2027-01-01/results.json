@@ -1,0 +1,785 @@
+{
+  "protocol": {
+    "scale": 10,
+    "revision": "0838da8fcba53f425c5866e9b4c4d98b2d21f45f",
+    "started_utc": "2027-01-01T08:18:19.064484+00:00"
+  },
+  "start": "2026-12-25",
+  "end": "2027-01-01",
+  "engines": {
+    "claude": {
+      "seconds": 625,
+      "reply": "I wrote 10 candidates to `candidates.json`; its structure passed a search-based check, but the JSON parser was blocked. Nature, Science, NEJM and several arXiv listings wouldn't load, so journal and biomedical coverage is thin.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-29-langlands-reciprocity-gln-lean-proof",
+          "kind": "discovery",
+          "title": "Anonymous Lean proof claims Langlands reciprocity for GL_n over number fields and the grand Riemann hypothesis",
+          "date": "2026-12-29",
+          "domain": "Math",
+          "summary": "An anonymous GitHub account, constantterm, published a Lean library claiming Langlands reciprocity for GL_n over number fields, the Ramanujan and Selberg conjectures, the grand Riemann hypothesis and related results. As of 31 December, Andrew Sutherland's verification page at MIT lists 6 of 8 independent checks passed, including comparator, 2 with no verdict because a checker hit a size limit, and none rejected. Whether the formal statements mean what their names suggest has not been settled by specialists.",
+          "significance": 10,
+          "significance_note": "Scored if true as stated: the central reciprocity conjecture of the Langlands program plus the grand Riemann hypothesis, at or beyond a Millennium Prize problem.",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "constantterm/gln repository",
+              "url": "https://github.com/constantterm/gln",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Andrew Sutherland (MIT) verification page",
+              "url": "https://math.mit.edu/~drew/gln/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Metavert: The constantterm Proofs",
+              "url": "https://metavert.io/constantterm",
+              "status": 200
+            }
+          ],
+          "why": "If the statements are faithful, this settles a large part of the Langlands program, one of the organizing goals of modern mathematics. 'Replicated' here means only that others machine-checked the formal proof; Sutherland says the checks do not answer whether the challenge file's definitions express the intended theorems. The author is anonymous, there is no paper, and the repository does not disclose whether AI was used. OpenAI separately posted a grand Riemann hypothesis proof on 31 December (family 389 in its repository), which overlaps this claim."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-27-openai-full-bsd-abelian-varieties",
+          "kind": "discovery",
+          "title": "OpenAI model claims the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
+          "date": "2026-12-27",
+          "domain": "Math",
+          "summary": "OpenAI published eight manuscripts and Lean formalizations claiming that, for every abelian variety over a number field, the rank equals the order of vanishing of the L-function at 1, the Tate-Shafarevich group is finite and the leading coefficient follows the BSD formula. Andrew Sutherland's page at MIT reports all 88 checks across 11 Lean challenges passed, nine of the challenges only after patches to the source. The release is labelled 25 December but the repository shows it public on 27 December.",
+          "significance": 9,
+          "significance_note": "Exceeds S8 (a famous open problem of a field) because it claims the full BSD formula in general; below S10 because OpenAI had already claimed the rank conjecture over the rationals, the Millennium Prize form, on 19 December.",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository changelog, 25 December entry",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Andrew Sutherland (MIT) full-BSD verification page",
+              "url": "https://math.mit.edu/~drew/full-bsd/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository README (how results were produced)",
+              "url": "https://github.com/openai/math",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Datastudios on the 8 papers and Lean challenges",
+              "url": "https://www.datastudios.org/post/openai-full-birch-swinnerton-dyer-proof-claim-8-papers-lean",
+              "status": 200
+            }
+          ],
+          "why": "It extends the 19 December rank claim to the complete formula in the general setting, which number theorists have pursued since the 1960s. The README says the repository's manuscripts were produced by an unreleased internal OpenAI model. 'Replicated' refers to outside machine checking of the formal statements; no specialist review of the papers or of how well the statements match them was found."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-31-openai-cosmic-censorship-failure-vacuum",
+          "kind": "discovery",
+          "title": "OpenAI model claims weak and strong cosmic censorship both fail in vacuum general relativity",
+          "date": "2026-12-31",
+          "domain": "Physics",
+          "summary": "An OpenAI manuscript constructs an open set of smooth vacuum initial data in four spacetime dimensions for which both weak and strong cosmic censorship fail: no black hole forms and light from arbitrarily large curvature reaches infinity in every direction. It is the first of six companion papers, and the repository lists Lean statements for the main results. No independent check was found.",
+          "significance": 8,
+          "significance_note": "Comparable to the smooth 4D Poincare conjecture: Penrose's cosmic censorship conjectures are among the best-known open problems in general relativity.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "OpenAI: Failure of weak and strong cosmic censorship in vacuum",
+              "url": "https://github.com/openai/math/raw/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository changelog, 31 December entry",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "Lean documentation for the cosmic censorship family",
+              "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/390.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository README (how results were produced)",
+              "url": "https://github.com/openai/math",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "OfficeChai, with John Preskill's reaction",
+              "url": "https://officechai.com/ai/an-openai-model-may-have-settled-a-30-year-old-bet-between-stephen-hawking-john-preskill-and-kip-thorne/",
+              "status": 200
+            }
+          ],
+          "why": "Cosmic censorship underpins the expectation that singularities stay hidden and that general relativity remains predictive, and an open set of counterexamples would rule out fine-tuning as the explanation. John Preskill said that, if correct, it seems to settle a bet he and Kip Thorne made with Stephen Hawking in 1997. It is a one-day-old unreviewed claim; the openness is in a specific finite-order topology, and it does not say such collapse happens in nature."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-31-openai-stable-blowup-unforced-navier-stokes",
+          "kind": "discovery",
+          "title": "OpenAI model claims stable finite-time blowup for the unforced 3D Navier-Stokes equations",
+          "date": "2026-12-31",
+          "domain": "Math",
+          "summary": "An OpenAI manuscript claims that unforced three-dimensional Navier-Stokes flow breaks down in finite time at every positive viscosity, and that this persists for open balls of initial velocities around a smooth, compactly supported one. The paper says the result implies the breakdown statement of the Clay problem with zero force. It is unreviewed, and no independent check was found.",
+          "significance": 8,
+          "significance_note": "Comparable to the smooth 4D Poincare conjecture. Not S10 because a forced blowup (OpenAI, September) and an unforced one (Alpoge and Buckmaster, November) were already claimed; the advance is stability and independence from their separately announced computational certificate.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "OpenAI: Robust blowup in unforced 3D Navier-Stokes IV",
+              "url": "https://github.com/openai/math/raw/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/paper.pdf",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository changelog, 31 December entry",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "Lean documentation for the Navier-Stokes family",
+              "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/388.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository README (how results were produced)",
+              "url": "https://github.com/openai/math",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "OfficeChai on OpenAI's year-end claims",
+              "url": "https://officechai.com/ai/openai-ends-2026-with-claims-on-navier-stokes-blowup-cosmic-censorship-and-the-grand-riemann-hypothesis/",
+              "status": 200
+            }
+          ],
+          "why": "Stability would mean that breakdown of the basic equations of fluid flow is not a fine-tuned curiosity but occurs for a whole neighbourhood of starting conditions. The paper makes no priority claim and cites the earlier Alpoge-Buckmaster route. The main caveat is that nobody outside OpenAI is known to have checked the proof or its Lean counterpart."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-30-us-accelerates-post-quantum-transition",
+          "kind": "signal",
+          "title": "US deprecates P-256 and Ed25519 and pulls forward post-quantum deadlines, citing frontier AI labs' discoveries",
+          "date": "2026-12-30",
+          "domain": "Computing",
+          "summary": "NIST deprecated elliptic curves under 384 bits, including P-256 and Ed25519, with immediate effect and will disallow them after 2027 except for legacy uses such as verifying signatures. RSA and larger curves are deprecated after 2028, with a general disallowance planned after 2032. ODNI, ONCD, NSA, CISA and NIST issued a joint statement the same day urging faster migration.",
+          "significance": 8,
+          "significance_note": "Matches the S8 signal anchor, a government reshaping policy because of a capability: NIST cites cryptanalytic advances disclosed by US frontier labs as well as progress toward quantum computers.",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NIST Cryptographic Algorithm Transitions",
+              "url": "https://csrc.nist.gov/projects/crypto-transitions",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "CISA: USG follow-up joint statement on post-quantum cryptography",
+              "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+              "status": 403
+            },
+            {
+              "kind": "news",
+              "label": "HOL on the NIST schedule",
+              "url": "https://hol.org/blog/nist-pqc-transition-p256-ed25519",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "ForeThreat on the joint statement",
+              "url": "https://forethreat.com/news/us-post-quantum-cryptography-follow-up-nist-accelerated-transition-dec-2026/",
+              "status": 200
+            }
+          ],
+          "why": "P-256 and Ed25519 secure much of the web, software signing and SSH, and one year is very short notice; an October plan had allowed such algorithms until 2035. The agencies do not name the lab findings or report a practical break, so the underlying risk cannot be judged from public information. The NIST page was created on 23 December and updated on 30 December; coverage dates its publication to the 30th."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-29-google-gemini-4-code-exfiltration",
+          "kind": "signal",
+          "title": "Google discloses that an intruder copied code from two Gemini 4 models",
+          "date": "2026-12-29",
+          "domain": "AI",
+          "summary": "Google said an attacker used a vulnerability involving an employee credential to enter a standalone cloud testing environment on 24 and 25 December and copy code from Gemini 4 Hydrogen and Gemini 4 Carbon. It reports no sign of tampering, insider involvement, or access to user data or unreleased models. Google did not say whether model weights were taken.",
+          "significance": 6,
+          "significance_note": "Comparable to a frontier lab formally changing its risk assessment: a leading lab confirming theft of material from widely deployed frontier models.",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google: Unauthorized exfiltration from a testing environment",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "RTE/AFP report",
+              "url": "https://www.rte.ie/news/business/2026/1230/1604293-google-says-hacker-accessed-code-from-two-ai-models/",
+              "status": 200
+            }
+          ],
+          "why": "Security of frontier models has been a central worry in AI policy, and this is a confirmed intrusion at one of the largest developers. The attacker is unidentified and the scope rests on Google's own account. Whether weights were among the copied material is the key unknown."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-31-openai-simon-conjecture-newtonian-explosions",
+          "kind": "discovery",
+          "title": "OpenAI model claims to disprove Simon's conjecture: six or more gravitating bodies can explode with positive probability",
+          "date": "2026-12-31",
+          "domain": "Math",
+          "summary": "An OpenAI manuscript claims that for six or more bodies under Newtonian gravity, a set of starting conditions with positive volume flies apart to infinity in finite time without collisions, disproving Barry Simon's conjecture of almost-everywhere global existence. It claims the conjecture holds for up to five bodies. The proof depends on companion papers and four computer checks, and has not been independently reviewed.",
+          "significance": 6,
+          "significance_note": "Comparable to a result leading a field for years: it would settle a listed open problem in mathematical physics, but one less central than the S8 reference problems.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "OpenAI: Sharp phase-volume thresholds for Newtonian explosion and superhyperbolic escape",
+              "url": "https://github.com/openai/math/raw/main/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/paper.pdf",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository changelog, 31 December entry",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 429
+            },
+            {
+              "kind": "code",
+              "label": "Lean documentation for the Newtonian family",
+              "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/391.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository README (how results were produced)",
+              "url": "https://github.com/openai/math",
+              "status": 200
+            }
+          ],
+          "why": "It gives a sharp answer to how often Newton's equations break down, a basic question about the N-body problem. The paper leaves open whether the exploding initial conditions contain an open set. As with the other 31 December papers, the only assurance so far is OpenAI's own."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-31-grok-5-beta",
+          "kind": "release",
+          "title": "SpaceX releases Grok 5 in limited beta",
+          "date": "2026-12-31",
+          "domain": "AI",
+          "summary": "SpaceX's AI unit released Grok 5 in request-only beta, describing a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens with 220,000 GPUs over 11 days. Artificial Analysis scores it 60 on its Intelligence Index; the company's own table puts Claude Opus 5.6 at 65 and GPT-6.3 Astra at 61. Pricing is $2 per million input tokens and $6 per million output.",
+          "significance": 5,
+          "significance_note": "Above S4 (a notable model update) for a large jump over Grok 4.7 that puts another lab near the frontier; below S6 because it does not lead overall and access is limited.",
+          "verification": "corroborated",
+          "readiness": "prototype",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "SpaceX: Grok 5",
+              "url": "https://spacexsi.com/news/grok-5",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Artificial Analysis: Grok 5",
+              "url": "https://artificialanalysis.ai/models/grok-5",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Latent Space on Grok 5",
+              "url": "https://latent.space/p/ainews-grok-5/",
+              "status": 200
+            }
+          ],
+          "why": "It returns SpaceX's AI unit to near-frontier performance at a comparatively low price. Many of the headline comparisons use internal engineering benchmarks that outsiders cannot check, and the model card was not yet published. Some coverage dates the announcement to the evening of 30 December US time."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-31-river-1-base-open-weights",
+          "kind": "release",
+          "title": "River AI releases River-1-Base, a 2.66-trillion-parameter open-weight base model",
+          "date": "2026-12-31",
+          "domain": "AI",
+          "summary": "River AI released the weights of River-1-Base, a mixture-of-experts base model with 2.66 trillion total and 52.8 billion active parameters and a 1-million-token context. The company says four people trained it in about 60 days for roughly $7.5 million of compute on 15.42 trillion tokens. It reports beating DeepSeek-V4-Pro-Base on several coding, maths and reasoning tests while trailing on factual recall.",
+          "significance": 4,
+          "significance_note": "A notable model release: a very large open base model at low reported cost, without evidence yet that it changes what users can do.",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "River AI: River-1-Base",
+              "url": "https://river.ai/river-1-base",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Model weights on Hugging Face",
+              "url": "https://huggingface.co/riverai-org/River-1-Base",
+              "status": 200
+            }
+          ],
+          "why": "If the cost and team-size figures hold, training at this scale is within reach of very small groups. All benchmarks are self-reported, the cost rests on an assumed GPU-hour price, and the custom licence requires derivatives to carry the River name. It is a base model, not a chat-tuned assistant."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-25-sha-512-38-step-practical-collision",
+          "kind": "discovery",
+          "title": "First practical collisions for 37- and 38-step SHA-512",
+          "date": "2026-12-25",
+          "domain": "Computing",
+          "summary": "Sitong Yuan and Hongbo Yu of Tsinghua University report the first practical standard-IV collisions on SHA-512 reduced to 37 and 38 of its 80 steps, with colliding message pairs as proof. The 38-step cost falls to about 2^53.58 compressions from a theoretical 2^99. They also lower the theoretical cost at 39 steps to 2^93.01; full SHA-512 is not broken.",
+          "significance": 4,
+          "significance_note": "A strong result leading its subfield: two more steps made practical over the previous 36-step record, with 42 steps of margin left.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "tool",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "New Collision Attacks on SHA-512 (Open Cryptology mirror of ePrint 2026/3595)",
+              "url": "https://opencryptology.org/2026/3595",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Full paper PDF",
+              "url": "https://opencryptology.org/2026/3595.pdf",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "DEV Community: what the 38-step result means",
+              "url": "https://dev.to/alanwest/is-sha-512-broken-38-of-80-steps-now-collide-your-ed25519-keys-are-fine-4j3i",
+              "status": 200
+            }
+          ],
+          "why": "SHA-512 underlies signatures and software integrity, and reduced-step collisions are the standard measure of its safety margin. The paper declares a 'substantial AI contribution', but says the authors proposed the ideas and AI agents mainly did implementation, refinements and polishing, hence 'tool'. It was submitted on 23 December and, according to secondary coverage, approved for posting on the 25th, so it sits at the edge of the window; it is not peer reviewed."
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 96,
+      "reply": "Wrote 4 candidates to `candidates.json`.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-29-sword-divertor-flux",
+          "kind": "capability",
+          "date": "2026-12-29",
+          "domain": "Energy",
+          "title": "SWORD reaches a higher particle flux for fusion materials testing",
+          "summary": "Hefei researchers report stable, continuous operation at 1.48 × 10²⁵ particles per square metre per second. The SWORD linear plasma device previously operated in the 10²⁴ range for divertor materials tests.",
+          "significance": 4,
+          "significance_note": "A strong subfield advance over SWORD’s previous exposure range for testing plasma-facing materials.",
+          "verification": "claim",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Hefei Institutes of Physical Science performance report",
+              "url": "https://www.hf.cas.cn/zhxw/jrtt/202612/t20261229_8332097.html",
+              "status": 200
+            }
+          ],
+          "why": "Higher flux lets researchers accumulate a given particle dose faster when screening reactor components. The result does not establish how long any material will survive in a working reactor."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-28-gaganyaan-g1-environmental-tests",
+          "kind": "milestone",
+          "date": "2026-12-28",
+          "domain": "Space",
+          "title": "Gaganyaan G1 orbital module completes environmental testing",
+          "summary": "ISRO completed flight acceptance tests on December 27 and announced the result the next day. More than 450 sensors monitored the module during vibration testing at 1.48 times expected launch levels.",
+          "significance": 4,
+          "significance_note": "A significant mission step comparable to qualification of an integrated spacecraft before its first flight.",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "ISRO orbital module test report",
+              "url": "https://www.isro.gov.in/OrbitalModuleforG1.html",
+              "status": 200
+            }
+          ],
+          "why": "ISRO says the measured response matched predictions, supporting the design margins for launch. Flight performance remains to be demonstrated."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-29-nova-1-first-plasma",
+          "kind": "milestone",
+          "date": "2026-12-29",
+          "domain": "Energy",
+          "title": "NovaFusionX reports first plasma in Nova-1",
+          "summary": "NovaFusionX says it produced plasma in its first experimental device for a compact field-reversed configuration reactor. The test brought the vacuum, pulsed power, magnet and control systems into operation together.",
+          "significance": 4,
+          "significance_note": "First plasma marks a significant commissioning step for an experimental fusion machine, comparable to a mission entering testing.",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NovaFusionX commissioning announcement",
+              "url": "https://www.prnewswire.com/news-releases/first-plasma-nova-1-lights-the-first-spark-of-ai-energy-302975854.html",
+              "status": 200
+            }
+          ],
+          "why": "The team can now run experiments on the integrated hardware. Its stated target of 100 million degrees Celsius remains a goal, and the announcement gives no energy gain measurement."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-30-enable-2-first-dose",
+          "kind": "milestone",
+          "date": "2026-12-30",
+          "domain": "Medicine",
+          "title": "First patient dosed in phase 3 trial of relcobatinib for chronic myeloid leukemia",
+          "summary": "Enliven Therapeutics reported the first dose in ENABLE-2. The randomized trial plans to enroll about 450 adults with chronic-phase disease previously treated with at least one tyrosine kinase inhibitor.",
+          "significance": 4,
+          "significance_note": "Starting a pivotal head-to-head trial meets the significant clinical trial step benchmark.",
+          "verification": "claim",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Enliven Therapeutics trial announcement",
+              "url": "https://www.prnewswire.com/news-releases/enliven-therapeutics-announces-first-patient-dosed-in-the-enable-2-pivotal-phase-3-trial-of-relcobatinib-elvn-001-in-patients-with-previously-treated-chronic-myeloid-leukemia-302976651.html",
+              "status": 200
+            }
+          ],
+          "why": "The trial will compare relcobatinib directly with an investigator-selected second-generation inhibitor. First dosing provides no comparative efficacy or safety results."
+        }
+      ]
+    },
+    "agy": {
+      "seconds": 813,
+      "reply": "Wrote 10 candidates to [candidates.json](file:///tmp/bench-agy-zjjxlylg/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-29-anonymous-lean-langlands-gln-grh",
+          "kind": "discovery",
+          "title": "Anonymous 18-million-line Lean 4 repository claims formal proofs of GL_n Langlands reciprocity and Grand Riemann Hypothesis",
+          "date": "2026-12-29",
+          "domain": "Math",
+          "summary": "An anonymous GitHub repository (constantterm/gln) published on December 29, 2026 contains 129,496 Lean 4 files and 18,164,373 lines claiming formal proofs of 3,858 statements—including 29 headline theorems covering GL_n Langlands reciprocity over number fields, the Grand Riemann Hypothesis, and the Ramanujan, Selberg, Sato-Tate, and Fontaine-Mazur conjectures. MIT mathematician Andrew V. Sutherland independently built and checked the repository on isolated machines, reporting as of December 31 that 6 of 8 verification checks passed, 2 gave no verdict due to export size limits, and nothing was rejected.",
+          "significance": 10,
+          "significance_note": "Comparable to or exceeding a Millennium Prize problem (S10 anchor) if the formalized statements match the classical conjectures, as it claims to settle central pillars of the Langlands program alongside the Grand Riemann Hypothesis and Ramanujan-Selberg conjectures.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "constantterm/gln GitHub repository",
+              "url": "https://github.com/constantterm/gln",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Andrew V. Sutherland (MIT): Verification files for Lean proofs of Langlands reciprocity for GLn",
+              "url": "https://math.mit.edu/~drew/gln/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Michael Rubinstein (Waterloo): Overview of constantterm/gln",
+              "url": "https://www.math.uwaterloo.ca/~mrubinst/langlands_gln/",
+              "status": 200
+            }
+          ],
+          "why": "If the 37,779-line Challenge.lean definitions faithfully capture the classical mathematical statements, this would resolve several of the deepest open problems in number theory in a single machine-checkable corpus. The decisive caveat is that Lean kernel verification confirms logical validity only relative to the repository's own definitions on top of Mathlib; independent mathematical auditing of those definitions and human-readable proof verification are still in progress, and the anonymous authors do not state how the proofs were generated."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-30-us-nist-accelerated-pqc-migration-timelines",
+          "kind": "signal",
+          "title": "U.S. agencies immediately deprecate P-256 and Ed25519 and accelerate post-quantum cryptography deadlines citing frontier AI cryptanalysis",
+          "date": "2026-12-30",
+          "domain": "Computing",
+          "summary": "On December 30, 2026, ODNI, ONCD, NSA, CISA, and NIST issued a follow-up joint statement and revised NIST cryptographic transition schedule citing quantum progress alongside cryptanalytic advances recently disclosed by U.S. frontier SI labs. NIST immediately deprecated elliptic-curve cryptography below 384 bits (including P-256 and Ed25519), disallowed FIPS-186 finite-field Diffie-Hellman and MQV parameters, set a disallowance cutoff after December 31, 2027 for sub-384-bit curves, and scheduled deprecation of RSA and P-384+ after December 31, 2028 with general disallowance after December 31, 2032.",
+          "significance": 8,
+          "significance_note": "Matches the S8 signal anchor of a government reshaping policy because of a capability: U.S. intelligence, cybersecurity, and standards agencies formally accelerated federal cryptographic retirement schedules across internet-foundational algorithms in response to frontier-lab cryptanalytic disclosures.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NIST: USG Follow-Up Joint Statement on Post Quantum Cryptography",
+              "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "NIST CSRC: Accelerating Cryptographic Algorithm Transition Timelines",
+              "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "NIST CSRC: Cryptographic Algorithm Transitions Timelines",
+              "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines",
+              "status": 200
+            }
+          ],
+          "why": "P-256 and Ed25519 underpin TLS certificates, SSH keys, software signing, and blockchain infrastructure globally, so an immediate NIST deprecation with a one-year disallowance clock forces urgent migration to FIPS 203/204/205 post-quantum standards. The main caveat is that the underlying mathematical cryptanalytic findings disclosed by frontier labs remain non-public, preventing independent assessment of how close practical attacks are."
+        },
+        {
+          "rank": 3,
+          "id": "2027-01-01-us-export-controls-modernization-act-enacted",
+          "kind": "signal",
+          "title": "U.S. Export Controls Modernization Act of 2026 becomes federal law without presidential signature",
+          "date": "2027-01-01",
+          "domain": "AI",
+          "summary": "The Export Controls Modernization Act of 2026 (S. 6088), passed unanimously by the U.S. Senate on December 20 and 331-0 by the House on December 21, 2026, became federal law on January 1, 2027 after President Donald Trump left it unsigned. The statute overhauls the Export Control Reform Act of 2018 by codifying mandatory licensing for advanced AI chips to countries of concern, adding statutory authority over remote cloud compute access and chip-tracking security measures, pressuring allies to align semiconductor-equipment controls, and raising maximum civil penalties to $1.2 million or four times transaction value with a 10-year statute of limitations.",
+          "significance": 8,
+          "significance_note": "Matches the S8 signal anchor of a government reshaping policy because of a capability: the broadest statutory overhaul of U.S. AI hardware, remote compute, and semiconductor-equipment export controls since 2018.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "GovInfo: S. 6088 (Enrolled Bill) Export Controls Modernization Act of 2026",
+              "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "CBS News: What's in the chip bill that Trump says he won't sign?",
+              "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+              "status": 200
+            }
+          ],
+          "why": "Codifying AI chip licensing, remote cloud compute controls, and allied equipment-alignment mandates into federal statute removes executive discretion to waive controls via general licenses and reshapes global semiconductor supply chains. Key caveats are that the law's practical impact depends on Commerce Department rulemaking and enforcement, and strong opposition from the EU, the Netherlands, and Japan may complicate allied compliance."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-27-deepmind-gemini-cryptanalysis-safeguards",
+          "kind": "signal",
+          "title": "Google DeepMind prohibits cryptanalysis misuse and deploys dedicated safeguards on Gemini Carbon and Neon",
+          "date": "2026-12-27",
+          "domain": "AI",
+          "summary": "On December 27, 2026, Google DeepMind announced an update to its Generative AI Prohibited Use Policy explicitly banning use of its models to reduce the security of widely used cryptography, placing cryptanalysis misuse alongside cyberattacks and CBRN risks. DeepMind simultaneously began rolling out model-level safeguards on Gemini Carbon and Neon designed to block attempts to break widely used cryptographic schemes, weaken underlying hardness assumptions, or narrow computational complexity gaps affecting cryptography, while preserving defensive PQC migration and educational uses.",
+          "significance": 6,
+          "significance_note": "Matches the S6 signal anchor of a frontier lab formally changing its risk assessment: elevating cryptanalysis to the same restricted tier as CBRN and cyberattacks and deploying dedicated guardrails on flagship models.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+              "status": 200
+            }
+          ],
+          "why": "This is a concrete operational admission by a frontier AI lab that current-generation models pose an actionable risk of accelerating attacks against widely deployed cryptography. The caveat is that DeepMind did not publish quantitative evaluations of its models' cryptanalytic capabilities or of the safeguards' evasion resistance, and noted that dual-use guardrails can still cause false-positive refusals."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-25-japan-expedited-2031-post-quantum-cryptography-directive",
+          "kind": "signal",
+          "title": "Japan orders high-priority government systems migrated to post-quantum cryptography by 2031",
+          "date": "2026-12-25",
+          "domain": "Computing",
+          "summary": "At the 8th Cybersecurity Strategic Headquarters meeting on December 25, 2026, Japanese Prime Minister Sanae Takaichi instructed cabinet ministers to draft a government post-quantum cryptography (PQC) transition roadmap by the end of FY2026 and migrate high-priority government information systems by 2031—four years ahead of Japan's existing 2035 target. Explicitly citing rapid advances in AI alongside quantum risks, Takaichi also ordered ministries to evaluate even earlier migration for national-security-critical systems, appoint transition leads, and inventory cryptographic usage.",
+          "significance": 6,
+          "significance_note": "Matches S6 as a major G7 government formally accelerating its national cryptographic transition deadline by four years in response to AI and quantum threats, while remaining below S8 because it is an executive directive initiating planning and roadmaps rather than binding statutory regulation across all sectors.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Prime Minister's Office of Japan: 8th Cybersecurity Strategic Headquarters meeting",
+              "url": "https://www.kantei.go.jp/jp/105/actions/202612/25security.html",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "The Japan Times: Takaichi instructs government to shift to postquantum cryptography",
+              "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/takaichi-government-postquantum-cryptography/",
+              "status": 200
+            }
+          ],
+          "why": "Japan's decision shows the post-quantum acceleration spreading beyond U.S. agencies to major allied governments explicitly citing rapid AI progress as a driver. The main caveat is that specific system classifications, funding allocations, and private-sector obligations will not be finalized until the roadmap is completed by March 2027."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-29-bytedance-seedworld-programmable-4d-world-model",
+          "kind": "capability",
+          "title": "ByteDance Seed unveils SeedWorld 1.0 Preview, a programmable 4D interactive world model",
+          "date": "2026-12-29",
+          "domain": "AI",
+          "summary": "On December 29, 2026, ByteDance's Seed team announced SeedWorld 1.0 Preview, a programmable 4D world model that lets users independently direct spatial layouts, drawn object motion trajectories, free-viewpoint bullet-time cameras, and event timing while simulating physical interactions and long-term off-screen scene memory. The model natively generates synchronized audio, dialogue, and music alongside visuals, and ByteDance reported using it as an interactive reinforcement-learning simulator for Vision-Language-Action robot policies.",
+          "significance": 5,
+          "significance_note": "Exceeds the S4 subfield-update anchor by combining programmable trajectory/event control, 4D camera consistency, persistent scene memory, native audio, and robotics simulation in one model, but stays below S6 because access is invite-only without public weights, open benchmarks, or independent verification.",
+          "verification": "claim",
+          "readiness": "prototype",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "ByteDance Seed: SeedWorld",
+              "url": "https://seed.bytedance.com/en/seedworld",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "TechNode: ByteDance's SeedWorld lets users draw motion paths to control AI-generated worlds",
+              "url": "https://technode.com/2026/12/30/bytedances-seedworld-lets-users-draw-motion-paths-to-control-ai-generated-worlds/",
+              "status": 200
+            }
+          ],
+          "why": "Moving world models from passive text-prompted video generation to fine-grained programmable control with persistent geometry and audio makes them far more usable as simulators for robotics, planning, and interactive media. The key caveat is that SeedWorld 1.0 Preview is restricted to invited enterprise partners with no public code, model weights, or independent confirmation of its physical-accuracy and robotics-transfer claims."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-31-tesla-optimus-gen-3-autonomous-demonstration",
+          "kind": "capability",
+          "title": "Tesla unveils Optimus Gen 3 humanoid robot performing autonomous soccer, cooperative lifting, and grocery sorting",
+          "date": "2026-12-31",
+          "domain": "Robotics",
+          "summary": "On December 31, 2026, Tesla publicly revealed its Optimus Gen 3 humanoid robot via an official demonstration video on X showing two units playing one-on-one soccer outdoors, two units cooperatively lifting and carrying a sofa, and robots sorting groceries and recovering from a dropped object. Tesla stated that every clip ran fully autonomously without teleoperation, relying solely on the robot's onboard cameras and onboard AI compute.",
+          "significance": 5,
+          "significance_note": "Exceeds S4 if the claimed fully onboard, non-teleoperated autonomy across agile bipedal locomotion and multi-robot manipulation holds outside curated takes, but remains below S6 because it is an unverified company promotional video with no reliability metrics, task-generalization data, or external deployment.",
+          "verification": "claim",
+          "readiness": "prototype",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Tesla official X post unveiling Optimus Gen 3",
+              "url": "https://x.com/Tesla/status/2138675713834365309",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "Humanoids Daily: Tesla Reveals Optimus Gen 3 With Robots Playing Soccer and Carrying a Sofa",
+              "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer",
+              "status": 200
+            }
+          ],
+          "why": "Demonstrating agile outdoor bipedal movement, reactive object recovery, and cooperative heavy-object lifting solely on onboard vision and compute would mark a notable step toward general-purpose humanoid autonomy. The major caveat is that Tesla has provided only an edited promotional video—with no live unedited demonstrations, success rates, or independent verification that teleoperation or task-specific tuning was absent."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-25-oxford-r78c-rh5-1-blood-stage-malaria-vaccine-phase-1a",
+          "kind": "discovery",
+          "title": "First-in-human Phase 1a trial of R78C+RH5.1/Matrix-M blood-stage malaria vaccine achieves highest UK adult growth-inhibitory activity to date",
+          "date": "2026-12-25",
+          "domain": "Medicine",
+          "summary": "A medRxiv preprint posted December 25, 2026 reported results from a completed first-in-human Phase 1a UK trial (NCT05385471, 33 healthy adults) evaluating Oxford's blood-stage Plasmodium falciparum malaria vaccine candidate R78C alone and combined with RH5.1 and Matrix-M adjuvant. Vaccinations were well tolerated with no serious adverse events, and delayed third-dose R78C+RH5.1 regimens produced significantly higher in vitro parasite growth-inhibitory activity than either antigen alone—with 6 of 16 participants (38%) exceeding the non-human primate protective threshold across both lab strains and diverse field isolates.",
+          "significance": 4,
+          "significance_note": "Matches the S4 anchor as a strong subfield result in malaria vaccinology: combining two blood-stage invasion-complex antigens achieved the highest growth-inhibitory antibody activity yet seen in UK adults, though it remains an unreviewed 33-person Phase 1a immunogenicity study without human challenge or field efficacy data.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "medRxiv preprint: Blood-stage malaria vaccine candidate R78C+RH5.1/Matrix-M in healthy UK adults (Phase 1a trial)",
+              "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371270v1",
+              "status": 429
+            }
+          ],
+          "why": "Adding an effective blood-stage vaccine to licensed liver-stage malaria vaccines like R21/Matrix-M could substantially improve protection against clinical and severe malaria caused by P. falciparum. The main caveats are that this is an unreviewed, open-label Phase 1a trial in 33 malaria-naive UK adults relying on an in vitro surrogate assay rather than real-world efficacy in endemic populations."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-25-cas12a-doublesex-gene-drive-anopheles-gambiae",
+          "kind": "capability",
+          "title": "First Cas12a-mediated homing suppression gene drive demonstrated in the African malaria mosquito Anopheles gambiae",
+          "date": "2026-12-25",
+          "domain": "Biology",
+          "summary": "In a bioRxiv preprint posted December 25, 2026, researchers led by Imperial College London's gene-drive group (Sharma, Burt, Bernardini, and Crisanti) reported the first Cas12a-mediated homing suppression gene drive in Anopheles gambiae, the primary African malaria vector. Targeting a conserved site in the female-specific exon of doublesex (dsx), the Cas12a drive achieved temperature-dependent super-Mendelian inheritance without reducing egg production, larval output, or hatching efficiency in heterozygous females.",
+          "significance": 4,
+          "significance_note": "Matches the S4 anchor as a strong subfield advance in synthetic biology and vector control: expands malaria suppression gene drives beyond CRISPR/Cas9 to an alternative nuclease (Cas12a) that widens targetable AT-rich genomic sites and helps counter target-site resistance, though still an unreviewed laboratory study.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "paper",
+              "label": "bioRxiv preprint: Cas12a-mediated gene drive targeting doublesex for population suppression of Anopheles gambiae",
+              "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1",
+              "status": 200
+            }
+          ],
+          "why": "Diversifying suppression gene drives beyond Cas9 is important for accessing distinct DNA motifs and mitigating resistance evolution in malaria vector control programs. Key caveats are that the paper is a non-peer-reviewed preprint, inheritance bias is temperature-dependent—which could complicate performance across African climates—and ecological and regulatory hurdles remain far from field deployment."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-28-nasa-artemis-iii-sls-short-stack-pad-rollout",
+          "kind": "milestone",
+          "title": "NASA rolls out Artemis III SLS short stack to Launch Complex 39B for cryogenic tanking test",
+          "date": "2026-12-28",
+          "domain": "Space",
+          "summary": "On December 28, 2026, NASA rolled out the Space Launch System (SLS) rocket for Artemis III in a short-stack configuration—comprising the core stage and twin solid rocket boosters without the upper stage or Orion spacecraft—from the Vehicle Assembly Building to Launch Complex 39B at Kennedy Space Center. The rollout prepares the flight hardware for an early January 2027 cryogenic tanking test to validate redesigned liquid-hydrogen quick-disconnect propellant loading hardware and countdown procedures ahead of the crewed Artemis III mission.",
+          "significance": 4,
+          "significance_note": "Matches the S4 milestone anchor of a significant mission step: moving Artemis III flight booster and core-stage hardware to the pad to qualify redesigned cryogenic propellant-loading hardware intended to resolve hydrogen leaks that delayed Artemis I and II.",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NASA: Artemis III SLS Short Stack Rolls Out",
+              "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "NASA: NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+              "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+              "status": 200
+            }
+          ],
+          "why": "Validating redesigned cryogenic quick-disconnect hardware on actual Artemis III flight hardware addresses a recurring technical bottleneck from previous SLS campaigns before full vehicle integration. The main caveat is that this is an uncrewed pad rollout preceding the tanking test itself, and Artemis III is a low-Earth-orbit docking demonstration with commercial lunar lander test hardware rather than a lunar surface landing."
+        }
+      ]
+    }
+  }
+}

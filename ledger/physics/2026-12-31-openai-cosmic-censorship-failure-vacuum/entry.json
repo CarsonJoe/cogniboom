@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-31-openai-cosmic-censorship-failure-vacuum",
+  "kind": "discovery",
+  "title": "OpenAI model claims weak and strong cosmic censorship both fail for an open set of vacuum spacetimes",
+  "date": "2026-12-31",
+  "domain": "Physics",
+  "summary": "On 2026-12-31 OpenAI posted six papers on gravitational collapse. The first claims an open set of smooth vacuum initial data in four spacetime dimensions for which weak and strong cosmic censorship both fail: no black hole forms, and light from regions of arbitrarily large curvature reaches every direction at infinity. OpenAI's scope note says Lean proves the main statement. No outside check has been found. John Preskill said that, if correct, it seems to settle his and Kip Thorne's 1997 bet with Stephen Hawking in their favor.",
+  "significance": 8,
+  "significance_note": "prior best: Christodoulou's naked singularities with a scalar field, shown unstable in a class of rough perturbations, and vacuum examples by Rodnianski and Shlapentokh-Rothman with limited regularity. Smooth vacuum data with an open set of counterexamples would answer a famous open problem of general relativity in the negative: the S8 anchor. Below S9 because openness is in a high-order topology and the paper leaves some formulations unsettled",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OpenAI: Vacuum gravitational collapse I, Failure of weak and strong cosmic censorship in vacuum (PDF)",
+      "url": "https://github.com/openai/math/raw/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/01-openai-vacuum-gravitational-collapse-i-f.txt"
+    },
+    {
+      "kind": "code",
+      "label": "OpenAI Lean scope, family 390",
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/390.md",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/02-openai-lean-scope-family-390.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "OpenAI math repo: history (December 31, 2026 batch)",
+      "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/03-openai-math-repo-history-december-31-202.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "OpenAI math repo: README (how the manuscripts were produced)",
+      "url": "https://raw.githubusercontent.com/openai/math/main/README.md",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/04-openai-math-repo-readme-how-the-manuscri.txt"
+    },
+    {
+      "kind": "news",
+      "label": "OfficeChai: the result and John Preskill's reaction (2027-01-01)",
+      "url": "https://officechai.com/ai/an-openai-model-may-have-settled-a-30-year-old-bet-between-stephen-hawking-john-preskill-and-kip-thorne/",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/05-officechai-the-result-and-john-preskill-.txt"
+    }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+    {
+      "date": "2027-01-01",
+      "change": "logged",
+      "note": "found by claude (rank 3) in the daily scout; pages 1-7 of Paper I, the Lean scope note, the changelog and OfficeChai read. Papers and Lean statements public, no outside check found, so documented"
+    }
+  ]
+}

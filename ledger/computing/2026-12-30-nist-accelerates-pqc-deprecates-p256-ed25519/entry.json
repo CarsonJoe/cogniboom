@@ -18,7 +18,8 @@
     }
   ],
   "found_by": [
-    "agy"
+    "agy",
+    "claude"
   ],
   "sources": [
     {
@@ -61,6 +62,11 @@
       "date": "2026-12-31",
       "change": "logged",
       "note": "found by agy (rank 3) in the daily scout; joint statement, CSRC notice and part of the timelines page read. Logged separately from the 2026-12-02 disclosure because the schedule is a new government decision"
+    },
+    {
+      "date": "2027-01-01",
+      "change": "context",
+      "note": "found again in the daily scout by claude (rank 5, new to found_by) and agy (rank 2); same facts, nothing new. S8 unchanged"
     }
   ]
 }

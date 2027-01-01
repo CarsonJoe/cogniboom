@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-31-grok-5-beta",
+  "kind": "release",
+  "title": "SpaceX releases Grok 5 in limited beta, close to the leading models on an independent index",
+  "date": "2026-12-31",
+  "domain": "AI",
+  "summary": "On 2026-12-31 SpaceX opened a request-only beta of Grok 5, which it describes as a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens with 220,000 NVIDIA GPUs in 11 days. Artificial Analysis scores it 60 on its Intelligence Index, eighth of 77 models. SpaceX's own table gives Claude Opus 5.6 65, GPT-6.3 Astra 61 and the earlier Grok 4.7 34. It costs $2 per million input tokens and $6 per million output.",
+  "significance": 4,
+  "significance_note": "prior best: Grok 4.7 at 34 on the same index, with Claude Opus 5.6 leading at 65. A large jump for one lab that doesn't pass the leaders, in a request-only beta: a notable model update (S4), like GPT-6.3 Astra. S5 would need a clear lead or wider access",
+  "verification": "corroborated",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "SpaceX: Grok 5 (2026-12-31)",
+      "url": "https://spacexsi.com/news/grok-5",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/01-spacex-grok-5-2026-12-31.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Artificial Analysis: Grok 5",
+      "url": "https://artificialanalysis.ai/models/grok-5",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/02-artificial-analysis-grok-5.txt"
+    },
+    {
+      "kind": "news",
+      "label": "Latent Space: Grok 5 roundup (2026-12-31)",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/03-latent-space-grok-5-roundup-2026-12-31.txt"
+    }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+    {
+      "date": "2027-01-01",
+      "change": "logged",
+      "note": "found by claude (rank 8, S5) in the daily scout; announcement, Artificial Analysis page and part of Latent Space read. Artificial Analysis's score supports the company's headline number, so corroborated"
+    }
+  ]
+}

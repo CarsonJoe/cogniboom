@@ -107,9 +107,9 @@ files now import shared definitions. A `builds_on` link needs a source that stat
 
 ## Open questions
 
-- Sutherland's full pass (2026-12-28/29) made this `replicated`, as for family 386. Still open: whether OpenAI merges
-  the two patches Sutherland's nine passing runs needed, and whether Rubinstein's Comparator and replay checks on the
-  unpatched commit finish clean.
+- Sutherland's full pass (2026-12-28/29) made this `replicated`, as for family 386. OpenAI merged
+  the two patches Sutherland's nine passing runs needed on 2026-12-31. Rubinstein's checks on the unpatched commit
+  stopped at memory limits, without rejections.
 - The BSD statement proved continues the L-function only near s = 1; whether that counts as the Clay formulation,
   which presupposes continuation, is for experts to say.
 - An expert check that the `NumberFieldBSD` Lean statement says what the BSD conjecture means (periods, regulators,
@@ -138,3 +138,6 @@ files now import shared definitions. A `builds_on` link needs a source that stat
   2026-12-30 22:34 UTC) now labels the unpatched run "Partial": Comparator 2/11, the other nine hitting "unpatched
   kernel-unfolding memory limits", and replay 18,085/18,108, the last 23 modules stopped by memory limits. No rejections.
   Sutherland's page is unchanged.
+- 2027-01-01: daily scout (bench 2027-01-01). Found again by claude (rank 2). Sutherland's page (last updated 2027-01-01
+  01:46 UTC) says the two patches are now in OpenAI's repository (commit `a2bbc6fd79ca`, 2026-12-31). That answers the
+  open question about merging them. They change six files and no challenge files. All 88 checks still passed.

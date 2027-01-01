@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-29-bytedance-seedworld-programmable-world-model",
+  "kind": "capability",
+  "title": "ByteDance previews SeedWorld 1.0, an interactive world model with drawn motion paths, free camera and sound",
+  "date": "2026-12-29",
+  "domain": "AI",
+  "summary": "On 2026-12-29 ByteDance's Seed team announced SeedWorld 1.0 Preview, a world model that responds to keyboard, mouse and text in real time. Users can lay out 3D scenes, draw object paths, freeze time while moving the camera and time events, and it generates matching sound, dialogue and music. ByteDance says it beats the best published results on five public benchmarks, and that robot policies trained inside it improved on physical robots. Access is limited to invited enterprise partners, and nothing has been independently tested.",
+  "significance": 4,
+  "significance_note": "prior best: earlier published world models on the same five benchmarks, which ByteDance says it surpasses on all. Combining scene, motion and camera control with sound, plus reported gains on real robots, is a strong step within its subfield (S4). Below agy's S5 because the margins could not be read and the evidence is the company's own",
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "ByteDance Seed: SeedWorld launch post (2026-12-29)",
+      "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/01-bytedance-seed-seedworld-launch-post-202.txt"
+    },
+    {
+      "kind": "news",
+      "label": "TechNode: SeedWorld lets users draw motion paths (2026-12-30)",
+      "url": "https://technode.com/2026/12/30/bytedances-seedworld-lets-users-draw-motion-paths-to-control-ai-generated-worlds/",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/02-technode-seedworld-lets-users-draw-motio.txt"
+    }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+    {
+      "date": "2027-01-01",
+      "change": "logged",
+      "note": "found by agy (rank 6, S5) in the daily scout; launch post and TechNode read. No paper, weights or outside test found, so claim"
+    }
+  ]
+}

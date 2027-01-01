@@ -4,7 +4,7 @@
   "title": "OpenAI model claims Lean-formalized proofs of the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
   "date": "2026-12-27",
   "domain": "Math",
-  "summary": "On 2026-12-27 OpenAI merged PR #11 into its openai/math repo. It adds family 387, labelled December 25: eight manuscripts (about 2,480 pages) and Lean formalizations claiming the full Birch and Swinnerton-Dyer conjecture for every abelian variety over every number field, with the order of vanishing equal to the rank and the leading Taylor coefficient given by the BSD formula. The batch also claims strong BSD for elliptic curves over Q, Sato–Tate for abelian varieties and eleven Comparator challenges in all. By 2026-12-29 Andrew Sutherland (MIT) reported all 88 independent checks passed on all eleven, including the main BSD statement (about 3.58 million lines, standard axioms only), though nine ran with two author patches not yet in the repo; by 2026-12-30 Michael Rubinstein (Waterloo) had separately completed his checks on the patched code, with no rejections, while nine of the eleven comparator checks on the unpatched code hit memory limits. No mathematician has reviewed the manuscripts or confirmed the Lean statements match the conjecture, and the main statement continues the L-function only near s = 1.",
+  "summary": "On 2026-12-27 OpenAI merged PR #11 into its openai/math repo. It adds family 387, labelled December 25: eight manuscripts (about 2,480 pages) and Lean formalizations claiming the full Birch and Swinnerton-Dyer conjecture for every abelian variety over every number field, with the order of vanishing equal to the rank and the leading Taylor coefficient given by the BSD formula. The batch also claims strong BSD for elliptic curves over Q, Sato–Tate for abelian varieties and eleven Comparator challenges in all. By 2026-12-29 Andrew Sutherland (MIT) reported all 88 independent checks passed on all eleven, including the main BSD statement (about 3.58 million lines, standard axioms only), though nine ran with two author patches, which OpenAI added to the repo on 2026-12-31; by 2026-12-30 Michael Rubinstein (Waterloo) had separately completed his checks on the patched code, with no rejections, while nine of the eleven comparator checks on the unpatched code hit memory limits. No mathematician has reviewed the manuscripts or confirmed the Lean statements match the conjecture, and the main statement continues the L-function only near s = 1.",
   "significance": 10,
   "significance_note": "prior best: OpenAI's family 386 (S9, 2026-12-20), the BSD rank equality over Q with the leading coefficient left open, and before that Gross–Zagier–Kolyvagin for analytic rank ≤1. This claims the full Millennium Prize formulation, leading coefficient included, for all abelian varieties over all number fields: the S10 Millennium Prize anchor",
   "verification": "replicated",
@@ -73,7 +73,7 @@
     }
   ],
   "logged": "2026-12-27",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "history": [
     {
       "date": "2026-12-27",
@@ -94,6 +94,11 @@
       "date": "2026-12-31",
       "change": "facts",
       "note": "daily scout (claude rank 2, agy rank 2, both already credited). Rubinstein's log (updated 2026-12-30 22:34 UTC) now labels the unpatched run partial: Comparator 2/11, with the other nine hitting memory limits, and replay 18,085/18,108, with 23 modules hitting memory limits; 0 rejections. The patched pass stands. S10 and replicated unchanged"
+    },
+    {
+      "date": "2027-01-01",
+      "change": "facts",
+      "note": "daily scout (claude rank 2, already credited). Sutherland's page (updated 2027-01-01 01:46 UTC) says the two author patches are now upstream, in commit a2bbc6fd79ca of 2026-12-31, so the checked code matches published code. All 88 checks still passed. S10 kept against claude's S9"
     }
   ]
 }

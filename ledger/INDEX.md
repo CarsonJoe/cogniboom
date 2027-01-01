@@ -3,10 +3,17 @@
 One line per story: path | date | kind | significance | verification | readiness | title.
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
+- ledger/ai/2026-12-31-grok-5-beta | 2026-12-31 | release | S4 | corroborated | prototype | SpaceX releases Grok 5 in limited beta, close to the leading models on an independent index
+- ledger/ai/2026-12-31-river-1-base-open-weights | 2026-12-31 | release | S4 | documented | available | River AI releases River-1-Base, a 2.66-trillion-parameter open-weight base model it says four people trained for about $7.5 million
+- ledger/math/2026-12-31-openai-simon-conjecture-newtonian-explosions | 2026-12-31 | discovery | S6 | documented | research | OpenAI model claims to disprove Simon's conjecture: six or more gravitating bodies can fly apart in finite time with positive probability
+- ledger/math/2026-12-31-openai-stable-blowup-unforced-navier-stokes | 2026-12-31 | discovery | S8 | documented | research | OpenAI model claims stable finite-time blowup for the unforced 3D Navier-Stokes equations
+- ledger/physics/2026-12-31-openai-cosmic-censorship-failure-vacuum | 2026-12-31 | discovery | S8 | documented | research | OpenAI model claims weak and strong cosmic censorship both fail for an open set of vacuum spacetimes
+- ledger/robotics/2026-12-31-tesla-optimus-gen-3-demonstration | 2026-12-31 | capability | S4 | claim | prototype | Tesla shows Optimus Gen 3 for the first time, playing soccer and carrying a sofa in a video it says is fully autonomous
 - ledger/computing/2026-12-30-nist-accelerates-pqc-deprecates-p256-ed25519 | 2026-12-30 | signal | S8 | documented | - | NIST deprecates P-256 and Ed25519 immediately and pulls RSA's phase-out forward, citing AI labs' cryptanalysis
   → builds on 2026-12-02-ai-classical-cryptography-weaknesses-pqc
 - ledger/math/2026-12-30-lin-mip-star-re-perfect-completeness | 2026-12-30 | discovery | S5 | documented | research | Two AI-assisted preprints prove LIN-MIP* = RE with perfect completeness: linear games with entanglement are as hard as the halting problem
 - ledger/math/2026-12-30-stanley-p-partition-conjecture-proof | 2026-12-30 | discovery | S4 | documented | research | Preprint claims a proof of Stanley's 1972 P-partition conjecture
+- ledger/ai/2026-12-29-bytedance-seedworld-programmable-world-model | 2026-12-29 | capability | S4 | claim | prototype | ByteDance previews SeedWorld 1.0, an interactive world model with drawn motion paths, free camera and sound
 - ledger/ai/2026-12-29-google-gemini-4-code-exfiltration | 2026-12-29 | signal | S5 | claim | - | Google discloses that an attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon
 - ledger/computing/2026-12-29-russian-brazilian-draughts-solved | 2026-12-29 | discovery | S4 | documented | research | Russian and Brazilian draughts are solved as draws, with certificates checked in Lean and all programs written by AI
 - ledger/math/2026-12-29-anonymous-lean-langlands-reciprocity-gln | 2026-12-29 | discovery | S10 | replicated | research | Anonymous 18-million-line Lean library claims Langlands reciprocity for GL_n over number fields and the grand Riemann hypothesis
@@ -15,6 +22,8 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/space/2026-12-28-sn-2026afyl-type-ia-z3 | 2026-12-28 | discovery | S4 | documented | research | JWST finds the most distant spectroscopically confirmed Type Ia supernova, at redshift 3.057
 - ledger/ai/2026-12-27-deepmind-gemini-cryptanalysis-safeguards | 2026-12-27 | signal | S4 | documented | - | Google DeepMind adds safeguards and a policy ban on using Gemini to break widely used cryptography
 - ledger/math/2026-12-27-openai-full-bsd-abelian-varieties | 2026-12-27 | discovery | S10 | replicated | research | OpenAI model claims Lean-formalized proofs of the full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields
+- ledger/biology/2026-12-25-cas12a-doublesex-gene-drive-anopheles-gambiae | 2026-12-25 | capability | S4 | documented | research | First Cas12a gene drive for suppressing the malaria mosquito Anopheles gambiae
+- ledger/computing/2026-12-25-sha-512-38-step-practical-collision | 2026-12-25 | discovery | S4 | documented | research | First practical collisions for 37 and 38 of SHA-512's 80 steps
 - ledger/energy/2026-12-24-electric-field-sam-perovskite-modules | 2026-12-24 | capability | S4 | reviewed | research | Electric-field coating step gives ambient blade-coated perovskite modules a certified 25.4% efficiency
 - ledger/materials/2026-12-24-red-mud-rare-earth-selective-extraction | 2026-12-24 | discovery | S4 | reviewed | research | Mapping where red mud holds its rare earths lets a bench process recover over 70% of them
 - ledger/math/2026-12-24-bouchet-six-flow-conjecture-proof | 2026-12-24 | discovery | S5 | documented | research | Preprint claims a proof of Bouchet's 6-flow conjecture for signed graphs, open since 1983

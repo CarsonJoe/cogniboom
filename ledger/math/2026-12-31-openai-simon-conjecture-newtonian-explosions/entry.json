@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-31-openai-simon-conjecture-newtonian-explosions",
+  "kind": "discovery",
+  "title": "OpenAI model claims to disprove Simon's conjecture: six or more gravitating bodies can fly apart in finite time with positive probability",
+  "date": "2026-12-31",
+  "domain": "Math",
+  "summary": "An OpenAI paper posted on 2026-12-31 claims that for six or more bodies under Newtonian gravity, with any masses, a set of starting conditions of positive volume escapes to infinity in finite time without collisions. That would disprove Barry Simon's conjecture that almost every initial condition gives motion for all time. The paper says the conjecture holds for up to five bodies. The proof relies on two companion papers and four computer checks, and no outside check has been found.",
+  "significance": 6,
+  "significance_note": "prior best: Xia's five-body and Xue's four-body examples show that such escapes exist, and Saari proved almost-everywhere global motion for four bodies; whether the escapes can fill positive volume was open. A sharp threshold at six bodies would settle a listed problem of mathematical physics and lead its field for years (S6). Below S8 because the problem is less central than the smooth 4D Poincaré conjecture",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OpenAI: Sharp phase-volume thresholds for Newtonian explosion and superhyperbolic escape (PDF)",
+      "url": "https://github.com/openai/math/raw/main/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/paper.pdf",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/01-openai-sharp-phase-volume-thresholds-for.txt"
+    },
+    {
+      "kind": "code",
+      "label": "OpenAI Lean scope, family 391",
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/391.md",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/02-openai-lean-scope-family-391.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "OpenAI math repo: history (December 31, 2026 batch)",
+      "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/03-openai-math-repo-history-december-31-202.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "OpenAI math repo: README (how the manuscripts were produced)",
+      "url": "https://raw.githubusercontent.com/openai/math/main/README.md",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/04-openai-math-repo-readme-how-the-manuscri.txt"
+    }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+    {
+      "date": "2027-01-01",
+      "change": "logged",
+      "note": "found by claude (rank 7) in the daily scout; pages 1-8 of the paper, the Lean scope note and the changelog read. Paper and Lean statements public, no outside check found, so documented"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-25-cas12a-doublesex-gene-drive-anopheles-gambiae",
+  "kind": "capability",
+  "title": "First Cas12a gene drive for suppressing the malaria mosquito Anopheles gambiae",
+  "date": "2026-12-25",
+  "domain": "Biology",
+  "summary": "A bioRxiv preprint from an Imperial College London team, posted on 2026-12-25, reports the first population-suppression gene drive in the malaria mosquito Anopheles gambiae that uses Cas12a instead of Cas9. It targets a conserved site in the female form of the doublesex gene. The drive is inherited more often than normal, by an amount that depends on temperature, and females carrying one copy showed no significant loss of eggs, larvae or hatching. The work is not peer reviewed.",
+  "significance": 4,
+  "significance_note": "prior best: Cas9-based drives, which the authors call the established approach in this mosquito. A second nuclease opens other target sites, a strong result within its subfield (S4). Not higher because inheritance depends on temperature and no population-suppression result appears in the abstract",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "bioRxiv 2026.12.23.776533: Cas12a-mediated gene drive targeting doublesex for population suppression of Anopheles gambiae",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1",
+      "status": 200,
+      "checked": "2027-01-01",
+      "archived": "sources/01-biorxiv-2026-12-23-776533-cas12a-mediate.txt"
+    }
+  ],
+  "logged": "2027-01-01",
+  "updated": "2027-01-01",
+  "history": [
+    {
+      "date": "2027-01-01",
+      "change": "logged",
+      "note": "found by agy (rank 9) in the daily scout; abstract read. The full text could not be fetched, so inheritance rates, cage results and any AI statement are unknown"
+    }
+  ]
+}

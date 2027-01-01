@@ -1861,5 +1861,140 @@
   ],
   "lag_days": 7,
   "legacy": false
+ },
+ "2026-12-31-grok-5-beta": {
+  "date": "2026-12-31",
+  "logged": "2027-01-01",
+  "domain": "AI",
+  "kind": "release",
+  "significance": 4,
+  "verification": "corroborated",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-31-river-1-base-open-weights": {
+  "date": "2026-12-31",
+  "logged": "2027-01-01",
+  "domain": "AI",
+  "kind": "release",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "available",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-31-openai-simon-conjecture-newtonian-explosions": {
+  "date": "2026-12-31",
+  "logged": "2027-01-01",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 6,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-31-openai-stable-blowup-unforced-navier-stokes": {
+  "date": "2026-12-31",
+  "logged": "2027-01-01",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 8,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-31-openai-cosmic-censorship-failure-vacuum": {
+  "date": "2026-12-31",
+  "logged": "2027-01-01",
+  "domain": "Physics",
+  "kind": "discovery",
+  "significance": 8,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-31-tesla-optimus-gen-3-demonstration": {
+  "date": "2026-12-31",
+  "logged": "2027-01-01",
+  "domain": "Robotics",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 1,
+  "legacy": false
+ },
+ "2026-12-29-bytedance-seedworld-programmable-world-model": {
+  "date": "2026-12-29",
+  "logged": "2027-01-01",
+  "domain": "AI",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "claim",
+  "readiness": "prototype",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 3,
+  "legacy": false
+ },
+ "2026-12-25-cas12a-doublesex-gene-drive-anopheles-gambiae": {
+  "date": "2026-12-25",
+  "logged": "2027-01-01",
+  "domain": "Biology",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 7,
+  "legacy": false
+ },
+ "2026-12-25-sha-512-38-step-practical-collision": {
+  "date": "2026-12-25",
+  "logged": "2027-01-01",
+  "domain": "Computing",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "tool",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 7,
+  "legacy": false
  }
 }
