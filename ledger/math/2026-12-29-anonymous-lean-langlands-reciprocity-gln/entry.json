@@ -4,7 +4,7 @@
   "title": "Anonymous 18-million-line Lean library claims Langlands reciprocity for GL_n over number fields and the grand Riemann hypothesis",
   "date": "2026-12-29",
   "domain": "Math",
-  "summary": "On 2026-12-29 an anonymous GitHub account, constantterm, published a Lean 4 library of 129,496 files and about 18.2 million lines. Its README points to statements of Langlands reciprocity and the Ramanujan and Selberg conjectures for GL_n over number fields, the grand Riemann hypothesis, and Fontaine–Mazur for abelian varieties. By 2026-12-30 Andrew Sutherland (MIT) reported 6 of 8 independent checks passed, comparator included; the other two gave no verdict because the export exceeds a checker's size limit, and nothing was rejected. The checks don't show that the statements mean what their names say: the challenge file defines its own terms in 37,779 lines, and no expert audit of them has been found. There is no accompanying paper, and the author and any use of AI are unconfirmed. On 2026-12-31 OpenAI posted its own series claiming overlapping results, including the grand Riemann hypothesis and the Ramanujan conjecture for GL_n.",
+  "summary": "On 2026-12-29 an anonymous GitHub account, constantterm, published a Lean 4 library of 129,496 files and about 18.2 million lines. Its README points to statements of Langlands reciprocity and the Ramanujan and Selberg conjectures for GL_n over number fields, the grand Riemann hypothesis, and Fontaine–Mazur for abelian varieties. By 2026-12-30 Andrew Sutherland (MIT) reported 6 of 8 independent checks passed, comparator included; the other two gave no verdict because the export exceeds a checker's size limit, and nothing was rejected. The checks don't show that the statements mean what their names say: the challenge file defines its own terms in 37,779 lines, and no expert audit of them has been found. There is no accompanying paper, and the author and any use of AI are unconfirmed. On 2026-12-31 OpenAI posted its own series claiming overlapping results, including the grand Riemann hypothesis and the Ramanujan conjecture for GL_n; Sutherland's checks of that series also passed, but he has not compared the two sets of definitions.",
   "significance": 10,
   "significance_note": "prior best: GRH for Dirichlet L-functions (S10, 2026-11-20), and Langlands reciprocity for GL_n only in special cases. If true as stated, this proves the correspondence for GL_n over all number fields and GRH for automorphic L-functions, a central goal of number theory for 60 years and at least the S10 Millennium Prize anchor",
   "verification": "replicated",
@@ -93,10 +93,26 @@
       "status": 200,
       "checked": "2027-01-01",
       "archived": "sources/10-openai-lean-scope-family-389.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Andrew Sutherland (MIT): 52 statements derived from gln and their checks",
+      "url": "https://math.mit.edu/~drew/gln/bridges/index.html",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/11-andrew-sutherland-mit-52-statements-deri.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Andrew Sutherland (MIT): checks of OpenAI's family 389, with a note on gln's definitions",
+      "url": "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/12-andrew-sutherland-mit-checks-of-openai-s.txt"
     }
   ],
   "logged": "2026-12-29",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "history": [
     {
       "date": "2026-12-29",
@@ -112,6 +128,11 @@
       "date": "2027-01-01",
       "change": "facts",
       "note": "daily scout (claude rank 1, agy rank 1, both already credited). OpenAI's family 389 (2026-12-31) claims overlapping results, including GRH and generalized Ramanujan for GL_n, with no priority claim for results established elsewhere; its pages don't mention this repository, and no outside check of it was found. Rubinstein's overview (AI-written summaries, no checks run) added. Sutherland's page (updated 2026-12-31 23:42 UTC) still shows 6 of 8 passed. S10 and replicated unchanged"
+    },
+    {
+      "date": "2027-01-02",
+      "change": "facts",
+      "note": "daily scout (agy rank 4, already credited). Sutherland added 52 statements derived from gln theorems, in three sets that passed 8/8, 6/8 and 6/8 checks, the rest without a verdict and nothing rejected (page updated 2027-01-01 16:24 UTC). The main check is still 6 of 8. OpenAI's family 389 has now passed his checks and has its own story, 2026-12-31-openai-arithmetic-tensor-curve-bloch-kato; it is not counted as a replication because the definitions haven't been compared. S10 and replicated unchanged"
     }
   ]
 }

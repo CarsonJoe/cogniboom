@@ -11,7 +11,8 @@
   "readiness": "research",
   "ai_role": "autonomous",
   "found_by": [
-    "claude"
+    "claude",
+    "agy"
   ],
   "sources": [
     {
@@ -53,6 +54,14 @@
       "status": 200,
       "checked": "2027-01-01",
       "archived": "sources/05-officechai-the-result-and-john-preskill-.txt"
+    },
+    {
+      "kind": "news",
+      "label": "The Next Web: OpenAI's gravity proof and the 1997 bet (2027-01-01)",
+      "url": "https://thenextweb.com/news/openais-gravity-proof-may-settle-a-1997-bet-against-stephen-hawking",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/06-the-next-web-openai-s-gravity-proof-and-.txt"
     }
   ],
   "logged": "2027-01-01",
@@ -62,6 +71,11 @@
       "date": "2027-01-01",
       "change": "logged",
       "note": "found by claude (rank 3) in the daily scout; pages 1-7 of Paper I, the Lean scope note, the changelog and OfficeChai read. Papers and Lean statements public, no outside check found, so documented"
+    },
+    {
+      "date": "2027-01-02",
+      "change": "context",
+      "note": "daily scout (agy rank 5, new to found_by). The Next Web added: it found no independent check as of 2027-01-01, and OpenAI's own list marks the review status as unchecked. S8 and documented unchanged"
     }
   ]
 }

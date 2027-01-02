@@ -209,3 +209,7 @@ When the owner sends a link:
 - 2026-12-13: rolling site filters include today UTC and N−1 previous dates. Domain changes
   compare equal day counts, omitting an odd middle date. The daily scout still spans both
   endpoints seven days apart. Audit ranks must be consecutive from 1, with at most ten per scout.
+
+- 2027-01-02: when a preprint cites its own code or Lean repository, check when that went public (GitHub API
+  `created_at`, `/events`, `/releases`). It is often days before the arXiv date, and it sets the story's date and
+  whether it falls inside the scout window. US laws are dated from final passage in Congress, not the signature.

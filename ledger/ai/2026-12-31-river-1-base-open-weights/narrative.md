@@ -13,7 +13,9 @@ If the figures hold, a very small team can train a model of this size for a few 
 ## Evidence
 
 - **Cost and team:** "A 4-person team at River", "roughly 60 days", and "~$7.5M all-in at an example $5.45/hr market
-  rate". The cost rests on that assumed price.
+  rate". The cost rests on that assumed price. The Next Web (2027-01-01) says it covers one
+  training run and leaves out earlier ablation runs and a smaller earlier model, and that "no outsider has checked the
+  results".
 - **Self-reported scores against DeepSeek-V4-Pro-Base:** SWE-bench Verified Func 59.91% to 44.40%, MATH 82.18% to 71.24%,
   GPQA Diamond 57.07% to 51.52%, LongBench-v2 at 256K 50.50% to 47.71%. It trails on SimpleQA and TriviaQA.
 - **Size:** its own table lists Kimi K3.1 Pro as larger, at 2.78 trillion.
@@ -27,3 +29,4 @@ If the figures hold, a very small team can train a model of this size for a few 
 ## Log
 
 - 2027-01-01: daily scout, found by claude (rank 9).
+- 2027-01-02: daily scout, found again by claude (rank 6) and agy (rank 8). S4 kept against agy's S6.

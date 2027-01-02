@@ -52,3 +52,6 @@ None. No source read says this builds on a story in the ledger.
 ## Log
 
 - 2027-01-01: daily scout, found by claude (rank 3). S8 kept.
+- 2027-01-02: daily scout, found again by agy (rank 5). The Next Web (2027-01-01) "found no independent check", says OpenAI's
+  list gives the review status as "unchecked", and notes experts must still decide whether the result meets the bet's
+  exact terms. Nothing else new.

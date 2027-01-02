@@ -11,7 +11,8 @@
   "readiness": "research",
   "ai_role": "autonomous",
   "found_by": [
-    "claude"
+    "claude",
+    "agy"
   ],
   "sources": [
     {
@@ -54,6 +55,11 @@
       "date": "2027-01-01",
       "change": "logged",
       "note": "found by claude (rank 7) in the daily scout; pages 1-8 of the paper, the Lean scope note and the changelog read. Paper and Lean statements public, no outside check found, so documented"
+    },
+    {
+      "date": "2027-01-02",
+      "change": "context",
+      "note": "found again by agy (rank 6, new to found_by) in the daily scout; same repository, nothing new, and still no outside check found. S6 kept against agy's S7"
     }
   ]
 }

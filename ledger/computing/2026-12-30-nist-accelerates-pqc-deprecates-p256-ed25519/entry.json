@@ -67,6 +67,11 @@
       "date": "2027-01-01",
       "change": "context",
       "note": "found again in the daily scout by claude (rank 5, new to found_by) and agy (rank 2); same facts, nothing new. S8 unchanged"
+    },
+    {
+      "date": "2027-01-02",
+      "change": "context",
+      "note": "found again by claude (rank 1, already credited) in the daily scout; same NIST pages, nothing new. S8 unchanged"
     }
   ]
 }

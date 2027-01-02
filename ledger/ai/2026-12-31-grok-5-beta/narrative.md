@@ -22,7 +22,9 @@ It brings another lab close to the frontier at a low listed price, if the beta r
   | FrontierRSI | 83.44 | 27.52 | 80.41 | – |
 
 - **Artificial Analysis:** 60 at its Max and High settings, eighth of 77 on intelligence, 119 tokens a second. Its charts
-  say no public API is available.
+  say no public API is available. Its article (2026-12-31) puts Grok 5 "behind only Anthropic and OpenAI models", level
+  with Gemini 4 Neon, and first on AA-Briefcase at 1822 Elo. It gives $2.98 a task for Grok 5 (high), against $6.97 for
+  Grok 4.7.
 - **Latent Space** (read in part): relays a third-party first place on FrontierRSI and third on SemiAnalysis's GDPx, and
   one commentator's criticism of the gated access.
 - `ai_role: unknown`: the announcement shows demos Grok 5 built, but doesn't say AI helped build the model.
@@ -34,3 +36,4 @@ It brings another lab close to the frontier at a low listed price, if the beta r
 ## Log
 
 - 2027-01-01: daily scout, found by claude (rank 8). S4 against claude's S5.
+- 2027-01-02: daily scout, found again by claude (rank 2) and agy (rank 7). S4 kept against S6 from both.

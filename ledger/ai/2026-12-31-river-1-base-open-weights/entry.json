@@ -11,7 +11,8 @@
   "readiness": "available",
   "ai_role": "unknown",
   "found_by": [
-    "claude"
+    "claude",
+    "agy"
   ],
   "sources": [
     {
@@ -29,6 +30,14 @@
       "status": 200,
       "checked": "2027-01-01",
       "archived": "sources/02-riverai-org-river-1-base-weights-hugging.txt"
+    },
+    {
+      "kind": "news",
+      "label": "The Next Web: River-1-Base, four people and $7.5 million (2027-01-01)",
+      "url": "https://thenextweb.com/news/river-1-base-open-model-four-people-7-5-million",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/03-the-next-web-river-1-base-four-people-an.txt"
     }
   ],
   "logged": "2027-01-01",
@@ -38,6 +47,11 @@
       "date": "2027-01-01",
       "change": "logged",
       "note": "found by claude (rank 9) in the daily scout; announcement and model page read. Weights first committed 2026-12-31, so documented"
+    },
+    {
+      "date": "2027-01-02",
+      "change": "context",
+      "note": "daily scout (claude rank 6; agy rank 8, new to found_by). The Next Web added: no outsider has checked the results, and the $7.5 million leaves out earlier ablation runs. S4 kept against agy's S6"
     }
   ]
 }

@@ -59,8 +59,14 @@ still cover only general linear groups, not the whole program.
   Riemann Hypothesis and the Generalized Ramanujan Conjecture" for unitary cuspidal GL_n representations over number
   fields. It adds a global Langlands group and parts of Fontaine–Mazur and Bloch–Kato. The changelog says: "Proofs of some
   of the results have also been established elsewhere. We make no priority claim for those results." Its Lean scope note
-  (389.md) doesn't mention `constantterm/gln`. No outside check of it was found, so it is recorded as context and not as
-  a replication.
+  (389.md) doesn't mention `constantterm/gln`. By 2027-01-01 Sutherland's checks of its eleven statements had all passed.
+  He says its definitions differ from gln's and "we have not compared the two", so it isn't counted as a replication.
+  It has its own story: `2026-12-31-openai-arithmetic-tensor-curve-bloch-kato`.
+- **Derived statements** (Sutherland, page updated 2027-01-01 16:24 UTC): his team wrote 52 further statements that follow
+  from gln's theorems, including Ramanujan–Petersson, strong Artin for even 2-dimensional representations, Hasse–Weil for
+  smooth projective varieties and Faltings' theorems. The three sets passed 8/8, 6/8 and 6/8 checks, with no verdict on
+  the rest and nothing rejected. The page warns that a pass "does not mean that the statement file says what its
+  description here says."
 - **Michael Rubinstein (Waterloo)** hosts an overview and a 279-page account of the proofs, both dated 2026-12-31 and
   written by AI models at his request. He ran no checks. His page repeats that checks "confirm that the proofs are valid,
   not that the statements mean what their names suggest."
@@ -87,3 +93,5 @@ clear statement of dependence.
   open issues, not reviewed), and read The Next Web. documented → replicated. No expert audit of the statements found.
 - 2027-01-01: daily scout, found again by claude and agy (both rank 1). Added OpenAI's family 389 and Rubinstein's
   overview. Sutherland's page (updated 2026-12-31 23:42 UTC) has the same result, 6 of 8 passed.
+- 2027-01-02: daily scout, found again by agy (rank 4). Added the 52 derived statements and the checks of family 389, which
+  now has its own story. Sutherland's main page (updated 2027-01-01 16:41 UTC) still shows 6 of 8.

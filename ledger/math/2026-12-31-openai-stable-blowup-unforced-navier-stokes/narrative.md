@@ -29,6 +29,11 @@ and that others supposed such singularities must be unstable.
 - **Context:** OfficeChai (2027-01-01) says none of the batch has been peer reviewed and quotes no mathematician on it.
   It recounts Buckmaster's September accusation that OpenAI took credit for work he and Alpöge had been doing, and their
   November unforced claim. Neither earlier result is in the ledger, which began in December.
+- **Millillion's report** (GitHub, "Written by an AI, Claude Opus 5.6, on 31 December 2026"): six checkers accepted the two
+  Lean theorems that negate Clay statements (A) and (B) without forcing, at commit `a2bbc6f`. It doesn't cover the
+  open-ball (stability) statements, and the papers weren't checked. Its verdict is "clear and convincing evidence, but
+  ... not yet proven beyond a reasonable doubt", because no named outside person has run several checkers.
+- **SteamDB news** (2027-01-01): Andrew Sutherland's page on the December 31 batch "does not cover Navier-Stokes."
 - **`ai_role: autonomous`:** the README attributes the repository's manuscripts to an unreleased internal OpenAI model. Its
   totals predate this batch.
 
@@ -38,9 +43,10 @@ None: the earlier results the paper cites have no ledger story.
 
 ## Open questions
 
-- An independent Lean check would make this `replicated`.
+- A check of the stability statements by a named outsider would make this `replicated`.
 - Expert review, and how the Clay Institute treats the competing claims.
 
 ## Log
 
 - 2027-01-01: daily scout, found by claude (rank 4). S8 kept.
+- 2027-01-02: daily scout, found again by agy (rank 1, S10). Added Millillion's report. S8 and `documented` kept.

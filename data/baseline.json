@@ -1996,5 +1996,50 @@
   ],
   "lag_days": 7,
   "legacy": false
+ },
+ "2026-12-31-alphabelief-multiplayer-poker": {
+  "date": "2026-12-31",
+  "logged": "2027-01-02",
+  "domain": "AI",
+  "kind": "capability",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 2,
+  "legacy": false
+ },
+ "2026-12-31-openai-arithmetic-tensor-curve-bloch-kato": {
+  "date": "2026-12-31",
+  "logged": "2027-01-02",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 8,
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+   "agy"
+  ],
+  "lag_days": 2,
+  "legacy": false
+ },
+ "2026-12-28-berestycki-lions-nonradial-bound-states": {
+  "date": "2026-12-28",
+  "logged": "2027-01-02",
+  "domain": "Math",
+  "kind": "discovery",
+  "significance": 4,
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+   "claude"
+  ],
+  "lag_days": 5,
+  "legacy": false
  }
 }

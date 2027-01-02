@@ -4,14 +4,15 @@
   "title": "Google discloses that an attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon",
   "date": "2026-12-29",
   "domain": "AI",
-  "summary": "On 2026-12-29 Google said an attacker had exploited a vulnerability involving an employee credential on December 24 and 25, entered a standalone cloud testing environment and obtained copies of code from two available models, Gemini 4 Hydrogen and Gemini 4 Carbon. It reports no sign of tampering, insider involvement, or access to customer, user or training data or to unreleased models, and is working with law enforcement. Google does not say whether model weights were taken, which critics call the key question.",
+  "summary": "On 2026-12-29 Google said an attacker had exploited a vulnerability involving an employee credential on December 24 and 25, entered a standalone cloud testing environment and obtained copies of code from two available models, Gemini 4 Hydrogen and Gemini 4 Carbon. It reports no sign of tampering, insider involvement, or access to customer, user or training data or to unreleased models, and is working with law enforcement. Alphabet reported the intrusion to the SEC the same day under Item 1.05, the 8-K item for material cybersecurity incidents. Google does not say whether model weights were taken, which critics call the key question.",
   "significance": 5,
   "significance_note": "prior reference: labs' earlier disclosures mostly concerned distillation or misuse; Helen Toner says weight theft here would be the first known case at a leading AI company. A lab confirming that frontier-model code was copied exceeds a notable statement (S4). Below S6, a lab formally changing its risk assessment, because theft of weights is unconfirmed and no policy change was announced",
   "verification": "claim",
   "readiness": null,
   "ai_role": "unknown",
   "found_by": [
-    "claude"
+    "claude",
+    "agy"
   ],
   "sources": [
     {
@@ -36,10 +37,25 @@
       "status": 200,
       "checked": "2026-12-31",
       "archived": "sources/03-helen-toner-s-criticism-quoted-by-simon-.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "Alphabet Form 8-K, Item 1.05 (SEC, filed 2026-12-29)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.html",
+      "status": 403,
+      "checked": "2027-01-02"
+    },
+    {
+      "kind": "news",
+      "label": "Unusual Whales: Alphabet's 8-K on the Gemini testing environment (2026-12-29)",
+      "url": "https://unusualwhales.com/news/alphabet-8-k-material-cybersecurity-incident-gemini-testing-environment-2026-12-29",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/05-unusual-whales-alphabet-s-8-k-on-the-gem.txt"
     }
   ],
   "logged": "2026-12-31",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "history": [
     {
       "date": "2026-12-31",
@@ -50,6 +66,11 @@
       "date": "2027-01-01",
       "change": "context",
       "note": "found again by claude (rank 6, already credited) in the daily scout; same Google post, nothing new in the candidate. S5 kept against claude's S6"
+    },
+    {
+      "date": "2027-01-02",
+      "change": "facts",
+      "note": "daily scout (agy rank 10, new to found_by). Alphabet's Form 8-K of 2026-12-29 read: it reports the intrusion under Item 1.05, with no separate statement on impact and no mention of weights. Kept claim, because the filing is the company's own account. S5 unchanged"
     }
   ]
 }

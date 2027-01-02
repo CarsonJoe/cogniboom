@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-31-openai-arithmetic-tensor-curve-bloch-kato",
+  "kind": "discovery",
+  "title": "OpenAI model claims Bloch–Kato on orders of vanishing, with Langlands reciprocity for GL_n and the grand Riemann hypothesis, from one geometric framework",
+  "date": "2026-12-31",
+  "domain": "Math",
+  "summary": "On 2026-12-31 OpenAI posted \"The arithmetic tensor curve\", 29 numbered papers and 10 companions. They claim the grand Riemann hypothesis, generalized Ramanujan, and Langlands reciprocity and functoriality for GL_n over number fields, and the Bloch–Kato conjecture on orders of vanishing. An anonymous Lean library had claimed much of this two days earlier, and OpenAI makes no priority claim for results established elsewhere. By 2027-01-01 Andrew Sutherland (MIT) reported all 88 checks passed on the eleven Lean statements. The checks don't show that the statements match the papers, and no expert review has been found.",
+  "significance": 8,
+  "significance_note": "prior best: the anonymous GL_n library (S10, 2026-12-29), which had already claimed reciprocity and GRH, and OpenAI's full BSD claim (S10, 2026-12-27). The advance is a separate geometric proof and the order-of-vanishing part of Bloch–Kato for geometric Galois representations of weight -1, which generalizes the BSD rank statement: a famous open problem of a field (S8). Below S10 because the historic results in it had already been claimed",
+  "verification": "replicated",
+  "readiness": "research",
+  "ai_role": "autonomous",
+  "found_by": [
+    "agy"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OpenAI: The arithmetic tensor curve, reading guide and table of papers",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/README.md",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/01-openai-the-arithmetic-tensor-curve-readi.txt"
+    },
+    {
+      "kind": "code",
+      "label": "OpenAI Lean scope, family 389",
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/389.md",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/02-openai-lean-scope-family-389.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "OpenAI math repo: history (December 31, 2026 batch)",
+      "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/03-openai-math-repo-history-december-31-202.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Andrew Sutherland (MIT): independent checks of OpenAI's Lean proofs for scope 389",
+      "url": "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/04-andrew-sutherland-mit-independent-checks.txt"
+    },
+    {
+      "kind": "primary",
+      "label": "OpenAI math repo: README (how the manuscripts were produced)",
+      "url": "https://raw.githubusercontent.com/openai/math/main/README.md",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/05-openai-math-repo-readme-how-the-manuscri.txt"
+    },
+    {
+      "kind": "news",
+      "label": "SteamDB news: what the MIT check covers, and David Loeffler's view (2027-01-01)",
+      "url": "https://steamdb.com/en/ai/openai-grand-riemann-navier-stokes",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/06-steamdb-news-what-the-mit-check-covers-a.txt"
+    }
+  ],
+  "logged": "2027-01-02",
+  "updated": "2027-01-02",
+  "history": [
+    {
+      "date": "2027-01-02",
+      "change": "logged",
+      "note": "found by agy (rank 3, S10) in the daily scout; reading guide, Lean scope note, changelog, README, Sutherland's page (updated 2027-01-01 16:55 UTC: 88 of 88 checks passed) and SteamDB news read, the papers themselves not. Noted on 2027-01-01 only as context in the anonymous GL_n story; logged separately because it is a different proof by a different party and adds Bloch–Kato. replicated as for the BSD families, covering the formal statements only"
+    }
+  ]
+}

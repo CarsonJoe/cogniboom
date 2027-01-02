@@ -1,0 +1,602 @@
+{
+  "protocol": {
+    "scale": 10,
+    "revision": "1acf545bb14c780e17636c377a0689e4d26a5b21",
+    "started_utc": "2027-01-02T08:32:00.695367+00:00"
+  },
+  "start": "2026-12-26",
+  "end": "2027-01-02",
+  "engines": {
+    "claude": {
+      "seconds": 561,
+      "reply": "I wrote 10 candidates to `candidates.json`; ranks run 1–10 and all dates fall in the window, but I couldn't run a JSON parser here, so the syntax is only checked by eye.",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-30-computing-nist-accelerated-ecc-phaseout",
+          "kind": "signal",
+          "title": "NIST deprecates P-256 and Ed25519 now and disallows them after 2027, citing new cryptanalysis from frontier labs",
+          "date": "2026-12-30",
+          "domain": "Computing",
+          "summary": "NIST published a new transition schedule that deprecates elliptic-curve cryptography on curves under 384 bits (including P-256 and Ed25519) immediately and disallows it after 31 December 2027, apart from verifying signatures and recomputing keys for already-protected data. RSA and larger curves are deprecated after 2028, and quantum-vulnerable public-key algorithms are planned to be generally disallowed after 2032. A same-day follow-up statement from ODNI, ONCD, NSA, CISA and NIST ranks which algorithms to replace first; NIST attributes the urgency to cryptanalytic advances recently disclosed by U.S. frontier labs.",
+          "significance": 8,
+          "significance_note": "Matches the S8 signal anchor: a government reshaping policy because of a capability. The affected curves are among the most widely used in internet security.",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NIST CSRC: Accelerating Cryptographic Algorithm Transition Timelines",
+              "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "NIST: Cryptographic Algorithm Transitions",
+              "url": "https://csrc.nist.gov/projects/crypto-transitions",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Follow-up joint statement on post-quantum cryptography",
+              "url": "https://www.nist.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/",
+              "status": 200
+            }
+          ],
+          "why": "It gives roughly one year to leave some of the most used public-key algorithms, superseding NIST's earlier transition guidance. The agencies do not describe the underlying attacks or say how AI was involved, so the capability behind the move cannot be judged from these documents. An earlier joint statement came on 2 December (not readable, HTTP 403), and the NIST page's metadata says it was created on 23 December; the dated announcement is 30 December."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-31-ai-grok-5-beta",
+          "kind": "release",
+          "title": "SpaceX releases Grok 5 in beta, closing most of the gap to the leading AI models",
+          "date": "2026-12-31",
+          "domain": "AI",
+          "summary": "SpaceX's AI unit released Grok 5 as a beta available on request, describing a 1.8-trillion-parameter looped transformer. Artificial Analysis scored it 60 on its Intelligence Index, 25 points above Grok 4.7, level with Gemini 4 Neon and behind only Anthropic and OpenAI models. It costs $2 per million input tokens and $6 per million output tokens during the beta.",
+          "significance": 6,
+          "significance_note": "Above a notable model update (S4) because of the 25-point jump and a fourth lab near the frontier; below a new frontier model class (S8) because it does not lead overall and access is limited.",
+          "verification": "corroborated",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "SpaceX Super Intelligence: Grok 5",
+              "url": "https://spacexsi.com/news/grok-5",
+              "status": 200
+            },
+            {
+              "kind": "data",
+              "label": "Artificial Analysis: Grok 5",
+              "url": "https://artificialanalysis.ai/articles/grok-5",
+              "status": 200
+            }
+          ],
+          "why": "It is a large generational gain, and an outside evaluator confirmed the headline score. Many of the other benchmarks are self-reported, some on tests the company made itself. The full model card was not yet published, and access is by application."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-28-math-mod3-exact-circuit-complexity",
+          "kind": "discovery",
+          "title": "Exact circuit complexity of counting modulo 3 determined, settling a conjecture of Knuth",
+          "date": "2026-12-28",
+          "domain": "Math",
+          "summary": "Chukhin, Golovnev, Kojevnikov and Kulikov prove a 3n-11 lower bound on the number of gates needed to count modulo 3, improving on the 2.5n-O(1) bound Stockmeyer proved for symmetric functions in 1977. A refinement they report verified in Lean gives the exact value, 3n-5-[n+r≡0 mod 3], which Knuth conjectured in 2015. The authors say ChatGPT strengthened their original argument to reach the 3n-O(1) bound.",
+          "significance": 4,
+          "significance_note": "A strong result leading its subfield: by the authors' account the first improvement for any symmetric function in nearly 50 years. It is well short of the superlinear bounds the wider field seeks.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "arXiv:2612.45030",
+              "url": "https://arxiv.org/abs/2612.45030",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Full text with AI disclosure (section 1.4)",
+              "url": "https://arxiv.org/html/2612.45030v1",
+              "status": 200
+            }
+          ],
+          "why": "Lower bounds on general circuits are notoriously hard, and exact answers for natural functions are rare. The AI contribution is specific and disclosed: the authors had about 23n/9, and ChatGPT's stronger argument gave 3n-O(1). It is an unreviewed preprint, and the exact bound relies on the Lean-checked refinement, which was not checked independently here."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-28-math-k-page-crossing-number-complete-graph",
+          "kind": "discovery",
+          "title": "k-page crossing number of the complete graph determined for all k and n, with most arguments developed by a language model",
+          "date": "2026-12-28",
+          "domain": "Math",
+          "summary": "Philipp Hungerländer gives a closed formula for the minimum number of crossings when a complete graph is drawn on k pages of a book, for every k and n. This confirms a conjecture of de Klerk, Pasechnik and Salazar that the paper also traces to Blažek and Koman in 1964. The abstract says the author directed the work while a large language model developed most of the arguments and wrote the Lean 4 proof.",
+          "significance": 4,
+          "significance_note": "Comparable to a strong result leading its subfield: it fully resolves a named conjecture in graph drawing. The two-page case already followed from an earlier 2026 OpenAI preprint.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "major",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "arXiv:2612.44632",
+              "url": "https://arxiv.org/abs/2612.44632",
+              "status": 200
+            },
+            {
+              "kind": "paper",
+              "label": "Full text, version 2",
+              "url": "https://arxiv.org/html/2612.44632v2",
+              "status": 200
+            }
+          ],
+          "why": "It settles the whole family of cases at once and is a clear example of a single author steering a model through a research-level proof. The Lean formalization is the author's own, with no independent check found. The paper is not peer-reviewed."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-28-math-berestycki-lions-nonradial-bound-states",
+          "kind": "discovery",
+          "title": "Preprint claims to resolve two 1983 Berestycki-Lions problems on bound states of nonlinear field equations",
+          "date": "2026-12-28",
+          "domain": "Math",
+          "summary": "Yongtao Jing, Haidong Liu and Zhaoli Liu construct infinitely many distinct nonradial, sign-changing bound states of -Δu=g(u) in dimensions two and higher. The construction does not require g to be odd or differentiable. The authors say this answers both open problems Berestycki and Lions posed in 1983: whether infinitely many bound states exist without oddness, and whether nonradial ones exist.",
+          "significance": 4,
+          "significance_note": "A strong result leading its subfield: it addresses two 43-year-old questions in nonlinear elliptic equations, but they are not famous problems of mathematics as a whole (S8).",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "arXiv:2612.44663",
+              "url": "https://arxiv.org/abs/2612.44663",
+              "status": 200
+            }
+          ],
+          "why": "These equations describe standing waves in many physical models, and earlier nonradial constructions needed extra conditions such as uniqueness of the ground state. The proof is a new preprint with no independent check found. The two-dimensional case uses a modified growth condition."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-31-ai-river-1-base-open-weights",
+          "kind": "release",
+          "title": "River AI releases River-1-Base, a 2.66-trillion-parameter open-weight model it says cost about $7.5M to train",
+          "date": "2026-12-31",
+          "domain": "AI",
+          "summary": "River AI released a base model with 2.66 trillion total parameters, 52.8 billion active per token, and a one-million-token context window. The company says four people trained it in about 60 days on 2,304 GB300 GPUs at a compute cost of roughly $7.5 million. Its own tests show it beating DeepSeek-V4-Pro-Base on coding and maths but trailing on factual recall.",
+          "significance": 4,
+          "significance_note": "A notable model release. Its scale and claimed training efficiency stand out, but it is a base model with no independent evidence that it leads open models.",
+          "verification": "claim",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "River AI: River-1-Base",
+              "url": "https://river.ai/river-1-base",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/river-1-base-open-model-four-people-7-5-million",
+              "status": 200
+            }
+          ],
+          "why": "If the figures hold, very large open models are within reach of small teams with enough hardware. The $7.5M covers only the final run and excludes ablation experiments. Performance claims are the company's own, and The Next Web reported that no outsider had checked them."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-30-space-nasa-authorization-act-2026",
+          "kind": "signal",
+          "title": "NASA Authorization Act signed, backing a Moon Base by 2030 and extending the ISS through 2032",
+          "date": "2026-12-30",
+          "domain": "Space",
+          "summary": "The U.S. president signed the NASA Authorization Act of 2026 on 30 December, authorizing NASA funding for fiscal year 2027. According to NASA, it supports a Moon Base with initial elements in place by 31 December 2030, calls for a lunar surface reactor by 2030, and extends use of the International Space Station through 2032.",
+          "significance": 4,
+          "significance_note": "Above routine policy commentary because it writes major programme goals into law; below S6 because an authorization does not itself appropriate money or demonstrate progress.",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "NASA statement on the 2026 Authorization Act",
+              "url": "https://www.nasa.gov/news-release/nasa/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "White House: bills signed 30 December 2026",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+              "status": 200
+            }
+          ],
+          "why": "It sets the legal direction for U.S. human spaceflight and keeps the ISS in use through 2032. The targets depend on later appropriations and on hardware that does not yet exist. The bill's contents were public before the signing; the new event is enactment."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-30-space-us-supersonic-aviation-modernization-act",
+          "kind": "signal",
+          "title": "U.S. law orders a noise-based standard that could reopen overland civil supersonic flight",
+          "date": "2026-12-30",
+          "domain": "Space",
+          "summary": "The Supersonic Aviation Modernization Act (S. 1759) was signed on 30 December 2026. It requires the Federal Aviation Administration to issue a final rule creating a noise-based certification standard for civil supersonic aircraft. AVweb reports a two-year deadline, set in consultation with NASA, and says it would allow the first overland civil supersonic flights since 1973.",
+          "significance": 4,
+          "significance_note": "A notable policy step that changes the route to market for a technology. It stays below S6 because the rule is still to be written and the existing ban is not lifted by the signing.",
+          "verification": "corroborated",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "White House: 103 bills signed, including S. 1759",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+              "status": 200
+            },
+            {
+              "kind": "news",
+              "label": "AVweb",
+              "url": "https://avweb.com/aviation-news/trump-signs-supersonic-flight-legislation/",
+              "status": 200
+            }
+          ],
+          "why": "It moves U.S. regulation from a speed ban toward a noise limit, which quiet-boom aircraft could meet. No aircraft is certified by it, and the FAA had already proposed an interim boom limit in July. Space is the nearest available domain; the ledger has none for aviation."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-29-energy-sword-plasma-particle-flux",
+          "kind": "capability",
+          "title": "China's SWORD device sustains a plasma particle flux ten times its earlier benchmark for fusion wall testing",
+          "date": "2026-12-29",
+          "domain": "Energy",
+          "summary": "Researchers at the Hefei Institutes of Physical Science announced that the SWORD linear plasma device reached a steady-state particle flux of 1.48×10^25 per square metre per second in continuous operation. The Chinese Academy of Sciences says that is an order of magnitude above the device's earlier 10^24 benchmark. SWORD is part of the CRAFT fusion facility and tests materials that will face reactor plasma.",
+          "significance": 4,
+          "significance_note": "A significant gain for a fusion materials test facility. It is not a confinement or energy-gain result, and the source does not establish a world record.",
+          "verification": "claim",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Chinese Academy of Sciences",
+              "url": "https://english.cas.cn/newsroom/news-updates/202612/t20261231_1254958.shtml",
+              "status": 200
+            }
+          ],
+          "why": "Wall and divertor materials that survive reactor-level plasma are a main obstacle to fusion power, and continuous high flux allows more realistic tests. The only evidence found is the operator's own announcement, with no paper or outside measurement."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-31-ai-alphabelief-multiplayer-poker",
+          "kind": "capability",
+          "title": "AlphaBelief reported to beat top poker professionals across varying stacks and rules with one model",
+          "date": "2026-12-31",
+          "domain": "AI",
+          "summary": "Boning Li and Longbo Huang of Tsinghua University describe AlphaBelief, a self-play-trained model with real-time search for multiplayer poker. Over 12,000 hands in three rule variants, two top-100 professionals each faced five copies of it and together lost an estimated 97 ± 38 milli-big-blinds per hand. Earlier superhuman multiplayer systems were limited to fixed stacks and rules.",
+          "significance": 4,
+          "significance_note": "A strong subfield result extending Pluribus (2019) from fixed to varying game conditions; the basic superhuman multiplayer milestone had already been reached.",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "arXiv:2612.50198",
+              "url": "https://arxiv.org/abs/2612.50198",
+              "status": 200
+            }
+          ],
+          "why": "Handling changing stacks and rules with one model brings hidden-information game AI closer to realistic conditions. The evidence is thin: two professionals, a one-tailed P of 0.005, and no peer review or independent replication."
+        }
+      ]
+    },
+    "codex": {
+      "seconds": 13,
+      "reply": "ter:2026-12-25 before:2027-01-03 site:phys.org science\nweb search: after:2026-12-25 before:2027-01-03 site:nature.com discovery\nERROR: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 3:37 AM.\nERROR: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 3:37 AM.\ntokens used\n10,256 | candidates.json unreadable: [Errno 2] No such file or directory: '/tmp/bench-codex-dntgp12z/repo/candidates.json'",
+      "candidates": []
+    },
+    "agy": {
+      "seconds": 631,
+      "reply": "Wrote 10 candidates to [candidates.json](file:///tmp/bench-agy-3fy15i8b/repo/candidates.json).",
+      "candidates": [
+        {
+          "rank": 1,
+          "id": "2026-12-31-openai-3d-navier-stokes-stable-finite-time-blowup",
+          "kind": "discovery",
+          "title": "OpenAI releases Lean-formalized proof claiming stable finite-time blowup for unforced 3D Navier–Stokes",
+          "date": "2026-12-31",
+          "domain": "Math",
+          "summary": "OpenAI added a five-paper series (Family 388) and accompanying Lean 4 formalizations to its public openai/math repository claiming stable finite-time singularity formation for unforced three-dimensional incompressible Navier–Stokes flow on R^3 at every positive viscosity. The construction describes open balls of smooth, compactly supported initial velocities whose first singularity occurs at a single point via a pressure-feedback cascade, alongside infinitely many self-similar returning profiles.",
+          "significance": 10,
+          "significance_note": "a Millennium Prize problem (3D Navier–Stokes existence and smoothness), the reference point for a historic discovery",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository: Robust blowup in unforced 3D Navier–Stokes IV README",
+              "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI math repository release history (December 31, 2026 update)",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            }
+          ],
+          "why": "If valid, constructing stable finite-time blowup from smooth, compactly supported initial data at every positive viscosity would settle the 3D Navier–Stokes Millennium Prize Problem in the negative and transform mathematical fluid dynamics. However, the manuscripts and Lean comparator challenges were just released on December 31 as raw AI-generated research outputs without peer review, independent kernel replays, or expert verification that the formal Lean definitions faithfully match the classical PDE problem."
+        },
+        {
+          "rank": 2,
+          "id": "2026-12-27-openai-full-bsd-sato-tate-abelian-varieties",
+          "kind": "discovery",
+          "title": "OpenAI releases independently machine-checked Lean proof of full Birch and Swinnerton-Dyer and Sato–Tate conjectures",
+          "date": "2026-12-27",
+          "domain": "Math",
+          "summary": "OpenAI published an eight-manuscript series (Family 387) and 18,097 Lean 4 modules claiming a proof of the full Birch and Swinnerton-Dyer conjecture and the Sato–Tate conjecture for every abelian variety over every number field—establishing rank equality, finiteness of the Tate–Shafarevich group, and the exact leading-coefficient formula. MIT mathematician Andrew Sutherland independently ran 88 checks across 11 comparator challenges (including the community Formal Conjectures strong BSD statement) on isolated machines; all 88 checks passed using only Lean's three standard axioms, with two author patches merged on December 31.",
+          "significance": 10,
+          "significance_note": "a Millennium Prize problem (full Birch and Swinnerton-Dyer formula extended to all abelian varieties over number fields, plus Sato–Tate), the reference point for a historic discovery",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository: Birch and Swinnerton-Dyer for abelian varieties README",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Andrew V. Sutherland (MIT): Independent verification of full BSD and Sato–Tate Lean proofs",
+              "url": "https://math.mit.edu/~drew/full-bsd/",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI math repository release history",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            }
+          ],
+          "why": "Extending OpenAI's December 19 rank-only elliptic-curve claim to the exact leading-coefficient formula and Sato–Tate equidistribution for all abelian varieties over number fields resolves the complete Birch and Swinnerton-Dyer Millennium Prize Problem, backed by 88/88 passing independent multi-kernel Lean checks including the external Formal Conjectures statement over Q. The main caveats are that global meromorphic continuation and functional equations remain open in general per the paper's own abstract, and human mathematicians have not yet finished auditing the broader custom definitions and prose manuscripts."
+        },
+        {
+          "rank": 3,
+          "id": "2026-12-31-openai-arithmetic-tensor-curve-bloch-kato-langlands-grh",
+          "kind": "discovery",
+          "title": "OpenAI's 'arithmetic tensor curve' passes MIT Lean checks for Bloch–Kato, Langlands reciprocity for GL_n, and GRH",
+          "date": "2026-12-31",
+          "domain": "Math",
+          "summary": "OpenAI released a 39-paper series ('The arithmetic tensor curve', Family 389) alongside 53,886 Lean 4 modules claiming a unified geometric proof of the Grand Riemann Hypothesis, Generalized Ramanujan conjecture, global Langlands reciprocity and functoriality for GL_n over number fields, Strong Artin, Fontaine–Mazur in Hodge–Tate weights 0 and 1, and the Bloch–Kato conjecture on orders of vanishing. By January 1, 2027, MIT's Andrew Sutherland independently verified all 11 comparator challenges (88 of 88 checks passing across multiple Lean kernels on isolated machines using only standard axioms).",
+          "significance": 10,
+          "significance_note": "simultaneously resolves the Grand Riemann Hypothesis, global Langlands reciprocity and functoriality for GL_n, Generalized Ramanujan, and Bloch–Kato on orders of vanishing—on par with Millennium Prize problems",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository: The arithmetic tensor curve reading guide README",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/README.md",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Andrew V. Sutherland (MIT): Independent verification of Bloch–Kato and Langlands reciprocity Lean proofs",
+              "url": "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI math repository release history",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            }
+          ],
+          "why": "Unifying the Grand Riemann Hypothesis, global Langlands reciprocity for GL_n, and the Bloch–Kato conjecture on orders of vanishing under a single arithmetic-geometric framework with 88/88 passing independent kernel checks would rank among the most sweeping achievements in number theory. The key caveat is that mechanical kernel verification confirms logical validity of the Lean challenge statements, not yet that every custom formal definition matches standard mathematical consensus or that the 39 human-readable manuscripts are error-free."
+        },
+        {
+          "rank": 4,
+          "id": "2026-12-29-constantterm-gln-lean-langlands-reciprocity",
+          "kind": "discovery",
+          "title": "Anonymous 18.16-million-line Lean library claims Langlands reciprocity for GL_n, GRH, and Ramanujan–Selberg conjectures",
+          "date": "2026-12-29",
+          "domain": "Math",
+          "summary": "An anonymous GitHub repository (constantterm/gln) published 129,496 Lean 4 files totaling 18,164,373 lines claiming formal proofs of Langlands reciprocity for GL_n over number fields, the Grand Riemann Hypothesis, the Ramanujan and Selberg conjectures, automorphy of motives, and Fontaine–Mazur for abelian varieties. MIT's Andrew Sutherland independently built and checked the export on isolated machines: 6 of 8 checks passed (2 gave no verdict because the export exceeded con-ron's size limits, with zero rejections), and 52 shorter Mathlib-only statements derived from gln also passed independent verification.",
+          "significance": 10,
+          "significance_note": "global Langlands reciprocity for GL_n, Grand Riemann Hypothesis, and Ramanujan–Selberg conjectures—historic discoveries on par with Millennium Prize problems",
+          "verification": "replicated",
+          "readiness": "research",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "GitHub repository: constantterm/gln",
+              "url": "https://github.com/constantterm/gln",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Andrew V. Sutherland (MIT): Verification of Lean proofs in constantterm/gln",
+              "url": "https://math.mit.edu/~drew/gln/",
+              "status": 200
+            },
+            {
+              "kind": "primary",
+              "label": "Andrew V. Sutherland (MIT): 52 Mathlib-only statements derived from gln",
+              "url": "https://math.mit.edu/~drew/gln/bridges/index.html",
+              "status": 200
+            }
+          ],
+          "why": "Published independently of OpenAI's repository and without an accompanying prose paper, constantterm/gln marks an unprecedented scale of formal mathematics (over 18 million lines of Lean) targeting the core of the Langlands program, with independent MIT kernel checks and 52 Mathlib-only bridge derivations passing without rejection. Crucial caveats are that the authors remain anonymous (with no disclosure of whether AI generated the proofs), two con-ron checks could not process the export's size, and auditing the 37,779-line custom challenge definitions for mathematical fidelity remains an immense human task."
+        },
+        {
+          "rank": 5,
+          "id": "2026-12-31-openai-failure-weak-strong-cosmic-censorship-vacuum",
+          "kind": "discovery",
+          "title": "OpenAI releases Lean-formalized proof claiming failure of both weak and strong cosmic censorship in 4D vacuum gravity",
+          "date": "2026-12-31",
+          "domain": "Physics",
+          "summary": "OpenAI published a six-paper series ('Vacuum gravitational collapse', Family 390) with Lean 4 formalizations claiming to construct an open set of smooth four-dimensional vacuum initial data in general relativity where both weak and strong cosmic censorship fail. According to the papers, incoming gravitational waves from an exactly flat early past can trigger collapse without forming a black hole, allowing light from arbitrarily large curvature to reach every direction at null infinity while admitting a continuum of conformally inequivalent smooth vacuum extensions past a Cauchy horizon.",
+          "significance": 8,
+          "significance_note": "Roger Penrose's weak and strong cosmic censorship conjectures are among the most famous open problems in general relativity, matching the S8 anchor for a famous open problem of a field",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository: Vacuum gravitational collapse I README",
+              "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI math repository release history (December 31, 2026 update)",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 200
+            }
+          ],
+          "why": "Refuting both weak and strong cosmic censorship for an open set of smooth 4D vacuum initial data would overturn Penrose's central determinism conjectures in classical general relativity by showing that generic vacuum gravitational collapse can produce visible naked singularities and non-unique spacetime continuations. As with the rest of OpenAI's December 31 release, the six manuscripts and Lean challenges have not yet undergone independent kernel verification or expert review by mathematical relativists."
+        },
+        {
+          "rank": 6,
+          "id": "2026-12-31-openai-disproof-simons-conjecture-newtonian-explosions",
+          "kind": "discovery",
+          "title": "OpenAI releases Lean-formalized disproof of Simon's conjecture on Newtonian N-body explosions",
+          "date": "2026-12-31",
+          "domain": "Physics",
+          "summary": "OpenAI released a five-paper series (Family 391) and Lean 4 formalizations claiming to disprove Barry Simon's conjecture on almost-everywhere global existence in classical Newtonian gravity: for any positive masses in the plane or space, non-collision finite-time escape to infinity occurs on a set of positive phase volume starting at six bodies (while holding up to five), and superlinear escape has positive volume from five bodies on. Companion papers identify the time-one survival probability for six equal masses with Gaussian initial data as a universal halting probability and show diverging semiclassical entanglement entropy as hbar approaches zero.",
+          "significance": 7,
+          "significance_note": "exceeds an S6 field-leading paper by resolving Barry Simon's classic open problem in mathematical physics and linking Newtonian N-body survival to undecidability, but narrower in foundational scope than S8 milestones like cosmic censorship",
+          "verification": "documented",
+          "readiness": "research",
+          "ai_role": "autonomous",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "OpenAI math repository: Sharp phase-volume thresholds for Newtonian explosion README",
+              "url": "https://github.com/openai/math/blob/main/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/README.md",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "OpenAI math repository release history (December 31, 2026 update)",
+              "url": "https://github.com/openai/math/blob/main/history.md",
+              "status": 429
+            }
+          ],
+          "why": "Establishing exact body-count phase-volume thresholds for non-collision singularities (N >= 6) and embedding universal computation into classical Newtonian six-body dynamics settles a decades-old problem in celestial mechanics and mathematical physics. The caveats are that the results are unreviewed AI-generated preprints whose Lean formalizations and four underlying computer checks in the three-body scattering proof have not yet been independently audited."
+        },
+        {
+          "rank": 7,
+          "id": "2026-12-31-spacexsi-grok-5-beta",
+          "kind": "release",
+          "title": "SpaceX Super Intelligence launches Grok 5 Beta, a 1.8T-parameter looped-transformer frontier model",
+          "date": "2026-12-31",
+          "domain": "AI",
+          "summary": "SpaceX Super Intelligence (formerly xAI) announced and launched Grok 5 in application-based closed beta, introducing a 1.8-trillion-parameter looped-transformer architecture trained on 100 trillion tokens across 220,000 GPUs using a new C++ stack. The company reported a jump to 60 on the Artificial Analysis Intelligence Index v5.1.1 (up from 34 for Grok 4.7) alongside leading scores on TeslaBench (85.3%), SpaceX GNC engineering evaluations (94.8%), SWE-Marathon v1.2 (85.0%), and FrontierRSI v1.2 (83.44) at lower per-task cost than competing frontier models.",
+          "significance": 6,
+          "significance_note": "major new frontier model generation with a 1.8T looped-transformer architecture and strong engineering/cost-efficiency gains, comparable to an S6 field-shaping release but kept below S8 (new frontier model class) because it trails Claude Opus 5.6 and GPT-6.3 Astra on overall intelligence and launches in closed beta",
+          "verification": "documented",
+          "readiness": "prototype",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "SpaceX Super Intelligence: Introducing Grok 5 Beta",
+              "url": "https://spacexsi.com/news/grok-5",
+              "status": 200
+            }
+          ],
+          "why": "Grok 5 demonstrates that looped-transformer scaling at 100 trillion training tokens can push frontier engineering, coding, and knowledge-work efficiency substantially further, halving per-task costs on benchmarks such as AA-Briefcase and OfficeQA Pro V2. Key caveats are that access is currently restricted to an application-based closed beta, several headline engineering benchmarks (TeslaBench, SpaceX GNC) are internal to SpaceX/Tesla, and independent broad evaluation is still sparse."
+        },
+        {
+          "rank": 8,
+          "id": "2026-12-31-river-ai-river-1-base-open-weight-moe",
+          "kind": "release",
+          "title": "River AI releases River-1-Base, a 2.66T-parameter open-weight MoE trained by four people in ~60 days",
+          "date": "2026-12-31",
+          "domain": "AI",
+          "summary": "US startup River AI released River-1-Base, an open-weight 2.66-trillion-parameter Mixture-of-Experts foundation model activating 52.8 billion parameters per token (50.4x sparsity across 1,536 experts per layer) with a native 1-million-token context window. Trained end-to-end by a four-person team in roughly 60 days on 15.42 trillion tokens using 2,304 NVIDIA GB300 GPUs at 57.3% sustained BF16-equivalent MFU and 97.7% goodput, the model achieves lower held-out loss than baselines trained with 2x to 10x more pretraining compute according to River AI's evaluations.",
+          "significance": 6,
+          "significance_note": "a major open-weight frontier base model and training-efficiency release comparable to an S6 major field tool/release; kept below S8 as an un-post-trained base checkpoint without broad independent downstream verification",
+          "verification": "documented",
+          "readiness": "available",
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "River AI: Introducing River-1-Base: Beyond Frontier Efficiency",
+              "url": "https://river.ai/river-1-base",
+              "status": 200
+            },
+            {
+              "kind": "code",
+              "label": "Hugging Face: riverai-org/River-1-Base weights",
+              "url": "https://huggingface.co/riverai-org/River-1-Base",
+              "status": 200
+            }
+          ],
+          "why": "Releasing a 2.66T open-weight US foundation model with 50x sparsity, 1M native context, and 57.3% sustained MFU built by just four engineers shows that frontier-scale pretraining efficiency is rapidly compressing both team size and compute budgets. The main caveats are that River-1-Base is a raw pretrained checkpoint requiring downstream post-training for chat or agentic deployment, and the reported 2x–10x compute-efficiency advantage currently rests on River AI's own held-out loss evaluations."
+        },
+        {
+          "rank": 9,
+          "id": "2026-12-27-deepmind-dedicated-cryptanalysis-safeguards-gemini",
+          "kind": "signal",
+          "title": "Google DeepMind deploys dedicated cryptanalysis safeguards on Gemini 4 models",
+          "date": "2026-12-27",
+          "domain": "AI",
+          "summary": "Google DeepMind announced updates to its Generative AI Prohibited Use Policy and began deploying model-level cryptanalysis safeguards on Gemini 4 Carbon and Neon to prevent using the models to break widely used cryptographic schemes, weaken underlying hardness assumptions, or narrow computational complexity class gaps in ways that impact cryptography. DeepMind cited rapidly accelerating AI-assisted cryptanalysis risks following the December 2, 2026 NSA, CISA, and ONCD advisory urging accelerated migration to post-quantum encryption, while stating that defensive security, PQC migration, and standard proof checking remain permitted.",
+          "significance": 6,
+          "significance_note": "directly matches the S6 signal anchor: a frontier lab formally changing its risk assessment and deployment safeguards in response to emerging AI cryptanalysis capabilities",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+              "status": 200
+            }
+          ],
+          "why": "Placing cryptanalysis—and even theoretical reductions of complexity-class gaps affecting cryptography—alongside cyberattacks and CBRN in a frontier lab's prohibited-use policy signals that frontier AI labs now treat AI-assisted cryptanalysis as a live systemic threat to internet security. The primary caveats are that DeepMind did not publicly disclose specific new cryptographic breaks prompting the rollout, and dual-use refusal boundaries risk false positives for academic cryptography and theoretical computer science research."
+        },
+        {
+          "rank": 10,
+          "id": "2026-12-29-google-discloses-gemini-4-code-exfiltration",
+          "kind": "signal",
+          "title": "Google discloses cyber intrusion exfiltrating Gemini 4 Hydrogen and Carbon code from testing environment",
+          "date": "2026-12-29",
+          "domain": "AI",
+          "summary": "Google disclosed—alongside an Alphabet Inc. Form 8-K Item 1.05 material cybersecurity filing—that on December 24 and 25, 2026, an external attacker exploited an employee credential vulnerability to breach a standalone cloud testing environment and exfiltrate copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google stated its teams blocked the attacker, found no evidence of model tampering, insider involvement, or access to customer, user, training data, or unreleased next-generation models, and noted escalating campaigns targeting AI model IP across leading labs.",
+          "significance": 5,
+          "significance_note": "sits between an S4 notable statement and an S6 formal risk-assessment change: the first SEC-disclosed external exfiltration of frontier AI model code from a major lab, highlighting escalating frontier-AI security vulnerability without confirmed theft of unreleased next-generation models",
+          "verification": "documented",
+          "readiness": null,
+          "ai_role": "unknown",
+          "sources": [
+            {
+              "kind": "primary",
+              "label": "Google Blog: Unauthorized exfiltration from a testing environment",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+              "status": 200
+            }
+          ],
+          "why": "An external breach exfiltrating code for two deployed frontier Gemini 4 models—deemed material enough for an SEC Item 1.05 filing and occurring amid broader holiday attacks targeting AI labs—underscores that intellectual-property and model-security risks at frontier labs are now operational realities. Important caveats are that the disclosure does not specify whether model weights were among the exfiltrated code, no unreleased frontier models or user data were reported accessed, and the attacker's identity remains under investigation."
+        }
+      ]
+    }
+  }
+}

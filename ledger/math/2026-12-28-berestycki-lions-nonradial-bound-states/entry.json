@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-28-berestycki-lions-nonradial-bound-states",
+  "kind": "discovery",
+  "title": "Preprint claims to resolve two 1983 Berestycki–Lions problems on bound states of nonlinear field equations",
+  "date": "2026-12-28",
+  "domain": "Math",
+  "summary": "On 2026-12-28 Yongtao Jing, Haidong Liu and Zhaoli Liu posted a proof that the equation -Δu = g(u) has infinitely many nonradial, sign-changing bound states in every dimension from two up. The nonlinearity g need not be odd or differentiable. The authors say this resolves both open problems Berestycki and Lions posed in 1983: whether infinitely many bound states exist without oddness, and whether nonradial ones exist. The preprint is unreviewed.",
+  "significance": 4,
+  "significance_note": "prior best: Berestycki and Lions (1983) had infinitely many radial bound states for odd g, and later nonradial constructions needed odd g or extra assumptions such as nondegeneracy. Removing both restrictions, including in dimensions two and three, is a strong result leading its subfield (S4). Not higher because the questions are little known outside nonlinear elliptic equations",
+  "verification": "documented",
+  "readiness": "research",
+  "ai_role": "unknown",
+  "found_by": [
+    "claude"
+  ],
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "arXiv:2612.44663, Jing, Liu and Liu: Nonradial bound states to -Δu=g(u) in R^N, N≥2",
+      "url": "https://arxiv.org/abs/2612.44663",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/01-arxiv-2612-44663-jing-liu-and-liu-nonrad.txt"
+    },
+    {
+      "kind": "paper",
+      "label": "Full text, version 1",
+      "url": "https://arxiv.org/html/2612.44663v1",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/02-full-text-version-1.txt"
+    }
+  ],
+  "logged": "2027-01-02",
+  "updated": "2027-01-02",
+  "history": [
+    {
+      "date": "2027-01-02",
+      "change": "logged",
+      "note": "found by claude (rank 5) in the daily scout; abstract and most of the full text read. Proof public, no outside check found, so documented. No statement on AI use in the parts read, so ai_role unknown"
+    }
+  ]
+}

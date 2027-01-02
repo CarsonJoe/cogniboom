@@ -4,14 +4,15 @@
   "title": "OpenAI model claims stable finite-time blowup for the unforced 3D Navier-Stokes equations",
   "date": "2026-12-31",
   "domain": "Math",
-  "summary": "On 2026-12-31 OpenAI posted five papers claiming that 3D Navier-Stokes flow with no external force can break down in finite time at every positive viscosity, and that this persists for open balls of initial velocities around a smooth, compactly supported one. The paper says this implies the breakdown statement of the Clay problem with zero force, and makes no priority claim. OpenAI's scope note lists matching Lean statements. The work is unreviewed, and no outside check has been found.",
+  "summary": "On 2026-12-31 OpenAI posted five papers claiming that 3D Navier-Stokes flow with no external force can break down in finite time at every positive viscosity, and that this persists for open balls of initial velocities around a smooth, compactly supported one. The paper says this implies the breakdown statement of the Clay problem with zero force, and makes no priority claim. OpenAI's scope note lists matching Lean statements. An AI-written report from a pseudonymous GitHub user says six checkers accepted the two Lean statements on breakdown; it does not cover stability. No expert review or checks by a named outsider have been found.",
   "significance": 8,
   "significance_note": "prior best: OpenAI's forced blowup (September 2026) and Alpöge and Buckmaster's route to unforced blowup (November 2026), whose computational certificate was announced separately. The advance is a construction independent of theirs and stability under small changes, against the expectation that such singularities are unstable: comparable to a famous open problem of a field (S8). Below S10 because unforced breakdown, the Clay question itself, had already been claimed",
   "verification": "documented",
   "readiness": "research",
   "ai_role": "autonomous",
   "found_by": [
-    "claude"
+    "claude",
+    "agy"
   ],
   "sources": [
     {
@@ -53,15 +54,36 @@
       "status": 200,
       "checked": "2027-01-01",
       "archived": "sources/05-officechai-openai-s-year-end-claims-2027.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Millillion: Lean theorem report on unforced Navier-Stokes, written by Claude Opus 5.6 (2026-12-31)",
+      "url": "https://github.com/Millillion/lean-theorem-reports/blob/main/navier-stokes-unforced/navier-stokes-unforced.md",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/06-millillion-lean-theorem-report-on-unforc.txt"
+    },
+    {
+      "kind": "news",
+      "label": "SteamDB news: what the MIT check covers and doesn't (2027-01-01)",
+      "url": "https://steamdb.com/en/ai/openai-grand-riemann-navier-stokes",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/07-steamdb-news-what-the-mit-check-covers-a.txt"
     }
   ],
   "logged": "2027-01-01",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "history": [
     {
       "date": "2027-01-01",
       "change": "logged",
       "note": "found by claude (rank 4) in the daily scout; pages 1-5 of Paper IV, the Lean scope note, the changelog and OfficeChai read. Papers and Lean statements public, no outside check found, so documented"
+    },
+    {
+      "date": "2027-01-02",
+      "change": "facts",
+      "note": "daily scout (agy rank 1, new to found_by). Added an AI-written report by GitHub user Millillion: six checkers accepted the Lean statements negating Clay (A) and (B) without forcing. Kept documented: the report is pseudonymous, says no named outside person has run several checkers, and does not cover the stability statements this story is about. Sutherland's checks don't cover it. S8 kept against agy's S10"
     }
   ]
 }

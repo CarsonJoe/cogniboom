@@ -11,7 +11,8 @@
   "readiness": "prototype",
   "ai_role": "unknown",
   "found_by": [
-    "claude"
+    "claude",
+    "agy"
   ],
   "sources": [
     {
@@ -37,6 +38,14 @@
       "status": 200,
       "checked": "2027-01-01",
       "archived": "sources/03-latent-space-grok-5-roundup-2026-12-31.txt"
+    },
+    {
+      "kind": "data",
+      "label": "Artificial Analysis: article on Grok 5 (2026-12-31)",
+      "url": "https://artificialanalysis.ai/articles/grok-5",
+      "status": 200,
+      "checked": "2027-01-02",
+      "archived": "sources/04-artificial-analysis-article-on-grok-5-20.txt"
     }
   ],
   "logged": "2027-01-01",
@@ -46,6 +55,11 @@
       "date": "2027-01-01",
       "change": "logged",
       "note": "found by claude (rank 8, S5) in the daily scout; announcement, Artificial Analysis page and part of Latent Space read. Artificial Analysis's score supports the company's headline number, so corroborated"
+    },
+    {
+      "date": "2027-01-02",
+      "change": "context",
+      "note": "daily scout (claude rank 2; agy rank 7, new to found_by). Artificial Analysis's article added: level with Gemini 4 Neon, behind only Anthropic and OpenAI models, and first on AA-Briefcase. S4 kept against both engines' S6, because it doesn't lead overall and access is by request"
     }
   ]
 }

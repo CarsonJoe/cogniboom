@@ -3,8 +3,10 @@
 One line per story: path | date | kind | significance | verification | readiness | title.
 Links are indented beneath: → stored on this story, ← derived from a later one. Search for matching lines before adding anything.
 
+- ledger/ai/2026-12-31-alphabelief-multiplayer-poker | 2026-12-31 | capability | S4 | documented | research | AlphaBelief reported to beat top professionals at multiplayer poker with varying stacks and rules
 - ledger/ai/2026-12-31-grok-5-beta | 2026-12-31 | release | S4 | corroborated | prototype | SpaceX releases Grok 5 in limited beta, close to the leading models on an independent index
 - ledger/ai/2026-12-31-river-1-base-open-weights | 2026-12-31 | release | S4 | documented | available | River AI releases River-1-Base, a 2.66-trillion-parameter open-weight base model it says four people trained for about $7.5 million
+- ledger/math/2026-12-31-openai-arithmetic-tensor-curve-bloch-kato | 2026-12-31 | discovery | S8 | replicated | research | OpenAI model claims Bloch–Kato on orders of vanishing, with Langlands reciprocity for GL_n and the grand Riemann hypothesis, from one geometric framework
 - ledger/math/2026-12-31-openai-simon-conjecture-newtonian-explosions | 2026-12-31 | discovery | S6 | documented | research | OpenAI model claims to disprove Simon's conjecture: six or more gravitating bodies can fly apart in finite time with positive probability
 - ledger/math/2026-12-31-openai-stable-blowup-unforced-navier-stokes | 2026-12-31 | discovery | S8 | documented | research | OpenAI model claims stable finite-time blowup for the unforced 3D Navier-Stokes equations
 - ledger/physics/2026-12-31-openai-cosmic-censorship-failure-vacuum | 2026-12-31 | discovery | S8 | documented | research | OpenAI model claims weak and strong cosmic censorship both fail for an open set of vacuum spacetimes
@@ -18,6 +20,7 @@ Links are indented beneath: → stored on this story, ← derived from a later o
 - ledger/computing/2026-12-29-russian-brazilian-draughts-solved | 2026-12-29 | discovery | S4 | documented | research | Russian and Brazilian draughts are solved as draws, with certificates checked in Lean and all programs written by AI
 - ledger/math/2026-12-29-anonymous-lean-langlands-reciprocity-gln | 2026-12-29 | discovery | S10 | replicated | research | Anonymous 18-million-line Lean library claims Langlands reciprocity for GL_n over number fields and the grand Riemann hypothesis
 - ledger/math/2026-12-29-khovanov-torsion-detects-unknot | 2026-12-29 | discovery | S4 | documented | research | Preprint claims a proof of Shumakovitch's conjecture: 2-torsion in Khovanov homology detects the unknot
+- ledger/math/2026-12-28-berestycki-lions-nonradial-bound-states | 2026-12-28 | discovery | S4 | documented | research | Preprint claims to resolve two 1983 Berestycki–Lions problems on bound states of nonlinear field equations
 - ledger/robotics/2026-12-28-dexmal-dm1-flash | 2026-12-28 | release | S4 | documented | available | Dexmal releases DM1-Flash, an open 5B robot model that completes 63% of 178 real tasks without task-specific training
 - ledger/space/2026-12-28-sn-2026afyl-type-ia-z3 | 2026-12-28 | discovery | S4 | documented | research | JWST finds the most distant spectroscopically confirmed Type Ia supernova, at redshift 3.057
 - ledger/ai/2026-12-27-deepmind-gemini-cryptanalysis-safeguards | 2026-12-27 | signal | S4 | documented | - | Google DeepMind adds safeguards and a policy ban on using Gemini to break widely used cryptography
